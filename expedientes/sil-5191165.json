@@ -3,7 +3,7 @@
     {
       "clave": "5126675",
       "denominacion": "Proyecto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027.",
-      "estatus": "Turnado al Ejecutivo 11/11/2026",
+      "estatus": "Publicado en DOF 27/11/2026",
       "fecha": "2026-09-09",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5126675_20260909_1788964996.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5190762",
       "denominacion": "Con proyecto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027.",
-      "estatus": "Turnado al Ejecutivo 11/11/2026",
+      "estatus": "Publicado en DOF 27/11/2026",
       "fecha": "2026-11-09",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5190762_20261109_1794263741.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,7 +19,7 @@
     {
       "clave": "5191115",
       "denominacion": "Con proyecto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027.",
-      "estatus": "Turnado al Ejecutivo 11/11/2026",
+      "estatus": "Publicado en DOF 27/11/2026",
       "fecha": "2026-11-09",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5191115_20261109_1794263852.pdf",
       "tipo": "Dictamen a discusión"
@@ -43,24 +43,28 @@
     {
       "estatus": "Turnado al Ejecutivo",
       "fecha": "2026-11-11"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2026-11-27"
     }
   ],
   "denominacion": "Con proyecto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027.",
   "id": "sil-5191165",
   "legislatura": "LXVI",
-  "publicado_dof": null,
+  "publicado_dof": "2026-11-27",
   "seguimiento": "5191165",
   "sources": [
     {
-      "archivo": "fuentes/cf/cf2e05aa2337feaf3f292b923dfd33c75fc12459b84d4eab39440b5a4520107f.html",
-      "consultado": "2026-11-26T18:28:20Z",
-      "sha256": "cf2e05aa2337feaf3f292b923dfd33c75fc12459b84d4eab39440b5a4520107f",
+      "archivo": "fuentes/c6/c60fd644b71db2e1472cb122fb5823c3082415b8d6d89f0446d07af585e5f1c3.html",
+      "consultado": "2026-11-27T19:27:19Z",
+      "sha256": "c60fd644b71db2e1472cb122fb5823c3082415b8d6d89f0446d07af585e5f1c3",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5191165&Asunto=5191115"
     },
     {
-      "archivo": "fuentes/da/da1933ffe849c521aa6134a3eaef8595d4c92a4ad857b5f91bb49d378275833e.html",
-      "consultado": "2026-11-26T18:28:26Z",
-      "sha256": "da1933ffe849c521aa6134a3eaef8595d4c92a4ad857b5f91bb49d378275833e",
+      "archivo": "fuentes/02/025afbe4eba530805c404bf03ab1622a4ef8a65be9f40b37500549236896880c.html",
+      "consultado": "2026-11-27T19:27:25Z",
+      "sha256": "025afbe4eba530805c404bf03ab1622a4ef8a65be9f40b37500549236896880c",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5191115&Seguimiento=5191165"
     }
   ],
@@ -618,7 +622,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 11/11/2026",
+  "ultimo_estatus": "Publicado en DOF Aprobado 27/11/2026",
   "votaciones": [
     "sil-5191115-1",
     "sil-5191115-2"
