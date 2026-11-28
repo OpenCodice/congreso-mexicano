@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5210063",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Junta de Coordinación Política-Cámara de Diputados LXVI (01/09/2026-31/08/2027)",
+      "referencia": "2246",
+      "texto": "1.-Diputados -Junta de Coordinación Política-Cámara de Diputados LXVI (01/09/2026-31/08/2027).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita la creación de una Comisión Especial para dar seguimiento a las denuncias por presunto tráfico de influencias, delitos fiscales, corrupción y vínculos con redes de contrabando de combustible y enriquecimiento ilícito en contra de los hijos del expresidente de la República Mexicana Andrés Manuel López Obrador, José Ramón López Beltrán, Andrés Manuel López Beltrán, Gonzalo Alfonso López Beltrán y Jesús Ernesto López Gutiérrez.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-25",
+  "id": "sil-5210063",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228563",
+      "nombre_fuente": "Dip. Fernando Torres Graciano",
+      "person_id": "fernando-torres-graciano",
+      "referencia_sil": "9228563",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/4d/4dfb8427a026e6869e24668e64537820b54b374fbcb96333847129b311602fb2.html.gz",
+      "consultado": "2026-11-28T00:13:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4dfb8427a026e6869e24668e64537820b54b374fbcb96333847129b311602fb2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Creación de comisiones o grupos de trabajo",
+  "temas": [
+    "Poder Legislativo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

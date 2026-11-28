@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5210089",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085590",
+      "texto": "1.-Diputados -Trabajo y Previsión Social .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades, a diseñar e instrumentar un programa emergente de atención a las personas extrabajadoras de Altos Hornos de México, S.A.B. de C.V., y de Minera del Norte, S.A. de C.V., a sus familias y a los demás afectados por la crisis de la siderúrgica en el estado de Coahuila.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-25",
+  "id": "sil-5210089",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228258",
+      "nombre_fuente": "Dip. Theodoros Kalionchiz De la Fuente",
+      "person_id": "theodoros-kalionchiz-de-la-fuente",
+      "referencia_sil": "9228258",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/4d/4dfb8427a026e6869e24668e64537820b54b374fbcb96333847129b311602fb2.html.gz",
+      "consultado": "2026-11-28T00:13:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4dfb8427a026e6869e24668e64537820b54b374fbcb96333847129b311602fb2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5210029",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085559",
+      "texto": "1.-Diputados -Puntos Constitucionales .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, en materia de integración del Comité Técnico de Evaluación para la integración del Consejo General del Instituto Nacional Electoral.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-25",
+  "id": "sil-5210029",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228776",
+      "nombre_fuente": "Dip. Juan Ignacio Zavala Gutiérrez",
+      "person_id": "juan-ignacio-zavala-gutierrez",
+      "referencia_sil": "9228776",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/a6/a61647e463a2bf40270daf2ad0ff061252d2b847c20467003b7a2197ae29bdd2.html.gz",
+      "consultado": "2026-11-28T00:13:06Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a61647e463a2bf40270daf2ad0ff061252d2b847c20467003b7a2197ae29bdd2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Electoral",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}
