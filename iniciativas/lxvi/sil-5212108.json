@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5212108",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085555",
+      "texto": "1.-Diputados -Justicia .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 17 de la Ley Orgánica de los Tribunales Agrarios, a fin de establecer un plazo máximo para el ejercicio del cargo de magistradas y magistrados.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5212108",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228565",
+      "nombre_fuente": "Dip. Francisco Javier Estrada Domínguez",
+      "person_id": "francisco-javier-estrada-dominguez",
+      "referencia_sil": "9228565",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5213534",
+  "sources": [
+    {
+      "archivo": "fuentes/a6/a61647e463a2bf40270daf2ad0ff061252d2b847c20467003b7a2197ae29bdd2.html.gz",
+      "consultado": "2026-11-28T00:13:06Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a61647e463a2bf40270daf2ad0ff061252d2b847c20467003b7a2197ae29bdd2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}
