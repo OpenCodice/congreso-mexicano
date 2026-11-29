@@ -7,6 +7,13 @@
   "calidad": "propietario",
   "comisiones": [
     {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2026-11-25",
+      "puesto": "Secretario"
+    },
+    {
       "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
       "estatus": "Activo",
       "fin": "2027-08-31",
@@ -15,8 +22,8 @@
     },
     {
       "comision": "Hacienda y Crédito Público (C. Diputados)",
-      "estatus": "Activo",
-      "fin": "2027-08-31",
+      "estatus": "Baja",
+      "fin": "2026-11-25",
       "inicio": "2026-10-14",
       "puesto": "Integrante"
     },
@@ -38,13 +45,6 @@
       "comision": "Diversidad (C. Diputados)",
       "estatus": "Activo",
       "fin": "2027-08-31",
-      "inicio": "2024-10-30",
-      "puesto": "Secretario"
-    },
-    {
-      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
-      "estatus": "Baja",
-      "fin": "2026-10-14",
       "inicio": "2024-10-30",
       "puesto": "Secretario"
     }
@@ -69,13 +69,13 @@
   "role": "diputado",
   "sources": [
     {
-      "consultado": "2026-11-28T04:02:03Z",
+      "consultado": "2026-11-29T04:09:03Z",
       "sha256": "44ae04e7614b27402c066f757221993f467bf70f0d9ca5cf0f591c54822edcc6",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=1&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-11-23T08:08:27Z",
-      "sha256": "4054cd1275de3e6fb4e27e71b47eee6dc87e201d0caf23fb976bcb2fc601e145",
+      "consultado": "2026-11-29T09:08:14Z",
+      "sha256": "9c01d7b84dbc4b24f5515b08a354d8a0eea253fa1216b01cf0b89917346c809c",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228561"
     },
     {

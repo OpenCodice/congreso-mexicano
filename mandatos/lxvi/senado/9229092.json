@@ -47,7 +47,7 @@
       "puesto": "Presidente"
     }
   ],
-  "estatus": "Activo(a)",
+  "estatus": "Baja(a)",
   "formula": "Virginia Zúñiga Maldonado",
   "formula_id": "sil-9229093",
   "id": "sil-9229092",
@@ -60,42 +60,49 @@
   "legislative_period_id": "lxvi",
   "licencias": [
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-05-30",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-10-29",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2026-05-29",
       "inicio": "2026-05-28",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2026-10-28",
       "inicio": "2026-10-27",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": "2026-11-26",
+      "inicio": "2026-11-24",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2025-04-23",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2025-04-25",
       "inicio": "2025-04-10",
@@ -110,13 +117,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-11-28T10:02:02Z",
+      "consultado": "2026-11-29T10:06:08Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-11-23T06:26:02Z",
-      "sha256": "8bf51a42c89fc7fddc4a31c3182467a8b66d1ea76aa688865232154c34f256ca",
+      "consultado": "2026-11-29T07:29:43Z",
+      "sha256": "a71e92e69d6d558b3cd79cecea1f754042ff3ea8acf65496a7e5258c76d6b790",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229092"
     },
     {
