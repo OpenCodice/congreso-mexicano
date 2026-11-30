@@ -1,0 +1,42 @@
+{
+  "candidatos_expediente": [],
+  "codigo": 5802077,
+  "dependencia": "PRESIDENCIA DE LA REPUBLICA",
+  "documentos": [
+    {
+      "commits": [
+        {
+          "repo": "OpenCodice/leyes-federales",
+          "sha": "270913e549b38f6b24a8f871e3823db44bda74e1",
+          "titulo": "Reforma L. Aduanera (DOF 2026-10-23): arts. 144, 151, 153, 154, 177, 185"
+        },
+        {
+          "repo": "OpenCodice/fiscal-mexicano",
+          "sha": "21e4b81d15bbf45d41955a1bb75a35d25ed20c71",
+          "titulo": "Reforma L. Aduanera (DOF 2026-10-23): arts. 144, 151, 153, 154, 177, 185"
+        }
+      ],
+      "documento": "ladua",
+      "publicacion": "2026-10-23"
+    }
+  ],
+  "edicion": "VES",
+  "expedientes": [
+    {
+      "criterio": "único decreto y único expediente del SIL publicados en el DOF esa fecha que nombran al documento",
+      "id": "sil-5154780"
+    }
+  ],
+  "fecha": "2026-10-23",
+  "id": "dof-5802077",
+  "pagina": 3,
+  "sources": [
+    {
+      "consultado": "2026-11-30T10:04:03Z",
+      "sha256": "a290cb427862fa650d463a05acdb3eaa4673f54ff434f00e98164638e6a5c3de",
+      "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-10-2026"
+    }
+  ],
+  "titulo": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera.",
+  "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802077&fecha=23/10/2026"
+}
