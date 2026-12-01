@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5213349",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Movilidad",
+      "referencia": "2085579",
+      "texto": "1.-Diputados -Movilidad .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Movilidad y Seguridad Vial, en materia de certificación de escuelas de conducción.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5213349",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229362",
+      "nombre_fuente": "Dip. Nayeli Arlen Fernández Cruz",
+      "person_id": "nayeli-arlen-fernandez-cruz",
+      "referencia_sil": "9229362",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5214284",
+  "sources": [
+    {
+      "archivo": "fuentes/79/79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204.html.gz",
+      "consultado": "2026-12-01T00:19:32Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Iniciativa"
+}

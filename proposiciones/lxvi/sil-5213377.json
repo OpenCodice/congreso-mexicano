@@ -1,0 +1,81 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5213377",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Ganadería",
+      "referencia": "2085575",
+      "texto": "1.-Diputados -Ganadería .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a las SE, a la SADER y a la SHCP, a implementar medidas urgentes para atender la crisis que enfrenta el sector ganadero y porcícola en la región de los Altos de Jalisco y todo el territorio nacional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5213377",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229046",
+      "nombre_fuente": "Dip. Luis Agustín Rodríguez Torres",
+      "person_id": "luis-agustin-rodriguez-torres",
+      "referencia_sil": "9229046",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9228549",
+      "nombre_fuente": "Dip. Alonso de Jesús Vázquez Jiménez",
+      "person_id": "alonso-de-jesus-vazquez-jimenez",
+      "referencia_sil": "9228549",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9228525",
+      "nombre_fuente": "Dip. José Mario Íñiguez Franco",
+      "person_id": "jose-mario-iniguez-franco",
+      "referencia_sil": "9228525",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5214261",
+  "sources": [
+    {
+      "archivo": "fuentes/bc/bc7e29cb48ea2d8b469083e994980c873deea5c542135be5d409fdc6a31825ff.html.gz",
+      "consultado": "2026-12-01T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bc7e29cb48ea2d8b469083e994980c873deea5c542135be5d409fdc6a31825ff",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo",
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

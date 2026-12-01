@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5213266",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085587",
+      "texto": "1.-Diputados -Salud .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 73 Bis a la Ley General de Salud, en materia de vinculación de los servicios de salud mental con los entornos escolares.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5213266",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229348",
+      "nombre_fuente": "Dip. Ma. Leonor Noyola Cervantes",
+      "person_id": "ma-leonor-noyola-cervantes",
+      "referencia_sil": "9229348",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5214266",
+  "sources": [
+    {
+      "archivo": "fuentes/79/79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204.html.gz",
+      "consultado": "2026-12-01T00:19:32Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}
