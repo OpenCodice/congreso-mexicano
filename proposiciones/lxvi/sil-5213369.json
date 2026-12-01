@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5213369",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Movilidad",
+      "referencia": "2085579",
+      "texto": "1.-Diputados -Movilidad .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la persona titular de la SEMOVI de la CDMX y de la Alcaldía la Magdalena Contreras, a realizar un estudio de factibilidad técnica, financiera y operativa para implementar un sistema híbrido de movilidad intermodal con enfoque de cuidados, que articule un esquema de bicicleta pública en la ciclopista ferrocarril de Cuernavaca, a su paso por dicha demarcación, con bases de transporte concesionado y taxis, como una estrategia sustentable para mitigar la saturación vial en la demarcación.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5213369",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229151",
+      "nombre_fuente": "Dip. Miguel Ángel Guevara Rodríguez",
+      "person_id": "miguel-angel-guevara-rodriguez",
+      "referencia_sil": "9229151",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5214269",
+  "sources": [
+    {
+      "archivo": "fuentes/bc/bc7e29cb48ea2d8b469083e994980c873deea5c542135be5d409fdc6a31825ff.html.gz",
+      "consultado": "2026-12-01T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bc7e29cb48ea2d8b469083e994980c873deea5c542135be5d409fdc6a31825ff",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

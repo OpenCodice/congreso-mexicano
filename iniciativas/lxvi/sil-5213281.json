@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5213281",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085590",
+      "texto": "1.-Diputados -Trabajo y Previsión Social .-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085555",
+      "texto": "2.-Diputados -Justicia .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos y del Código Penal Federal, en materia de prohibición de ofertas laborales falsas o engañosas en plataformas digitales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-11-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-NOV-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-11-26",
+  "id": "sil-5213281",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229278",
+      "nombre_fuente": "Dip. Nadia Navarro Acevedo",
+      "person_id": "nadia-navarro-acevedo",
+      "referencia_sil": "9229278",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5214272",
+  "sources": [
+    {
+      "archivo": "fuentes/79/79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204.html.gz",
+      "consultado": "2026-12-01T00:19:32Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2026",
+        "FECHA_INIC": "01/11/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "79b9ba1afe0148df7b9cf9b8b2496b02035248200cfb9fe81bc72ecf638b1204",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}
