@@ -5,7 +5,29 @@
     "entidad": "chiapas"
   },
   "calidad": "suplente",
-  "comisiones": [],
+  "comisiones": [
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2026-11-25",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2026-11-25",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2026-11-25",
+      "puesto": "Integrante"
+    }
+  ],
   "estatus": "Activo(a)",
   "formula": null,
   "id": "sil-9228629",
@@ -25,13 +47,13 @@
   "role": "diputado",
   "sources": [
     {
-      "consultado": "2026-12-01T05:04:03Z",
+      "consultado": "2026-12-02T06:02:02Z",
       "sha256": "44ae04e7614b27402c066f757221993f467bf70f0d9ca5cf0f591c54822edcc6",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=1&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-11-25T22:02:03Z",
-      "sha256": "2d2ab0cdf1abf075aef3f808681ea667255c9782b3baa993e57a6a33713c8fb3",
+      "consultado": "2026-12-01T23:03:04Z",
+      "sha256": "6a60295b0ddd4dab88a3451196ad01a4b72872ef5ea372720b0e292dced77f10",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228629"
     }
   ],
