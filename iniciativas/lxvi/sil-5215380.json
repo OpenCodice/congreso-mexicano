@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5215380",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085559",
+      "texto": "1.-Diputados -Puntos Constitucionales .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona los artículos 4o. y 123 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 01-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-01",
+  "id": "sil-5215380",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "baja-california-sur",
+      "nombre_fuente": "Congreso de Baja California Sur",
+      "organization_id": "congreso-baja-california-sur",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "5217292",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3cb723b5cc51a1c3b7e7b261f7a1b717fc75438d70d96d6665eea613f3aaecce.html.gz",
+      "consultado": "2026-12-02T00:16:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "02/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3cb723b5cc51a1c3b7e7b261f7a1b717fc75438d70d96d6665eea613f3aaecce",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Laboral",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}
