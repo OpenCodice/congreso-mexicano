@@ -3,7 +3,7 @@
     {
       "clave": "4788178",
       "denominacion": "Que declara el 28 de octubre de cada año como el Día Nacional del Espacio Público.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2024-10-22",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/10/asun_4788178_20241022_1729618642.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5199047",
       "denominacion": "Con proyecto de decreto por el que declara el 28 de octubre de cada año como el -Día Nacional del Espacio Público-.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-17",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5199047_20261117_1794949241.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,10 +19,18 @@
     {
       "clave": "5208184",
       "denominacion": "Por el que declara el 28 de octubre de cada año como el -Día Nacional del Espacio Público-.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-24",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5208184_20261124_1795539895.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5215309",
+      "denominacion": "Minuta por el que declara el 28 de octubre de cada año como el -Día Nacional del Espacio Público-.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215309_20261201_1796166493.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Senadores",
@@ -39,6 +47,14 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-11-24"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2026-12-01"
     }
   ],
   "denominacion": "Por el que declara el 28 de octubre de cada año como el -Día Nacional del Espacio Público-.",
@@ -48,15 +64,15 @@
   "seguimiento": "5199598",
   "sources": [
     {
-      "archivo": "fuentes/d2/d28652824d1af071212734870c717604a0ebd7acedce3a8ec22e219d93a6887d.html",
-      "consultado": "2026-12-01T07:52:08Z",
-      "sha256": "d28652824d1af071212734870c717604a0ebd7acedce3a8ec22e219d93a6887d",
+      "archivo": "fuentes/e4/e42cfebae3e31b14ec5a16c1e3a712097281ec1beb4a981e5853fca8ff1209fe.html",
+      "consultado": "2026-12-02T08:54:08Z",
+      "sha256": "e42cfebae3e31b14ec5a16c1e3a712097281ec1beb4a981e5853fca8ff1209fe",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5199598&Asunto=5208184"
     },
     {
-      "archivo": "fuentes/e0/e0a7adb77cac3b74438e01a619bd6ae143c3d530202d17ed6b08f2136239a824.html",
-      "consultado": "2026-12-01T07:52:14Z",
-      "sha256": "e0a7adb77cac3b74438e01a619bd6ae143c3d530202d17ed6b08f2136239a824",
+      "archivo": "fuentes/2a/2af0f95dc1190d04287facccca152d7948409dfa5d65d06b043092d562b794af.html",
+      "consultado": "2026-12-02T08:54:14Z",
+      "sha256": "2af0f95dc1190d04287facccca152d7948409dfa5d65d06b043092d562b794af",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5208184&Seguimiento=5199598"
     }
   ],
@@ -81,7 +97,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 24/11/2026",
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/12/2026",
   "votaciones": [
     "sil-5208184-1"
   ],

@@ -1,0 +1,41 @@
+{
+  "asunto": "5217044",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 329
+    },
+    {
+      "option": "no",
+      "value": 65
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-5217401",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-5217044-2",
+  "legislative_period_id": "lxvi",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados en términos del dictamen. A Favor: 329 En contra: 65 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/20/204818851afad4e1a85910473b4fb45c617883990bfb5038a74eae67ff8215ab.html",
+      "consultado": "2026-12-02T09:14:02Z",
+      "sha256": "204818851afad4e1a85910473b4fb45c617883990bfb5038a74eae67ff8215ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=5217044"
+    }
+  ],
+  "start_date": "2026-12-01",
+  "votes": [],
+  "votos_publicados": false
+}

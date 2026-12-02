@@ -3,7 +3,7 @@
     {
       "clave": "4995785",
       "denominacion": "Que reforma la fracción XIII del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2025-12-09",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2025/12/asun_4995785_20251208_1762362877.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5208164",
       "denominacion": "Con proyecto de decreto por el que reforma la fracción XIII del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-24",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5208164_20261124_1795539079.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,10 +19,18 @@
     {
       "clave": "5209717",
       "denominacion": "Con proyecto de decreto por el que reforma la fracción XIII del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-25",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5209717_20261124_1795539080.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5215300",
+      "denominacion": "Minuta con proyecto de decreto por el que reforma la fracción XIII del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215300_20261201_1796166514.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Senadores",
@@ -39,6 +47,14 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-11-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2026-12-01"
     }
   ],
   "denominacion": "Con proyecto de decreto por el que reforma la fracción XIII del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
@@ -48,15 +64,15 @@
   "seguimiento": "5208762",
   "sources": [
     {
-      "archivo": "fuentes/57/57ccdc40a184194ac405db5097788f1667639dfe69a29b501b84938dd39b8f06.html",
-      "consultado": "2026-12-01T08:54:32Z",
-      "sha256": "57ccdc40a184194ac405db5097788f1667639dfe69a29b501b84938dd39b8f06",
+      "archivo": "fuentes/2d/2d785f97ed8ccb895c8371be754cd220047e0314daf63edd3652db0e4bdfbc37.html",
+      "consultado": "2026-12-02T09:58:20Z",
+      "sha256": "2d785f97ed8ccb895c8371be754cd220047e0314daf63edd3652db0e4bdfbc37",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5208762&Asunto=5209717"
     },
     {
-      "archivo": "fuentes/1a/1ac511bb75a32175dc8f0d28d185075a909c836b0c8438c13a2389f0c3d2f0b4.html",
-      "consultado": "2026-12-01T08:54:38Z",
-      "sha256": "1ac511bb75a32175dc8f0d28d185075a909c836b0c8438c13a2389f0c3d2f0b4",
+      "archivo": "fuentes/c8/c8b3297b13f95db4e2027a729ac7108b471f90c9c1c4c694c17680dbfc468046.html",
+      "consultado": "2026-12-02T09:58:26Z",
+      "sha256": "c8b3297b13f95db4e2027a729ac7108b471f90c9c1c4c694c17680dbfc468046",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5209717&Seguimiento=5208762"
     }
   ],
@@ -81,7 +97,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 25/11/2026",
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/12/2026",
   "votaciones": [
     "sil-5209717-1"
   ],

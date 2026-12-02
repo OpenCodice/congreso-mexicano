@@ -1,0 +1,118 @@
+{
+  "asuntos": [
+    {
+      "clave": "5202474",
+      "denominacion": "Con proyecto de decreto que expide la Ley de la Universidad de Defensa Nacional.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-11-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5202474_20261119_1795099701.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "5215337",
+      "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215337_20261201_1796149608.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "5217044",
+      "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5217044_20261201_1796169616.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2026-12-01"
+    }
+  ],
+  "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
+  "id": "sil-5217401",
+  "legislatura": "LXVI",
+  "publicado_dof": null,
+  "seguimiento": "5217401",
+  "sources": [
+    {
+      "archivo": "fuentes/f5/f56aa2d28de8fa17b92d219ca5807e08f8a582aa98520842ee82ff07ebe05a15.html",
+      "consultado": "2026-12-02T09:13:27Z",
+      "sha256": "f56aa2d28de8fa17b92d219ca5807e08f8a582aa98520842ee82ff07ebe05a15",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5217401&Asunto=5217044"
+    },
+    {
+      "archivo": "fuentes/80/80236eb815fbefe88057a90eb4ae2b563093c015accc66b931152f2c023eed15.html",
+      "consultado": "2026-12-02T09:13:34Z",
+      "sha256": "80236eb815fbefe88057a90eb4ae2b563093c015accc66b931152f2c023eed15",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5217044&Seguimiento=5217401"
+    }
+  ],
+  "tramites": {
+    "5217044": [
+      {
+        "texto": "Aprobado suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 69,
+          "yes": 348
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 348 En contra: 69 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Se rechazó no se admite a discusión la propuesta de modificación presentada por el Dip. Homero Ricardo Niño de Rivera Vela (PAN) al dictamen que expide la Ley de la Universidad de Defensa Nacional.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 65,
+          "yes": 329
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos reservados en términos del dictamen. A Favor: 329 En contra: 65 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado a revisora Pendiente 01/12/2026",
+  "votaciones": [
+    "sil-5217044-1",
+    "sil-5217044-2"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "5217044",
+      "camara": "diputados",
+      "fecha": "2026-12-01",
+      "result": "pass",
+      "texto": "Aprobado suficientemente discutido en lo general y en lo particular."
+    },
+    {
+      "asunto": "5217044",
+      "camara": "diputados",
+      "fecha": "2026-12-01",
+      "result": "fail",
+      "texto": "Se rechazó no se admite a discusión la propuesta de modificación presentada por el Dip. Homero Ricardo Niño de Rivera Vela (PAN) al dictamen que expide la Ley de la Universidad de Defensa Nacional."
+    }
+  ]
+}
