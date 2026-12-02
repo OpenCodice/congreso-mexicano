@@ -3,7 +3,7 @@
     {
       "clave": "4976096",
       "denominacion": "Que reforma, adiciona y deroga diversas disposiciones al Código de Comercio.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2025-11-19",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2025/11/asun_4976096_20251119_1763679299.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5199035",
       "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Código de Comercio.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-17",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5199035_20261117_1794937697.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,10 +19,18 @@
     {
       "clave": "5208188",
       "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Código de Comercio.",
-      "estatus": "Turnado a revisora 24/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-24",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5208188_20261124_1794937699.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5215312",
+      "denominacion": "Minuta con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Código de Comercio.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215312_20261201_1796166502.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Senadores",
@@ -39,6 +47,14 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-11-24"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2026-12-01"
     }
   ],
   "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Código de Comercio.",
@@ -48,15 +64,15 @@
   "seguimiento": "5199596",
   "sources": [
     {
-      "archivo": "fuentes/dd/ddd4c3c4da0cf3bc060c4fce63ab0d189a79ff9e419af3362ecec957f63b4b12.html",
-      "consultado": "2026-12-01T07:51:32Z",
-      "sha256": "ddd4c3c4da0cf3bc060c4fce63ab0d189a79ff9e419af3362ecec957f63b4b12",
+      "archivo": "fuentes/f0/f0b32a86736847d5e03a158823c2ebbb38692f26d4b485f2b8f59d89ed942929.html",
+      "consultado": "2026-12-02T08:53:32Z",
+      "sha256": "f0b32a86736847d5e03a158823c2ebbb38692f26d4b485f2b8f59d89ed942929",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5199596&Asunto=5208188"
     },
     {
-      "archivo": "fuentes/a9/a9261d7102f9adc480920a40f441fe83b3e3d8ccfaf5b4a95f40163e0c23f769.html",
-      "consultado": "2026-12-01T07:51:38Z",
-      "sha256": "a9261d7102f9adc480920a40f441fe83b3e3d8ccfaf5b4a95f40163e0c23f769",
+      "archivo": "fuentes/33/3310bbd9bb11fc35913fc7f75a25549294f335cb56bac9b8f2a483341038d90f.html",
+      "consultado": "2026-12-02T08:53:38Z",
+      "sha256": "3310bbd9bb11fc35913fc7f75a25549294f335cb56bac9b8f2a483341038d90f",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5208188&Seguimiento=5199596"
     }
   ],
@@ -81,7 +97,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 24/11/2026",
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/12/2026",
   "votaciones": [
     "sil-5208188-1"
   ],

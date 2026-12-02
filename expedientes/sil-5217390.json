@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "5202477",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-11-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5202477_20261119_1795099728.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "5215340",
+      "denominacion": "Que reforma el artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional en materia de ascensos y recompensas.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215340_20261201_1796149620.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "5217047",
+      "denominacion": "Que reforma el artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional en materia de ascensos y recompensas.",
+      "estatus": "Turnado a revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5217047_20261201_1796149777.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2026-12-01"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional en materia de ascensos y recompensas.",
+  "id": "sil-5217390",
+  "legislatura": "LXVI",
+  "publicado_dof": null,
+  "seguimiento": "5217390",
+  "sources": [
+    {
+      "archivo": "fuentes/f9/f9e272a13beadf0a33d0024d9472c6c3729025d087984a5ebcfe02007ff5091e.html",
+      "consultado": "2026-12-02T09:13:02Z",
+      "sha256": "f9e272a13beadf0a33d0024d9472c6c3729025d087984a5ebcfe02007ff5091e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5217390&Asunto=5217047"
+    },
+    {
+      "archivo": "fuentes/cc/ccafd7b4a4b25335f42b6e9402e31260a7b24a4b3f601707b7e89d591e1d0769.html",
+      "consultado": "2026-12-02T09:13:09Z",
+      "sha256": "ccafd7b4a4b25335f42b6e9402e31260a7b24a4b3f601707b7e89d591e1d0769",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5217047&Seguimiento=5217390"
+    }
+  ],
+  "tramites": {
+    "5217047": [
+      {
+        "texto": "para su discusión.",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "texto": "Aprobado suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 417
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 417 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado a revisora Pendiente 01/12/2026",
+  "votaciones": [
+    "sil-5217047-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "5217047",
+      "camara": "diputados",
+      "fecha": "2026-12-01",
+      "result": "pass",
+      "texto": "Aprobado suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     {
       "clave": "4894725",
       "denominacion": "Que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable.",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2025-04-30",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2025/04/asun_4894725_20250430_1744298511.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5208176",
       "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable, en materia de impulso a las mujeres productoras del campo",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-24",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5208176_20261124_1795539420.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,10 +19,18 @@
     {
       "clave": "5209725",
       "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable, en materia de impulso a las mujeres productoras del campo.",
-      "estatus": "Turnado a revisora 25/11/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
       "fecha": "2026-11-25",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5209725_20261124_1795539421.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5215306",
+      "denominacion": "Minuta con proyecto de decreto por el que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable, en materia de impulso a las mujeres productoras del campo.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/12/2026",
+      "fecha": "2026-12-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215306_20261201_1796166536.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Senadores",
@@ -39,6 +47,14 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-11-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2026-12-01"
     }
   ],
   "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable, en materia de impulso a las mujeres productoras del campo.",
@@ -48,15 +64,15 @@
   "seguimiento": "5208764",
   "sources": [
     {
-      "archivo": "fuentes/e0/e008a077319f01accf8427ee4b86f23afeda60a866cbce5ff2f0f0ac078b4ad5.html",
-      "consultado": "2026-12-01T08:55:32Z",
-      "sha256": "e008a077319f01accf8427ee4b86f23afeda60a866cbce5ff2f0f0ac078b4ad5",
+      "archivo": "fuentes/30/305782705ea80e098af46fcb8cc27c270cd41be883046b51ad879e79b504999c.html",
+      "consultado": "2026-12-02T09:59:20Z",
+      "sha256": "305782705ea80e098af46fcb8cc27c270cd41be883046b51ad879e79b504999c",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5208764&Asunto=5209725"
     },
     {
-      "archivo": "fuentes/06/067cffba376d6c8be76421cce7e67943134c9c825b436e12256f0d3c119a945c.html",
-      "consultado": "2026-12-01T08:55:38Z",
-      "sha256": "067cffba376d6c8be76421cce7e67943134c9c825b436e12256f0d3c119a945c",
+      "archivo": "fuentes/25/25442f7dc5d64d4c02fad88383463719569469c5e2cf0adb09c0cfb6b0e5df7f.html",
+      "consultado": "2026-12-02T09:59:26Z",
+      "sha256": "25442f7dc5d64d4c02fad88383463719569469c5e2cf0adb09c0cfb6b0e5df7f",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5209725&Seguimiento=5208764"
     }
   ],
@@ -81,7 +97,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 25/11/2026",
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/12/2026",
   "votaciones": [
     "sil-5209725-1"
   ],
