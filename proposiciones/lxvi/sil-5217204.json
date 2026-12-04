@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5217204",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085560",
+      "texto": "1.-Diputados -Relaciones Exteriores .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita respetuosamente a la SRE la creación de un protocolo especializado dirigido a los Consulados de México en Centroamérica con la finalidad de garantizar el retorno de connacionales mexicanos a su país de origen ante la deportación triangular.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 01-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-01",
+  "id": "sil-5217204",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228994",
+      "nombre_fuente": "Dip. María Damaris Silva Santiago",
+      "person_id": "maria-damaris-silva-santiago",
+      "referencia_sil": "9228994",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222207",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c61ebdd5715114d79d112e569d38dcacda5aee990d70171ce8570bcd21fc8727.html.gz",
+      "consultado": "2026-12-04T11:16:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "04/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c61ebdd5715114d79d112e569d38dcacda5aee990d70171ce8570bcd21fc8727",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Relaciones exteriores"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

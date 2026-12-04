@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5217214",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085560",
+      "texto": "1.-Diputados -Relaciones Exteriores .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas dependencias, a fortalecer las acciones de coordinación institucional y bilateral para prevenir y mitigar las afectaciones derivadas de la eliminación de las operaciones de carga comercial en el Puente de las Américas, en la región Paso del Norte.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 01-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-01",
+  "id": "sil-5217214",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228502",
+      "nombre_fuente": "Dip. Carlos Joaquín Ruiz Olloqui Borunda",
+      "person_id": "carlos-joaquin-ruiz-olloqui-borunda",
+      "referencia_sil": "9228502",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222197",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c61ebdd5715114d79d112e569d38dcacda5aee990d70171ce8570bcd21fc8727.html.gz",
+      "consultado": "2026-12-04T11:16:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "04/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c61ebdd5715114d79d112e569d38dcacda5aee990d70171ce8570bcd21fc8727",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
