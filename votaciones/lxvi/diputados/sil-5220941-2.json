@@ -1,0 +1,41 @@
+{
+  "asunto": "5220941",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 331
+    },
+    {
+      "option": "no",
+      "value": 121
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-5221574",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-5220941-2",
+  "legislative_period_id": "lxvi",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados en términos del dictamen. A Favor: 331 En contra: 121 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/fe/fe5c1e80a9d474b5e42fa46ad706b123e90ffb3ef3f66100288490346fe68b61.html",
+      "consultado": "2026-12-04T11:13:28Z",
+      "sha256": "fe5c1e80a9d474b5e42fa46ad706b123e90ffb3ef3f66100288490346fe68b61",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=5220941"
+    }
+  ],
+  "start_date": "2026-12-02",
+  "votes": [],
+  "votos_publicados": false
+}

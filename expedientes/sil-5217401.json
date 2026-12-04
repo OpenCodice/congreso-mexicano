@@ -3,7 +3,7 @@
     {
       "clave": "5202474",
       "denominacion": "Con proyecto de decreto que expide la Ley de la Universidad de Defensa Nacional.",
-      "estatus": "Turnado a revisora 01/12/2026",
+      "estatus": "Turnado al Ejecutivo 02/12/2026",
       "fecha": "2026-11-19",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5202474_20261119_1795099701.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5215337",
       "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
-      "estatus": "Turnado a revisora 01/12/2026",
+      "estatus": "Turnado al Ejecutivo 02/12/2026",
       "fecha": "2026-12-01",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5215337_20261201_1796149608.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,10 +19,18 @@
     {
       "clave": "5217044",
       "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
-      "estatus": "Turnado a revisora 01/12/2026",
+      "estatus": "Turnado al Ejecutivo 02/12/2026",
       "fecha": "2026-12-01",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5217044_20261201_1796169616.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5218391",
+      "denominacion": "Por el que se expide la Ley de la Universidad de Defensa Nacional.",
+      "estatus": "Turnado al Ejecutivo 02/12/2026",
+      "fecha": "2026-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5218391_20261202_1796228646.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Diputados",
@@ -39,6 +47,18 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-12-01"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-02"
+    },
+    {
+      "estatus": "Sin turno a comisión(es) - Aprobado en revisora",
+      "fecha": "2026-12-02"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2026-12-02"
     }
   ],
   "denominacion": "Que expide la Ley de la Universidad de Defensa Nacional.",
@@ -48,15 +68,15 @@
   "seguimiento": "5217401",
   "sources": [
     {
-      "archivo": "fuentes/f5/f56aa2d28de8fa17b92d219ca5807e08f8a582aa98520842ee82ff07ebe05a15.html",
-      "consultado": "2026-12-02T09:13:27Z",
-      "sha256": "f56aa2d28de8fa17b92d219ca5807e08f8a582aa98520842ee82ff07ebe05a15",
+      "archivo": "fuentes/62/62e1bdeac9aef3e53d790b1f8bc9fa535e4210fdcd2fcc4a9c0fe57fc32a8d22.html",
+      "consultado": "2026-12-04T15:57:14Z",
+      "sha256": "62e1bdeac9aef3e53d790b1f8bc9fa535e4210fdcd2fcc4a9c0fe57fc32a8d22",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5217401&Asunto=5217044"
     },
     {
-      "archivo": "fuentes/80/80236eb815fbefe88057a90eb4ae2b563093c015accc66b931152f2c023eed15.html",
-      "consultado": "2026-12-02T09:13:34Z",
-      "sha256": "80236eb815fbefe88057a90eb4ae2b563093c015accc66b931152f2c023eed15",
+      "archivo": "fuentes/15/1525a675f55340bebeff1f9cb5015671d42a6e7a3107769fc196d7c9e6f9b014.html",
+      "consultado": "2026-12-04T15:57:20Z",
+      "sha256": "1525a675f55340bebeff1f9cb5015671d42a6e7a3107769fc196d7c9e6f9b014",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5217044&Seguimiento=5217401"
     }
   ],
@@ -94,7 +114,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 01/12/2026",
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 02/12/2026",
   "votaciones": [
     "sil-5217044-1",
     "sil-5217044-2"

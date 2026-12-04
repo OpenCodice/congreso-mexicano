@@ -1,0 +1,116 @@
+{
+  "asuntos": [
+    {
+      "clave": "5120257",
+      "denominacion": "Que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+      "estatus": "Turnado a revisora 02/12/2026",
+      "fecha": "2026-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5120257_20260902_1788542389.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "5219407",
+      "denominacion": "Que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+      "estatus": "Turnado a revisora 02/12/2026",
+      "fecha": "2026-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5219407_20261202_1796230091.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "5220953",
+      "denominacion": "Que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+      "estatus": "Turnado a revisora 02/12/2026",
+      "fecha": "2026-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5220953_20261202_1796233291.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2026-12-02"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2026-12-02"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2026-12-02"
+    }
+  ],
+  "denominacion": "Que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+  "id": "sil-5221894",
+  "legislatura": "LXVI",
+  "publicado_dof": null,
+  "seguimiento": "5221894",
+  "sources": [
+    {
+      "archivo": "fuentes/f3/f36c9cca3df0c6cff901efbfa7e9fe220a01eee2f996c004d81b5736121d6979.html",
+      "consultado": "2026-12-04T11:14:27Z",
+      "sha256": "f36c9cca3df0c6cff901efbfa7e9fe220a01eee2f996c004d81b5736121d6979",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5221894&Asunto=5220953"
+    },
+    {
+      "archivo": "fuentes/71/719d7f64c0f2d16186e49e38e06a9a868865b0147e9b8ea1341be9fc321e9202.html",
+      "consultado": "2026-12-04T11:14:33Z",
+      "sha256": "719d7f64c0f2d16186e49e38e06a9a868865b0147e9b8ea1341be9fc321e9202",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5220953&Seguimiento=5221894"
+    }
+  ],
+  "tramites": {
+    "5220953": [
+      {
+        "texto": "La presidencia de la Mesa Directiva informa de la presentación del dictamen que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "Aprobado considerar suficientemente discutido, en lo general, el dictamen que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Se rechazó para admitir a discusión la propuesta de modificación presentada por la Dip. Laura Cristina Márquez Alcalá (PAN) al dictamen que deroga el artículo 122 de la Ley de Vías Generales de Comunicación.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "La presidencia de la Mesa Directiva informa que el resto de las reservas de modificación enlistadas y no presentadas en tribuna serán incorporadas en el Diario de los Debates.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 119,
+          "yes": 333
+        },
+        "texto": "Aprobado en lo general y en lo particular en un solo acto. A Favor: 333 En contra: 119 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado a revisora Pendiente 02/12/2026",
+  "votaciones": [
+    "sil-5220953-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "5220953",
+      "camara": "diputados",
+      "fecha": "2026-12-02",
+      "result": "pass",
+      "texto": "Aprobado considerar suficientemente discutido, en lo general, el dictamen que deroga el artículo 122 de la Ley de Vías Generales de Comunicación."
+    },
+    {
+      "asunto": "5220953",
+      "camara": "diputados",
+      "fecha": "2026-12-02",
+      "result": "fail",
+      "texto": "Se rechazó para admitir a discusión la propuesta de modificación presentada por la Dip. Laura Cristina Márquez Alcalá (PAN) al dictamen que deroga el artículo 122 de la Ley de Vías Generales de Comunicación."
+    }
+  ]
+}

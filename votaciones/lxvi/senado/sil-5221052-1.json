@@ -1,0 +1,41 @@
+{
+  "asunto": "5221052",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 76
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-5222140",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-5221052-1",
+  "legislative_period_id": "lxvi",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se ratifica el nombramiento que la Ciudadana Presidenta de la República hace a favor de Daniel Domínguez Cantú, para que funja como Cónsul General de México en Guangzhou.",
+    "text": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/fe/fe62393bf3f4054164a2e0949eba4045911bd9bdfb75d478e77a5d5b0349bea1.html",
+      "consultado": "2026-12-04T11:15:21Z",
+      "sha256": "fe62393bf3f4054164a2e0949eba4045911bd9bdfb75d478e77a5d5b0349bea1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=5221052"
+    }
+  ],
+  "start_date": "2026-12-02",
+  "votes": [],
+  "votos_publicados": false
+}
