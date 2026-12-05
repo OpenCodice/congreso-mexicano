@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4517089",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 38 y 46 de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-09-07",
+    "resultado": "retirado",
+    "texto": "Retirada el 07-SEP-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-16",
+  "id": "sil-4517089",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228023",
+      "nombre_fuente": "Dip. Ma Teresa Rosaura Ochoa Mejía",
+      "person_id": "ma-teresa-rosaura-ochoa-mejia",
+      "referencia_sil": "9228023",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4518746",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f.html.gz",
+      "consultado": "2026-12-04T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

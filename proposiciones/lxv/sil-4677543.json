@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4677543",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a las autoridades estatales y municipales en materia de seguridad en las entidades federativas para que coordinen las acciones que realizan y brinden los recursos materiales y humanos necesarios para proteger a las personas y en particular, a los hermanos migrantes en el marco del programa Héroes Paisanos, en colaboración con la Secretaria de Seguridad y Protección Ciudadana del gobierno federal, la Guardia Nacional y el personal adscrito a apoyar labores de seguridad pública por parte de la Secretaría de la Defensa Nacional en la red carretera nacional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-12-06",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 06-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-06",
+  "id": "sil-4677543",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4689491",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Nacional",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

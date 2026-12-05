@@ -1,0 +1,75 @@
+{
+  "camara_origen": "senado",
+  "clave": "4418093",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia, del Código Penal Federal y del Código Civil Federal.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-01-17",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 17-ENE-2024"
+  },
+  "expediente_id": "sil-4508746",
+  "fecha_presentacion": "2022-10-19",
+  "id": "sil-4418093",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225165",
+      "nombre_fuente": "Sen. Cora Cecilia Pinedo Alonso",
+      "person_id": "cora-cecilia-pinedo-alonso",
+      "referencia_sil": "9225165",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4508746",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Desarrollo Social",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

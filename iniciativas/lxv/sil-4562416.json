@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4562416",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "2.-Diputados -Atención a Grupos Vulnerables.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que adiciona los artículos 7 Bis y 993 Bis de la Ley Federal del Trabajo.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-09-20",
+    "resultado": "retirado",
+    "texto": "Retirada el 20-SEP-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-26",
+  "id": "sil-4562416",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227196",
+      "nombre_fuente": "Dip. Yessenia Leticia Olua González",
+      "person_id": "yessenia-leticia-olua-gonzalez",
+      "referencia_sil": "9227196",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4577329",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

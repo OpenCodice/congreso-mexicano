@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4255504",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 4º de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2022-10-04",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 04-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-09",
+  "id": "sil-4255504",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227320",
+      "nombre_fuente": "Dip. Gina Gerardina Campuzano González",
+      "person_id": "gina-gerardina-campuzano-gonzalez",
+      "referencia_sil": "9227320",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4401574",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962.html.gz",
+      "consultado": "2026-12-04T00:17:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Derechos Humanos",
+    "Reformas constitucionales",
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

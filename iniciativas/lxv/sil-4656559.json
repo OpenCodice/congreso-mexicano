@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4656559",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 64 y 65 de la Ley General de Salud.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-15",
+  "id": "sil-4656559",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227507",
+      "nombre_fuente": "Dip. Alma Anahí González Hernández",
+      "person_id": "alma-anahi-gonzalez-hernandez",
+      "referencia_sil": "9227507",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4691141",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4711778",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Hacienda y Crédito Público para que, informe a esta soberanía, si la Asociación Público-Privada del Proyecto de Reúso del Agua autorizada para el gobierno del estado de Aguascalientes cumple con los extremos previstos en la ley.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-28",
+  "id": "sil-4711778",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224893",
+      "nombre_fuente": "Sen. Martha Cecilia Márquez Alvarado",
+      "person_id": "martha-cecilia-marquez-alvarado",
+      "referencia_sil": "9224893",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4717428",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

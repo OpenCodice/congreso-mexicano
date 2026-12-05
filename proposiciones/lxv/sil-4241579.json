@@ -1,0 +1,68 @@
+{
+  "camara_origen": "senado",
+  "clave": "4241579",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022)",
+      "referencia": "2208",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para inscribir con letras de oro en el patio del Federalismo del Senado de la República, el nombre de -2021, H. Bicentenario de la creación de la Armada de México-.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2021-10-21",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 21-OCT-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-21",
+  "id": "sil-4241579",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225117",
+      "nombre_fuente": "Sen. Bertha Alicia Caraveo Camarena",
+      "person_id": "bertha-alicia-caraveo-camarena",
+      "referencia_sil": "9225117",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4246105",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Educación y Cultura",
+    "Poder Legislativo",
+    "Seguridad Nacional"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

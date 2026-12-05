@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4357725",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085269",
+      "texto": "1.-Senado -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona la fracción IV Bis, los numerales 5 Bis y 5 Ter al inciso a) del apartado B, y el numeral 4 Bis al apartado C todos del párrafo tercero del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-26",
+  "id": "sil-4357725",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225069",
+      "nombre_fuente": "Sen. Mario Zamora Gastélum",
+      "person_id": "mario-zamora-gastelum",
+      "referencia_sil": "9225069",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4362671",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Electoral",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

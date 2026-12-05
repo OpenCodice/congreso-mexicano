@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4477220",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma la fracción IX del artículo 5; el artículo 18; y adiciona la fracción X del artículo 5; la fracción XII del artículo 12; y la fracción VIII del artículo 25 de la Ley General para el Control del Tabaco.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-12-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 14-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-14",
+  "id": "sil-4477220",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "chihuahua",
+      "nombre_fuente": "Congreso de Chihuahua",
+      "organization_id": "congreso-chihuahua",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4477281",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

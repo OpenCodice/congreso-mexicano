@@ -1,0 +1,65 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4387711",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Salud a atender los graves rezagos en la Cobertura Nacional de Vacunación.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-08",
+  "id": "sil-4387711",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4389033",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

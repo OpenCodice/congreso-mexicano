@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4291461",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Protección Civil y Prevención de Desastres",
+      "referencia": "2085422",
+      "texto": "1.-Diputados -Protección Civil y Prevención de Desastres.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 75 de la Ley General de Protección Civil.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-03-03",
+    "resultado": "retirado",
+    "texto": "Retirada el 03-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4291461",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226515",
+      "nombre_fuente": "Dip. Jesús Fernando García Hernández",
+      "person_id": "jesus-fernando-garcia-hernandez",
+      "referencia_sil": "9226515",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4293425",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0.html.gz",
+      "consultado": "2026-12-04T00:17:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Protección Civil"
+  ],
+  "tipo": "Iniciativa"
+}

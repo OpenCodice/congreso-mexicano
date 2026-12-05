@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4432399",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Gobernación, al Sistema Nacional de Desarrollo Integral de la Familia, al Instituto Mexicano de la Juventud y a sus homólogas en las 32 entidades federativas, para que en el marco de sus atribuciones, fortalezcan e incrementen los mecanismos de política demográfica enfocados en la planeación familiar, con el objetivo de que niñas, niños y adolescentes conozcan las consecuencias de contraer matrimonio antes de la mayoría de edad.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-04",
+  "id": "sil-4432399",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4438869",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

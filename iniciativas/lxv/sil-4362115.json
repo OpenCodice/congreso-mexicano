@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4362115",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Pueblos Indígenas y Afromexicanos",
+      "referencia": "2085423",
+      "texto": "1.-Diputados -Pueblos Indígenas y Afromexicanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-04-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-28",
+  "id": "sil-4362115",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226441",
+      "nombre_fuente": "Dip. Irma Juan Carlos",
+      "person_id": "irma-juan-carlos",
+      "referencia_sil": "9226441",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4364110",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Indígenas",
+    "Poder Legislativo"
+  ],
+  "tipo": "Iniciativa"
+}

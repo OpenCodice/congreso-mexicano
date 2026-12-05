@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4758135",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que expide el Código Procesal Penal para los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-05-22",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 22-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-05-22",
+  "id": "sil-4758135",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224933",
+      "nombre_fuente": "Sen. José Clemente Castañeda Hoeflich",
+      "person_id": "jose-clemente-castaneda-hoeflich",
+      "referencia_sil": "9224933",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4759664",
+  "sources": [
+    {
+      "archivo": "fuentes/63/63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1.html.gz",
+      "consultado": "2026-12-04T00:32:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2024",
+        "FECHA_INIC": "01/05/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

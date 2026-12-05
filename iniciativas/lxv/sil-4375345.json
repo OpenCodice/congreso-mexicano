@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4375345",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma las fracciones V, VI y VII del artículo 84 de la Ley del Seguro Social.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-06-07",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 07-JUN-2024"
+  },
+  "expediente_id": "sil-4705858",
+  "fecha_presentacion": "2022-07-13",
+  "id": "sil-4375345",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226323",
+      "nombre_fuente": "Dip. Nelly Minerva Carrasco Godínez",
+      "person_id": "nelly-minerva-carrasco-godinez",
+      "referencia_sil": "9226323",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4705858",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9.html.gz",
+      "consultado": "2026-12-04T00:18:30Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

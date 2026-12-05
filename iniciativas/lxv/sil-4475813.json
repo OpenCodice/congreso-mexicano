@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4475813",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "1.-Diputados -Atención a Grupos Vulnerables.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 32 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-09-12",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 12-SEP-2023"
+  },
+  "expediente_id": "sil-4594916",
+  "fecha_presentacion": "2022-12-15",
+  "id": "sil-4475813",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227631",
+      "nombre_fuente": "Dip. José Antonio García García",
+      "person_id": "jose-antonio-garcia-garcia",
+      "referencia_sil": "9227631",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4594916",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

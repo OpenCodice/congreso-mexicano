@@ -1,0 +1,82 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4222204",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Cultura y Cinematografía",
+      "referencia": "2085397",
+      "texto": "2.-Diputados -Cultura y Cinematografía.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "3.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General para la Producción y Comercialización de Artesanías, Desarrollo de Comunidades de Artesanos y Protección de Técnicas y Derechos sobre Diseños Tradicionales de los Productos Artesanales, y reforma y deroga diversas disposiciones de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-03-10",
+    "resultado": "retirado",
+    "texto": "Retirada el 10-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-28",
+  "id": "sil-4222204",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225814",
+      "nombre_fuente": "Dip. Hirepan Maya Martínez",
+      "person_id": "hirepan-maya-martinez",
+      "referencia_sil": "9225814",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4223420",
+  "sources": [
+    {
+      "archivo": "fuentes/43/433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f.html.gz",
+      "consultado": "2026-12-04T00:17:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía",
+    "Educación y Cultura",
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4391690",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Vivienda",
+      "referencia": "2085436",
+      "texto": "1.-Diputados -Vivienda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al ISSSTE y al FOVISSSTE a eliminar del modelo de cobranza institucional contenido en el Reglamento Orgánico del FOVISSSTE, la contratación de despachos privados para la cobranza extrajudicial.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-30",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 30-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-14",
+  "id": "sil-4391690",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227901",
+      "nombre_fuente": "Dip. Angélica Ivonne Cisneros Lujan",
+      "person_id": "angelica-ivonne-cisneros-lujan",
+      "referencia_sil": "9227901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4457919",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Vivienda"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

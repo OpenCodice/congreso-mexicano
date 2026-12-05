@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4333270",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Ganadería",
+      "referencia": "2085410",
+      "texto": "1.-Diputados -Ganadería.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a autoridades federales y al gobierno de Sonora a establecer un programa emergente para rescatar la actividad ganadera en dicha entidad.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-28",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4333270",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227542",
+      "nombre_fuente": "Dip. Gabriela Martínez Espinoza",
+      "person_id": "gabriela-martinez-espinoza",
+      "referencia_sil": "9227542",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363171",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo",
+    "Economía",
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

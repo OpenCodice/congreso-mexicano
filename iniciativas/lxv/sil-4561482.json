@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4561482",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "1.-Diputados -Derechos de la Niñez y Adolescencia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "2.-Diputados -Educación.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 57 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-08-03",
+    "resultado": "retirado",
+    "texto": "Retirada el 03-AGO-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-26",
+  "id": "sil-4561482",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227619",
+      "nombre_fuente": "Dip. Bennelly Jocabeth Hernández Ruedas",
+      "person_id": "bennelly-jocabeth-hernandez-ruedas",
+      "referencia_sil": "9227619",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4577841",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

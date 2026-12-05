@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4727314",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "1.-Diputados -Medio Ambiente y Recursos Naturales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Semarnat, a la SEP y a las 32 entidades federativas, a llevar a cabo acciones de concientización y creación de estrategias para la protección del medio ambiente y la realización de jornadas intensivas del cuidado del agua.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-22",
+  "id": "sil-4727314",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227946",
+      "nombre_fuente": "Dip. Pedro Vázquez González",
+      "person_id": "pedro-vazquez-gonzalez",
+      "referencia_sil": "9227946",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4728606",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4711637",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Salud, a través de la Comisión Federal para la Protección de Riesgos Sanitarios a realizar una evaluación de los resultados del estudio sobre monitoreo de presencia de plomo en alimentos, bebidas y especias, con especial atención a los productos de la canasta básica consumidos por la población mexicana, realizados por investigadores de la Universidad Iberoamericana Ciudad de México, del Instituto Nacional de Salud Pública, del Instituto Nacional de Rehabilitación, así como por la Organización no gubernamental Pure Earth, con el objetivo de verificar su validez, y en su caso, se tomen las medidas y acciones necesarias para garantizar la seguridad y la salud de la población mexicana.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-28",
+  "id": "sil-4711637",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4717422",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

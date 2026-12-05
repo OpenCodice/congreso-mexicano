@@ -1,0 +1,75 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4523315",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "1.-Diputados -Derechos de la Niñez y Adolescencia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "2.-Diputados -Educación.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 57 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-03-05",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 05-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-23",
+  "id": "sil-4523315",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227621",
+      "nombre_fuente": "Dip. Consuelo Del Carmen Navarrete Navarro",
+      "person_id": "consuelo-del-carmen-navarrete-navarro",
+      "referencia_sil": "9227621",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4710622",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f.html.gz",
+      "consultado": "2026-12-04T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Desarrollo Social",
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

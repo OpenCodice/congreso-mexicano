@@ -1,0 +1,72 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4571916",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085256",
+      "texto": "1.-Senado -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Primera",
+      "referencia": "2085283",
+      "texto": "2.-Senado -Estudios Legislativos, Primera.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma la fracción XXVII Bis, fracción XXVIII del artículo 132 y adiciona la fracción XXIX al artículo 132 de la Ley Federal del Trabajo.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-05-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-05-24",
+  "id": "sil-4571916",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "nuevo-leon",
+      "nombre_fuente": "Congreso de Nuevo León",
+      "organization_id": "congreso-nuevo-leon",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4572935",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0.html.gz",
+      "consultado": "2026-12-04T00:20:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2023",
+        "FECHA_INIC": "01/05/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

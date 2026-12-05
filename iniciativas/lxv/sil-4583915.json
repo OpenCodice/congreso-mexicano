@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4583915",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial",
+      "referencia": "2085402",
+      "texto": "1.-Diputados -Desarrollo Urbano y Ordenamiento Territorial.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "2.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma la fracción VII y se recorren las subsecuentes del artículo 3 y reforma la fracción VII del artículo 4 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-11-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 29-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-11",
+  "id": "sil-4583915",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227782",
+      "nombre_fuente": "Dip. Gerardo Peña Flores",
+      "person_id": "gerardo-pena-flores",
+      "referencia_sil": "9227782",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4668579",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552.html.gz",
+      "consultado": "2026-12-04T00:20:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente",
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Iniciativa"
+}

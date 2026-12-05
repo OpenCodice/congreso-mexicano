@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4483923",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la CONAGUA y al Gobierno de Jalisco a establecer los protocolos necesarios para prevenir la crisis hídrica durante los meses de marzo, abril y mayo, lapso en el que se agudiza el estiaje en la entidad.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-04-03",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 03-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-02",
+  "id": "sil-4483923",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227699",
+      "nombre_fuente": "Dip. Laura Lorena Haro Ramírez",
+      "person_id": "laura-lorena-haro-ramirez",
+      "referencia_sil": "9227699",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4734633",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

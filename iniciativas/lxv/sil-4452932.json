@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4452932",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 6° de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-03-30",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 30-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-29",
+  "id": "sil-4452932",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227468",
+      "nombre_fuente": "Dip. Fátima Almendra Cruz Peláez",
+      "person_id": "fatima-almendra-cruz-pelaez",
+      "referencia_sil": "9227468",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4526805",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a.html.gz",
+      "consultado": "2026-12-04T00:19:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

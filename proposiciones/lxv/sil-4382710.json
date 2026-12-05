@@ -1,0 +1,65 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4382710",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita a la Secretaría de Gobernación, a la Secretaría de Seguridad y Protección Ciudadana y al Fondo Nacional de Turismo, información puntual sobre la obra denominada -Tramo 5- del Tren Maya, y se convoca a sus respectivos titulares, Adán Augusto López Hernández, Rosa Icela Rodríguez Velázquez y Javier May Rodríguez, a una reunión de trabajo con el fin de explicar lo conducente.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4382710",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4383752",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Medio Ambiente",
+    "Gobernabilidad"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

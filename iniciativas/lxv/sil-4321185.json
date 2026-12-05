@@ -1,0 +1,108 @@
+{
+  "camara_origen": "senado",
+  "clave": "4321185",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Primera",
+      "referencia": "2085283",
+      "texto": "2.-Senado -Estudios Legislativos, Primera.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que declara el 12 de abril de cada año como -Día Nacional de las Personas con Diferencia de Extremidades-.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de Cámara de Origen",
+    "fecha": "2024-04-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de Cámara de Origen el 09-ABR-2024"
+  },
+  "expediente_id": "sil-4515041",
+  "fecha_presentacion": "2022-03-02",
+  "id": "sil-4321185",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "nombre_fuente": "PES",
+      "organization_id": "partido-pes",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PT",
+      "organization_id": "partido-pt",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "MC",
+      "organization_id": "partido-mc",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRD",
+      "organization_id": "partido-prd",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225113",
+      "nombre_fuente": "Sen. Oscar Eduardo Ramírez Aguilar",
+      "person_id": "oscar-eduardo-ramirez-aguilar",
+      "referencia_sil": "9225113",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4515041",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

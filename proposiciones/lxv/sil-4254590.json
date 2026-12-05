@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4254590",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Relaciones Exteriores, Europa",
+      "referencia": "2085261",
+      "texto": "1.-Senado -Relaciones Exteriores, Europa.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que el Senado de la República congratula al pueblo de la República Checa por la conducción libre, pacífica y democrática de sus elecciones parlamentarias y hace votos para continuar fortaleciendo las relaciones diplomáticas entre México y este país.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-12-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-09",
+  "id": "sil-4254590",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226971",
+      "nombre_fuente": "Sen. Gabriela Benavides Cobos",
+      "person_id": "gabriela-benavides-cobos",
+      "referencia_sil": "9226971",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4292585",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo",
+    "Relaciones exteriores"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

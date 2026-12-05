@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4379447",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Economía",
+      "referencia": "2085280",
+      "texto": "1.-Senado -Economía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular de la Procuraduría Federal del Consumidor, a que instrumente las acciones conducentes para evitar la especulación sobre el alza de los precios de los productos que integran la canasta básica.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2023-04-25",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 25-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-03",
+  "id": "sil-4379447",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PES",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225115",
+      "nombre_fuente": "Sen. Sasil Dora Luz De León Villard",
+      "person_id": "sasil-dora-luz-de-leon-villard",
+      "referencia_sil": "9225115",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4560785",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

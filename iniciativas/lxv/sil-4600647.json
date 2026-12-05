@@ -1,0 +1,75 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4600647",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria",
+      "referencia": "2085404",
+      "texto": "1.-Diputados -Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial",
+      "referencia": "2085402",
+      "texto": "2.-Diputados -Desarrollo Urbano y Ordenamiento Territorial.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Agraria, en materia de delimitación y relocalización de las áreas urbanas.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-13",
+  "id": "sil-4600647",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227480",
+      "nombre_fuente": "Dip. Óscar Gustavo Cárdenas Monroy",
+      "person_id": "oscar-gustavo-cardenas-monroy",
+      "referencia_sil": "9227480",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4601976",
+  "sources": [
+    {
+      "archivo": "fuentes/19/19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387.html.gz",
+      "consultado": "2026-12-04T00:20:28Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Campo",
+    "Medio Ambiente",
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Iniciativa"
+}

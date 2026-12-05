@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4382568",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "2.-Diputados -Derechos de la Niñez y Adolescencia.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes y del Código Penal Federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4382568",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227555",
+      "nombre_fuente": "Dip. Mario Rafael Llergo Latournerie",
+      "person_id": "mario-rafael-llergo-latournerie",
+      "referencia_sil": "9227555",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4383758",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

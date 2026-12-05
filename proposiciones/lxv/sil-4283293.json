@@ -1,0 +1,68 @@
+{
+  "camara_origen": "senado",
+  "clave": "4283293",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo a fin de llamar a comparecer ante el Senado de la República, al fiscal general del estado de Guanajuato, Mtro. Carlos Zamarripa Aguirre",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-02-09",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 09-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-07",
+  "id": "sil-4283293",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225137",
+      "nombre_fuente": "Sen. Martha Lucía Micher Camarena",
+      "person_id": "martha-lucia-micher-camarena",
+      "referencia_sil": "9225137",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4301824",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Poder Judicial",
+    "Transparencia y Rendición de Cuentas",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

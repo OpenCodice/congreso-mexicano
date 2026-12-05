@@ -1,0 +1,59 @@
+{
+  "camara_origen": "senado",
+  "clave": "4650184",
+  "comisiones": [],
+  "denominacion": "Por la que exhorta a la Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados del H. Congreso de la Unión a asignar en el Presupuesto de Egresos de la Federación para el ejercicio fiscal de 2024, una partida especial para los municipios adyacentes a la frontera de México con los Estados Unidos, destinada a apoyar a los municipios que reciben migrantes para que cuenten con el apoyo de recursos necesarios para brindar ayuda humanitaria.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-11-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-08",
+  "id": "sil-4650184",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Federalismo y Desarrollo Municipal",
+      "referencias_comision": [
+        "2085281"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4658577",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Migración",
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

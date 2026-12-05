@@ -1,0 +1,75 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4716279",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria",
+      "referencia": "2085404",
+      "texto": "1.-Diputados -Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Ejecutivo federal a evaluar y conceder una prórroga para la entrada en vigor del decreto por el que se establecen diversas acciones en materia de glifosato y maíz genéticamente modificado que prohíbe el uso de ciertos agroquímicos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-06",
+  "id": "sil-4716279",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PT",
+      "organization_id": "partido-pt",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4717387",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo",
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

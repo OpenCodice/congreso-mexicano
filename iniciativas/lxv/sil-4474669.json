@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4474669",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona los artículos 192, 192 Quáter y 420 de la Ley General de Salud.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-02-13",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 13-FEB-2024"
+  },
+  "expediente_id": "sil-4700070",
+  "fecha_presentacion": "2022-12-15",
+  "id": "sil-4474669",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227192",
+      "nombre_fuente": "Dip. Mónica Becerra Moreno",
+      "person_id": "monica-becerra-moreno",
+      "referencia_sil": "9227192",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4700070",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

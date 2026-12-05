@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4609657",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "De decreto por el que se modifica la fecha de efeméride del día Nacional del Tequila, del tercer sábado de marzo al 24 de julio de cada año.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2026-05-28",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 28-MAY-2026"
+  },
+  "expediente_id": "sil-4702208",
+  "fecha_presentacion": "2023-09-26",
+  "id": "sil-4609657",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227371",
+      "nombre_fuente": "Dip. Sergio Barrera Sepúlveda",
+      "person_id": "sergio-barrera-sepulveda",
+      "referencia_sil": "9227371",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4702208",
+  "sources": [
+    {
+      "archivo": "fuentes/19/19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387.html.gz",
+      "consultado": "2026-12-04T00:20:28Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

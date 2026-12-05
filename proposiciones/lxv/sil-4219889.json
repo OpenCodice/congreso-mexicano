@@ -1,0 +1,65 @@
+{
+  "camara_origen": "senado",
+  "clave": "4219889",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular del Ejecutivo Federal a iniciar de manera urgente la vacunación contra el virus SARS CoV-2 para el grupo etario de 12 a 17 años de edad, a fin de garantizar su salud, así como asignar los recursos presupuestales suficientes para que se realicen protocolos sanitarios efectivos de prevención de contagios en los planteles escolares de todos los niveles.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-11-09",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 09-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-23",
+  "id": "sil-4219889",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4256576",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Poder Ejecutivo",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

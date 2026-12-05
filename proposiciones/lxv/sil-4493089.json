@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4493089",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que el Senado de la República recomienda respetuosamente a la Secretaría de Salud y a la Secretaría de Educación Pública a que promuevan la alimentación saludable en todas las escuelas del país.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-15",
+  "id": "sil-4493089",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225127",
+      "nombre_fuente": "Sen. Eva Eugenia Galaz Caletti",
+      "person_id": "eva-eugenia-galaz-caletti",
+      "referencia_sil": "9225127",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4499591",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

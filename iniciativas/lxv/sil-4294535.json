@@ -1,0 +1,68 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4294535",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 113 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-12",
+  "id": "sil-4294535",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226453",
+      "nombre_fuente": "Dip. Ángel Benjamín Robles Montoya",
+      "person_id": "angel-benjamin-robles-montoya",
+      "referencia_sil": "9226453",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4295092",
+  "sources": [
+    {
+      "archivo": "fuentes/75/754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b.html.gz",
+      "consultado": "2026-12-04T00:17:40Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Hacienda Pública",
+    "Reformas constitucionales",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

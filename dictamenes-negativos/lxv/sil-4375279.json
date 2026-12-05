@@ -1,0 +1,56 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4375279",
+  "comisiones": [],
+  "denominacion": "Por el que desecha punto de acuerdo relativo a recursos de los sindicatos.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-07-13",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 13-JUL-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-13",
+  "id": "sil-4375279",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Comisión Permanente: Tercera Comisión de Trabajo: Hacienda y Crédito Público; Agricultura y Fomento; Comunicaciones; y, Obras Públicas (01/05/2022-31/08/2022)",
+      "referencias_comision": [
+        "2085457"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4376258",
+  "sources": [
+    {
+      "archivo": "fuentes/44/4468c855cd023554b394fb54025a91a816873e0976b09ea3880c4c0354dc7812.html.gz",
+      "consultado": "2026-12-04T01:14:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4468c855cd023554b394fb54025a91a816873e0976b09ea3880c4c0354dc7812",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

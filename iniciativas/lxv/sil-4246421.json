@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4246421",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Igualdad de Género",
+      "referencia": "2085413",
+      "texto": "2.-Diputados -Igualdad de Género.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 10 de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de Cámara de Origen",
+    "fecha": "2023-02-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de Cámara de Origen el 14-FEB-2023"
+  },
+  "expediente_id": "sil-4347726",
+  "fecha_presentacion": "2021-10-28",
+  "id": "sil-4246421",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225816",
+      "nombre_fuente": "Dip. Susana Cano González",
+      "person_id": "susana-cano-gonzalez",
+      "referencia_sil": "9225816",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4347726",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

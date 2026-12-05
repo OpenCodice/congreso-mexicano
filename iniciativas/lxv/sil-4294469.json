@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4294469",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 48 de la Ley de Aeropuertos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-01-12",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 12-ENE-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-12",
+  "id": "sil-4294469",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "chihuahua",
+      "nombre_fuente": "Congreso de Chihuahua",
+      "organization_id": "congreso-chihuahua",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4295060",
+  "sources": [
+    {
+      "archivo": "fuentes/75/754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b.html.gz",
+      "consultado": "2026-12-04T00:17:40Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Federalismo",
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4297720",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Dirección General del IPN a instalar una mesa de diálogo, con una representación de 855 personas trabajadoras de apoyo y asistencia a la educación afectadas, con objeto de que revisen las posibilidades de aplicar el incremento de 3.9 por ciento, correspondiente a la revisión salarial de 2021.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-01",
+  "id": "sil-4297720",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227598",
+      "nombre_fuente": "Dip. Lidia Pérez Bárcenas",
+      "person_id": "lidia-perez-barcenas",
+      "referencia_sil": "9227598",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4298951",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Educación y Cultura",
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

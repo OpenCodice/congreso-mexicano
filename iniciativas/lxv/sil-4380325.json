@@ -1,0 +1,65 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4380325",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el quinto párrafo al artículo 137 y el último párrafo del artículo 141, ambos de la Ley Nacional de Ejecución Penal.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-04-25",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 25-ABR-2023"
+  },
+  "expediente_id": "sil-4421207",
+  "fecha_presentacion": "2022-08-10",
+  "id": "sil-4380325",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "michoacan",
+      "nombre_fuente": "Congreso de Michoacán",
+      "organization_id": "congreso-michoacan",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4421207",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

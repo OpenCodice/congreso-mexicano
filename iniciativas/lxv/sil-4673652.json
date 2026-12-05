@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4673652",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 232-A de la Ley Federal de Derechos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-04-23",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 23-ABR-2024"
+  },
+  "expediente_id": "sil-4702219",
+  "fecha_presentacion": "2023-12-05",
+  "id": "sil-4673652",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226457",
+      "nombre_fuente": "Dip. Daniel Gutiérrez Gutiérrez",
+      "person_id": "daniel-gutierrez-gutierrez",
+      "referencia_sil": "9226457",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4702219",
+  "sources": [
+    {
+      "archivo": "fuentes/ae/ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c.html.gz",
+      "consultado": "2026-12-04T00:20:48Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

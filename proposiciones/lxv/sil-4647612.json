@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4647612",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085428",
+      "texto": "1.-Diputados -Relaciones Exteriores.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SRE a realizar las adecuaciones correspondientes al Reglamento de Pasaportes y del Documento de Identidad de Viaje, que permitan facilitar el trámite del pasaporte a las personas adultas mayores.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-06",
+  "id": "sil-4647612",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227975",
+      "nombre_fuente": "Dip. Klaus Uwe Ritter Ocampo",
+      "person_id": "klaus-uwe-ritter-ocampo",
+      "referencia_sil": "9227975",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4651561",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

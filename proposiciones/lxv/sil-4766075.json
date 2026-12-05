@@ -1,0 +1,64 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4766075",
+  "comisiones": [
+    {
+      "referencia": "2085473",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2024-31/08/2024).-Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Ejecutivo Federal a coadyuvar con el gobierno de Guerrero para mitigar los efectos devastadores del evento climático del pasado 11 de julio en Tlapa de Comonfort y garantizar la seguridad y el bienestar de todos sus habitantes.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-07-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-JUL-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-07-24",
+  "id": "sil-4766075",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225037",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9225037",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4766562",
+  "sources": [
+    {
+      "archivo": "fuentes/2a/2a0aca42bf4d1678fa5334c5ba942101cb55f9811a502a62c2a37d6271b286d2.html.gz",
+      "consultado": "2026-12-04T01:01:33Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2024",
+        "FECHA_INIC": "01/07/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2a0aca42bf4d1678fa5334c5ba942101cb55f9811a502a62c2a37d6271b286d2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social",
+    "Protección Civil"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

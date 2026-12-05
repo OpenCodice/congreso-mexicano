@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4359589",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "2.-Diputados -Trabajo y Previsión Social.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 202 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-03-27",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 27-MAR-2024"
+  },
+  "expediente_id": "sil-4599824",
+  "fecha_presentacion": "2022-04-27",
+  "id": "sil-4359589",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227991",
+      "nombre_fuente": "Dip. Anuar Roberto Azar Figueroa",
+      "person_id": "anuar-roberto-azar-figueroa",
+      "referencia_sil": "9227991",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4599824",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4277318",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Ejecutivo Federal a promover la adecuada instrumentación de los sistemas de transparencia y rendición de cuentas, en el otorgamiento o continuidad de los instrumentos de desarrollo social.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-30",
+  "id": "sil-4277318",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225896",
+      "nombre_fuente": "Dip. Mario Mata Carrasco",
+      "person_id": "mario-mata-carrasco",
+      "referencia_sil": "9225896",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4279004",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

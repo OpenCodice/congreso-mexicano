@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4546438",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Agricultura, Ganadería y Desarrollo Rural",
+      "referencia": "2085301",
+      "texto": "1.-Senado -Agricultura, Ganadería y Desarrollo Rural.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a realizar acciones para apoyar a los productores guanajuatenses de trigo, a efecto de que se ajuste el precio de garantía que estableció SEGALMEX en diciembre de 2022.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-04-13",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 13-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-13",
+  "id": "sil-4546438",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224929",
+      "nombre_fuente": "Sen. Alejandra Noemí Reynoso Sánchez",
+      "person_id": "alejandra-noemi-reynoso-sanchez",
+      "referencia_sil": "9224929",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4553328",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,71 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4552470",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades de Baja California y del Ayuntamiento de Tijuana, a realizar las investigaciones necesarias y coadyuvar entre sí para identificar, localizar y sancionar a las personas que resulten responsables en el ámbito civil, administrativo y penal, por los derrumbes de los edificios ubicados en el Fraccionamiento la Sierra, así como a atender a las personas damnificadas, procurando garantizar su derecho a la vivienda, la reparación del daño y la no repetición de los hechos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-20",
+  "id": "sil-4552470",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "nombre_fuente": "MC",
+      "organization_id": "partido-mc",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9227973",
+      "nombre_fuente": "Dip. María Clemente García Moreno",
+      "person_id": "maria-clemente-garcia-moreno",
+      "referencia_sil": "9227973",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4555018",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

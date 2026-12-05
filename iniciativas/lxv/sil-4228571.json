@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4228571",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Decreto de interpretación auténtica, por el que se aclara y explica el artículo 11 y 12 de la Ley Federal de Revocación de Mandato, publicada en el Diario Oficial de la Federación, el 14 de septiembre de 2021.",
+  "estatus": {
+    "estado": "De primera lectura en origen",
+    "fecha": "2021-10-26",
+    "resultado": "pendiente",
+    "texto": "De primera lectura en origen el 26-OCT-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-05",
+  "id": "sil-4228571",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225122",
+      "nombre_fuente": "Sen. César Arnulfo Cravioto Romero",
+      "person_id": "cesar-arnulfo-cravioto-romero",
+      "referencia_sil": "9225122",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4245076",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Electoral",
+    "Poder Ejecutivo"
+  ],
+  "tipo": "Iniciativa"
+}

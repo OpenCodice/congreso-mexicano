@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4690941",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Sobre la propuesta de cancelación de 35 Normas Oficiales en materia de salud, publicadas en el Diario Oficial de la Federación en 1 de junio de 2023 en el suplemento del Programa Nacional de Infraestructura de la Calidad 2023.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-12-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 14-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-14",
+  "id": "sil-4690941",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224981",
+      "nombre_fuente": "Sen. Ismael García Cabeza de Vaca",
+      "person_id": "ismael-garcia-cabeza-de-vaca",
+      "referencia_sil": "9224981",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4691020",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

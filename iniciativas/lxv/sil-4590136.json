@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4590136",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "2.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 419 Bis del Código Penal Federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-08-15",
+  "id": "sil-4590136",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227557",
+      "nombre_fuente": "Dip. Ana Laura Huerta Valdovinos",
+      "person_id": "ana-laura-huerta-valdovinos",
+      "referencia_sil": "9227557",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4592642",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4722950",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley Federal de Gobiernos de Coalición.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2024-06-03",
+    "resultado": "retirado",
+    "texto": "Retirada el 03-JUN-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-20",
+  "id": "sil-4722950",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227937",
+      "nombre_fuente": "Dip. Elizabeth Pérez Valdez",
+      "person_id": "elizabeth-perez-valdez",
+      "referencia_sil": "9227937",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4725428",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21.html.gz",
+      "consultado": "2026-12-04T00:32:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Ejecutivo"
+  ],
+  "tipo": "Iniciativa"
+}

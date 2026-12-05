@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4503673",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Gobierno de Tlajomulco de Zúñiga, Jalisco, en coordinación con el Instituto de Pensiones de Jalisco, a hacer público el proceso del pago de deuda generada por concepto de aportaciones destinadas para las pensiones de los trabajadores del ayuntamiento de Tlajomulco de Zúñiga.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-02",
+  "id": "sil-4503673",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227746",
+      "nombre_fuente": "Dip. Cecilia Márquez Alkadef Cortes",
+      "person_id": "cecilia-marquez-alkadef-cortes",
+      "referencia_sil": "9227746",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4504348",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

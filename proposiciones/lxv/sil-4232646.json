@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4232646",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Comunicaciones y Transportes del gobierno federal a entablar comunicación con los operadores de las redes de telecomunicaciones con presencia en el Estado Libre y Soberano de Zacatecas para que, de manera inmediata, se realicen las reparaciones a la infraestructura dañada por grupos delincuenciales y se brinde el servicio a la población zacatecana.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-12",
+  "id": "sil-4232646",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4287551",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

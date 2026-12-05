@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4673722",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "1.-Diputados -Atención a Grupos Vulnerables.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Segob a revisar y modificar la NOM-008-SEGOB-2015, a fin de eliminar disposiciones discriminatorias que atentan contra el derecho humano a la vida de las personas con discapacidad.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-05",
+  "id": "sil-4673722",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227254",
+      "nombre_fuente": "Dip. Carlos Sánchez Barrios",
+      "person_id": "carlos-sanchez-barrios",
+      "referencia_sil": "9227254",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4679036",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

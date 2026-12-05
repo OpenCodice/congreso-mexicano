@@ -1,0 +1,94 @@
+{
+  "camara_origen": "senado",
+  "clave": "4221706",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que declara el 28 de junio -Día Nacional de los Tamices Neonatales-.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2021-10-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 28-OCT-2021"
+  },
+  "expediente_id": "sil-4240397",
+  "fecha_presentacion": "2021-09-28",
+  "id": "sil-4221706",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "nombre_fuente": "PRD",
+      "organization_id": "partido-prd",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PES",
+      "organization_id": "partido-pes",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225302",
+      "nombre_fuente": "Sen. Ifigenia Martha Martínez y Hernández",
+      "person_id": "ifigenia-martha-martinez-y-hernandez",
+      "referencia_sil": "9225302",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4240397",
+  "sources": [
+    {
+      "archivo": "fuentes/43/433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f.html.gz",
+      "consultado": "2026-12-04T00:17:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

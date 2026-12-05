@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4214785",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "1.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Cámara de Diputados a aumentar la cantidad de recursos destinados a la capacitación docente, con la finalidad potencializar el mejoramiento de la enseñanza pública en nuestro país, con especial atención en el proceso de autoaprendizaje de las y los estudiantes y el fortalecimiento de las prácticas de aprendizaje a distancia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2021-09-13",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 13-SEP-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-13",
+  "id": "sil-4214785",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224895",
+      "nombre_fuente": "Sen. Juan Antonio Martín del Campo Martín del Campo",
+      "person_id": "juan-antonio-martin-del-campo-martin-del-campo",
+      "referencia_sil": "9224895",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4215383",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

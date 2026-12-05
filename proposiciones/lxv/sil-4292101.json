@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4292101",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la ASF a realizar una auditoría de los recursos entregados a la administración del exgobernador Silvano Aureoles Conejo, así como a la Auditoria Superior de Michoacán a realizar las investigaciones para conocer el uso y destino de los recursos entregados.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4292101",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228041",
+      "nombre_fuente": "Dip. Alma Griselda Valencia Medina",
+      "person_id": "alma-griselda-valencia-medina",
+      "referencia_sil": "9228041",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4293252",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

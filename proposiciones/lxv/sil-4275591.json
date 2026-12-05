@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4275591",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Derechos Humanos",
+      "referencia": "2085293",
+      "texto": "1.-Senado -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al mecanismo de protección para personas defensoras de derechos humanos y periodistas a reconocer a Ligia Teresita Canto Lugo, como defensora de derechos humanos, para recibir la protección proporcionada por esta instancia federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-25",
+  "id": "sil-4275591",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225091",
+      "nombre_fuente": "Sen. Verónica Noemí Camino Farjat",
+      "person_id": "veronica-noemi-camino-farjat",
+      "referencia_sil": "9225091",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4278977",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Derechos Humanos",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

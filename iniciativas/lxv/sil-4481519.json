@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4481519",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que expide la Ley General de Mecanismos Alternativos de Solución de Controversias.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-01-26",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 26-ENE-2024"
+  },
+  "expediente_id": "sil-4678896",
+  "fecha_presentacion": "2023-01-24",
+  "id": "sil-4481519",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225298",
+      "nombre_fuente": "Sen. Olga María del Carmen Sánchez Cordero Dávila",
+      "person_id": "olga-maria-del-carmen-sanchez-cordero-davila",
+      "referencia_sil": "9225298",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4678896",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

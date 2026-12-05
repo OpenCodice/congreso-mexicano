@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4522695",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Bienestar",
+      "referencia": "2085403",
+      "texto": "1.-Diputados -Bienestar.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "2.-Diputados -Derechos de la Niñez y Adolescencia.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 19 de la Ley General de Desarrollo Social.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-03-20",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 20-MAR-2024"
+  },
+  "expediente_id": "sil-4688475",
+  "fecha_presentacion": "2023-03-23",
+  "id": "sil-4522695",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227692",
+      "nombre_fuente": "Dip. Sonia Murillo Manríquez",
+      "person_id": "sonia-murillo-manriquez",
+      "referencia_sil": "9227692",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4688475",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f.html.gz",
+      "consultado": "2026-12-04T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

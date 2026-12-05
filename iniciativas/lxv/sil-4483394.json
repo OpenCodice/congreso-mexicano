@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4483394",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Juventud y Deporte",
+      "referencia": "2085275",
+      "texto": "1.-Senado -Juventud y Deporte.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción VI al artículo 113 de la Ley General de Cultura Física y Deporte.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2024-03-05",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 05-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-01",
+  "id": "sil-4483394",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224893",
+      "nombre_fuente": "Sen. Martha Cecilia Márquez Alvarado",
+      "person_id": "martha-cecilia-marquez-alvarado",
+      "referencia_sil": "9224893",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4715110",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c.html.gz",
+      "consultado": "2026-12-04T00:19:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

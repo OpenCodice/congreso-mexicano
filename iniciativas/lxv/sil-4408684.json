@@ -1,0 +1,99 @@
+{
+  "camara_origen": "senado",
+  "clave": "4408684",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el primer párrafo y la fracción VII del artículo 25 y los párrafos primero, tercero, cuarto y quinto del artículo 44 de la Ley de Coordinación Fiscal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-11",
+  "id": "sil-4408684",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "nombre_fuente": "PT",
+      "organization_id": "partido-pt",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "MC",
+      "organization_id": "partido-mc",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225298",
+      "nombre_fuente": "Sen. Olga María del Carmen Sánchez Cordero Dávila",
+      "person_id": "olga-maria-del-carmen-sanchez-cordero-davila",
+      "referencia_sil": "9225298",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4420318",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

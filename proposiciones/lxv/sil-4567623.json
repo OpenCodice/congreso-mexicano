@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4567623",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023)",
+      "referencia": "2215",
+      "texto": "1.-Senado -Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo que exhorta a la Junta de Coordinación Política para que se instale un Grupo de Trabajo en donde se analicen las diversas propuestas planteadas en materia de Coaliciones de Gobierno y Coaliciones Legislativas, con el objetivo de construir y presentar ante el Pleno una iniciativa de reforma política de consenso entre las distintas expresiones partidistas para su posterior análisis por las comisiones dictaminadoras.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2023-04-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 27-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-27",
+  "id": "sil-4567623",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225133",
+      "nombre_fuente": "Sen. Alejandro González Yáñez",
+      "person_id": "alejandro-gonzalez-yanez",
+      "referencia_sil": "9225133",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4569460",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

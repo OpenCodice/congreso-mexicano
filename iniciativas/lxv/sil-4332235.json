@@ -1,0 +1,75 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4332235",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "2.-Diputados -Derechos de la Niñez y Adolescencia.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 4° de la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-04-18",
+    "resultado": "retirado",
+    "texto": "Retirada el 18-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4332235",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227339",
+      "nombre_fuente": "Dip. Martha Azucena Camacho Reynoso",
+      "person_id": "martha-azucena-camacho-reynoso",
+      "referencia_sil": "9227339",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4338486",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

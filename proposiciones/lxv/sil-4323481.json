@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4323481",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Nuevo León a brindar un espacio de interlocución para escuchar las inconformidades y propuestas de solución, de los ciudadanos que habitan la Zona Sur de dicha entidad en relación con la construcción de la Línea 4 y 5 del metro.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-03",
+  "id": "sil-4323481",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227448",
+      "nombre_fuente": "Dip. Karina Marlen Barrón Perales",
+      "person_id": "karina-marlen-barron-perales",
+      "referencia_sil": "9227448",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4324545",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

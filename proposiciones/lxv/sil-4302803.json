@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4302803",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Ejecutivo Federal a instruir a la SSPC a articular esfuerzos de la Guardia Nacional, los elementos de seguridad estatal y municipal de Zacatecas con el fin de mejorar la seguridad de esa entidad.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-10",
+  "id": "sil-4302803",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227831",
+      "nombre_fuente": "Dip. Marco Antonio Flores Sánchez",
+      "person_id": "marco-antonio-flores-sanchez",
+      "referencia_sil": "9227831",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4304615",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Federalismo",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

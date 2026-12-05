@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4379696",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Economía",
+      "referencia": "2085280",
+      "texto": "1.-Senado -Economía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a las empresas productoras y distribuidoras de refrescos y cervezas de Nuevo León, a que aumenten su producción de agua para consumo humano y garanticen el abasto de esta, en los comercios o puntos de venta en la entidad.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-11-24",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-03",
+  "id": "sil-4379696",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224953",
+      "nombre_fuente": "Sen. Víctor Oswaldo Fuentes Solís",
+      "person_id": "victor-oswaldo-fuentes-solis",
+      "referencia_sil": "9224953",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4451503",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Economía",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4716295",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Junta de Coordinación Política-Cámara de Diputados, LXV (01/09/2023-31/08/2024)",
+      "referencia": "2221",
+      "texto": "1.-Diputados -Junta de Coordinación Política-Cámara de Diputados, LXV (01/09/2023-31/08/2024).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que acuerda la creación de la Comisión Especial para Investigar los posibles actos de corrupción en los que participen familiares del titular del Ejecutivo federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-06",
+  "id": "sil-4716295",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228017",
+      "nombre_fuente": "Dip. José Juan Barrientos Maya",
+      "person_id": "jose-juan-barrientos-maya",
+      "referencia_sil": "9228017",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4740740",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Creación de comisiones o grupos de trabajo",
+  "temas": [
+    "Trámites Legislativos",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

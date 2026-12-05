@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4567005",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Social",
+      "referencia": "2085299",
+      "texto": "1.-Senado -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona la fracción V Bis al artículo 3 Ter, un capítulo IX Bis al Título Sexto, y los artículos del 291-A al 291-G, todos de la Ley Federal del Trabajo; y se adicionan las fracciones XX, XXI y XXII y recorre las fracciones vigente XX y XXI para pasar a ser las fracciones XXIII, XIV y XV del artículo 5 a; se reforma la fracción I del artículo 13; se adiciona un capítulo IX Bis al Título Segundo y los artículos 233 A al 233 H de la Ley del Seguro Social.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-28",
+  "id": "sil-4567005",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225069",
+      "nombre_fuente": "Sen. Mario Zamora Gastélum",
+      "person_id": "mario-zamora-gastelum",
+      "referencia_sil": "9225069",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4568593",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

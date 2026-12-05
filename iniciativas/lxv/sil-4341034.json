@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4341034",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-05-24",
+    "resultado": "retirado",
+    "texto": "Retirada el 24-MAY-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-23",
+  "id": "sil-4341034",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226485",
+      "nombre_fuente": "Dip. Nelly Maceda Carrera",
+      "person_id": "nelly-maceda-carrera",
+      "referencia_sil": "9226485",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4343473",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,78 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4696958",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "3.-Diputados -Salud.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el párrafo cuarto del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de atención médica integral, universal y gratuita.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-05",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 05-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-05",
+  "id": "sil-4696958",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Ejecutivo Federal",
+      "tipo": "ejecutivo_federal"
+    }
+  ],
+  "seguimiento": "4697024",
+  "sources": [
+    {
+      "archivo": "fuentes/49/49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66.html.gz",
+      "consultado": "2026-12-04T00:21:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Reformas constitucionales",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

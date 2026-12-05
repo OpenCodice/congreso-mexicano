@@ -1,0 +1,56 @@
+{
+  "camara_origen": "senado",
+  "clave": "4412193",
+  "comisiones": [],
+  "denominacion": "Por el que se desecha con punto de acuerdo que exhortaba al Poder Judicial de la Federación a proteger el derecho a la salud y a un medio ambiente sano.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-10-12",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 12-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-12",
+  "id": "sil-4412193",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Justicia",
+      "referencias_comision": [
+        "2085276"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4413489",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94baa3baa7def27065e83b88c1817eac5109a647870a0f4744cf805a52f927a6.html.gz",
+      "consultado": "2026-12-04T01:15:02Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94baa3baa7def27065e83b88c1817eac5109a647870a0f4744cf805a52f927a6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

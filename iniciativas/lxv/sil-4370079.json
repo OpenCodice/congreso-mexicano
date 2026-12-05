@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4370079",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Vivienda",
+      "referencia": "2085436",
+      "texto": "1.-Diputados -Vivienda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 51 de la Ley del Instituto del Fondo Nacional de la Vivienda Para los Trabajadores.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-06-15",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 15-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-15",
+  "id": "sil-4370079",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225812",
+      "nombre_fuente": "Dip. Reyna Celeste Ascencio Ortega",
+      "person_id": "reyna-celeste-ascencio-ortega",
+      "referencia_sil": "9225812",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4372338",
+  "sources": [
+    {
+      "archivo": "fuentes/61/619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6.html.gz",
+      "consultado": "2026-12-04T00:18:24Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

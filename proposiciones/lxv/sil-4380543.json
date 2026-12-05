@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4380543",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita la comparecencia ante la Comisión de Seguridad Pública, de Clara Luz Flores Carrales, Secretaria Ejecutiva del Sistema Nacional de Seguridad Pública, a fin de que informe el estatus de lo dispuesto en el apartado VI del Modelo Nacional de Policía y Justicia Cívica.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-04",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 04-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-10",
+  "id": "sil-4380543",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224893",
+      "nombre_fuente": "Sen. Martha Cecilia Márquez Alvarado",
+      "person_id": "martha-cecilia-marquez-alvarado",
+      "referencia_sil": "9224893",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4433365",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Transparencia y Rendición de Cuentas",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

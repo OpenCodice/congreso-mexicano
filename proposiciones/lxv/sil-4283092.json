@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4283092",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo que exhorta a las Secretarías de Salud de las entidades federativas que forman parte de la Zona Metropolitana de la Ciudad de México, así como las de las 16 demarcaciones territoriales de la Ciudad de México, a implementar servicios de salud preventiva y les proporcionen suministros de protección personal, tales como mascarillas y gel antibacterial, para todas las personas que acudan en peregrinación hacia las inmediaciones de la Basílica de la Virgen de Guadalupe, durante el mes de diciembre, con especial atención en los días previos al 12 de diciembre y los días posteriores a esta fecha, con el objetivo de protegerlos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-07",
+  "id": "sil-4283092",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4287395",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4387529",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley General de Sociedades Mercantiles, en materia de vía incidental.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-12-13",
+    "resultado": "retirado",
+    "texto": "Retirada el 13-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-08",
+  "id": "sil-4387529",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227829",
+      "nombre_fuente": "Dip. Esther Berenice Martínez Díaz",
+      "person_id": "esther-berenice-martinez-diaz",
+      "referencia_sil": "9227829",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4389008",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada.html.gz",
+      "consultado": "2026-12-04T00:18:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4666262",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Recursos Hidráulicos",
+      "referencia": "2085268",
+      "texto": "1.-Senado -Recursos Hidráulicos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Jefatura de Gobierno de la Ciudad de México y la Alcaldía de Tláhuac para que se atienda a vecinas y vecinos respecto a la afectación en la Zona Ciénega y Chinampera de San Pedro Tláhuac por descargas residuales en canales de riego en dicha zona.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-11-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-28",
+  "id": "sil-4666262",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227171",
+      "nombre_fuente": "Sen. Gabriel García Hernández",
+      "person_id": "gabriel-garcia-hernandez",
+      "referencia_sil": "9227171",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4679070",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Medio Ambiente",
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

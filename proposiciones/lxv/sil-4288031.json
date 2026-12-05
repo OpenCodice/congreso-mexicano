@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4288031",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Procuraduría Federal de Protección al Ambiente y a sus homólogas en los estados libres y soberanos de Durango y de Sinaloa, para tomar acciones inmediatas para detener la caza y proteger la población de jaguares en el municipio de Tamazula en Durango y en los municipios colindantes en Sinaloa.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-12-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-14",
+  "id": "sil-4288031",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225133",
+      "nombre_fuente": "Sen. Alejandro González Yáñez",
+      "person_id": "alejandro-gonzalez-yanez",
+      "referencia_sil": "9225133",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477182",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

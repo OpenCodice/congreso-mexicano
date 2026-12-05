@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4244471",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "1.-Diputados -Derechos de la Niñez y Adolescencia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que condena los hechos ocurridos el 09 de octubre de 2021, en la comunidad de Dos Ríos, municipio de Cochoapa el Grande, Guerrero, así como cualquier acto que justifique la práctica de la venta de menores y/o el matrimonio infantil en las comunidades indígenas.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-12-09",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 09-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-26",
+  "id": "sil-4244471",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Diputados: Derechos de la Niñez y Adolescencia",
+      "referencias_comision": [
+        "2085400"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4286685",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Indígenas",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

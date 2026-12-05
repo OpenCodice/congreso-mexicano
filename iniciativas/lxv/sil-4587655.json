@@ -1,0 +1,79 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4587655",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Asuntos Indígenas",
+      "referencia": "2085300",
+      "texto": "1.-Senado -Asuntos Indígenas.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Reglamentos y Prácticas Parlamentarias",
+      "referencia": "2085266",
+      "texto": "2.-Senado -Reglamentos y Prácticas Parlamentarias.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que inscribe en el Muro de Honor del Senado de la República, la leyenda -Pueblos indígenas y afromexicanos, sustento pluricultural de la Nación-.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-02-21",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 21-FEB-2024"
+  },
+  "expediente_id": "sil-4654729",
+  "fecha_presentacion": "2023-08-01",
+  "id": "sil-4587655",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9224915",
+      "nombre_fuente": "Sen. Bertha Xóchitl Gálvez Ruiz",
+      "person_id": "bertha-xochitl-galvez-ruiz",
+      "referencia_sil": "9224915",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4654729",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

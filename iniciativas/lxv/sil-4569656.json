@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4569656",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Turismo",
+      "referencia": "2085434",
+      "texto": "1.-Diputados -Turismo.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 44 de la Ley General de Turismo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-05-09",
+  "id": "sil-4569656",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227466",
+      "nombre_fuente": "Dip. Marco Antonio Natale Gutiérrez",
+      "person_id": "marco-antonio-natale-gutierrez",
+      "referencia_sil": "9227466",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4571836",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0.html.gz",
+      "consultado": "2026-12-04T00:20:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2023",
+        "FECHA_INIC": "01/05/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

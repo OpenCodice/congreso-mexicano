@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4220605",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085428",
+      "texto": "1.-Diputados -Relaciones Exteriores.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la persona titular del poder Ejecutivo Federal y a la persona titular de la Secretaría de Relaciones Exteriores, que conforme a sus atribuciones otorguen las facilidades necesarias para el ingreso, tránsito y salida del territorio mexicano, aun cuando su pasaporte se encuentre vencido a los ciudadanos de la República Bolivariana de Venezuela, derivado de la situación política por la se encuentran en su país.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-23",
+  "id": "sil-4220605",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227587",
+      "nombre_fuente": "Dip. Jorge Triana Tena",
+      "person_id": "jorge-triana-tena",
+      "referencia_sil": "9227587",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4221485",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Relaciones exteriores"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

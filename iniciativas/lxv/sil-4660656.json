@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4660656",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Defensa Nacional",
+      "referencia": "2085398",
+      "texto": "1.-Diputados -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones a la Ley Federal de Armas de Fuego y Explosivos, para armonizar el Tratado de Comercio de Armas con la legislación nacional.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2024-02-20",
+    "resultado": "retirado",
+    "texto": "Retirada el 20-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-22",
+  "id": "sil-4660656",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225940",
+      "nombre_fuente": "Dip. Ricardo Villarreal García",
+      "person_id": "ricardo-villarreal-garcia",
+      "referencia_sil": "9225940",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4665284",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Nacional"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4705116",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 17 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-20",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 20-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-20",
+  "id": "sil-4705116",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228005",
+      "nombre_fuente": "Dip. Norma Angélica Aceves García",
+      "person_id": "norma-angelica-aceves-garcia",
+      "referencia_sil": "9228005",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4728643",
+  "sources": [
+    {
+      "archivo": "fuentes/49/49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66.html.gz",
+      "consultado": "2026-12-04T00:21:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos"
+  ],
+  "tipo": "Iniciativa"
+}

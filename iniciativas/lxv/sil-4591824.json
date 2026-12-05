@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4591824",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el párrafo primero del artículo 4° y adiciona un artículo 4 Bis a la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; además, reforma el artículo 9 Bis y adiciona un artículo 9 Ter a la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-08-24",
+  "id": "sil-4591824",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225236",
+      "nombre_fuente": "Sen. Roberto Juan Moya Clemente",
+      "person_id": "roberto-juan-moya-clemente",
+      "referencia_sil": "9225236",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4592755",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Judicial",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,64 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4618106",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Decreto por el que se declara al -2024, Año de Felipe Carrillo Puerto, Benemérito del Proletariado-.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-12-29",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 29-DIC-2023"
+  },
+  "expediente_id": "sil-4640668",
+  "fecha_presentacion": "2023-10-04",
+  "id": "sil-4618106",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Ejecutivo Federal",
+      "tipo": "ejecutivo_federal"
+    }
+  ],
+  "seguimiento": "4640668",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Educación y Cultura",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

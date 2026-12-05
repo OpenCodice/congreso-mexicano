@@ -1,0 +1,70 @@
+{
+  "camara_origen": "senado",
+  "clave": "4698612",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Reglamentos y Prácticas Parlamentarias",
+      "referencia": "2085266",
+      "texto": "1.-Senado -Reglamentos y Prácticas Parlamentarias.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 217 y 219 del Reglamento del Senado de la República.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-08",
+  "id": "sil-4698612",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Órgano de Gobierno: Mesa Directiva Cámara de Senadores LXV Año III (31/08/2023-31/08/2024)",
+      "tipo": "otro"
+    }
+  ],
+  "seguimiento": "4703749",
+  "sources": [
+    {
+      "archivo": "fuentes/49/49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66.html.gz",
+      "consultado": "2026-12-04T00:21:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Trámites Legislativos"
+  ],
+  "tipo": "Iniciativa"
+}

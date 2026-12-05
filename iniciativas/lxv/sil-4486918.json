@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4486918",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 115 de la Ley General de Población.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2024-04-04",
+    "resultado": "retirado",
+    "texto": "Retirada el 04-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-08",
+  "id": "sil-4486918",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227596",
+      "nombre_fuente": "Dip. Ana Cecilia Luisa Gabriela Fernanda Sodi Miranda",
+      "person_id": "ana-cecilia-luisa-gabriela-fernanda-sodi-miranda",
+      "referencia_sil": "9227596",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4489023",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c.html.gz",
+      "consultado": "2026-12-04T00:19:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Población y Asuntos Religiosos"
+  ],
+  "tipo": "Iniciativa"
+}

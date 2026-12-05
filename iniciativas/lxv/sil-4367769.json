@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4367769",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 17 Bis, 17 Ter y 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-12-12",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 12-DIC-2023"
+  },
+  "expediente_id": "sil-4649146",
+  "fecha_presentacion": "2022-05-31",
+  "id": "sil-4367769",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225057",
+      "nombre_fuente": "Sen. Raúl Bolaños Cacho Cué",
+      "person_id": "raul-bolanos-cacho-cue",
+      "referencia_sil": "9225057",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4649146",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4449727",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, de la Ley General Organizaciones y Actividades Auxiliares del Crédito y de la Ley de Protección y Defensa al Usuario de Servicios Financieros, en materia de créditos para personas trabajadoras que encomiendan su cobranza.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-24",
+  "id": "sil-4449727",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226457",
+      "nombre_fuente": "Dip. Daniel Gutiérrez Gutiérrez",
+      "person_id": "daniel-gutierrez-gutierrez",
+      "referencia_sil": "9226457",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4451698",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a.html.gz",
+      "consultado": "2026-12-04T00:19:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Sistema Financiero"
+  ],
+  "tipo": "Iniciativa"
+}

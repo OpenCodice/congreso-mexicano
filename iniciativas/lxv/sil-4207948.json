@@ -1,0 +1,58 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4207948",
+  "comisiones": [],
+  "denominacion": "Que expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de Cámara de Origen",
+    "fecha": "2021-10-05",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de Cámara de Origen el 05-OCT-2021"
+  },
+  "expediente_id": "sil-4208170",
+  "fecha_presentacion": "2021-09-01",
+  "id": "sil-4207948",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4208170",
+  "sources": [
+    {
+      "archivo": "fuentes/43/433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f.html.gz",
+      "consultado": "2026-12-04T00:17:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Ejecutivo",
+    "Poder Legislativo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

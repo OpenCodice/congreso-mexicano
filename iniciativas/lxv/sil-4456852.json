@@ -1,0 +1,55 @@
+{
+  "camara_origen": "senado",
+  "clave": "4456852",
+  "comisiones": [],
+  "denominacion": "Con fundamento en la fracción IV del artículo 77 de la Constitución Política de los Estados Unidos Mexicanos, convoca a elección extraordinaria de una fórmula de Senadores por el principio de mayoría relativa en Tamaulipas.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2022-12-02",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 02-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-30",
+  "id": "sil-4456852",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Cámara de Senadores",
+      "tipo": "otro"
+    }
+  ],
+  "seguimiento": "4456898",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a.html.gz",
+      "consultado": "2026-12-04T00:19:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Electoral"
+  ],
+  "tipo": "Iniciativa"
+}

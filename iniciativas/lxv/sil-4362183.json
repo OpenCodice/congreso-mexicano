@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4362183",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "2.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 321 del Código Penal Federal y 2º de la Ley Federal contra la Delincuencia Organizada, para sancionar a quienes comentan el delito de homicidio como parte de un grupo delictivo.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-02-28",
+    "resultado": "retirado",
+    "texto": "Retirada el 28-FEB-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-28",
+  "id": "sil-4362183",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227724",
+      "nombre_fuente": "Dip. Salvador Caro Cabrera",
+      "person_id": "salvador-caro-cabrera",
+      "referencia_sil": "9227724",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4364144",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

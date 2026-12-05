@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4510288",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a los gobiernos de Querétaro e Hidalgo, a la CONAGUA y a la SEGOB a escuchar a habitantes de comunidades indígenas, a fin de cumplir con las demandas acordadas, producto del Proyecto Hídrico -Acueducto II- en Querétaro, así como cumplir con las demandas de personalidades académicas y ambientalistas producto del Mega Proyecto -Acueducto III-.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-09",
+  "id": "sil-4510288",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228051",
+      "nombre_fuente": "Dip. Otoniel García Montiel",
+      "person_id": "otoniel-garcia-montiel",
+      "referencia_sil": "9228051",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4511248",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Indígenas",
+    "Medio Ambiente",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

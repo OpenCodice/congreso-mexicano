@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4695042",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 95 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-09-15",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 15-SEP-2024"
+  },
+  "expediente_id": "sil-4770610",
+  "fecha_presentacion": "2024-01-29",
+  "id": "sil-4695042",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227320",
+      "nombre_fuente": "Dip. Gina Gerardina Campuzano González",
+      "person_id": "gina-gerardina-campuzano-gonzalez",
+      "referencia_sil": "9227320",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4770610",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002.html.gz",
+      "consultado": "2026-12-04T00:21:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Poder Judicial",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

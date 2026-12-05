@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4466356",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a los 32 gobiernos de las entidades federativas a implementar el uso de la tecnología blockchain en sus funciones administrativas para combatir la corrupción.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-08",
+  "id": "sil-4466356",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227443",
+      "nombre_fuente": "Dip. Andrés Pintos Caballero",
+      "person_id": "andres-pintos-caballero",
+      "referencia_sil": "9227443",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4467210",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Ejecutivo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

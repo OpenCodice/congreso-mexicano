@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4754483",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Asociaciones Público-Privadas, de la Ley Federal del Presupuesto y Responsabilidad Hacendaria y de la Ley de Obras Públicas y Servicios Relacionadas con las Mismas, en materia de planeación, programación, presupuestación y ejecución del gasto de las obras públicas y de los servicios.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-30",
+  "id": "sil-4754483",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226425",
+      "nombre_fuente": "Dip. Alejandra Pani Barragán",
+      "person_id": "alejandra-pani-barragan",
+      "referencia_sil": "9226425",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4756252",
+  "sources": [
+    {
+      "archivo": "fuentes/04/043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048.html.gz",
+      "consultado": "2026-12-04T00:32:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

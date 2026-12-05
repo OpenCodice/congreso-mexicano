@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4380553",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Gobierno de la Ciudad de México, para que, en coordinación con las 16 alcaldías, se atienda con mayor celeridad las solicitudes de bacheo registradas en el sistema unificado de atención ciudadana, con la finalidad de evitar mayores daños en la carpeta asfáltica y reducir costos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-08-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 10-AGO-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-10",
+  "id": "sil-4380553",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225321",
+      "nombre_fuente": "Sen. Rogelio Israel Zamora Guzmán",
+      "person_id": "rogelio-israel-zamora-guzman",
+      "referencia_sil": "9225321",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4382387",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

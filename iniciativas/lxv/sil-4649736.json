@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4649736",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Desarrollo Urbano, Ordenamiento Territorial y Vivienda",
+      "referencia": "2085289",
+      "texto": "1.-Senado -Desarrollo Urbano, Ordenamiento Territorial y Vivienda.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano; y de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-08",
+  "id": "sil-4649736",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224935",
+      "nombre_fuente": "Sen. Verónica Delgadillo García",
+      "person_id": "veronica-delgadillo-garcia",
+      "referencia_sil": "9224935",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4658565",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente",
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Iniciativa"
+}

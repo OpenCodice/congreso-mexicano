@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4562135",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "2.-Diputados -Salud.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "De decreto por el que se declara como Campaña Nacional de Iluminación y Sensibilización en torno a las Enfermedades Raras, el último día de febrero de cada año.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-04-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-26",
+  "id": "sil-4562135",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227944",
+      "nombre_fuente": "Dip. Magdalena del Socorro Núñez Monreal",
+      "person_id": "magdalena-del-socorro-nunez-monreal",
+      "referencia_sil": "9227944",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4577735",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4291918",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Cambio Climático y Sostenibilidad",
+      "referencia": "2085444",
+      "texto": "1.-Diputados -Cambio Climático y Sostenibilidad.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 61, 62 y 63 de la Ley General de Cambio Climático.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2022-10-12",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 12-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4291918",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227926",
+      "nombre_fuente": "Dip. Eduardo Enrique Murat Hinojosa",
+      "person_id": "eduardo-enrique-murat-hinojosa",
+      "referencia_sil": "9227926",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4409734",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0.html.gz",
+      "consultado": "2026-12-04T00:17:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

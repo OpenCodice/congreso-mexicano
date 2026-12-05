@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4290885",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Energía",
+      "referencia": "2085285",
+      "texto": "1.-Senado -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al titular del Poder Ejecutivo Federal para que instruya a la Secretaría de Energía a reducir las emisiones de gases de efecto invernadero que emite la estatal Petróleos Mexicanos.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-20",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 20-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4290885",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224993",
+      "nombre_fuente": "Sen. Raúl Paz Alonzo",
+      "person_id": "raul-paz-alonzo",
+      "referencia_sil": "9224993",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4356674",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Energía",
+    "Poder Ejecutivo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

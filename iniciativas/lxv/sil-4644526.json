@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4644526",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "De decreto por el que se declara el 14 de julio como -Día Nacional de la Mujer Migrante-.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-10-31",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 31-OCT-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-31",
+  "id": "sil-4644526",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227910",
+      "nombre_fuente": "Dip. Mariana Gómez del Campo Gurza",
+      "person_id": "mariana-gomez-del-campo-gurza",
+      "referencia_sil": "9227910",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4645343",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

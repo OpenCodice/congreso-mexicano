@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4296503",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Morelos, a la Comisión Estatal de Seguridad y a la Fiscalía de Justicia de dicha entidad a implementar acciones inmediatas para la investigación y persecución del homicidio de Benjamín López Palacios, presidente municipal del municipio indígena de Xoxocotla.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-03-23",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 23-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-25",
+  "id": "sil-4296503",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225164",
+      "nombre_fuente": "Sen. Sergio Pérez Flores",
+      "person_id": "sergio-perez-flores",
+      "referencia_sil": "9225164",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4342037",
+  "sources": [
+    {
+      "archivo": "fuentes/29/29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec.html.gz",
+      "consultado": "2026-12-04T00:56:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

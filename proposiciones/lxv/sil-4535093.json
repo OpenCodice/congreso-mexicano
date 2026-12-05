@@ -1,0 +1,66 @@
+{
+  "camara_origen": null,
+  "clave": "4535093",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Agricultura, Ganadería y Desarrollo Rural",
+      "referencia": "2085301",
+      "texto": "1.-Senado -Agricultura, Ganadería y Desarrollo Rural.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Secretaría de Agricultura y Desarrollo Rural a implementar un programa urgente de apoyo al sector ganadero de la República Mexicana, dadas las condiciones de sequía que han venido padeciendo en el país en los últimos años y que han ocasionado graves pérdidas a todos los ganaderos.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-09-12",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 12-SEP-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-30",
+  "id": "sil-4535093",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225025",
+      "nombre_fuente": "Sen. Verónica Martínez García",
+      "person_id": "veronica-martinez-garcia",
+      "referencia_sil": "9225025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4599798",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

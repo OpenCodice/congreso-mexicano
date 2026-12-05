@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4332588",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 2, 4 y 5 de la Ley de Protección y Defensa al Usuario de Servicios Financieros y 189 de la Ley para Regular las Agrupaciones Financieras.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-03-23",
+    "resultado": "retirado",
+    "texto": "Retirada el 23-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4332588",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226447",
+      "nombre_fuente": "Dip. Carol Antonio Altamirano",
+      "person_id": "carol-antonio-altamirano",
+      "referencia_sil": "9226447",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4339158",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Sistema Financiero"
+  ],
+  "tipo": "Iniciativa"
+}

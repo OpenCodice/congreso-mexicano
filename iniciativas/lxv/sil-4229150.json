@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4229150",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona diversas disposiciones de la Ley de Aguas Nacionales.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-07",
+  "id": "sil-4229150",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226239",
+      "nombre_fuente": "Dip. Beatriz Rojas Martínez",
+      "person_id": "beatriz-rojas-martinez",
+      "referencia_sil": "9226239",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4230375",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

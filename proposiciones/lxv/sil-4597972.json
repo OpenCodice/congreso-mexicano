@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4597972",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Pesca",
+      "referencia": "2085420",
+      "texto": "1.-Diputados -Pesca.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Sader, a la Conapesca y al Inapesca a presentar información pública referente a la especie Coryphaena Hippurus, mejor conocida como Pez Dorado.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-04-03",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 03-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-12",
+  "id": "sil-4597972",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226521",
+      "nombre_fuente": "Dip. Olegaria Carrazco Macías",
+      "person_id": "olegaria-carrazco-macias",
+      "referencia_sil": "9226521",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4734611",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

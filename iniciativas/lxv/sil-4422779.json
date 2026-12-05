@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4422779",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Juventud",
+      "referencia": "2085417",
+      "texto": "1.-Diputados -Juventud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General de Juventudes y reforma y adiciona diversas disposiciones de la Ley del Instituto Mexicano de la Juventud.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-25",
+  "id": "sil-4422779",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225528",
+      "nombre_fuente": "Dip. Ana Lilia Herrera Anzaldo",
+      "person_id": "ana-lilia-herrera-anzaldo",
+      "referencia_sil": "9225528",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4424766",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

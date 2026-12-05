@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4250553",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022)",
+      "referencia": "2208",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Mesa Directiva para que esta Soberanía, lleve a cabo un homenaje a la trayectoria del primer actor Ignacio López Tarso, quien pertenece a la Época de Oro del Cine Mexicano y es considerado como uno de los más importantes de la escena mexicana del siglo XX.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2021-11-04",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 04-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-04",
+  "id": "sil-4250553",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225210",
+      "nombre_fuente": "Sen. Gloria Sánchez Hernández",
+      "person_id": "gloria-sanchez-hernandez",
+      "referencia_sil": "9225210",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4254923",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

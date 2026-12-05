@@ -1,0 +1,56 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4373724",
+  "comisiones": [],
+  "denominacion": "Por el que se desechan diversas proposiciones en relación a exhortos para diversas autoridades, con el objetivo de garantizar plena democracia y seguridad en los comicios electorales celebrados el pasado 5 de junio de 2022, en los estados de Tamaulipas, Quintana Roo, Durango, Hidalgo, Oaxaca y Aguascalientes.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-06-29",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 29-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-29",
+  "id": "sil-4373724",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Comisión Permanente: Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2022-31/08/2022)",
+      "referencias_comision": [
+        "2085455"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4373893",
+  "sources": [
+    {
+      "archivo": "fuentes/7e/7e51da52aec62f130525e3aaaf00b2191a4b56b756d3ae3e02c70269c02ac1b4.html.gz",
+      "consultado": "2026-12-04T01:14:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7e51da52aec62f130525e3aaaf00b2191a4b56b756d3ae3e02c70269c02ac1b4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

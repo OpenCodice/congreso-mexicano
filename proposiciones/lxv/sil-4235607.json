@@ -1,0 +1,59 @@
+{
+  "camara_origen": "senado",
+  "clave": "4235607",
+  "comisiones": [],
+  "denominacion": "Por la que exhorta a la Cámara de Diputados del H. Congreso de la Unión a que, durante la discusión de la iniciativa de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2022 y la iniciativa de la Ley Federal de Derechos, presentada por el Ejecutivo Federal, analice la posibilidad de realizar modificaciones para el fortalecimiento de las finanzas públicas de las entidades federativas y los municipios.",
+  "estatus": {
+    "estado": "Turnado a Colegisladora por no competencia",
+    "fecha": "2021-10-14",
+    "resultado": null,
+    "texto": "Turnado a Colegisladora por no competencia el 14-OCT-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-14",
+  "id": "sil-4235607",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224985",
+      "nombre_fuente": "Sen. Minerva Hernández Ramos",
+      "person_id": "minerva-hernandez-ramos",
+      "referencia_sil": "9224985",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4240611",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública",
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

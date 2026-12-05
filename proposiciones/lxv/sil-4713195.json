@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4713195",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Derechos Humanos",
+      "referencia": "2085293",
+      "texto": "1.-Senado -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al presidente de los Estados Unidos Mexicanos, Andrés Manuel López Obrador, a respetar las libertades de expresión y de prensa del periodista Carlos Loret de Mola, quien ejerce lícitamente su actividad laboral, así como a no atacarlo, acosarlo u hostigarlo.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-03-05",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 05-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-05",
+  "id": "sil-4713195",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225193",
+      "nombre_fuente": "Sen. María Lilly del Carmen Téllez García",
+      "person_id": "maria-lilly-del-carmen-tellez-garcia",
+      "referencia_sil": "9225193",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4721648",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

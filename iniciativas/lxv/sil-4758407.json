@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4758407",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma la Ley del Seguro Social.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-05-22",
+  "id": "sil-4758407",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227811",
+      "nombre_fuente": "Dip. Amalia Dolores García Medina",
+      "person_id": "amalia-dolores-garcia-medina",
+      "referencia_sil": "9227811",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4759666",
+  "sources": [
+    {
+      "archivo": "fuentes/63/63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1.html.gz",
+      "consultado": "2026-12-04T00:32:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2024",
+        "FECHA_INIC": "01/05/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4372690",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 19 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-29",
+  "id": "sil-4372690",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227710",
+      "nombre_fuente": "Dip. Yolanda De la Torre Valdez",
+      "person_id": "yolanda-de-la-torre-valdez",
+      "referencia_sil": "9227710",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4375005",
+  "sources": [
+    {
+      "archivo": "fuentes/61/619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6.html.gz",
+      "consultado": "2026-12-04T00:18:24Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Reformas constitucionales",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,81 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4423707",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Reforma Política-Electoral",
+      "referencia": "2085447",
+      "texto": "1.-Diputados -Reforma Política-Electoral.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "2.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "3.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia electoral.",
+  "estatus": {
+    "estado": "Desechado en pleno origen",
+    "fecha": "2022-12-06",
+    "resultado": "desechado",
+    "texto": "Desechado en pleno origen el 06-DIC-2022"
+  },
+  "expediente_id": "sil-4454581",
+  "fecha_presentacion": "2022-10-25",
+  "id": "sil-4423707",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227983",
+      "nombre_fuente": "Dip. Armando Tejeda Cid",
+      "person_id": "armando-tejeda-cid",
+      "referencia_sil": "9227983",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4454581",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Electoral",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4280699",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SEMARNAT, a través de la CONAGUA, a realizar la limpieza, el retiro y manejo sustentable del lirio acuático de la Presa Allende, en San Miguel de Allende, Guanajuato.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-02-10",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 10-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-02",
+  "id": "sil-4280699",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225940",
+      "nombre_fuente": "Dip. Ricardo Villarreal García",
+      "person_id": "ricardo-villarreal-garcia",
+      "referencia_sil": "9225940",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4304509",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

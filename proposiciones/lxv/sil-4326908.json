@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4326908",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022)",
+      "referencia": "2208",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Mesa Directiva del Senado de la República a celebrar una sesión solemne para conmemorar el centésimo aniversario de la fundación de la Escuela Superior de Ingeniería y Arquitectura del Instituto Politécnico Nacional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-03-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-08",
+  "id": "sil-4326908",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225227",
+      "nombre_fuente": "Sen. Miguel Ángel Mancera Espinosa",
+      "person_id": "miguel-angel-mancera-espinosa",
+      "referencia_sil": "9225227",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4339883",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Educación y Cultura",
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

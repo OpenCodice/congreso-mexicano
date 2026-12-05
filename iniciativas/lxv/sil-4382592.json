@@ -1,0 +1,75 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4382592",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "2.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el inciso c) de la fracción II, del artículo 9 de la Ley de la Guardia Nacional.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-11-24",
+    "resultado": "retirado",
+    "texto": "Retirada el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4382592",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227879",
+      "nombre_fuente": "Dip. Carmen Patricia Armendáriz Guerra",
+      "person_id": "carmen-patricia-armendariz-guerra",
+      "referencia_sil": "9227879",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4383775",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente",
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4754595",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Igualdad de Género",
+      "referencia": "2085413",
+      "texto": "1.-Diputados -Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 20 Ter y 20 Quáter de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-04-30",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-30",
+  "id": "sil-4754595",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227965",
+      "nombre_fuente": "Dip. Julieta Kristal Vences Valencia",
+      "person_id": "julieta-kristal-vences-valencia",
+      "referencia_sil": "9227965",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4756337",
+  "sources": [
+    {
+      "archivo": "fuentes/04/043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048.html.gz",
+      "consultado": "2026-12-04T00:32:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

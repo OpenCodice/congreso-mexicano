@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4505228",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta tanto al presidente de los Estados Unidos Mexicanos, Andrés Manuel López Obrador, a respetar y a garantizar el principio constitucional de la división de poderes, así como la autonomía e independencia del Poder Judicial de la Federación, como a la Secretaría de Seguridad y Protección Ciudadana, para que brinde protección a la integridad física de la ministra Norma Lucía Piña Hernández, presidenta de la Suprema Corte de Justicia de la Nación y del Consejo de la Judicatura Federal",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-07",
+  "id": "sil-4505228",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225193",
+      "nombre_fuente": "Sen. María Lilly del Carmen Téllez García",
+      "person_id": "maria-lilly-del-carmen-tellez-garcia",
+      "referencia_sil": "9225193",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4518595",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Poder Ejecutivo",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

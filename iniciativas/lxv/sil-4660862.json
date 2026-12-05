@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4660862",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que deroga el párrafo primero del artículo 132 de la Ley del Seguro Social.",
+  "estatus": {
+    "estado": "De primera lectura en revisora",
+    "fecha": "2024-04-23",
+    "resultado": "pendiente",
+    "texto": "De primera lectura en revisora el 23-ABR-2024"
+  },
+  "expediente_id": "sil-4705855",
+  "fecha_presentacion": "2023-11-22",
+  "id": "sil-4660862",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225792",
+      "nombre_fuente": "Dip. Brenda Espinoza López",
+      "person_id": "brenda-espinoza-lopez",
+      "referencia_sil": "9225792",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4705855",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

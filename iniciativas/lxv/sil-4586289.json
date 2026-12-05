@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4586289",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un párrafo décimo sexto al artículo 4 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-02",
+    "resultado": "desechado",
+    "texto": "Desechado el 02-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-25",
+  "id": "sil-4586289",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "sonora",
+      "nombre_fuente": "Congreso de Sonora",
+      "organization_id": "congreso-sonora",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4586329",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552.html.gz",
+      "consultado": "2026-12-04T00:20:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Desarrollo Social",
+    "Energía",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

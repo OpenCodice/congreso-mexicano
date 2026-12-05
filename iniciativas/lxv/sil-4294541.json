@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4294541",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 4° de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-12",
+  "id": "sil-4294541",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225778",
+      "nombre_fuente": "Dip. Beatriz Dominga Pérez López",
+      "person_id": "beatriz-dominga-perez-lopez",
+      "referencia_sil": "9225778",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4295336",
+  "sources": [
+    {
+      "archivo": "fuentes/75/754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b.html.gz",
+      "consultado": "2026-12-04T00:17:40Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Derechos Humanos",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

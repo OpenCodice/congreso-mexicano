@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4341183",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México a revisar las instalaciones de gas, con el objetivo de prevenir siniestros que pongan en riesgo a la población de la capital.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-23",
+  "id": "sil-4341183",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225928",
+      "nombre_fuente": "Dip. Luis Alberto Mendoza Acevedo",
+      "person_id": "luis-alberto-mendoza-acevedo",
+      "referencia_sil": "9225928",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4343363",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Protección Civil"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

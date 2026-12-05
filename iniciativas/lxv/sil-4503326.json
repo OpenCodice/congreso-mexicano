@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4503326",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que deroga el último párrafo del artículo 26 de la Ley General de Comunicación Social.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-06-02",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 02-JUN-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-02",
+  "id": "sil-4503326",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227539",
+      "nombre_fuente": "Dip. Rosangela Amairany Peña Escalante",
+      "person_id": "rosangela-amairany-pena-escalante",
+      "referencia_sil": "9227539",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4521525",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f.html.gz",
+      "consultado": "2026-12-04T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Gobernación"
+  ],
+  "tipo": "Iniciativa"
+}

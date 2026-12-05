@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4491216",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la FGR y a la Fiscalía General de Justicia de la CDMX a investigar de manera exhaustiva y expedita los contratos celebrados entre el gobierno de la ciudad y las empresas de Genaro García Luna durante la administración de Miguel Ángel Mancera Espinosa.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-14",
+  "id": "sil-4491216",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227959",
+      "nombre_fuente": "Dip. Manuel Alejandro Robles Gómez",
+      "person_id": "manuel-alejandro-robles-gomez",
+      "referencia_sil": "9227959",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4493498",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

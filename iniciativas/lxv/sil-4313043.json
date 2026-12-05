@@ -1,0 +1,88 @@
+{
+  "camara_origen": "senado",
+  "clave": "4313043",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "2.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "3.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "4.-Senado -Seguridad Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General para la Regulación del Cannabis; y se reforman y adicionan diversas disposiciones de la Ley General de Salud y del Código Penal Federal.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-02-23",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 23-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-23",
+  "id": "sil-4313043",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225164",
+      "nombre_fuente": "Sen. Sergio Pérez Flores",
+      "person_id": "sergio-perez-flores",
+      "referencia_sil": "9225164",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4320273",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7.html.gz",
+      "consultado": "2026-12-04T00:17:46Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

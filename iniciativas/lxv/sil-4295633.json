@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4295633",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Régimen, Reglamentos y Prácticas Parlamentarias",
+      "referencia": "2085427",
+      "texto": "1.-Diputados -Régimen, Reglamentos y Prácticas Parlamentarias.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 23 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos y 233 del Reglamento de la Cámara de Diputados.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-19",
+  "id": "sil-4295633",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227578",
+      "nombre_fuente": "Dip. Héctor Saúl Téllez Hernández",
+      "person_id": "hector-saul-tellez-hernandez",
+      "referencia_sil": "9227578",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4296237",
+  "sources": [
+    {
+      "archivo": "fuentes/75/754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b.html.gz",
+      "consultado": "2026-12-04T00:17:40Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Judicial",
+    "Poder Legislativo"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,76 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4645371",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Junta de Coordinación Política-Cámara de Diputados, LXV (01/09/2023-31/08/2024)",
+      "referencia": "2221",
+      "texto": "1.-Diputados -Junta de Coordinación Política-Cámara de Diputados, LXV (01/09/2023-31/08/2024).-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Protección Civil y Prevención de Desastres",
+      "referencia": "2085422",
+      "texto": "3.-Diputados -Protección Civil y Prevención de Desastres.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el cual solicita al presidente de la República, Andrés Manuel López Obrador, que haga la declaratoria del municipio de Acapulco, Guerrero, como zona de desastre integral por los estragos causados por el huracán -Otis- la noche del 24 y madrugada del 25 octubre de 2023.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2023-11-06",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 06-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-06",
+  "id": "sil-4645371",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "guerrero",
+      "nombre_fuente": "Gobierno de Guerrero",
+      "tipo": "gobierno_estatal"
+    }
+  ],
+  "seguimiento": "4647688",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [],
+  "tipo": "Proposición con punto de acuerdo"
+}

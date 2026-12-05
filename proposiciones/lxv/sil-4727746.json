@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4727746",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Defensa Nacional",
+      "referencia": "2085294",
+      "texto": "1.-Senado -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Presidente de la República, al titular de la SEDENA para que de acceso a los documentos ocultos clave sobre el caso Ayotzinapa, señalados por el Grupo Interdisciplinario de Expertos Independientes de la Comisión Interamericana de Derechos Humanos, y se esclarezca la participación detallada de las Fuerzas Armadas en el caso Ayotzinapa.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-03-21",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 21-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-21",
+  "id": "sil-4727746",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224916",
+      "nombre_fuente": "Sen. Laura Irais Ballesteros Mancilla",
+      "person_id": "laura-irais-ballesteros-mancilla",
+      "referencia_sil": "9224916",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4736167",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Nacional"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

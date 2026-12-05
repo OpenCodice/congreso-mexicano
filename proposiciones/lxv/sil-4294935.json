@@ -1,0 +1,63 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4294935",
+  "comisiones": [
+    {
+      "referencia": "2085451",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (12/01/2022-31/01/2022).-Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a diversas instituciones de seguridad a intervenir y reforzar las estrategias de seguridad propuestas por el Ejecutivo de Nuevo León.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-01-12",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 12-ENE-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-12",
+  "id": "sil-4294935",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227435",
+      "nombre_fuente": "Dip. Andrés Mauricio Cantú Ramírez",
+      "person_id": "andres-mauricio-cantu-ramirez",
+      "referencia_sil": "9227435",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4295470",
+  "sources": [
+    {
+      "archivo": "fuentes/29/29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec.html.gz",
+      "consultado": "2026-12-04T00:56:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

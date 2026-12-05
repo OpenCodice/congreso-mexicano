@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4697930",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Defensa Nacional",
+      "referencia": "2085294",
+      "texto": "1.-Senado -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a los titulares de las secretarías de la Defensa Nacional y de Marina, a que informen a esta Soberanía sobre los procedimientos y consideraciones tomados en cuenta, a efecto de proponer beneficiarios de indulto en sus respectivas dependencias.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-07",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 07-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-07",
+  "id": "sil-4697930",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225111",
+      "nombre_fuente": "Sen. Cecilia Margarita Sánchez García",
+      "person_id": "cecilia-margarita-sanchez-garcia",
+      "referencia_sil": "9225111",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4703774",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Seguridad Nacional",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

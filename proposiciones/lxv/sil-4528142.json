@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4528142",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023)",
+      "referencia": "2215",
+      "texto": "1.-Senado -Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo que exhorta a la Fiscalía General de la República a que se investiguen los hechos en los que murieron al menos 40 personas migrantes y otros 28 resultaron heridos en un incendio desatado el lunes 27 de marzo de 2023 en el área de alojamiento de la Estancia Provisional de Ciudad Juárez, Chihuahua, a cargo del Instituto Nacional de Migración y se lleve ante la justicia a los responsables de la tragedia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-03-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 29-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-29",
+  "id": "sil-4528142",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4546309",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Migración",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

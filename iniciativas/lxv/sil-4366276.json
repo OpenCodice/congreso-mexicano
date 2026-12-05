@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4366276",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 46 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-05-25",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 25-MAY-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-05-25",
+  "id": "sil-4366276",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "hidalgo",
+      "nombre_fuente": "Congreso de Hidalgo",
+      "organization_id": "congreso-hidalgo",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4367060",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Derechos Humanos",
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

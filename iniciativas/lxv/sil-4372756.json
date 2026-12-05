@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4372756",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Defensa Nacional",
+      "referencia": "2085398",
+      "texto": "1.-Diputados -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 47, tercer párrafo; 110, fracción XV y último párrafo; 300, fracción II y 363, primer párrafo, del Código Militar de Procedimientos Penales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-06-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 29-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-29",
+  "id": "sil-4372756",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225952",
+      "nombre_fuente": "Dip. Justino Eugenio Arriaga Rojas",
+      "person_id": "justino-eugenio-arriaga-rojas",
+      "referencia_sil": "9225952",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4375057",
+  "sources": [
+    {
+      "archivo": "fuentes/61/619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6.html.gz",
+      "consultado": "2026-12-04T00:18:24Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Nacional"
+  ],
+  "tipo": "Iniciativa"
+}

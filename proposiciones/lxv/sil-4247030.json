@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4247030",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "1.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Cámara de Diputados del H. Congreso de la Unión a que amplíe el presupuesto destinado a la Comisión Nacional de Búsqueda de Personas, en el rubro de servicios de personal y gasto de operación o bien, se redistribuya el monto propuesto en el Proyecto de Presupuesto de Egresos de la Federación para el ejercicio fiscal 2022, a la Comisión Nacional de Búsqueda de Personas, a efecto de que pueda fortalecer sus trabajos.",
+  "estatus": {
+    "estado": "Atendida",
+    "fecha": "2021-11-10",
+    "resultado": "atendido",
+    "texto": "Atendida el 10-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-28",
+  "id": "sil-4247030",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Derechos Humanos",
+      "referencias_comision": [
+        "2085293"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4247703",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4561743",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Pueblos Indígenas y Afromexicanos",
+      "referencia": "2085423",
+      "texto": "1.-Diputados -Pueblos Indígenas y Afromexicanos.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "2.-Diputados -Educación.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-02-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 27-FEB-2024"
+  },
+  "expediente_id": "sil-4705851",
+  "fecha_presentacion": "2023-04-26",
+  "id": "sil-4561743",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227271",
+      "nombre_fuente": "Dip. Yeimi Yazmín Aguilar Cifuentes",
+      "person_id": "yeimi-yazmin-aguilar-cifuentes",
+      "referencia_sil": "9227271",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4705851",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Indígenas"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,71 @@
+{
+  "camara_origen": "senado",
+  "clave": "4311832",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Juventud y Deporte",
+      "referencia": "2085275",
+      "texto": "1.-Senado -Juventud y Deporte.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que el Senado de la República otorga un reconocimiento póstumo al señor Enrique Corcuera (fallecido en 1999), un reconocimiento en vida a la señora Viviana Corcuera y al señor notario público Ignacio Soto Borja y Anda, por la creación y difusión del pádel como deporte originariamente de México.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-20",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 20-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-22",
+  "id": "sil-4311832",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225227",
+      "nombre_fuente": "Sen. Miguel Ángel Mancera Espinosa",
+      "person_id": "miguel-angel-mancera-espinosa",
+      "referencia_sil": "9225227",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4356684",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

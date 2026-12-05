@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4695325",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que lamenta el fallecimiento de la C. Marlene Gallegos, aficionada del Club Monterrey y ofrece sus condolencias a familiares y amigos tras el lamentable suceso a las afueras del Estadio de Fútbol TSM Corona, y se exhorta a la Fiscalía del Estado de Coahuila a realizar las investigaciones correspondientes a fin de esclarecer los hechos y sancionar a los responsables.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-01-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 29-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-01-29",
+  "id": "sil-4695325",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224953",
+      "nombre_fuente": "Sen. Víctor Oswaldo Fuentes Solís",
+      "person_id": "victor-oswaldo-fuentes-solis",
+      "referencia_sil": "9224953",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4712641",
+  "sources": [
+    {
+      "archivo": "fuentes/d3/d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53.html.gz",
+      "consultado": "2026-12-04T01:00:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

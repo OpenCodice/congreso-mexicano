@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4375312",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un cuarto párrafo, recorriendo los demás sucesivamente, al artículo 107 de la Ley General del Sistema de la Carrera de las Maestras y los Maestros.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-08-01",
+    "resultado": "retirado",
+    "texto": "Retirada el 01-AGO-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-13",
+  "id": "sil-4375312",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227857",
+      "nombre_fuente": "Dip. Olga Luz Espinosa Morales",
+      "person_id": "olga-luz-espinosa-morales",
+      "referencia_sil": "9227857",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4377579",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9.html.gz",
+      "consultado": "2026-12-04T00:18:30Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

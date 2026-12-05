@@ -1,0 +1,56 @@
+{
+  "camara_origen": "senado",
+  "clave": "4235380",
+  "comisiones": [],
+  "denominacion": "Por el que se desecha proposición con punto de acuerdo por el que se exhortaba al gobernador del estado de San Luis Potosí en relación la integración de una mesa de diálogo con los representantes de las delegaciones de los maestros jubilados y pensionados de telesecundaria del estado, con el Comité Directivo del Fideicomiso FIVITE.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2021-10-14",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 14-OCT-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-14",
+  "id": "sil-4235380",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Seguridad Social",
+      "referencias_comision": [
+        "2085299"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4236546",
+  "sources": [
+    {
+      "archivo": "fuentes/fb/fb52cba9472da527bba1dec78d6ee5ac599a38a36d9ed9ada57653bc684ed039.html.gz",
+      "consultado": "2026-12-04T01:02:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "fb52cba9472da527bba1dec78d6ee5ac599a38a36d9ed9ada57653bc684ed039",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

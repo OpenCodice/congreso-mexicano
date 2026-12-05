@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4321559",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular de la Secretaría de Salud y a la titular de la Secretaría del Trabajo y Previsión Social a diseñar, promover e implementar campañas para la atención y tratamiento de las secuelas en la salud, derivadas de contraer la covid-19, entre las que se encuentran la fatiga, el cansancio y la confusión mental, entre otras, que puedan limitar el desempeño laboral de las y de los trabajadores.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-20",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 20-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-02",
+  "id": "sil-4321559",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225041",
+      "nombre_fuente": "Sen. Nuvia Magdalena Mayorga Delgado",
+      "person_id": "nuvia-magdalena-mayorga-delgado",
+      "referencia_sil": "9225041",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4356663",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

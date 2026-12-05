@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4582794",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "2.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley de los Impuestos Generales de Importación y Exportación.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2025-07-21",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 21-JUL-2025"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-05",
+  "id": "sil-4582794",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227987",
+      "nombre_fuente": "Dip. Jorge Ernesto Inzunza Armas",
+      "person_id": "jorge-ernesto-inzunza-armas",
+      "referencia_sil": "9227987",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4754201",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552.html.gz",
+      "consultado": "2026-12-04T00:20:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Relaciones exteriores",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

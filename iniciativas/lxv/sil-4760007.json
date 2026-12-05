@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4760007",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 116 Bis al Capítulo II del Título Quinto, de la Ley General de Desarrollo Forestal Sustentable.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2026-03-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 10-MAR-2026"
+  },
+  "expediente_id": "sil-5022779",
+  "fecha_presentacion": "2024-06-06",
+  "id": "sil-4760007",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225290",
+      "nombre_fuente": "Sen. Alejandra Lagunes Soto Ruíz",
+      "person_id": "alejandra-lagunes-soto-ruiz",
+      "referencia_sil": "9225290",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5022779",
+  "sources": [
+    {
+      "archivo": "fuentes/14/141335e3b134ea4f07c031b6956724bb2d14475dce7873c220eeb93d4397a6ef.html.gz",
+      "consultado": "2026-12-04T00:32:33Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2024",
+        "FECHA_INIC": "01/06/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "141335e3b134ea4f07c031b6956724bb2d14475dce7873c220eeb93d4397a6ef",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4286210",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al INAI a considerar como sujeto obligado de manera directa a la Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS).",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-09",
+  "id": "sil-4286210",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227490",
+      "nombre_fuente": "Dip. Mario Gerardo Riestra Piña",
+      "person_id": "mario-gerardo-riestra-pina",
+      "referencia_sil": "9227490",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4287408",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

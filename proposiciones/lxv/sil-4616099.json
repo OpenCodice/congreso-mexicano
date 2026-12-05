@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4616099",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Reforma Política-Electoral",
+      "referencia": "2085447",
+      "texto": "1.-Diputados -Reforma Política-Electoral.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al INE a implementar una Comisión Nacional del Voto en el Extranjero para garantizar la participación en el extranjero.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-04-03",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 03-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-03",
+  "id": "sil-4616099",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227892",
+      "nombre_fuente": "Dip. Mario Alberto Torres Escudero",
+      "person_id": "mario-alberto-torres-escudero",
+      "referencia_sil": "9227892",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4734645",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral",
+    "Relaciones exteriores"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4602690",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular del Ejecutivo Federal para que, a través de la Secretaría de Gobernación, la Comisión Nacional del Agua y el gobierno de San Luis Potosí, establezcan los mecanismos de coordinación necesarios, a fin de que la Coordinación Nacional de Protección Civil, declare a la zona huasteca como zona de desastre por la sequía que se vive actualmente en el estado y está afectando gravemente a los sectores cañero y ganadero.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-09-19",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 19-SEP-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-19",
+  "id": "sil-4602690",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224977",
+      "nombre_fuente": "Sen. Marco Antonio Gama Basarte",
+      "person_id": "marco-antonio-gama-basarte",
+      "referencia_sil": "9224977",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4613632",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Protección Civil",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

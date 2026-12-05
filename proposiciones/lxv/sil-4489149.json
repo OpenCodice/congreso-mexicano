@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4489149",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la PROFECO, en coordinación con los gobiernos de las 32 entidades federativas, a llevar a cabo acciones de inspección en los establecimientos comerciales del país con la finalidad de detectar y sancionar actos y cobros abusivos hacia los consumidores en relación al cumplimiento de la prohibición de entregar bolsas plásticas de un solo uso.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-09",
+  "id": "sil-4489149",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227504",
+      "nombre_fuente": "Dip. Juan Luis Carrillo Soberanis",
+      "person_id": "juan-luis-carrillo-soberanis",
+      "referencia_sil": "9227504",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4489916",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

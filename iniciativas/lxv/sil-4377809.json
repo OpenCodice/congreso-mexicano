@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4377809",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Reforma Agraria",
+      "referencia": "2085267",
+      "texto": "1.-Senado -Reforma Agraria.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 12, 14, 16, 17, 18, 19, 20, 22, 2, 29, 33, 41, 45, 46, 47, 48, 56, 62, 68, 76, 78, 79, 80, 81, 82, 83, 95, 96, 108, 135, 152 y 164 y se adicionan los artículos 12 Bis, 16 Bis, 18 Bis, y 75 Bis, recorriéndose la numeración subsecuente, todos de la Ley Agraria.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-27",
+  "id": "sil-4377809",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225296",
+      "nombre_fuente": "Sen. Antares Guadalupe Vázquez Alatorre",
+      "person_id": "antares-guadalupe-vazquez-alatorre",
+      "referencia_sil": "9225296",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4380224",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9.html.gz",
+      "consultado": "2026-12-04T00:18:30Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Campo"
+  ],
+  "tipo": "Iniciativa"
+}

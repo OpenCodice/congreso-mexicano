@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4315881",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 3º de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-24",
+  "id": "sil-4315881",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227490",
+      "nombre_fuente": "Dip. Mario Gerardo Riestra Piña",
+      "person_id": "mario-gerardo-riestra-pina",
+      "referencia_sil": "9227490",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4317418",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7.html.gz",
+      "consultado": "2026-12-04T00:17:46Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Educación y Cultura",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

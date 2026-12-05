@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4316268",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "1.-Diputados -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SENER y a PEMEX a integrar la refinería de Salamanca, ingeniero Antonio M. Amor, en las 10 tareas para fortalecer la paraestatal, con objeto de obtener mayor producción de barriles de crudo a través del tren de lubricantes.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-28",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-24",
+  "id": "sil-4316268",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226581",
+      "nombre_fuente": "Dip. Raquel Bonilla Herrera",
+      "person_id": "raquel-bonilla-herrera",
+      "referencia_sil": "9226581",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363167",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

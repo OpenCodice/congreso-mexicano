@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4669786",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía Social y Fomento del Cooperativismo",
+      "referencia": "2085405",
+      "texto": "1.-Diputados -Economía Social y Fomento del Cooperativismo.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Bienestar a realizar la estadística Nacional de Cooperativas en México, contemplada en el artículo 17 de la Ley General de Sociedades Cooperativas.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-12-12",
+    "resultado": "retirado",
+    "texto": "Retirada el 12-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-29",
+  "id": "sil-4669786",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Diputados: Economía Social y Fomento del Cooperativismo",
+      "referencias_comision": [
+        "2085405"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4671509",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

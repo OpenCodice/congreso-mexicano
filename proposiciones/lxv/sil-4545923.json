@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4545923",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Energía",
+      "referencia": "2085285",
+      "texto": "1.-Senado -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que solicitar la comparecencia de Rocío Nahle García, Secretaria de Energía, y de Manuel Bartlett Díaz, Director de la Comisión Federal de Electricidad, para que expliquen los alcances del reciente anuncio por parte del gobierno federal para la adquisición de 13 plantas de generación eléctrica de Iberdrola por 6 mil millones de dólares a un fondo privado (Mexico Infraestructure Partners), conformado con recursos del Fondo Nacional de Infraestructura de México y la banca de desarrollo a nombre del gobierno mexicano, en el marco del -Acuerdo por el que se emite la política de confiabilidad, seguridad, continuidad y calidad del Sistema Eléctrico Nacional-.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-12",
+  "id": "sil-4545923",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225255",
+      "nombre_fuente": "Sen. Miguel Ángel Osorio Chong",
+      "person_id": "miguel-angel-osorio-chong",
+      "referencia_sil": "9225255",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4553321",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Energía",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4367715",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que Declara al 1º de junio de cada año como el -Día Nacional de la Leche-.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-05-31",
+  "id": "sil-4367715",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227384",
+      "nombre_fuente": "Dip. María del Refugio Camarena Jáuregui",
+      "person_id": "maria-del-refugio-camarena-jauregui",
+      "referencia_sil": "9227384",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4369592",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

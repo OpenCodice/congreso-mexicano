@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4282538",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Reforma Política-Electoral",
+      "referencia": "2085447",
+      "texto": "1.-Diputados -Reforma Política-Electoral.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Sala Superior del TEPJF a realizar un estudio amplio y profundo de los Recursos de Reconsideración Constitucional de los expedientes relativos a la elección del ayuntamiento de Salina Cruz, Oaxaca.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-07",
+  "id": "sil-4282538",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226447",
+      "nombre_fuente": "Dip. Carol Antonio Altamirano",
+      "person_id": "carol-antonio-altamirano",
+      "referencia_sil": "9226447",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4284294",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral",
+    "Poder Judicial",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

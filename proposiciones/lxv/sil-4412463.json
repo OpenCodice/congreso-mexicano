@@ -1,0 +1,72 @@
+{
+  "camara_origen": "senado",
+  "clave": "4412463",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Educación",
+      "referencia": "2085287",
+      "texto": "1.-Senado -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a las autoridades correspondientes para que se investigue e informe sobre los hechos ocurridos por la presunta intoxicación por drogas -cocaína- de alumnos de secundaria.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-24",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-11",
+  "id": "sil-4412463",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225225",
+      "nombre_fuente": "Sen. Josefina Eugenia Vázquez Mota",
+      "person_id": "josefina-eugenia-vazquez-mota",
+      "referencia_sil": "9225225",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4451478",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Educación y Cultura",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

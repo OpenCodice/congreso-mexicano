@@ -1,0 +1,80 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4763767",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Reglamentos y Prácticas Parlamentarias",
+      "referencia": "2085266",
+      "texto": "1.-Senado -Reglamentos y Prácticas Parlamentarias.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año III (31/08/2023-31/08/2024)",
+      "referencia": "2220",
+      "texto": "3.-Senado -Mesa Directiva Cámara de Senadores LXV Año III (31/08/2023-31/08/2024).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el numeral 4, del artículo 300 del Reglamento del Senado; así como el numeral 4 del artículo 48 del Estatuto de los Servicios Parlamentarios, Administrativos y Técnicos del Senado de la República.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-07-03",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 03-JUL-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-07-03",
+  "id": "sil-4763767",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225290",
+      "nombre_fuente": "Sen. Alejandra Lagunes Soto Ruíz",
+      "person_id": "alejandra-lagunes-soto-ruiz",
+      "referencia_sil": "9225290",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4764310",
+  "sources": [
+    {
+      "archivo": "fuentes/0d/0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1.html.gz",
+      "consultado": "2026-12-04T00:32:38Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2024",
+        "FECHA_INIC": "01/07/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Iniciativa"
+}

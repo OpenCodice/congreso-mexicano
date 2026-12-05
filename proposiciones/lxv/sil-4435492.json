@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4435492",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Recursos Hidráulicos",
+      "referencia": "2085268",
+      "texto": "1.-Senado -Recursos Hidráulicos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Director General de la Comisión Estatal de Agua y Saneamiento de Tabasco, a los titulares de la Dirección Local de Tabasco de la Comisión Nacional del Agua, de la Secretaría de Desarrollo Agrario, Territorial y Urbano, de la Secretaría de la Defensa Nacional y de la Comisión Nacional del Agua.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-11-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-08",
+  "id": "sil-4435492",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226975",
+      "nombre_fuente": "Sen. Juan Manuel Fócil Pérez",
+      "person_id": "juan-manuel-focil-perez",
+      "referencia_sil": "9226975",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4438897",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

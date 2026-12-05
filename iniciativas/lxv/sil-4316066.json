@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4316066",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "2.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Nacional sobre el Uso de la Fuerza.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-01-24",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 24-ENE-2024"
+  },
+  "expediente_id": "sil-4489872",
+  "fecha_presentacion": "2022-02-24",
+  "id": "sil-4316066",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227596",
+      "nombre_fuente": "Dip. Ana Cecilia Luisa Gabriela Fernanda Sodi Miranda",
+      "person_id": "ana-cecilia-luisa-gabriela-fernanda-sodi-miranda",
+      "referencia_sil": "9227596",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4489872",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7.html.gz",
+      "consultado": "2026-12-04T00:17:46Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Gobernación",
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

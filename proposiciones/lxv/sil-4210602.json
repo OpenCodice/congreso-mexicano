@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4210602",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que el Senado de la República exhorta a la Secretaría de Salud, al Instituto Mexicano del Seguro Social, al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y al Instituto de Salud para el Bienestar a garantizar el abasto y la aplicación oportuna de las vacunas contenidas en el -Programa de Vacunación Universal- a todas las niñas, niños y adolescentes del país, además de rendir un informe sobre el número de vacunas adquiridas y aplicadas durante 2020 y lo que va del 2021.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-11-11",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 11-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-07",
+  "id": "sil-4210602",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225025",
+      "nombre_fuente": "Sen. Verónica Martínez García",
+      "person_id": "veronica-martinez-garcia",
+      "referencia_sil": "9225025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4259946",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

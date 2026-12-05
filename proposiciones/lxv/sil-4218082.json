@@ -1,0 +1,59 @@
+{
+  "camara_origen": "senado",
+  "clave": "4218082",
+  "comisiones": [],
+  "denominacion": "Por la que exhorta a la Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados a que, en el marco de la discusión del Decreto de Presupuesto de Egresos de la Federación 2022, se establezca una partida específica para la reconstrucción de viviendas e infraestructura pública, que resultó dañada por el sismo del 7 de septiembre de 2021, en el estado de Guerrero.",
+  "estatus": {
+    "estado": "Turnado a Colegisladora por no competencia",
+    "fecha": "2021-09-21",
+    "resultado": null,
+    "texto": "Turnado a Colegisladora por no competencia el 21-SEP-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-21",
+  "id": "sil-4218082",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225037",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9225037",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4220756",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo",
+    "Vivienda"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4409341",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023)",
+      "referencia": "2215",
+      "texto": "1.-Senado -Junta de Coordinación Política-Cámara de Senadores, LXV (01/09/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se crea la Comisión Especial de la Verdad para conocer, investigar y darle seguimiento a la información que se ha hecho pública, a través del caso conocido como -SEDENA gate-",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-10-11",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 11-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-11",
+  "id": "sil-4409341",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225233",
+      "nombre_fuente": "Sen. Kenia López Rabadán",
+      "person_id": "kenia-lopez-rabadan",
+      "referencia_sil": "9225233",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4420367",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

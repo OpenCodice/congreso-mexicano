@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4378523",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno federal a garantizar la implementación del programa -Internet para todos- y cumpla con el compromiso de llevar cobertura de internet a todo el país y acceso gratuito en espacios públicos; implementar un programa para la entrega de un dispositivo electrónico a los estudiantes de nuestro país y garantizar internet gratuito en todas las escuelas públicas; informar sobre el rescate financiero de la empresa Altán Redes y la participación del gobierno federal, como socio mayoritario de dicha empresa y comparezca la autoridad responsable dentro del Ejecutivo Federal de la implementación del compromiso del Plan Nacional de Desarrollo -Cobertura de internet para todo el país-.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-27",
+  "id": "sil-4378523",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225231",
+      "nombre_fuente": "Sen. Damián Zepeda Vidales",
+      "person_id": "damian-zepeda-vidales",
+      "referencia_sil": "9225231",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4380245",
+  "sources": [
+    {
+      "archivo": "fuentes/bb/bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4.html.gz",
+      "consultado": "2026-12-04T00:57:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Educación y Cultura"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

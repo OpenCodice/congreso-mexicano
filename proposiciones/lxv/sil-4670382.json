@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4670382",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al titular del Poder Ejecutivo Federal para que, a través de las secretarías de Comunicaciones y Transportes, y de Hacienda y Crédito Público, reconsideren el aumento de tarifas en casetas de peaje, con el fin de incentivar y favorecer a usuarios de las autopistas y al sector productivo nacional, así como a presentar un informe del estado físico y financiero de la red carretera, con el fin de redireccionar los recursos hacia los tramos más peligrosos y reducir el número de accidentes carreteros en el país.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-11-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 29-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-29",
+  "id": "sil-4670382",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225025",
+      "nombre_fuente": "Sen. Verónica Martínez García",
+      "person_id": "veronica-martinez-garcia",
+      "referencia_sil": "9225025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4679080",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

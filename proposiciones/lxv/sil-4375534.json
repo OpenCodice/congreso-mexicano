@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4375534",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Economía",
+      "referencia": "2085280",
+      "texto": "1.-Senado -Economía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita la comparecencia del titular de la Procuraduría Federal del Consumidor para que explique a detalle que acciones y políticas se están aplicando para apoyar a la población frente al aumento en los precios de los productos de la canasta básica y para que exponga cuál es la estrategia de corto, mediano y largo plazo para atender el aceleramiento inflacionario que se vive.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-07-13",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 13-JUL-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-13",
+  "id": "sil-4375534",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225037",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9225037",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4377610",
+  "sources": [
+    {
+      "archivo": "fuentes/bb/bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4.html.gz",
+      "consultado": "2026-12-04T00:57:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

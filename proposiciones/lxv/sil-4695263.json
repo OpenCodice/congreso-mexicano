@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4695263",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita a la Comisión Nacional de Búsqueda y al Centro Nacional de Identificación Humana, que remitan a esta Soberanía un informe pormenorizado sobre la situación laboral de sus trabajadores.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-01-29",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 29-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-01-29",
+  "id": "sil-4695263",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225234",
+      "nombre_fuente": "Sen. Yadhira Yvette Tamayo Herrera",
+      "person_id": "yadhira-yvette-tamayo-herrera",
+      "referencia_sil": "9225234",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4712625",
+  "sources": [
+    {
+      "archivo": "fuentes/d3/d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53.html.gz",
+      "consultado": "2026-12-04T01:00:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Laboral",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

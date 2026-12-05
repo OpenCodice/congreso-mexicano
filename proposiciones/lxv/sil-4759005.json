@@ -1,0 +1,65 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4759005",
+  "comisiones": [
+    {
+      "referencia": "2085473",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2024-31/08/2024).-Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al Instituto Nacional Electoral, a la Secretaría de Seguridad y Protección Ciudadana, a la Secretaría de Defensa Nacional, a la Secretaría de Marina, a la Guardia Nacional, a la Unidad de Inteligencia Financiera y a la Fiscalía Especializada en materia de Delitos Electorales para que se establezcan mejores protocolos, con el fin de evitar la violencia político-criminal en futuras elecciones.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-05-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-05-28",
+  "id": "sil-4759005",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227874",
+      "nombre_fuente": "Dip. Braulio López Ochoa Mijares",
+      "person_id": "braulio-lopez-ochoa-mijares",
+      "referencia_sil": "9227874",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4760786",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b6f2bd54c9f9731c61461fc9e41d16467a900375ff81072753300ef69588ba95.html.gz",
+      "consultado": "2026-12-04T01:01:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2024",
+        "FECHA_INIC": "01/05/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b6f2bd54c9f9731c61461fc9e41d16467a900375ff81072753300ef69588ba95",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral",
+    "Seguridad Nacional",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,63 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4480346",
+  "comisiones": [
+    {
+      "referencia": "2085460",
+      "texto": "1.-Segunda Comisión de Trabajo: Relaciones Exteriores, Defensa Nacional y Educación Pública (21/12/2022-31/01/2023).-Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la SEDENA y a la Secretaría de Seguridad Pública de Sinaloa, a informar sobre los recursos asegurados a Ovidio Guzmán López durante su aprehensión el pasado 5 de enero de 2023.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-01-18",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 18-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-18",
+  "id": "sil-4480346",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225089",
+      "nombre_fuente": "Sen. Jorge Carlos Ramírez Marín",
+      "person_id": "jorge-carlos-ramirez-marin",
+      "referencia_sil": "9225089",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4481208",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b.html.gz",
+      "consultado": "2026-12-04T00:58:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

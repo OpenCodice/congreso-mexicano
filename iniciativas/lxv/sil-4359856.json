@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4359856",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 271 y 275 de la Ley Federal de Derechos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2022-11-14",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 14-NOV-2022"
+  },
+  "expediente_id": "sil-4421199",
+  "fecha_presentacion": "2022-04-27",
+  "id": "sil-4359856",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225322",
+      "nombre_fuente": "Dip. Patricia Terrazas Baca",
+      "person_id": "patricia-terrazas-baca",
+      "referencia_sil": "9225322",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4421199",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

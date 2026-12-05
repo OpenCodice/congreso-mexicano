@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4337488",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades de Veracruz a establecer un mecanismo para ayudar a los planteles educativos públicos de la entidad a cubrir el costo de la energía eléctrica que consumen.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-30",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 30-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-17",
+  "id": "sil-4337488",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227649",
+      "nombre_fuente": "Dip. María del Carmen Pinete Vargas",
+      "person_id": "maria-del-carmen-pinete-vargas",
+      "referencia_sil": "9227649",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4458017",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

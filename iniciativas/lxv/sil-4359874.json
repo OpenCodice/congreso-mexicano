@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4359874",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo transitorio décimo cuarto de la Ley General del Sistema para la Carrera de las Maestras y los Maestros, publicada en el DOF el 30 de septiembre de 2019.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-04-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 27-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-27",
+  "id": "sil-4359874",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226469",
+      "nombre_fuente": "Dip. Alejandro Carvajal Hidalgo",
+      "person_id": "alejandro-carvajal-hidalgo",
+      "referencia_sil": "9226469",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363291",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura",
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

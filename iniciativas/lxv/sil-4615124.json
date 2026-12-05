@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4615124",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Pesca",
+      "referencia": "2085420",
+      "texto": "1.-Diputados -Pesca.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 66, 68 y 132 de la Ley General de Pesca y Acuacultura Sustentables.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-02-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 01-FEB-2024"
+  },
+  "expediente_id": "sil-4681321",
+  "fecha_presentacion": "2023-10-03",
+  "id": "sil-4615124",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228069",
+      "nombre_fuente": "Dip. Marco Antonio Almendariz Puppo",
+      "person_id": "marco-antonio-almendariz-puppo",
+      "referencia_sil": "9228069",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4681321",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Campo"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,68 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4591485",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 65 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2024-01-24",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 24-ENE-2024"
+  },
+  "expediente_id": "sil-4594816",
+  "fecha_presentacion": "2023-08-24",
+  "id": "sil-4591485",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225794",
+      "nombre_fuente": "Dip. Moisés Ignacio Mier Velazco",
+      "person_id": "moises-ignacio-mier-velazco",
+      "referencia_sil": "9225794",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4594816",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Poder Ejecutivo",
+    "Poder Legislativo",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

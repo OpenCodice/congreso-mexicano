@@ -1,0 +1,59 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4387003",
+  "comisiones": [],
+  "denominacion": "Que reforma diversos artículos de la Ley Federal de Derechos.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-08-31",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 31-AGO-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4387003",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225190",
+      "nombre_fuente": "Sen. Raúl de Jesús Elenes Angulo",
+      "person_id": "raul-de-jesus-elenes-angulo",
+      "referencia_sil": "9225190",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4387031",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

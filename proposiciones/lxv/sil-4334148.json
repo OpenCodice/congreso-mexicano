@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4334148",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Energía",
+      "referencia": "2085285",
+      "texto": "1.-Senado -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Ing. Eduardo Meraz Ateca, director general del Centro Nacional de Control de Energía; a Leopoldo Vicente Melchi García, Comisionado Presidente de la Comisión Reguladora de Energía; a Roció Nahle García, titular de la Secretaría de Energía para que, dentro de sus facultades, se considere el asentar en la resolución de la reforma eléctrica la participación del capital social, estimado en 46% para el capital privado a miembros del núcleo ejidal, cooperativas y cualquiera que este interesado en ello, acreditando su nacionalidad mexicana.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2023-02-08",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 08-FEB-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4334148",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225173",
+      "nombre_fuente": "Sen. Alejandro Armenta Mier",
+      "person_id": "alejandro-armenta-mier",
+      "referencia_sil": "9225173",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4488132",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

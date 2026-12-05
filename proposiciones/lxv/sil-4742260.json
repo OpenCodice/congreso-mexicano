@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4742260",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "1.-Diputados -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la FGR a que haga de forma expedita los trámites y procedimientos legales necesarios para que la Sener, el Consejo de Administración de Petróleos Mexicanos y cualquier otra instancia gubernamental involucrada, transparente todos los proyectos, licitaciones, adjudicaciones directas, además de todo tipo de contratos y recursos económicos asignados para la construcción de la refinería Olmeca-Dos Bocas.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-16",
+  "id": "sil-4742260",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227849",
+      "nombre_fuente": "Dip. Lorena Piñón Rivera",
+      "person_id": "lorena-pinon-rivera",
+      "referencia_sil": "9227849",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4744629",
+  "sources": [
+    {
+      "archivo": "fuentes/6b/6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05.html.gz",
+      "consultado": "2026-12-04T01:01:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Energía",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

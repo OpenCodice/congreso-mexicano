@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4720868",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Fiscalía General de la República, a través de la Fiscalía Especial para la Atención de Delitos Cometidos Contra la Libertad de Expresión, para que ejerza la facultad de atracción del caso relacionado con el periodista Jaime Barrera Rodríguez, desaparecido en la ciudad de Zapopan, estado de Jalisco, el 11 de marzo de 2024, de conformidad con los artículos 5, 13, fracción VI, y 19, fracción XIX de la Ley de la Fiscalía General de la República, y 103 del Estatuto Orgánico de la Fiscalía General de la República.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-03-13",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 13-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-13",
+  "id": "sil-4720868",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225193",
+      "nombre_fuente": "Sen. María Lilly del Carmen Téllez García",
+      "person_id": "maria-lilly-del-carmen-tellez-garcia",
+      "referencia_sil": "9225193",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4727398",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

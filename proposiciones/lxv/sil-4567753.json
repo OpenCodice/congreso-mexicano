@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4567753",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a diversas Secretarías del Gobierno Federal y del estado de Nuevo León a hacer del conocimiento público e informar a esta soberanía sobre las manifestaciones de impacto ambiental o sus exenciones que se han presentado o autorizado; así como priorizar el beneficio social y garantizar el cumplimiento de las Normas Nacionales e Internacionales de Salud Ambiental y calidad del aire; garantizar el cumplimiento de los principios de movilidad y la seguridad de la tenencia de la tierra; garantizar el abasto de agua potable a todos los habitantes de la Zona Metropolitana de Monterrey e informar de los estímulos, exenciones y deducciones fiscales que podría otorgarse en razón del reciente anuncio de la inversión para el establecimiento de una planta de ensamble de vehículos eléctricos de la empresa Tesla, en el estado de Nuevo León.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-27",
+  "id": "sil-4567753",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224953",
+      "nombre_fuente": "Sen. Víctor Oswaldo Fuentes Solís",
+      "person_id": "victor-oswaldo-fuentes-solis",
+      "referencia_sil": "9224953",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4569498",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

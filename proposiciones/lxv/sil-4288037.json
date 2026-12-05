@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4288037",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Recursos Hidráulicos",
+      "referencia": "2085268",
+      "texto": "1.-Senado -Recursos Hidráulicos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al gobernador de Tabasco y al titular de la Comisión Estatal del Agua y Saneamiento a atender y resolver la problemática de abasto de agua que sufren diversas comunidades de Tabasco.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-04",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 04-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-14",
+  "id": "sil-4288037",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226975",
+      "nombre_fuente": "Sen. Juan Manuel Fócil Pérez",
+      "person_id": "juan-manuel-focil-perez",
+      "referencia_sil": "9226975",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4433377",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

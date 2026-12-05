@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4220019",
+  "comisiones": [],
+  "denominacion": "Por la que el Senado de la República celebra y considera fundamental impulsar el proyecto Agua Saludable para La Laguna, con el objetivo de garantizar el derecho humano al agua de las personas habitantes de la Comarca Lagunera, ubicada en Durango y Coahuila.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-09-23",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 23-SEP-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-23",
+  "id": "sil-4220019",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225133",
+      "nombre_fuente": "Sen. Alejandro González Yáñez",
+      "person_id": "alejandro-gonzalez-yanez",
+      "referencia_sil": "9225133",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4221306",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

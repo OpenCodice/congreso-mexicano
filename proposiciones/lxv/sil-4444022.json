@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4444022",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Educación",
+      "referencia": "2085287",
+      "texto": "1.-Senado -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Hacienda y Crédito Público, para que, en el ámbito de sus atribuciones, entregue los recursos para hacer efectivo el aumento de sueldos para los maestros del estado de Veracruz o, en caso de haberlos ministrado, informe la fecha de la radicación; a la Auditoría Superior de la Federación, para que investigue sí la Secretaría de Hacienda y Crédito Público ha realizado transferencias al gobierno del estado de Veracruz, para el pago del incremento salarial a docentes y trabajadores administrativos; y, si ya se realizaron, identifique el destino de esos recursos y determine si hubo distracción de los mismos; y al gobierno del estado de Veracruz para que evite reclasificar como incentivo o bono para los trabajadores el incremento salarial referido en el DOF del 15 de agosto de 2022, y que sea clasificado como incremento salarial para evitar el impacto a las prestaciones de los trabajadores, así como realizar la entrega del recurso antes del 15 de diciembre y evite entregarlo junto con el aguinaldo, ya que eso representaría una merma para los ingresos de los trabajadores.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-16",
+  "id": "sil-4444022",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224989",
+      "nombre_fuente": "Sen. Julen Rementería Del Puerto",
+      "person_id": "julen-rementeria-del-puerto",
+      "referencia_sil": "9224989",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4447837",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

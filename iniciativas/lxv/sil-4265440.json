@@ -1,0 +1,81 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4265440",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "2.-Diputados -Derechos de la Niñez y Adolescencia.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Pueblos Indígenas y Afromexicanos",
+      "referencia": "2085423",
+      "texto": "3.-Diputados -Pueblos Indígenas y Afromexicanos.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que declara el 21 de noviembre como el -Día Nacional de la Infancia de la Niña Indígena-.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2022-12-05",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 05-DIC-2022"
+  },
+  "expediente_id": "sil-4347730",
+  "fecha_presentacion": "2021-11-18",
+  "id": "sil-4265440",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228023",
+      "nombre_fuente": "Dip. Ma Teresa Rosaura Ochoa Mejía",
+      "person_id": "ma-teresa-rosaura-ochoa-mejia",
+      "referencia_sil": "9228023",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4347730",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962.html.gz",
+      "consultado": "2026-12-04T00:17:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

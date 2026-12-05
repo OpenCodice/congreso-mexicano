@@ -1,0 +1,82 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4363429",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Reforma Política-Electoral",
+      "referencia": "2085447",
+      "texto": "1.-Diputados -Reforma Política-Electoral.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "2.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "3.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 52 y 99 de la Constitución Política de los Estados Unidos Mexicanos, asimismo se reforman los artículos 10, 14 y se adiciona el artículo 10 bis a la Ley General de Instituciones y Procedimientos Electorales.",
+  "estatus": {
+    "estado": "Desechado en pleno origen",
+    "fecha": "2022-12-06",
+    "resultado": "desechado",
+    "texto": "Desechado en pleno origen el 06-DIC-2022"
+  },
+  "expediente_id": "sil-4454581",
+  "fecha_presentacion": "2022-05-04",
+  "id": "sil-4363429",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227419",
+      "nombre_fuente": "Dip. Carlos Humberto Quintana Martínez",
+      "person_id": "carlos-humberto-quintana-martinez",
+      "referencia_sil": "9227419",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4454581",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Electoral",
+    "Indígenas",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

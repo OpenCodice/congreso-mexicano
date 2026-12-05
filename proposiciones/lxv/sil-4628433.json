@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4628433",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Asuntos Fronterizos y Migratorios",
+      "referencia": "2085253",
+      "texto": "1.-Senado -Asuntos Fronterizos y Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Gobierno Federal para que, a través del Instituto Nacional Migración implemente acciones que atiendan la llegada de migrantes a lo largo del país, con estricto apego a sus derechos humanos y de manera específica en Coahuila de Zaragoza, con el objetivo de brindarles ayuda humanitaria refugio y comida, permitiendo una migración ordenada y evitando actos que interrumpan el libre flujo de transporte comercial en la frontera.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-10-17",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 17-OCT-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-17",
+  "id": "sil-4628433",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225025",
+      "nombre_fuente": "Sen. Verónica Martínez García",
+      "person_id": "veronica-martinez-garcia",
+      "referencia_sil": "9225025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4640951",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Migración"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

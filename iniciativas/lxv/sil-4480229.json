@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4480229",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 26 Ter de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-05-29",
+    "resultado": "retirado",
+    "texto": "Retirada el 29-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-18",
+  "id": "sil-4480229",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227322",
+      "nombre_fuente": "Dip. Berenice Montes Estrada",
+      "person_id": "berenice-montes-estrada",
+      "referencia_sil": "9227322",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4481192",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

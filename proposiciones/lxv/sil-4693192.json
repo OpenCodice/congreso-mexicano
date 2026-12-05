@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4693192",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año III (31/08/2023-31/08/2024)",
+      "referencia": "2220",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año III (31/08/2023-31/08/2024).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Senado de la República, a realizar el nombramiento de las magistraturas vacantes en las Salas Regionales y en la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación y en los Órganos Jurisdiccionales Locales en materia electoral.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2024-01-17",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 17-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-01-17",
+  "id": "sil-4693192",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227874",
+      "nombre_fuente": "Dip. Braulio López Ochoa Mijares",
+      "person_id": "braulio-lopez-ochoa-mijares",
+      "referencia_sil": "9227874",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4693819",
+  "sources": [
+    {
+      "archivo": "fuentes/d3/d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53.html.gz",
+      "consultado": "2026-12-04T01:00:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d315d0e1704258d0cc631a2026ccb5d812553060381937688c9a5b34a0383d53",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

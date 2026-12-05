@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4348957",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la ASF a llevar a cabo una auditoría a los recursos ejercidos por el gobierno de Chihuahua en el Plan Emergente de Apoyo y Protección a la Salud, Empleo e Ingreso Familiar.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-05",
+  "id": "sil-4348957",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227297",
+      "nombre_fuente": "Dip. Carmen Rocío González Alonso",
+      "person_id": "carmen-rocio-gonzalez-alonso",
+      "referencia_sil": "9227297",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4351111",
+  "sources": [
+    {
+      "archivo": "fuentes/2b/2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664.html.gz",
+      "consultado": "2026-12-04T00:57:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

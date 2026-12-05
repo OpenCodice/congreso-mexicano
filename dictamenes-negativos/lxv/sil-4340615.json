@@ -1,0 +1,56 @@
+{
+  "camara_origen": "senado",
+  "clave": "4340615",
+  "comisiones": [],
+  "denominacion": "Que solicitaba a las Secretarías de Gobernación, y de Relaciones Exteriores, un informe de la implementación, recursos, efectos e implicaciones del Programa -Quédate en México-.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-03-23",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 23-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-23",
+  "id": "sil-4340615",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Asuntos Fronterizos y Migratorios",
+      "referencias_comision": [
+        "2085253"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4342107",
+  "sources": [
+    {
+      "archivo": "fuentes/93/933bf577b65417d19fa190557308b6ae1d5c4470578c8c05a966eb1eabb6bd78.html.gz",
+      "consultado": "2026-12-04T01:03:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "933bf577b65417d19fa190557308b6ae1d5c4470578c8c05a966eb1eabb6bd78",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

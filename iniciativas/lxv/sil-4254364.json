@@ -1,0 +1,75 @@
+{
+  "camara_origen": "senado",
+  "clave": "4254364",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que expide la Ley del Fondo de Apoyo a la Maternidad y reforma la Ley Orgánica de la Administración Pública Federal y la Ley de Asistencia Social.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2021-11-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 09-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-09",
+  "id": "sil-4254364",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224989",
+      "nombre_fuente": "Sen. Julen Rementería Del Puerto",
+      "person_id": "julen-rementeria-del-puerto",
+      "referencia_sil": "9224989",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4258892",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962.html.gz",
+      "consultado": "2026-12-04T00:17:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Hacienda Pública",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

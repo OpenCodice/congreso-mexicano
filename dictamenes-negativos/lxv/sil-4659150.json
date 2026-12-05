@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4659150",
+  "comisiones": [],
+  "denominacion": "Por el desecha dos iniciativas que reformaban y adicionaban la Ley de Seguridad Nacional.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2023-11-22",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 22-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-22",
+  "id": "sil-4659150",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Primera",
+      "referencias_comision": [
+        "2085283"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Seguridad Pública",
+      "referencias_comision": [
+        "2085304"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4662240",
+  "sources": [
+    {
+      "archivo": "fuentes/9f/9f4b9b8a197d997ae4fc83bce6e1d5c1abbb30faaa1684df5fca13fab9910bd1.html.gz",
+      "consultado": "2026-12-04T02:08:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9f4b9b8a197d997ae4fc83bce6e1d5c1abbb30faaa1684df5fca13fab9910bd1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}
