@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5220925",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085590",
+      "texto": "1.-Diputados -Trabajo y Previsión Social .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita a la Comisión Nacional de los Salarios Mínimos a que, en la fijación correspondiente al ejercicio 2027, establezca para todo el estado de Chiapas y la región frontera sur el mismo salario mínimo general por jornada diaria que determine para la zona libre de la frontera norte.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 02-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5220925",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228629",
+      "nombre_fuente": "Dip. Raúl Eduardo Bonifaz Moedano",
+      "person_id": "raul-eduardo-bonifaz-moedano",
+      "referencia_sil": "9228629",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222325",
+  "sources": [
+    {
+      "archivo": "fuentes/58/586ee4500c0ea7610f652a0608a2836ed5aceac1c4b325ccbb6227786e2cc204.html.gz",
+      "consultado": "2026-12-05T00:06:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "05/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "586ee4500c0ea7610f652a0608a2836ed5aceac1c4b325ccbb6227786e2cc204",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

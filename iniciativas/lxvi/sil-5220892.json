@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5220892",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085550",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, en materia de registro nacional de programas e instrumentos de apoyo a las micro, pequeñas y medianas empresas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 02-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5220892",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228579",
+      "nombre_fuente": "Dip. Miguel Ángel Salim Alle",
+      "person_id": "miguel-angel-salim-alle",
+      "referencia_sil": "9228579",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222316",
+  "sources": [
+    {
+      "archivo": "fuentes/db/db3a3e65454291fcf7e2d0c8e55fd112b3e3fafe5bac6fecf25df61a8cd25788.html.gz",
+      "consultado": "2026-12-05T00:06:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "05/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "db3a3e65454291fcf7e2d0c8e55fd112b3e3fafe5bac6fecf25df61a8cd25788",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

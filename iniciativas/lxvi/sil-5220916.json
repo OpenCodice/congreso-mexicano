@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5220916",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085552",
+      "texto": "1.-Diputados -Hacienda y Crédito Público .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 13 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y reforma el artículo 11 de la Ley de Protección y Defensa al Usuario de Servicios Financieros, en materia de transparencia e identificación de establecimientos comerciales en operaciones financieras.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 02-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5220916",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229416",
+      "nombre_fuente": "Dip. Pablo Vázquez Ahued",
+      "person_id": "pablo-vazquez-ahued",
+      "referencia_sil": "9229416",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9228774",
+      "nombre_fuente": "Dip. Claudia Ruiz Massieu Salinas",
+      "person_id": "claudia-ruiz-massieu-salinas",
+      "referencia_sil": "9228774",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222323",
+  "sources": [
+    {
+      "archivo": "fuentes/db/db3a3e65454291fcf7e2d0c8e55fd112b3e3fafe5bac6fecf25df61a8cd25788.html.gz",
+      "consultado": "2026-12-05T00:06:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "05/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "db3a3e65454291fcf7e2d0c8e55fd112b3e3fafe5bac6fecf25df61a8cd25788",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}
