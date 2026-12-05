@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Santa Cruz de las Flores",
+    "distrito": 12,
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Rosina Chavira Lara",
+  "formula_referencia": "9228066",
+  "id": "sil-9228065",
+  "identifiers": [
+    {
+      "identifier": "9228065",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-mc",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "MC",
+  "person_id": "maria-ascencion-alvarez-solis",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:34:32Z",
+      "sha256": "b891eba4cfadc79e957f60df7d82003c20d70fc3c8f0c16dd0dcce27dd1091ef",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228065"
+    },
+    {
+      "archivo": "fuentes/1a/1ae1e7edd3aabd69d56f16c45e74138bb1e051ed5d87775b7ce251b002ef9ea3.jpg",
+      "consultado": "2026-11-27T09:49:38Z",
+      "sha256": "1ae1e7edd3aabd69d56f16c45e74138bb1e051ed5d87775b7ce251b002ef9ea3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228065.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

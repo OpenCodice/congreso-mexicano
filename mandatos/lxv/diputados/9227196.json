@@ -1,0 +1,97 @@
+{
+  "area": {
+    "cabecera": "Mexicali",
+    "distrito": 1,
+    "entidad": "baja-california"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Federalismo y Desarrollo Municipal (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Radio y Televisión (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-26",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-28",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Rossy Stephanie Gómez Reyes",
+  "formula_referencia": "9227197",
+  "id": "sil-9227196",
+  "identifiers": [
+    {
+      "identifier": "9227196",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-28",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "yessenia-leticia-olua-gonzalez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:21:31Z",
+      "sha256": "94959557a86be948384551c82478e2d151bc4dab45052fee175e82283a2aecba",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227196"
+    },
+    {
+      "archivo": "fuentes/20/20a52fd733087f1e2c59e8fd3d24d350894a4a5eda65bfa606ec880e9efbed78.jpg",
+      "consultado": "2026-11-27T10:45:44Z",
+      "sha256": "20a52fd733087f1e2c59e8fd3d24d350894a4a5eda65bfa606ec880e9efbed78",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227196.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

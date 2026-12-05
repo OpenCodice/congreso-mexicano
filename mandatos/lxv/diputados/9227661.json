@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Coatepec",
+    "distrito": 9,
+    "entidad": "veracruz"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-12-15",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-12-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-12-15",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227661",
+  "identifiers": [
+    {
+      "identifier": "9227661",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "norma-graciela-trevino-badillo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:45:26Z",
+      "sha256": "7c64a7f6bb44be912ed2fbb0e1ff8b7ead1010a3b48112cf3e158a73bf99373e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227661"
+    },
+    {
+      "archivo": "fuentes/33/3385ac22050996ec1f9dfddfb375f8051a056de1b15fd959bf2a671799b7f8b7.jpg",
+      "consultado": "2026-11-27T11:07:44Z",
+      "sha256": "3385ac22050996ec1f9dfddfb375f8051a056de1b15fd959bf2a671799b7f8b7",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227661.jpg"
+    }
+  ],
+  "start_date": "2023-12-12"
+}

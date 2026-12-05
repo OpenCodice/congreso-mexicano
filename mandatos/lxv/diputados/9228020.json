@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "edomex"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Jurisdiccional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-09-12",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-04-27",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-27",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Sandra María Arreola Ruiz",
+  "formula_referencia": "9228021",
+  "id": "sil-9228020",
+  "identifiers": [
+    {
+      "identifier": "9228020",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "karen-castrejon-trujillo",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:40:38Z",
+      "sha256": "1e84d6aeef90459f7b8a5a020270c93cd1a1dbf0d26cceff0fe0cc3809dbc481",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228020"
+    },
+    {
+      "archivo": "fuentes/dd/dd2b91eece0c88a2bba731ef50f11266db62fb0f07c2426a0c8aba7e10029717.jpg",
+      "consultado": "2026-11-27T10:02:08Z",
+      "sha256": "dd2b91eece0c88a2bba731ef50f11266db62fb0f07c2426a0c8aba7e10029717",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228020.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

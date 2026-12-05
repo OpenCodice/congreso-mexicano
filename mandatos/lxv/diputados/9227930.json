@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "puebla"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Federalismo y Desarrollo Municipal (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227930",
+  "identifiers": [
+    {
+      "identifier": "9227930",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-12",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-12-07",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "fernando-reina-iglesias",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:30:32Z",
+      "sha256": "ef70e001ea8715a4e85690092938f1610a5936bd03d7dc21ece7b4f610dc07cc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227930"
+    },
+    {
+      "archivo": "fuentes/48/4873681e353b15ba9a183df43b89052b8d91751e3d3c1d4fb14a27da301cd803.jpg",
+      "consultado": "2026-11-27T10:53:38Z",
+      "sha256": "4873681e353b15ba9a183df43b89052b8d91751e3d3c1d4fb14a27da301cd803",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227930.jpg"
+    }
+  ],
+  "start_date": "2024-03-12"
+}

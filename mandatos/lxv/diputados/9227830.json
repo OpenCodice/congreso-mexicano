@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-04-03",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-04-03",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-04-03",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227830",
+  "identifiers": [
+    {
+      "identifier": "9227830",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2023-04-14",
+      "inicio": "2023-04-13",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-02",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "claudia-guadalupe-jara-rodriguez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:33:14Z",
+      "sha256": "29a01f5dd43cd64834b95ccfa43c2ab56f20b27330d47c0e8042570254743fc1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227830"
+    },
+    {
+      "archivo": "fuentes/36/367e48bfbd1a61c4489093e14eca74b8c6a3592058aabb6dda7cf3f681c6d6ce.jpg",
+      "consultado": "2026-11-27T10:30:44Z",
+      "sha256": "367e48bfbd1a61c4489093e14eca74b8c6a3592058aabb6dda7cf3f681c6d6ce",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227830.jpg"
+    }
+  ],
+  "start_date": "2023-04-13"
+}

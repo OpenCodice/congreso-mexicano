@@ -1,0 +1,46 @@
+{
+  "area": {
+    "cabecera": "Monterrey",
+    "distrito": 5,
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "propietario",
+  "comisiones": [],
+  "estatus": "Activo(a)",
+  "formula": "Ariadne Valeria García Salas",
+  "formula_referencia": "9227441",
+  "id": "sil-9227440",
+  "identifiers": [
+    {
+      "identifier": "9227440",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "marcela-guerra-castillo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T09:00:25Z",
+      "sha256": "7d8469ec57c5d1a0dbff445b99595eaab587fa45daeae021bcc5339177bb9666",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227440"
+    },
+    {
+      "archivo": "fuentes/3b/3b134007a5a4cca74dbc65bbd6de33a6acefd6496ee912e6825dfbcb775c7fe9.jpg",
+      "consultado": "2026-11-27T10:22:07Z",
+      "sha256": "3b134007a5a4cca74dbc65bbd6de33a6acefd6496ee912e6825dfbcb775c7fe9",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227440.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Compostela",
+    "distrito": 3,
+    "entidad": "nayarit"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-11-28",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-11-28",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Guillermo Ortega Ruiz",
+  "formula_referencia": "9227432",
+  "id": "sil-9227431",
+  "identifiers": [
+    {
+      "identifier": "9227431",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "jorge-armando-ortiz-rodriguez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:22:44Z",
+      "sha256": "48649b4d8813f04bfc392b7791c437967bbc73083eab96504f1c9823dc0b56c3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227431"
+    },
+    {
+      "archivo": "fuentes/90/90907e143d6fefe1418d46a4f6d565f7d0edceec8a9a6c17e36baf94d73246c7.jpg",
+      "consultado": "2026-11-27T10:47:08Z",
+      "sha256": "90907e143d6fefe1418d46a4f6d565f7d0edceec8a9a6c17e36baf94d73246c7",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227431.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Gustavo A. Madero",
+    "distrito": 7,
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-03-15",
+      "inicio": "2022-03-08",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Derechos Humanos (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Jessica Yanel Castellanos Ramos",
+  "formula_referencia": "9227604",
+  "id": "sil-9226239",
+  "identifiers": [
+    {
+      "identifier": "9226239",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "beatriz-rojas-martinez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:35:32Z",
+      "sha256": "e9986247403f3c3e378fe305ea0dc09d3551bc062afd29e764aafa94ef90f006",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226239"
+    },
+    {
+      "archivo": "fuentes/a1/a18e277f8152f8072be1e07e9e1f7ef3dcd539c8494fb3e996150716c1cdb174.jpg",
+      "consultado": "2026-11-27T10:58:38Z",
+      "sha256": "a18e277f8152f8072be1e07e9e1f7ef3dcd539c8494fb3e996150716c1cdb174",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226239.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

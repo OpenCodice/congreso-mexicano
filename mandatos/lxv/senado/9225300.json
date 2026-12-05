@@ -1,0 +1,67 @@
+{
+  "area": {
+    "entidad": null
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bicamaral para la evaluación y seguimiento de la Fuerza Armada permanente en tareas de seguridad pública. (H. Congreso de la Unión)",
+      "estatus": "Baja",
+      "fin": "2023-06-16",
+      "inicio": "2023-03-15",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Alejandro Rojas Díaz Durán",
+  "formula_id": "sil-9225301",
+  "id": "sil-9225300",
+  "identifiers": [
+    {
+      "identifier": "9225300",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2023-11-23",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2023-06-16",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "ricardo-monreal-avila",
+  "principio": "representacion-proporcional",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:07:20Z",
+      "sha256": "307ef184243c14e06e2fcfa125e4f380b0b9c461c848891bf32ee154ad25b9e5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225300"
+    },
+    {
+      "archivo": "fuentes/45/455b3f38316f9adafae4999ff505444647e43fe4f92a076c29925234e65a377c.jpg",
+      "consultado": "2026-11-27T11:28:26Z",
+      "sha256": "455b3f38316f9adafae4999ff505444647e43fe4f92a076c29925234e65a377c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225300.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Playa del Carmen",
+    "distrito": 1,
+    "entidad": "quintana-roo"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-04-19",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-19",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Euterpe Alicia Gutiérrez Valasis",
+  "formula_referencia": "9227505",
+  "id": "sil-9227504",
+  "identifiers": [
+    {
+      "identifier": "9227504",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "juan-luis-carrillo-soberanis",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:39:02Z",
+      "sha256": "e9ac8f70bc68b17a9287d1fa5924866f7d6e93db10f0eccf2863a7c7038d5c24",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227504"
+    },
+    {
+      "archivo": "fuentes/fe/fe370b780ba4407df037bc1d48d2566611463d4febbab7bcebd5fb01cb23508d.jpg",
+      "consultado": "2026-11-27T10:00:20Z",
+      "sha256": "fe370b780ba4407df037bc1d48d2566611463d4febbab7bcebd5fb01cb23508d",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227504.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

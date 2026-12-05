@@ -1,0 +1,87 @@
+{
+  "area": {
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-19",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-06",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Bicamaral de Concordia y Pacificación del Congreso de la Unión (H. Congreso de la Unión)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-10-12",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-10-05",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Pablo Vázquez Ahued",
+  "formula_referencia": "9227725",
+  "id": "sil-9227724",
+  "identifiers": [
+    {
+      "identifier": "9227724",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "salvador-caro-cabrera",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:38:26Z",
+      "sha256": "1677dc1344836e2491188dff3a691f04d09d6fa042af8e892b2b56b83386eec7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227724"
+    },
+    {
+      "archivo": "fuentes/3a/3abc36b86b9235a9e6023a124f81a88014e7268c3f3d3cd22661b8a71ddf3237.jpg",
+      "consultado": "2026-11-27T09:59:44Z",
+      "sha256": "3abc36b86b9235a9e6023a124f81a88014e7268c3f3d3cd22661b8a71ddf3237",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227724.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

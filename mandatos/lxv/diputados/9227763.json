@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "aguascalientes"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-23",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-02-22",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-02-10",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227763",
+  "identifiers": [
+    {
+      "identifier": "9227763",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "maria-elena-perez-jaen-zermeno",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:27:14Z",
+      "sha256": "96862e10494e0034d4ec43881b5d127dd7433b142d0f086ec014cf774c4d2de1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227763"
+    },
+    {
+      "archivo": "fuentes/ad/ad25b10d70d3994389768e2eaf5b5ed2c3d9498473af49fed90043385e91b1ff.jpg",
+      "consultado": "2026-11-27T10:50:26Z",
+      "sha256": "ad25b10d70d3994389768e2eaf5b5ed2c3d9498473af49fed90043385e91b1ff",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227763.jpg"
+    }
+  ],
+  "start_date": "2022-02-01"
+}

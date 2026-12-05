@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Guadalajara",
+    "distrito": 8,
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Rodrigo Ramos Enríquez",
+  "formula_referencia": "9227362",
+  "id": "sil-9227361",
+  "identifiers": [
+    {
+      "identifier": "9227361",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-mc",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "MC",
+  "person_id": "jose-mauro-garza-marin",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:56:14Z",
+      "sha256": "7d5e922841a1c5593097bbb4d18a606229e0f779791ccf2faa5dd6930021d2bf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227361"
+    },
+    {
+      "archivo": "fuentes/c0/c06d6c8629f8130c1e17ef7b858c64b1fc2d2b497e863fd1c2bc9d7880294312.jpg",
+      "consultado": "2026-11-27T10:17:44Z",
+      "sha256": "c06d6c8629f8130c1e17ef7b858c64b1fc2d2b497e863fd1c2bc9d7880294312",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227361.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

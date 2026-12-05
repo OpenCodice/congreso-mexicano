@@ -1,0 +1,111 @@
+{
+  "area": {
+    "cabecera": "San Pedro",
+    "distrito": 2,
+    "entidad": "coahuila"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Tercera Comisión de Trabajo: Hacienda y Crédito Público; Agricultura y Fomento; Comunicaciones; y, Obras Públicas (21/12/2022-31/01/2023) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2023-01-31",
+      "inicio": "2023-01-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-10-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Protección Civil y Prevención de Desastres (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-06",
+      "inicio": "2022-10-04",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-10-18",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Jorge Arturo Valdés Flores",
+  "formula_referencia": "9226212",
+  "id": "sil-9226211",
+  "identifiers": [
+    {
+      "identifier": "9226211",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-17",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-05-09",
+      "inicio": "2024-04-04",
+      "tipo": "Licencia por tiempo definido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "francisco-javier-borrego-adame",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:41:38Z",
+      "sha256": "531c42795af1af50b2ea975764eb41a6b3477d05e85c25d308f103d2b8a803be",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226211"
+    },
+    {
+      "archivo": "fuentes/32/327839a472f57fdd27a1d7bd360021ee79efb6dca4b3d333c8ca07fa0e71cc9f.jpg",
+      "consultado": "2026-11-27T09:56:45Z",
+      "sha256": "327839a472f57fdd27a1d7bd360021ee79efb6dca4b3d333c8ca07fa0e71cc9f",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226211.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

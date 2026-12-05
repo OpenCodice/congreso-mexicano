@@ -1,0 +1,69 @@
+{
+  "area": {
+    "cabecera": "Manzanillo",
+    "distrito": 2,
+    "entidad": "colima"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-01",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "María Del Carmen Zúñiga Cuevas",
+  "formula_id": "sil-9227315",
+  "id": "sil-9227314",
+  "identifiers": [
+    {
+      "identifier": "9227314",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2021-11-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "rosa-maria-bayardo-cabrera",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:40:26Z",
+      "sha256": "34fdbfa6bee8069816a9b351cec5ac29600e6588311d6b3287c86b0e3c2afbd2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227314"
+    },
+    {
+      "archivo": "fuentes/bf/bfb9fd96ef1d7487392ae28d83a24b7c37b570d9bc810dce4a4394720bb6a518.jpg",
+      "consultado": "2026-11-27T09:55:32Z",
+      "sha256": "bfb9fd96ef1d7487392ae28d83a24b7c37b570d9bc810dce4a4394720bb6a518",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227314.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

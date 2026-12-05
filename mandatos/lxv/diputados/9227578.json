@@ -1,0 +1,89 @@
+{
+  "area": {
+    "cabecera": "Coyoacán",
+    "distrito": 24,
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-30",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-10-11",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-11",
+      "inicio": "2022-04-19",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-30",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-05-04",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Roberto Gutiérrez De La Cruz",
+  "formula_referencia": "9227579",
+  "id": "sil-9227578",
+  "identifiers": [
+    {
+      "identifier": "9227578",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "hector-saul-tellez-hernandez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:43:25Z",
+      "sha256": "a5647b3c71a2f4b712b02093e6e2daf4deaf8ef064bcf37e086d7054ce253d4e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227578"
+    },
+    {
+      "archivo": "fuentes/a6/a68751f6f0ec12e90650e4a0c8ac82f884c55502a06498d0d8d5442ecce37401.jpg",
+      "consultado": "2026-11-27T11:05:44Z",
+      "sha256": "a68751f6f0ec12e90650e4a0c8ac82f884c55502a06498d0d8d5442ecce37401",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227578.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Ciudad Hidalgo",
+    "distrito": 6,
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura y Cinematografía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Georgina Torres Jiménez",
+  "formula_referencia": "9227412",
+  "id": "sil-9227411",
+  "identifiers": [
+    {
+      "identifier": "9227411",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "berenice-juarez-navarrete",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:06:32Z",
+      "sha256": "1ae72824c601f8f8d8ff940ec1ef90042352d259a78288111b4c1b3b0b619333",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227411"
+    },
+    {
+      "archivo": "fuentes/06/0602f6a4db86da58af1655b890dbae4787f6c7c81445074d8f69dbefa2113f11.jpg",
+      "consultado": "2026-11-27T10:32:08Z",
+      "sha256": "0602f6a4db86da58af1655b890dbae4787f6c7c81445074d8f69dbefa2113f11",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227411.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

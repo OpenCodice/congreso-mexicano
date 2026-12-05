@@ -1,0 +1,43 @@
+{
+  "area": {
+    "entidad": null
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9225228",
+  "identifiers": [
+    {
+      "identifier": "9225228",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "senado",
+  "partido_fuente": "PAN",
+  "person_id": "juan-pablo-adame-aleman",
+  "principio": "representacion-proporcional",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:53:32Z",
+      "sha256": "5120e08696a3c2c9c253214ca6334d08b86a1e20218ce638ce1b350f2d08c1c1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225228"
+    },
+    {
+      "archivo": "fuentes/41/419f715cbdeeabca2ebd4851e51afad0e26fdb8814cc5f43f6cfbc333ecb123b.jpg",
+      "consultado": "2026-11-27T11:15:02Z",
+      "sha256": "419f715cbdeeabca2ebd4851e51afad0e26fdb8814cc5f43f6cfbc333ecb123b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225228.jpg"
+    }
+  ],
+  "start_date": "2023-09-06"
+}

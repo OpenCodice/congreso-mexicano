@@ -1,0 +1,95 @@
+{
+  "area": {
+    "entidad": "hidalgo"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comité de Administración (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-27",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "José Juan Barrientos Maya",
+  "formula_id": "sil-9228017",
+  "id": "sil-9228016",
+  "identifiers": [
+    {
+      "identifier": "9228016",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-03-01",
+      "tipo": "Licencia por tiempo definido"
+    }
+  ],
+  "on_behalf_of_id": "partido-prd",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRD",
+  "person_id": "hector-chavez-ruiz",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:41:44Z",
+      "sha256": "d40a2fcac3a2f937d436c671731cba68870afed08acbd00bc7f63c5dddb6435b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228016"
+    },
+    {
+      "archivo": "fuentes/74/7499462461af8ddad6630ec2280f2e7d513f64f8892883428650ac608ef65086.jpg",
+      "consultado": "2026-11-27T10:03:14Z",
+      "sha256": "7499462461af8ddad6630ec2280f2e7d513f64f8892883428650ac608ef65086",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228016.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

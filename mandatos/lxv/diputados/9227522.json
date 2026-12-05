@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "San Luis Potosí",
+    "distrito": 5,
+    "entidad": "san-luis-potosi"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-12",
+      "inicio": "2024-02-27",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-12",
+      "inicio": "2024-02-27",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-12",
+      "inicio": "2024-02-27",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227522",
+  "identifiers": [
+    {
+      "identifier": "9227522",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "moises-rodriguez-tobias",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:35:03Z",
+      "sha256": "8b9dc4a5fb3c013120daea651ac4059c5e5e2ebe854a20d465e98354eb4eac17",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227522"
+    },
+    {
+      "archivo": "fuentes/b9/b9f0ed06ee39b9205208537265f5bfeb286662806574ebd0c2c823a027c14392.jpg",
+      "consultado": "2026-11-27T10:58:08Z",
+      "sha256": "b9f0ed06ee39b9205208537265f5bfeb286662806574ebd0c2c823a027c14392",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227522.jpg"
+    }
+  ],
+  "start_date": "2024-02-27"
+}

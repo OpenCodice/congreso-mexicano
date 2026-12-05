@@ -1,0 +1,58 @@
+{
+  "area": {
+    "entidad": "chihuahua"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227743",
+  "identifiers": [
+    {
+      "identifier": "9227743",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2022-11-29",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2022-10-14",
+      "inicio": "2022-10-11",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "tania-litz-villagran-martinez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:50:38Z",
+      "sha256": "a694dd58ad9b1bafa28eeb10b7ffd53493b5121247d6f02a723891d4253875fc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227743"
+    },
+    {
+      "archivo": "fuentes/d8/d85700a967f1137f10ca79dff502cff97ae63ad2c64ffcc3b1fbdb869318e0ba.jpg",
+      "consultado": "2026-11-27T11:12:08Z",
+      "sha256": "d85700a967f1137f10ca79dff502cff97ae63ad2c64ffcc3b1fbdb869318e0ba",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227743.jpg"
+    }
+  ],
+  "start_date": "2022-11-29"
+}

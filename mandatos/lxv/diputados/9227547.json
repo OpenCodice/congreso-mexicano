@@ -1,0 +1,74 @@
+{
+  "area": {
+    "cabecera": "Macuspana",
+    "distrito": 1,
+    "entidad": "tabasco"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-31",
+      "inicio": "2023-10-27",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-27",
+      "inicio": "2023-10-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-31",
+      "inicio": "2023-09-27",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-31",
+      "inicio": "2023-09-27",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227547",
+  "identifiers": [
+    {
+      "identifier": "9227547",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "ismael-saul-plankarte-rivera",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:27:44Z",
+      "sha256": "331c8d0fd22d1145405deba72680753499fc3cff018a22852bd084381cf5068f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227547"
+    },
+    {
+      "archivo": "fuentes/8f/8f30ee4f1441d59015e2543b9deba595cfc9774822104ec00e6de83dbfcdbf60.jpg",
+      "consultado": "2026-11-27T10:51:08Z",
+      "sha256": "8f30ee4f1441d59015e2543b9deba595cfc9774822104ec00e6de83dbfcdbf60",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227547.jpg"
+    }
+  ],
+  "start_date": "2023-09-26"
+}

@@ -1,0 +1,116 @@
+{
+  "area": {
+    "entidad": "san-luis-potosi"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Salud (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-03-01",
+      "inicio": "2023-04-27",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-03-01",
+      "inicio": "2022-03-24",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Indígenas (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-03-24",
+      "inicio": "2021-09-21",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-03-24",
+      "inicio": "2021-09-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores, América Latina y el Caribe (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-03-24",
+      "inicio": "2021-09-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Jurisdiccional (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-03-24",
+      "inicio": "2021-09-01",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Juventud y Deporte (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Francisco Javier Salazar Sáenz",
+  "formula_id": "sil-9224978",
+  "id": "sil-9224977",
+  "identifiers": [
+    {
+      "identifier": "9224977",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2021-09-01",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-03-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-mc",
+  "organization_id": "senado",
+  "partido_fuente": "MC",
+  "person_id": "marco-antonio-gama-basarte",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:00:14Z",
+      "sha256": "0ebd34ede985d222663f708ac91db0e07ff7793ed2e95c07f3cc8ed21f2ed59e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9224977"
+    },
+    {
+      "archivo": "fuentes/66/662466985dbbafd4cdf13f516bb5de63029bf979fd8c91b8456289a5c101fcdf.jpg",
+      "consultado": "2026-11-27T11:21:20Z",
+      "sha256": "662466985dbbafd4cdf13f516bb5de63029bf979fd8c91b8456289a5c101fcdf",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9224977.jpg"
+    }
+  ],
+  "start_date": "2021-09-01"
+}

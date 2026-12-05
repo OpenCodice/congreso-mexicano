@@ -1,0 +1,76 @@
+{
+  "area": {
+    "cabecera": "Ciudad Mante",
+    "distrito": 6,
+    "entidad": "tamaulipas"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-27",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-27",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-27",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "Marco Antonio Castro Narváez",
+  "formula_id": "sil-9227635",
+  "id": "sil-9227031",
+  "identifiers": [
+    {
+      "identifier": "9227031",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-27",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "vicente-javier-verastegui-ostos",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:49:44Z",
+      "sha256": "d367f4e62a04898602947e4bf2a1a6166045d2a2a678b1452075ecca1ed994a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227031"
+    },
+    {
+      "archivo": "fuentes/2d/2dcb86318f4eb4fc93cd7cc5283dcc670e11559666c57f19d881fda12280e4c3.jpg",
+      "consultado": "2026-11-27T11:11:14Z",
+      "sha256": "2dcb86318f4eb4fc93cd7cc5283dcc670e11559666c57f19d881fda12280e4c3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227031.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

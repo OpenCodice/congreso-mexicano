@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "chihuahua"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Irma Liliana Murillo Domínguez",
+  "formula_referencia": "9227685",
+  "id": "sil-9227684",
+  "identifiers": [
+    {
+      "identifier": "9227684",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "rocio-esmeralda-reza-gallegos",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:31:31Z",
+      "sha256": "95eef1f0212b607e69a049b56e886104eb69ee4e957b1c00116ff51634228ebb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227684"
+    },
+    {
+      "archivo": "fuentes/3d/3d1c8c820dee50abfd6c75c97aef7d17d7f901ba7cd109104b4af9f4a6c5def8.jpg",
+      "consultado": "2026-11-27T10:54:38Z",
+      "sha256": "3d1c8c820dee50abfd6c75c97aef7d17d7f901ba7cd109104b4af9f4a6c5def8",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227684.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

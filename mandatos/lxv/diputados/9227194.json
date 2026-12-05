@@ -1,0 +1,97 @@
+{
+  "area": {
+    "cabecera": "Aguascalientes",
+    "distrito": 3,
+    "entidad": "aguascalientes"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Tercera Comisión de Trabajo: Hacienda y Crédito Público; Agricultura y Fomento; Comunicaciones; y, Obras Públicas (01/05/2022-31/08/2022) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2022-08-31",
+      "inicio": "2022-05-11",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "José De Jesús Ortiz Domínguez",
+  "formula_id": "sil-9227195",
+  "id": "sil-9227194",
+  "identifiers": [
+    {
+      "identifier": "9227194",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-03-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "paulo-gonzalo-martinez-lopez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:13:20Z",
+      "sha256": "6b7233a89c2afc472814af5d2acfef800f1724800707b0855a262c188c636016",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227194"
+    },
+    {
+      "archivo": "fuentes/72/726fa237b538a0abd879ae350b8853081b34498be8c6397e53e8aa7b10988808.jpg",
+      "consultado": "2026-11-27T10:37:38Z",
+      "sha256": "726fa237b538a0abd879ae350b8853081b34498be8c6397e53e8aa7b10988808",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227194.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

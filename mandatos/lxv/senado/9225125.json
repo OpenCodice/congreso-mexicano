@@ -1,0 +1,102 @@
+{
+  "area": {
+    "entidad": "coahuila"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Minería y Desarrollo Regional (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2023-10-23",
+      "inicio": "2023-09-06",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-12-31",
+      "inicio": "2021-09-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-12-31",
+      "inicio": "2021-09-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Energía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-12-31",
+      "inicio": "2021-09-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Recursos Hidráulicos (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-12-31",
+      "inicio": "2021-09-02",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "Reyes Flores Hurtado",
+  "formula_id": "sil-9225126",
+  "id": "sil-9225125",
+  "identifiers": [
+    {
+      "identifier": "9225125",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-12-31",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2023-10-23",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2023-06-12",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "santana-armando-guadiana-tijerina",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:01:45Z",
+      "sha256": "39387745039d6e0384a0932979e4f82ae1e38590efddc6d647f2315a6322126c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225125"
+    },
+    {
+      "archivo": "fuentes/1f/1f80ca30b363611bb787bd7c194b7404fe81a6f531d1a0e55bbd294818a2f5ab.jpg",
+      "consultado": "2026-11-27T11:23:02Z",
+      "sha256": "1f80ca30b363611bb787bd7c194b7404fe81a6f531d1a0e55bbd294818a2f5ab",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225125.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,45 @@
+{
+  "area": {
+    "cabecera": "Progreso",
+    "distrito": 2,
+    "entidad": "yucatan"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227681",
+  "identifiers": [
+    {
+      "identifier": "9227681",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "rodrigo-manuel-diaz-montero",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:46:32Z",
+      "sha256": "a70dc5c85cc02ee47ce894fc1cadc0b8dc0287314d87615bdb37323eadfe88a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227681"
+    },
+    {
+      "archivo": "fuentes/d2/d2357587a2cef3d5789fd93befd41002810f93148965ae03f3f603e4fde59275.jpg",
+      "consultado": "2026-11-27T10:08:14Z",
+      "sha256": "d2357587a2cef3d5789fd93befd41002810f93148965ae03f3f603e4fde59275",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227681.jpg"
+    }
+  ],
+  "start_date": "2024-04-04"
+}

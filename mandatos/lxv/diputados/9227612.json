@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Gustavo A. Madero",
+    "distrito": 2,
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Zandra Benítez Aguilar",
+  "formula_referencia": "9227613",
+  "id": "sil-9227612",
+  "identifiers": [
+    {
+      "identifier": "9227612",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "maribel-guadalupe-villasenor-davila",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:51:14Z",
+      "sha256": "049d1dbfc987d665e222f8d0ec44b9843d6d7effcc6fd31fff3fae69d9c005c6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227612"
+    },
+    {
+      "archivo": "fuentes/bf/bf8723963d44ceb9dfe6243e587d22a2ecc0032b2a600f144d49472606055f9c.jpg",
+      "consultado": "2026-11-27T11:12:32Z",
+      "sha256": "bf8723963d44ceb9dfe6243e587d22a2ecc0032b2a600f144d49472606055f9c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227612.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

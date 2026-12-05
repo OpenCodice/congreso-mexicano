@@ -1,0 +1,125 @@
+{
+  "area": {
+    "cabecera": "Tijuana",
+    "distrito": 6,
+    "entidad": "baja-california"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-21",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-19",
+      "inicio": "2023-10-16",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-02",
+      "inicio": "2023-09-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Federalismo y Desarrollo Municipal (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-14",
+      "inicio": "2023-09-08",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Protección Civil y Prevención de Desastres (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-11",
+      "inicio": "2022-12-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Bicamaral de Seguridad Nacional (H. Congreso de la Unión)",
+      "estatus": "Baja",
+      "fin": "2024-02-01",
+      "inicio": "2021-10-12",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-04",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Felipe Ignacio Lameiro Meza",
+  "formula_id": "sil-9227205",
+  "id": "sil-9227204",
+  "identifiers": [
+    {
+      "identifier": "9227204",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-19",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "hector-ireneo-mares-cossio",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:12:08Z",
+      "sha256": "57e84de8293be8f2f822d532fd4725293b01863ab20290db10db4260f8ae2495",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227204"
+    },
+    {
+      "archivo": "fuentes/61/6152ec67117223d424b1096554acdf279cff267865dc3b90f25fded3488dfd91.jpg",
+      "consultado": "2026-11-27T10:36:26Z",
+      "sha256": "6152ec67117223d424b1096554acdf279cff267865dc3b90f25fded3488dfd91",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227204.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

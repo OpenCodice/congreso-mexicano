@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Huehuetán",
+    "distrito": 13,
+    "entidad": "chiapas"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-27",
+      "inicio": "2023-04-24",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-09-30",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Julio César Pérez Muñoz",
+  "formula_referencia": "9227285",
+  "id": "sil-9227284",
+  "identifiers": [
+    {
+      "identifier": "9227284",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "luis-armando-melgar-bravo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:15:08Z",
+      "sha256": "6981f5f207a65fe08496ee985934191e576e25bbfaf5ba91aa8fe65eef88a243",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227284"
+    },
+    {
+      "archivo": "fuentes/0d/0d3244cc9a3934fc8071f1f62b23243b75538154442ea48b215c2a685c0ed61b.jpg",
+      "consultado": "2026-11-27T10:39:26Z",
+      "sha256": "0d3244cc9a3934fc8071f1f62b23243b75538154442ea48b215c2a685c0ed61b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227284.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

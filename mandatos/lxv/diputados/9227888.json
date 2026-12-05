@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "oaxaca"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-09",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-09",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-09",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227888",
+  "identifiers": [
+    {
+      "identifier": "9227888",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "cecilia-guadalupe-malaga-dominguez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:11:26Z",
+      "sha256": "c9d468691639085cb28c55a1a88dd81a7d3d20498d5f45372bd8b07713128c9a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227888"
+    },
+    {
+      "archivo": "fuentes/15/1563b2ea839fc069280bacf1b8341ce1e2ca9e6c7ebd1a895dc8600d3beb3205.jpg",
+      "consultado": "2026-11-27T10:35:44Z",
+      "sha256": "1563b2ea839fc069280bacf1b8341ce1e2ca9e6c7ebd1a895dc8600d3beb3205",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227888.jpg"
+    }
+  ],
+  "start_date": "2024-04-09"
+}

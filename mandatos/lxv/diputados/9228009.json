@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Silvia Marín Sierra",
+  "formula_referencia": "9228010",
+  "id": "sil-9228009",
+  "identifiers": [
+    {
+      "identifier": "9228009",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "ma-elena-serrano-maldonado",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:41:38Z",
+      "sha256": "cc5166d41da3002b1ac6e0d20ecd6620768615febbb5d87a75dddb24abc5bfef",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228009"
+    },
+    {
+      "archivo": "fuentes/a1/a168a5bdc236b5143d9faf02cbe40b86ecda75f8cc1b896996fba343f212f3f9.jpg",
+      "consultado": "2026-11-27T11:03:44Z",
+      "sha256": "a168a5bdc236b5143d9faf02cbe40b86ecda75f8cc1b896996fba343f212f3f9",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228009.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

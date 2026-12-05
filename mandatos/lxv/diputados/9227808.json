@@ -1,0 +1,43 @@
+{
+  "area": {
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227808",
+  "identifiers": [
+    {
+      "identifier": "9227808",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "david-ariel-garcia-portillo",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:55:26Z",
+      "sha256": "7cd186c79a2d58bef5848bd733c9bfd7752017648c9049e27fa159e1de03d76e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227808"
+    },
+    {
+      "archivo": "fuentes/76/7676509dcaa14d52b35f6ef7557993a227dafaf83bfdb85c7854367cc864f95d.jpg",
+      "consultado": "2026-11-27T10:17:08Z",
+      "sha256": "7676509dcaa14d52b35f6ef7557993a227dafaf83bfdb85c7854367cc864f95d",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227808.jpg"
+    }
+  ],
+  "start_date": "2022-12-06"
+}

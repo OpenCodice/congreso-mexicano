@@ -1,0 +1,97 @@
+{
+  "area": {
+    "cabecera": "Juárez",
+    "distrito": 2,
+    "entidad": "chihuahua"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-18",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-18",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-24",
+      "inicio": "2021-11-23",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Luz Elia Marín Rentería",
+  "formula_referencia": "9227288",
+  "id": "sil-9226997",
+  "identifiers": [
+    {
+      "identifier": "9226997",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-16",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-04-09",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "teresita-de-jesus-vargas-meraz",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:48:26Z",
+      "sha256": "32fd2c2750391e8dc8ea9c2bb187cae79b12bb083a8e925dd5fc2ff2f5a02a73",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226997"
+    },
+    {
+      "archivo": "fuentes/57/57c23c21e53c8b78fc485e430eda581139416892fc850b27e1a73da6a1364f24.jpg",
+      "consultado": "2026-11-27T11:09:44Z",
+      "sha256": "57c23c21e53c8b78fc485e430eda581139416892fc850b27e1a73da6a1364f24",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226997.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

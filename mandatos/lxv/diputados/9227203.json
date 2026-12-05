@@ -1,0 +1,60 @@
+{
+  "area": {
+    "cabecera": "Tijuana",
+    "distrito": 5,
+    "entidad": "baja-california"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-11",
+      "inicio": "2022-04-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-05",
+      "inicio": "2022-03-31",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227203",
+  "identifiers": [
+    {
+      "identifier": "9227203",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "rebeca-valle-hernandez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:47:38Z",
+      "sha256": "1aab90c30ebcc3b21a5b4084f8639db988ec49ceed70810b726d138b7cc361ff",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227203"
+    },
+    {
+      "archivo": "fuentes/b0/b00912334386d61ddf32504ccb9a1f32c348d4a8ba64f7c0f5929c4b435ee51c.jpg",
+      "consultado": "2026-11-27T11:09:07Z",
+      "sha256": "b00912334386d61ddf32504ccb9a1f32c348d4a8ba64f7c0f5929c4b435ee51c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227203.jpg"
+    }
+  ],
+  "start_date": "2022-03-23"
+}

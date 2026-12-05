@@ -1,0 +1,118 @@
+{
+  "area": {
+    "cabecera": "Teotitlán de Flores Magón",
+    "distrito": 2,
+    "entidad": "oaxaca"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Pueblos Indígenas y Afromexicanos (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-22",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-22",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-22",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-27",
+      "inicio": "2023-10-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-03-02",
+      "inicio": "2023-03-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-01-17",
+      "inicio": "2023-01-11",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Derechos Humanos (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-02-22",
+      "inicio": "2022-02-15",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Ana Elizabeth Estrada García",
+  "formula_referencia": "9227456",
+  "id": "sil-9226441",
+  "identifiers": [
+    {
+      "identifier": "9226441",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-17",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-04-09",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "irma-juan-carlos",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:06:26Z",
+      "sha256": "57ccb07920fba98d9a1d34695925e5524353eb33832c2a3c95c1993f498eeb81",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226441"
+    },
+    {
+      "archivo": "fuentes/2b/2b0570310ba05fc7e20d4ee8eb30d02d1da05865c62194707bb22a2f47a01a01.jpg",
+      "consultado": "2026-11-27T10:32:02Z",
+      "sha256": "2b0570310ba05fc7e20d4ee8eb30d02d1da05865c62194707bb22a2f47a01a01",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226441.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

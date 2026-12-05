@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Zamora de Hidalgo",
+    "distrito": 5,
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Gustavo López Rodríguez",
+  "formula_referencia": "9227410",
+  "id": "sil-9227409",
+  "identifiers": [
+    {
+      "identifier": "9227409",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "enrique-godinez-del-rio",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:57:02Z",
+      "sha256": "b30e1083cbba0d826e250306097e27f1316d356af434fb780421bcfd083ce044",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227409"
+    },
+    {
+      "archivo": "fuentes/dc/dcdf1b1f0bf3fe4255aaac266a81d80d046b2838d40f23319729d32d8f4d7b6c.jpg",
+      "consultado": "2026-11-27T10:18:32Z",
+      "sha256": "dcdf1b1f0bf3fe4255aaac266a81d80d046b2838d40f23319729d32d8f4d7b6c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227409.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

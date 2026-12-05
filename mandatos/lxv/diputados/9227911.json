@@ -1,0 +1,59 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": "Miguel Humberto Rodarte De Lara",
+  "formula_id": "sil-9227912",
+  "id": "sil-9227911",
+  "identifiers": [
+    {
+      "identifier": "9227911",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2023-08-15",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "santiago-creel-miranda",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:44:14Z",
+      "sha256": "1b8b21e9a6c21a2c4ceb2fd4ea6dd1ae0de6c882003c9313724ab4d37c4e4acd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227911"
+    },
+    {
+      "archivo": "fuentes/a9/a9970231aa4f73f344e2de097caf8d98cdb292edfb3468ab0b2a16a98076d487.jpg",
+      "consultado": "2026-11-27T10:05:45Z",
+      "sha256": "a9970231aa4f73f344e2de097caf8d98cdb292edfb3468ab0b2a16a98076d487",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227911.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

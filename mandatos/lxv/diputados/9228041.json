@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-03-02",
+      "inicio": "2022-12-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-11-08",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "María Griselda Tena Hernández",
+  "formula_referencia": "9228042",
+  "id": "sil-9228041",
+  "identifiers": [
+    {
+      "identifier": "9228041",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "alma-griselda-valencia-medina",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:47:14Z",
+      "sha256": "a1ee5828fa53270d21e965782aa265ff7cc0536cb9ba22da2f7c0388c084d4f2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228041"
+    },
+    {
+      "archivo": "fuentes/00/002ae94dad442b8573d1f0e9c13b94f143353dcd230a8ac2c8326a791f43e7ff.jpg",
+      "consultado": "2026-11-27T11:08:32Z",
+      "sha256": "002ae94dad442b8573d1f0e9c13b94f143353dcd230a8ac2c8326a791f43e7ff",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228041.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

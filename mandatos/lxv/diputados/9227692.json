@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "baja-california-sur"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Deporte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Elizabeth Rocha Torres",
+  "formula_referencia": "9227693",
+  "id": "sil-9227692",
+  "identifiers": [
+    {
+      "identifier": "9227692",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "sonia-murillo-manriquez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:19:14Z",
+      "sha256": "68437f750bcbea71b4436b8dbec03330da14998155a6e362bc2102a9dda1cafc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227692"
+    },
+    {
+      "archivo": "fuentes/5c/5cdbe52efe6f0e55b5c2faeed7b5764852f08b1b83e5af8f9c4379bdb742978e.jpg",
+      "consultado": "2026-11-27T10:43:26Z",
+      "sha256": "5cdbe52efe6f0e55b5c2faeed7b5764852f08b1b83e5af8f9c4379bdb742978e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227692.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

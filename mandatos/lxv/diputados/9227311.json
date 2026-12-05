@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Saltillo",
+    "distrito": 7,
+    "entidad": "coahuila"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-19",
+      "inicio": "2024-04-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-06",
+      "inicio": "2024-04-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-19",
+      "inicio": "2024-04-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227311",
+  "identifiers": [
+    {
+      "identifier": "9227311",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "sergio-hernandez-ferrino",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T09:03:32Z",
+      "sha256": "1cc483e56c30263ee369d2e9807b2d457f2299fcc48e9d994103b0f7e2d46efb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227311"
+    },
+    {
+      "archivo": "fuentes/12/12258d081629796d649e3cd34b2b1013e22f206162a51eebee8788af48cd1032.jpg",
+      "consultado": "2026-11-27T10:25:02Z",
+      "sha256": "12258d081629796d649e3cd34b2b1013e22f206162a51eebee8788af48cd1032",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227311.jpg"
+    }
+  ],
+  "start_date": "2024-04-02"
+}

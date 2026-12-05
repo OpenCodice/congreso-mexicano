@@ -1,0 +1,60 @@
+{
+  "area": {
+    "cabecera": "León",
+    "distrito": 5,
+    "entidad": "guanajuato"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227327",
+  "identifiers": [
+    {
+      "identifier": "9227327",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-29",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2022-10-13",
+      "inicio": "2022-10-12",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "antonio-eduardo-rocha-bravo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:33:26Z",
+      "sha256": "73031703e63b20c01ef473d387e72aefd9edd15cb517cd15d436f18d73a78071",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227327"
+    },
+    {
+      "archivo": "fuentes/86/8639edb0b038b30b75c264cf8e570456a694eed2ec7e4179267dfad1b7977532.jpg",
+      "consultado": "2026-11-27T10:56:32Z",
+      "sha256": "8639edb0b038b30b75c264cf8e570456a694eed2ec7e4179267dfad1b7977532",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227327.jpg"
+    }
+  ],
+  "start_date": "2022-10-12"
+}

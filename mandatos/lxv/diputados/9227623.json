@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Mérida",
+    "distrito": 4,
+    "entidad": "yucatan"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-03",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-03",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-03",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227623",
+  "identifiers": [
+    {
+      "identifier": "9227623",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-01-04",
+      "inicio": "2023-11-22",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-01",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "maria-beatriz-zavala-peniche",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:52:38Z",
+      "sha256": "ac99785e3dd313dd1e2d7b0807835c86cab75ee776cec7cad79f936f32044e1d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227623"
+    },
+    {
+      "archivo": "fuentes/4a/4af85ecc2d1e84aacb29d12fbcb13dca173269794693147670f1d32377ed290d.jpg",
+      "consultado": "2026-11-27T11:14:08Z",
+      "sha256": "4af85ecc2d1e84aacb29d12fbcb13dca173269794693147670f1d32377ed290d",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227623.jpg"
+    }
+  ],
+  "start_date": "2023-11-22"
+}

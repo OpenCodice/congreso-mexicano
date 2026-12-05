@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "jalisco"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-03-11",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227719",
+  "identifiers": [
+    {
+      "identifier": "9227719",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-mc",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "MC",
+  "person_id": "karen-itzamna-moreno-mora-y-zepeda",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:18:26Z",
+      "sha256": "87e5cf902f880017dc8822568c9b7faf752d485eecee151b39c8aba78c22f6e5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227719"
+    },
+    {
+      "archivo": "fuentes/e5/e5385f4403874be10e29b4c594296fe5dbf7217eeff17f3e4d1d69874e2e47de.jpg",
+      "consultado": "2026-11-27T10:42:38Z",
+      "sha256": "e5385f4403874be10e29b4c594296fe5dbf7217eeff17f3e4d1d69874e2e47de",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227719.jpg"
+    }
+  ],
+  "start_date": "2024-03-05"
+}

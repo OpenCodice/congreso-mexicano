@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Jurisdiccional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227783",
+  "identifiers": [
+    {
+      "identifier": "9227783",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2022-10-01",
+      "inicio": "2022-01-12",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-01",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "cesar-augusto-rendon-garcia",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:30:38Z",
+      "sha256": "0cc353275ce691bc72bc87c51841dcdc1000fd5473d8dedd71efd3109b4cfc9e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227783"
+    },
+    {
+      "archivo": "fuentes/6d/6dc24223d6c0003e5a04b5e30d6dc6f94e3d5b961ca8ef15df4ec452673f5b9e.jpg",
+      "consultado": "2026-11-27T10:53:44Z",
+      "sha256": "6dc24223d6c0003e5a04b5e30d6dc6f94e3d5b961ca8ef15df4ec452673f5b9e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227783.jpg"
+    }
+  ],
+  "start_date": "2022-01-12"
+}

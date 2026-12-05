@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Guadalupe",
+    "distrito": 4,
+    "entidad": "zacatecas"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos Humanos (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Natalia Daniela Del Muro Quiñones",
+  "formula_referencia": "9227616",
+  "id": "sil-9227615",
+  "identifiers": [
+    {
+      "identifier": "9227615",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "carolina-davila-ramirez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:45:02Z",
+      "sha256": "4dab9f1ca6c37fe05ce19d5e4d781d3e879895016969991e242b40f09015c180",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227615"
+    },
+    {
+      "archivo": "fuentes/b9/b964f7357b700cced11170ce29ca9f8d0b0baaa875a36a1310306055875b94f1.jpg",
+      "consultado": "2026-11-27T10:06:32Z",
+      "sha256": "b964f7357b700cced11170ce29ca9f8d0b0baaa875a36a1310306055875b94f1",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227615.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-11",
+      "inicio": "2022-03-23",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-11",
+      "inicio": "2022-03-15",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-11",
+      "inicio": "2022-03-15",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227960",
+  "identifiers": [
+    {
+      "identifier": "9227960",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "jorge-mujica-murias",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:18:38Z",
+      "sha256": "18683037991bb5fa0b5f97382bf0a773d49856df7faefbaa0b24efb55d772594",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227960"
+    },
+    {
+      "archivo": "fuentes/63/639eb8b74af915edf1cefa4a121806ace18f75dec72c253bfb8e6387ee9b00a3.jpg",
+      "consultado": "2026-11-27T10:43:02Z",
+      "sha256": "639eb8b74af915edf1cefa4a121806ace18f75dec72c253bfb8e6387ee9b00a3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227960.jpg"
+    }
+  ],
+  "start_date": "2022-03-10"
+}

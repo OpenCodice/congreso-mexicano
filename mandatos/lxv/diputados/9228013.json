@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "hidalgo"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-07",
+      "inicio": "2024-03-20",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9228013",
+  "identifiers": [
+    {
+      "identifier": "9228013",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "brenda-mariana-jimenez-castillo",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:33:44Z",
+      "sha256": "2c44f286e3883f035dc94f560463d2a9c6f300078b233f31a518c96ac9094941",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228013"
+    },
+    {
+      "archivo": "fuentes/c6/c6b21acfc5e3a62fcfdeca5012a99ba097e084724c08962021dff69ab5ce77ad.jpg",
+      "consultado": "2026-11-27T10:31:26Z",
+      "sha256": "c6b21acfc5e3a62fcfdeca5012a99ba097e084724c08962021dff69ab5ce77ad",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228013.jpg"
+    }
+  ],
+  "start_date": "2024-03-13"
+}

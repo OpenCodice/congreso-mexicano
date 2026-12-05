@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "durango"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Juan Alberto Guerrero Gutiérrez",
+  "formula_referencia": "9227695",
+  "id": "sil-9227694",
+  "identifiers": [
+    {
+      "identifier": "9227694",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "juan-carlos-maturino-manzanera",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:14:19Z",
+      "sha256": "0139a159742900f2debba00a6c7a8acec0336eaf594236ca67952dc361499d82",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227694"
+    },
+    {
+      "archivo": "fuentes/83/83865a3051dadd4d3872a9ce446cb22c5f7623b2128d607a2ef4c4b9f4f6fab8.jpg",
+      "consultado": "2026-11-27T10:38:38Z",
+      "sha256": "83865a3051dadd4d3872a9ce446cb22c5f7623b2128d607a2ef4c4b9f4f6fab8",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227694.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

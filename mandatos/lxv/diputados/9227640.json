@@ -1,0 +1,74 @@
+{
+  "area": {
+    "cabecera": "Reynosa",
+    "distrito": 9,
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-30",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-04-30",
+      "inicio": "2024-04-24",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-22",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-22",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227640",
+  "identifiers": [
+    {
+      "identifier": "9227640",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "olga-sarabel-montelongo-dimeo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:16:44Z",
+      "sha256": "ffb0a808935b0256f23797e7f2587cd1d106b71697041e3ed9a92980e475c968",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227640"
+    },
+    {
+      "archivo": "fuentes/53/53b29e7086218b3cc85f70eeb71376bacaddc7212370641ac722887e9f94e732.jpg",
+      "consultado": "2026-11-27T10:41:08Z",
+      "sha256": "53b29e7086218b3cc85f70eeb71376bacaddc7212370641ac722887e9f94e732",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227640.jpg"
+    }
+  ],
+  "start_date": "2024-04-16"
+}

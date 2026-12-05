@@ -1,0 +1,95 @@
+{
+  "area": {
+    "entidad": "oaxaca"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-03-08",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-02-08",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-02-08",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-03-08",
+      "inicio": "2023-02-08",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Jaqueline Hinojosa Madrigal",
+  "formula_id": "sil-9227854",
+  "id": "sil-9227853",
+  "identifiers": [
+    {
+      "identifier": "9227853",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-02-25",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2023-02-01",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "mariana-erandi-nassar-pineyro",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:19:38Z",
+      "sha256": "7e76ce6ff4e8b7967af606c3bf0b11c35fae44c5b490aa5473d6a0148194bf2b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227853"
+    },
+    {
+      "archivo": "fuentes/df/df93b6c06c4ec373dc65c35db8c69be56fabfb31b6f91115fc119556205b28e4.jpg",
+      "consultado": "2026-11-27T10:44:02Z",
+      "sha256": "df93b6c06c4ec373dc65c35db8c69be56fabfb31b6f91115fc119556205b28e4",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227853.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "san-luis-potosi"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-03-22",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-03-22",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-03-22",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227803",
+  "identifiers": [
+    {
+      "identifier": "9227803",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "lilia-villafuerte-zavala",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:50:32Z",
+      "sha256": "c7551befd7d24f635bd79a76362ce2bc2db3b452621fb12e17c3da1acd73b278",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227803"
+    },
+    {
+      "archivo": "fuentes/68/68bb826f5e18fb0f5a5bdcec07fa828a3776d0b7127cbc85256a6b321435637f.jpg",
+      "consultado": "2026-11-27T11:12:02Z",
+      "sha256": "68bb826f5e18fb0f5a5bdcec07fa828a3776d0b7127cbc85256a6b321435637f",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227803.jpg"
+    }
+  ],
+  "start_date": "2024-03-05"
+}

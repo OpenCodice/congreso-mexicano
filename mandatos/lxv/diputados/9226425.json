@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Jiutepec",
+    "distrito": 2,
+    "entidad": "morelos"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-12",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-10-18",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Esmeralda Flores Carranza",
+  "formula_referencia": "9226426",
+  "id": "sil-9226425",
+  "identifiers": [
+    {
+      "identifier": "9226425",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "alejandra-pani-barragan",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:24:38Z",
+      "sha256": "bf70312c41547211adf8097619b4bf6df8a00ce102f909b374720b38105d4594",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226425"
+    },
+    {
+      "archivo": "fuentes/8f/8f402851430614fc0cd5b163e27220549d7ed5ca18526bb16f8afba382ee2dd9.jpg",
+      "consultado": "2026-11-27T10:48:02Z",
+      "sha256": "8f402851430614fc0cd5b163e27220549d7ed5ca18526bb16f8afba382ee2dd9",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226425.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

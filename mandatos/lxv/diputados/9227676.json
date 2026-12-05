@@ -1,0 +1,97 @@
+{
+  "area": {
+    "cabecera": "Cosoleacaque",
+    "distrito": 20,
+    "entidad": "veracruz"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-11-24",
+      "inicio": "2023-11-21",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Fidel González Santiago",
+  "formula_id": "sil-9227677",
+  "id": "sil-9227676",
+  "identifiers": [
+    {
+      "identifier": "9227676",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-28",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-06",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "esteban-bautista-hernandez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:40:14Z",
+      "sha256": "1052fba0ae789b92314acc921cd035f3391c4adb5f756df9ca44b8401c40f7e8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227676"
+    },
+    {
+      "archivo": "fuentes/0c/0c18105f7e2634ae7bae80dc27467a2ea29c2227614f8794743b75433bcbc9d6.jpg",
+      "consultado": "2026-11-27T09:55:20Z",
+      "sha256": "0c18105f7e2634ae7bae80dc27467a2ea29c2227614f8794743b75433bcbc9d6",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227676.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

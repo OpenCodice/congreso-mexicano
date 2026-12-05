@@ -1,0 +1,72 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2024-31/08/2024) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-12",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-09-04",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-09-04",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-09-04",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227912",
+  "identifiers": [
+    {
+      "identifier": "9227912",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "miguel-humberto-rodarte-de-lara",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:33:32Z",
+      "sha256": "c4e410151a11451085de00c730aee55f4453e7461d743453c7ad61683aec6680",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227912"
+    },
+    {
+      "archivo": "fuentes/10/10e7ff1a516098931e0cee1770f59a5bc628cf38861195e62d96557deb7603dc.jpg",
+      "consultado": "2026-11-27T10:56:38Z",
+      "sha256": "10e7ff1a516098931e0cee1770f59a5bc628cf38861195e62d96557deb7603dc",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227912.jpg"
+    }
+  ],
+  "start_date": "2023-08-15"
+}

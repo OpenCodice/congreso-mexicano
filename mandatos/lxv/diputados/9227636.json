@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Ciudad Madero",
+    "distrito": 7,
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Radio y Televisión (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227636",
+  "identifiers": [
+    {
+      "identifier": "9227636",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "hector-jesus-marin-rodriguez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:12:20Z",
+      "sha256": "20528ca0cd56a7a4b095a65dff563aa3731a5481c9f34830d8be1706009dd43a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227636"
+    },
+    {
+      "archivo": "fuentes/a7/a7b6e82e163d571c426e3e23bb89078776ab47ea93e04ba43505604397ead92c.jpg",
+      "consultado": "2026-11-27T10:36:38Z",
+      "sha256": "a7b6e82e163d571c426e3e23bb89078776ab47ea93e04ba43505604397ead92c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227636.jpg"
+    }
+  ],
+  "start_date": "2024-03-05"
+}

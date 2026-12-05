@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Comité de Administración (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-09-02",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Carlos Alberto Cárdenas Alamilla",
+  "formula_referencia": "9227984",
+  "id": "sil-9227983",
+  "identifiers": [
+    {
+      "identifier": "9227983",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "armando-tejeda-cid",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:43:14Z",
+      "sha256": "f9eec54c03fdf206d5c29f90b326749a642d204a3d35e2f4e43dd833b7798c1a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227983"
+    },
+    {
+      "archivo": "fuentes/49/4993ed5c0f2bc7a29a6c9f71efb5f0b7f7c3e2c3e9569b103ab8fe366540738e.jpg",
+      "consultado": "2026-11-27T11:05:32Z",
+      "sha256": "4993ed5c0f2bc7a29a6c9f71efb5f0b7f7c3e2c3e9569b103ab8fe366540738e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227983.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}
