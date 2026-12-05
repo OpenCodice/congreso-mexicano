@@ -1,0 +1,894 @@
+<html>
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BHE22ZZ05R"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'G-BHE22ZZ05R');
+</script>
+<!-- Termina Google tag   -->
+
+<meta http-equiv="Content-Language" content="es-mx">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>
+SIL - Sistema de Información Legislativa-PopUp Historia del proceso legislativo
+</title>
+<link href="/template/skin/style.css" rel="stylesheet" type="text/css">
+</head>
+<script type="text/javascript">
+function AbrirAsunto(CveAsunto){
+	var open = window.open("/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4441747&HistoriaLeg=1&Asunto="+CveAsunto,"Seguimiento","top=0, left=0,scrollbars=yes");
+	open.focus();
+	window.location.href = "/Librerias/pp_HProcesoLegislativo.php?SID=&Seguimiento=4441747&Asunto="+CveAsunto;
+}
+</script>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table style="background-color:#14332c; width:100%; height:50px;">
+	<tr>
+		<td align="left" style="padding-top:5px; padding-right:5px; padding-bottom:5px; padding-left:5px;">
+		<a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/segob" target="_blank"><span class="logoSegob" style="background-color:#14332c;"><img height="36px" src="../../../../../mkb.app/portal/views/default/img/logoheader.svg" alt="SEGOB" />
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/tramites" target="_blank"><span>Tr&aacute;mites</span></a></td>
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/gobierno" target="_blank" >G<span>obierno</span></a></td>
+		<td style="align:right; width:20px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/busqueda?utf8=?" target="_blank" ><img height="16px" src="../../../../../mkb.app/portal/views/default/img/lupa.png" alt="Buscar" /></a></td>
+	</tr>
+</table>
+<table style="background-color:#134237; width:100%; height:50px;">
+	<tr>
+		<td>
+			<td style="align:right; width:10px;"><a style="color:#ffffff;" title="Inicio" href="http://silvmqa.gobernacion.gob.mx/portal/" target="_blank"><span>Inicio</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:10px;"><a style="color:#ffffff;" title="Contacto" href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/contactanos" target="_blank">C<span>ontacto</span></a></td>
+		</td>
+	</tr>
+</table>
+<table style="background-color:#faf8f0; width:100%; background:../../../../../mkb.app/portal/views/default/img/fondo.png;">
+	<tr><td><img width="1000" src="../../../../../mkb.app/portal/views/default/img/encabezado3.png" alt="SEGOB" /></td></tr>
+</table><br>
+<!-- Titulo principal de la pagina  -->
+<table align="center">
+    <tr>
+        <td></td>
+        <td  align="center" class='SubTitle'>Historial del proceso legislativo</td>
+    </tr>
+    <tr><td colspan="5"><hr class="divisorHead" width='980px'><br><br></td></tr>
+</table>
+<br>
+<table align='center' width='600'>
+	<tr>
+		<td class='tdcriterio' align='center'><b>Denominaci&oacute;n</b><br></td>
+	</tr>
+	<tr>
+		<td><hr class="divisor" width='100%'></td>
+	</tr>
+	<tr>
+		<td class='simpletextmayor2'><br> Contemplado en:&nbsp;Con proyecto de decreto que reforma 87 leyes en materia de sustitución de la figura de salario mínimo por el de Unidad de Medida y Actualización. <br><br></td>
+	</tr>
+</table><br><br>
+<table align='center'>
+	<tr>
+		<td class='tdcriterio' width='5%' align='center'>No</td>
+		<td class='tdcriterio' width='10%' align='center'>Fecha</td>
+		<td class='tdcriterio' width='15%' align='center'>Tipo del Asunto</td>
+		<td class='tdcriterio' width='40%' align='center'>Denominaci&oacute;n del Asunto</td>
+		<td class='tdcriterio' width='20%' align='center'>Estatus</td>
+		<td class='tdcriteriogr' width='5%' align='center'>PDF</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>1</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E1' onclick ='AbrirAsunto("4059654");'>Que reforma diversas disposiciones de la Ley Agraria.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059654_20200812_1597240200.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>2</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E2' onclick ='AbrirAsunto("4059534");'>Que reforma diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059534_20200812_1597240144.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>3</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E3' onclick ='AbrirAsunto("4059642");'>Que reforma diversas disposiciones de la Ley de Amparo, reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059642_20200812_1597240175.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>4</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E4' onclick ='AbrirAsunto("4059651");'>Que reforma el artículo 143 de la Ley de Asociaciones Público Privadas.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059651_20200812_1597240191.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>5</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E5' onclick ='AbrirAsunto("4059639");'>Que reforma el artículo 32 de la Ley de Asociaciones Religiosas y Culto Público.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059639_20200812_1597240160.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>6</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E6' onclick ='AbrirAsunto("4059645");'>Que reforma el artículo 120 de la Ley de Bioseguridad de Organismos Genéticamente Modificados.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059645_20200812_1597240183.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>7</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E7' onclick ='AbrirAsunto("4059636");'>Que reforma el artículo 19 de la Ley Federal de Responsabilidad Ambiental.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059636_20200812_1597240207.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>8</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E8' onclick ='AbrirAsunto("4059633");'>Que reforma el artículo 14 de la Ley Federal de Responsabilidad Patrimonial del Estado.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059633_20200812_1597240152.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>9</td>
+		<td class='simpletextmayor2' align='center'>12/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E9' onclick ='AbrirAsunto("4059648");'>Que reforma el artículo 36 de la Ley Federal de Responsabilidades de los Servidores Públicos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4059648_20200812_1597240167.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>10</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E10' onclick ='AbrirAsunto("4061258");'>Que reforma diversas disposiciones de Ley de Cámaras Empresariales y sus Confederaciones, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061258_20200819_1597849480.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>11</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E11' onclick ='AbrirAsunto("4061321");'>Que reforma diversas disposiciones de Ley de la Industria Eléctrica, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061321_20200819_1597849550.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>12</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E12' onclick ='AbrirAsunto("4061315");'>Que reforma diversas disposiciones de Ley de Nacionalidad, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061315_20200819_1597849679.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>13</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E13' onclick ='AbrirAsunto("4061318");'>Que reforma diversas disposiciones de Ley de Fondos de Aseguramiento Agropecuario y Rural, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061318_20200819_1597849620.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>14</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E14' onclick ='AbrirAsunto("4061309");'>Que reforma diversas disposiciones de Ley de Caminos, Puentes y Autotransporte Federal, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061309_20200819_1597849878.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>15</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E15' onclick ='AbrirAsunto("4061306");'>Que reforma diversas disposiciones de Ley de Concursos Mercantiles, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061306_20200819_1597849922.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>16</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E16' onclick ='AbrirAsunto("4061303");'>Que reforma el artículo 61 de la Ley de Energía Geotérmica, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061303_20200819_1597849980.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>17</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E17' onclick ='AbrirAsunto("4061300");'>Que reforma el artículo 93 de la Ley de Comercio Exterior, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061300_20200819_1597850026.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>18</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E18' onclick ='AbrirAsunto("4061297");'>Que reforma diversas disposiciones de Ley de Obras Públicas y Servicios Relacionados con las Mismas, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061297_20200819_1597850138.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>19</td>
+		<td class='simpletextmayor2' align='center'>19/08/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E19' onclick ='AbrirAsunto("4061294");'>Que reforma el artículo 38 de Ley de Inversión Extranjera, en materia de desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/08/asun_4061294_20200819_1597850126.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>20</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E20' onclick ='AbrirAsunto("4064707");'>Que reforma el artículo 9o de la Ley de Protección al Comercio y la Inversión de Normas Extranjeras que contravengan el Derecho Internacional.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064707_20200902_1599061434.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>21</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E21' onclick ='AbrirAsunto("4064704");'>Que reforma el artículo 26 de Ley de Promoción y Desarrollo de los Bioenergéticos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064704_20200902_1599061448.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>22</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E22' onclick ='AbrirAsunto("4064695");'>Que reforma el artículo 26 de la Ley del Registro Público Vehicular.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064695_20200902_1599061496.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>23</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E23' onclick ='AbrirAsunto("4064692");'>Que reforma el artículo 18 de la Ley de Responsabilidad Civil por daños Nucleares.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064692_20200902_1599061603.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>24</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E24' onclick ='AbrirAsunto("4064689");'>Que reforma diversas disposiciones de la Ley de Organizaciones Ganaderas.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064689_20200902_1599061760.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>25</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E25' onclick ='AbrirAsunto("4064743");'>Que reforma el artículo 131 de Ley de Premios, Estímulos y Recompensas Civiles.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064743_20200902_1599061797.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>26</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E26' onclick ='AbrirAsunto("4064686");'>Que reforma el artículo 5o.-F de la Ley del Impuesto al Valor Agregado.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064686_20200902_1599061890.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>27</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E27' onclick ='AbrirAsunto("4064683");'>Que reforma diversas disposiciones de la Ley del Banco de México.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064683_20200902_1599062262.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>28</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E28' onclick ='AbrirAsunto("4064680");'>Que reforma el artículo 91 de la Ley de Protección al Ahorro Bancario.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064680_20200902_1599062352.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>29</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E29' onclick ='AbrirAsunto("4064677");'>Que reforma diversas disposiciones de Ley de Sistemas de Pagos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064677_20200902_1599062399.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>30</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E30' onclick ='AbrirAsunto("4064674");'>Que reforma diversas disposiciones de la Ley Federal de Cinematografía.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064674_20200902_1599062473.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>31</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E31' onclick ='AbrirAsunto("4064671");'>Que reforma el artículo 44 de Ley de Vivienda.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064671_20200902_1599062598.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>32</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E32' onclick ='AbrirAsunto("4064668");'>Que reforma reforma diversas disposiciones de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064668_20200902_1599062634.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>33</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E33' onclick ='AbrirAsunto("4064662");'>Que reforma diversas disposiciones de la Ley de Vías Generales de Comunicación.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064662_20200902_1599062683.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>34</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E34' onclick ='AbrirAsunto("4064659");'>Que reforma diversas disposiciones de Ley de Productos Orgánicos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064659_20200902_1599062727.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>35</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E35' onclick ='AbrirAsunto("4064656");'>Que reforma diversas disposiciones de la Ley del Sistema Nacional de Información Estadística y Geográfica.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064656_20200902_1599062745.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>36</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E36' onclick ='AbrirAsunto("4064713");'>Que reforma el artículo 42 de Ley de Vertimientos en las Zonas Marinas Mexicanas.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064713_20200902_1599062770.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>37</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E37' onclick ='AbrirAsunto("4064510");'>Que reforma reforma diversas disposiciones de Ley de Transición Energética.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064510_20200902_1599062809.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>38</td>
+		<td class='simpletextmayor2' align='center'>02/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E38' onclick ='AbrirAsunto("4064513");'>Que reforma el artículo 33 de la Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4064513_20200902_1599062856.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>39</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E39' onclick ='AbrirAsunto("4066207");'>Que reforma diversas disposiciones de la Ley Reglamentaria del artículo 27 constitucional en materia nuclear.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066207_20200908_1599606401.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>40</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E40' onclick ='AbrirAsunto("4066210");'>Que reforma diversas disposiciones de la Ley Reglamentaria del Servicio Ferroviario.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066210_20200908_1599606764.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>41</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E41' onclick ='AbrirAsunto("4066213");'>Que reforma diversas disposiciones de la Ley Reglamentaria del artículo 6°, párrafo primero de la Constitución Política de los Estados Unidos Mexicanos en materia de derecho de réplica.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066213_20200908_1599606812.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>42</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E42' onclick ='AbrirAsunto("4066216");'>Que reforma diversas disposiciones de la Ley Federal de Procedimiento Contencioso Administrativo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066216_20200908_1599606831.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>43</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E43' onclick ='AbrirAsunto("4066222");'>Que reforma el artículo 48 de la Ley General para el Control del Tabaco.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066222_20200908_1599606954.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>44</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E44' onclick ='AbrirAsunto("4066225");'>Que reforma diversas disposiciones de la Ley Federal de Sanidad Vegetal.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066225_20200908_1599607029.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>45</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E45' onclick ='AbrirAsunto("4066244");'>Que reforma diversas disposiciones de la Ley General de Transparencia y Acceso a la Información Pública.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066244_20200908_1599607043.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>46</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E46' onclick ='AbrirAsunto("4066247");'>Que reforma el artículo 48 de la Ley Federal de Variedades Vegetales.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066247_20200908_1599607078.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>47</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E47' onclick ='AbrirAsunto("4066250");'>Que reforma diversas disposiciones de la Ley Federal de Sanidad Animal.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066250_20200908_1599607143.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>48</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E48' onclick ='AbrirAsunto("4066253");'>Que reforma el artículo 149 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066253_20200908_1599607160.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>49</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E49' onclick ='AbrirAsunto("4066256");'>Que reforma el artículo 39 de la Ley Federal de Producción, Certificación y Comercio de Semillas.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066256_20200908_1599607184.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>50</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E50' onclick ='AbrirAsunto("4066259");'>Que reforma el artículo 8° de la Ley Orgánica de Nacional Financiera.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066259_20200908_1599607266.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>51</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E51' onclick ='AbrirAsunto("4066262");'>Que reforma diversas disposiciones de la Ley General de Cambio Climático.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066262_20200908_1599607288.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>52</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E52' onclick ='AbrirAsunto("4066265");'>Que reforma el artículo 232 de la Ley Federal del Derecho de Autor.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066265_20200908_1599607366.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>53</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E53' onclick ='AbrirAsunto("4066268");'>Que reforma diversas disposiciones de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066268_20200908_1599607389.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>54</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E54' onclick ='AbrirAsunto("4066271");'>Que reforma diversas disposiciones de la Ley Federal de Competencia Económica.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066271_20200908_1599607410.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>55</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E55' onclick ='AbrirAsunto("4066274");'>Que reforma el artículo 48 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de trata de personas y para la protección y asistencia a las Víctimas de estos delitos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066274_20200908_1599607596.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>56</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E56' onclick ='AbrirAsunto("4066277");'>Que reforma diversas disposiciones de la Ley para Regular las Sociedades de Información Crediticia.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066277_20200908_1599607659.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>57</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E57' onclick ='AbrirAsunto("4066280");'>Que reforma diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066280_20200908_1599607748.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>58</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E58' onclick ='AbrirAsunto("4066283");'>Que reforma el artículo 86 de la Ley General de Contabilidad Gubernamental.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066283_20200908_1599607768.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>59</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E59' onclick ='AbrirAsunto("4066286");'>Que reforma el artículo 22 de la Ley Federal de los Derechos del Contribuyente.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066286_20200908_1599607803.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>60</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E60' onclick ='AbrirAsunto("4066310");'>Que reforma diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066310_20200908_1599607825.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>61</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E61' onclick ='AbrirAsunto("4066313");'>Que reforma el artículo 115 de la Ley General de Población.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066313_20200908_1599607847.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>62</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E62' onclick ='AbrirAsunto("4066316");'>Que el artículo 112 de la Ley General para la Prevención y Gestión Integral de los Residuos.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066316_20200908_1599607875.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>63</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E63' onclick ='AbrirAsunto("4066319");'>Que reforma el artículo 20 de la Ley para el Uso y Protección de la Denominación y del Emblema de la Cruz Roja.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066319_20200908_1599607919.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>64</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E64' onclick ='AbrirAsunto("4066322");'>Que reforma diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066322_20200908_1599607940.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>65</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E65' onclick ='AbrirAsunto("4066325");'>Que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066325_20200908_1599607960.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>66</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E66' onclick ='AbrirAsunto("4066328");'>Que reforma diversas disposiciones de la Ley General de Cultura Física y Deporte.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066328_20200908_1599607991.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>67</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E67' onclick ='AbrirAsunto("4066331");'>Que reforma diversas disposiciones de la Ley Federal de Seguridad Privada.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066331_20200908_1599608016.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>68</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E68' onclick ='AbrirAsunto("4066334");'>Que reforma diversas disposiciones de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066334_20200908_1599608052.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>69</td>
+		<td class='simpletextmayor2' align='center'>08/09/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E69' onclick ='AbrirAsunto("4066337");'>Que reforma diversas disposiciones de la Ley Federal de Correduría Pública.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/09/asun_4066337_20200908_1599608076.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>70</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E70' onclick ='AbrirAsunto("4089772");'>Que reforma el párrafo primero, del artículo 33 Bis; el párrafo décimo primero del artículo 124; el párrafo tercero del artículo 125; el párrafo primero y sus  fracciones I al V del artículo 126; las fracciones I, II, III, IV, V, y VI, del párrafo primero, del artículo 126 Bis; el párrafo primero del artículo 127; el artículo 128; el párrafo tercero, del artículo 130; el párrafo segundo del artículo 136 Bis 7; el párrafo primero del artículo 136 Bis 8; los párrafos primero, segundo, tercero y cuarto, del artículo 137; el artículo 138 y el párrafo primero del artículo 140, de la Ley de Ahorro y Crédito Popular en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089772_20201013_1602608798.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>71</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E71' onclick ='AbrirAsunto("4089778");'>Que reforma la fracción VIII, del párrafo primero del artículo 99; el párrafo cuarto del artículo 132; la fracción VII del párrafo primero del artículo 141; el artículo 149 y el párrafo primero del artículo 152, de la Ley General de Bienes Nacionales en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089778_20201013_1602608826.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>72</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E72' onclick ='AbrirAsunto("4089763");'>Que reforma el artículo 66; el artículo 311; el artículo 730; la fracción I, del párrafo primero, del artículo 1549 bis; el párrafo primero, del artículo 2317; el artículo 2320; el párrafo primero, del artículo 2321; la fracción II, del párrafo primero, del artículo 2555 y el artículo 2556, del Código Civil Federal en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089763_20201013_1602608756.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>73</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E73' onclick ='AbrirAsunto("4089766");'>Que reforma el segundo párrafo del artículo 30 bis 1; el párrafo décimo, del artículo32 bis 4; el artículo 1066; el segundo párrafo del artículo 1068; el Artículo 1097; el segundo párrafo, del artículo 1118; el artículo 1147; el párrafo décimo tercero, del artículo 1256; el artículo 1262; el párrafo quinto, del artículo 1383; y el artículo 1414 bis 18 del Código de Comercio en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089766_20201013_1602608769.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>74</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E74' onclick ='AbrirAsunto("4089775");'>Que reforma las fracciones II y III del artículo 81 Bis; el párrafo segundo del artículo 84; el párrafo primero del artículo 85; Las fracciones I, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII Y XIV, del artículo 86; el párrafo décimo primero, del artículo 91 y el párrafo segundo del artículo 92, de la Ley de Fondos de Inversión en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089775_20201013_1602608811.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>75</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E75' onclick ='AbrirAsunto("4089781");'>Que reforma las fracciones I, II y III del párrafo primero del artículo 85; las fracciones I, II y III del párrafo primero del artículo 86 y el segundo párrafo del artículo 87 de la Ley de Hidrocarburos en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089781_20201013_1602608839.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>76</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E76' onclick ='AbrirAsunto("4089784");'>Que reforma  el párrafo tercero del artículo 48 Bis 1; el párrafo primero y la fracción I, del párrafo tercero, del artículo 48 Bis 2; la fracción I, del párrafo primero, del artículo 60; el párrafo cuarto, del artículo 61; el artículo 107; el párrafo primero del artículo 108; las fracciones I y II, del párrafo primero del artículo 108 Bis; las fracciones I, II y III, del párrafo primero del artículo 108 Bis 1; el párrafo primero, del artículo 108 Bis 2; el párrafo primero, del artículo 108 Bis 3; el artículo 109; el párrafo tercero, del artículo 109 Bis 1; el artículo 111; los párrafos primero, segundo, tercero y cuarto, del artículo 112; el artículo 112 Ter; el párrafo primero del artículo 113; el artículo 113 Bis; el artículo 1134 Bis 5; el artículo 113 Bis 6; el artículo 114; el párrafo décimo cuarto, del artículo 115; el artículo 116; las fracciones II y III, del párrafo segundo, del artículo 136 y la fracción I, del párrafo primero, del artículo 270, de la Ley de Instituciones de Crédito en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089784_20201013_1602608855.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>77</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E77' onclick ='AbrirAsunto("4089787");'>Que reforma  la fracción X, del párrafo primero, del artículo 2;  la fracción IX, del párrafo primero, del artículo 276;  la fracción X, del párrafo primero, del artículo 283; la fracción II, del párrafo primero y los párrafos quinto y sexto, del artículo 472; el párrafo primero, del artículo 477; las fracciones I a V, del párrafo primero, del artículo 485; las fracciones I a III, del párrafo primero, del artículo 488; el artículo 489; al párrafo séptimo, del artículo 492; los párrafo segundo y tercero, del artículo 494; las fracciones I y II, del párrafo primero , del artículo 495; las fracciones I y II, del párrafo primero , del artículo 496; el párrafo primero, del artículo 497; los párrafos primero a cuarto, del artículo 498; los párrafos primero a cuarto, del artículo 499; el artículo 500; el párrafo primero, del artículo 501;  la fracción I, del párrafo primero, del artículo 503 y  el párrafo primero, del artículo 506, de la Ley de Instituciones de Seguros y de Fianzas en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089787_20201013_1602608869.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>78</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E78' onclick ='AbrirAsunto("4089802");'>Que reforma el párrafo primero, del artículo 93 y las fracciones I, II, III, IV Bis, V, VI, VII, VIII, XI, XII, XIII, XIV, XV, XVI y XVII, del párrafo primero, del artículo 94, de la Ley de Protección y Defensa al Usuario de Servicios Financieros en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089802_20201013_1602608940.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>79</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E79' onclick ='AbrirAsunto("4089799");'>Que reforma  las fracciones II y III,  del párrafo segundo del artículo 96; el párrafo primero y sus fracciones I, II, III, IV y V, del artículo 104; las fracciones I y II, del párrafo primero, del artículo 105; el párrafo primero, del artículo 106; el párrafo tercero, del artículo 109; el párrafo segundo, del artículo 120; el párrafo primero, del artículo 121; los párrafos primero al cuarto, del artículo 122; el artículo 123; el artículo 125 y el párrafo décimo primero, del artículo 129, todos ellos de la Ley de Uniones de Crédito en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089799_20201013_1602608924.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>80</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E80' onclick ='AbrirAsunto("4089790");'>Que reforma  las fracciones II y III, del párrafo segundo, del artículo 22 Bis 11; el párrafo décimo, del artículo 87-B; el párrafo séptimo del artículo 87-D; el párrafo tercero, del artículo 88; las fracciones I a XVII y de la XIX a la XXV, del párrafo primero, del artículo 89; el párrafo primero, del artículo 90; el artículo 93; el artículo 94; los párrafos segundo, tercero y décimo cuarto, del artículo 95; el párrafo décimo primero, del artículo 95 Bis; el artículo 96; el párrafo primero del artículo 97; los párrafos primero al cuarto, del artículo 98; el artículo 99 y el artículo 101, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089790_20201013_1602608884.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>81</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E81' onclick ='AbrirAsunto("4089796");'>Que reforma el artículo 33; el artículo 40; el artículo 41; el párrafo primero, del artículo 42; el párrafo primero, del artículo 43 Bis; el párrafo primero y la fracción I, del párrafo segundo, del artículo 44; el artículo 47; el párrafo primero, del artículo 48; el párrafo primero del artículo 49 y las fracciones II y III, del párrafo segundo, del artículo 49 Bis 1, todos ellos de la Ley Para la Transparencia y Ordenamiento de los Servicios Financieros en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089796_20201013_1602608910.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>82</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E82' onclick ='AbrirAsunto("4089793");'>Que reforma el párrafo primero, del artículo 24; el párrafo noveno, del artículo 72; el párrafo primero y sus fracciones I a la VI, del artículo 93; el párrafo primero del artículo 95; el artículo 96; el párrafo tercero, del artículo 98; el párrafo segundo, del artículo 109; el párrafo primero, del artículo 110; los párrafos primero al cuarto, del artículo 111; el artículo 112; el párrafo primero, del artículo 114 y el párrafo primero, del artículo 118, todas ellas de la Ley Para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089793_20201013_1602608897.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>83</td>
+		<td class='simpletextmayor2' align='center'>14/10/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E83' onclick ='AbrirAsunto("4089769");'>Que reforma el párrafo tercero, del artículo 142; el párrafo primero y sus fracciones I a VI, del artículo 155; el artículo 156; el párrafo segundo, del artículo 161 y las fracciones II y III, del párrafo segundo, del artículo 164, de la Ley para Regular las Agrupaciones Financieras en materia de armonización normativa y desindexación del salario mínimo.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/10/asun_4089769_20201013_1602608783.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>84</td>
+		<td class='simpletextmayor2' align='center'>15/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E84' onclick ='AbrirAsunto("4440493");'>Con proyecto de decreto que reforma 87 leyes en materia de sustitución de la figura de salario mínimo por el de Unidad de Medida y Actualización.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4440493_20221115_1668527271.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>85</td>
+		<td class='simpletextmayor2' align='center'>13/12/2023</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E85' onclick ='AbrirAsunto("4682125");'>Con proyecto de decreto que modifica diversas leyes con relación a la sustitución de la figura de salario mínimo por el de Unidad de Medida y Actualización.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2023/12/asun_4682125_20231213_1702522054.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>86</td>
+		<td class='simpletextmayor2' align='center'>20/02/2024</td>
+		<td class='simpletextmayor2' align='center'>Dictamen a discusión</td>
+		<td class='simpletextmayor2' align='left'><a href='#E86' onclick ='AbrirAsunto("4704113");'>Con proyecto de decreto que modifica diversas leyes con relación a la sustitución de la figura de salario mínimo por el de Unidad de Medida y Actualización.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2024/02/asun_4704113_20240219_1702522061.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>87</td>
+		<td class='simpletextmayor2' align='center'>27/02/2024</td>
+		<td class='simpletextmayor2' align='center'>Minuta</td>
+		<td class='simpletextmayor2' align='left'><a href='#E87' onclick ='AbrirAsunto("4709405");'>Que modifican diversas leyes con relación a la sustitución de la figura de salario mínimo por el de unidad de medida y actualización.</a></td>
+		<td class='simpletextmayor2' align='center'>Pendiente en comisión(es) de revisora<BR><BR>27/02/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2024/02/asun_4709405_20240227_1709052795.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+	</table>
+<HR class="divisorBotones" width="97%"><br><br>
+<div id="Botonera" align="center">
+<TABLE align="center" width="100%">
+<tr>
+	<td align="center">
+		<button alt="Si deseas cerrar la busqueda debes de dar click aqui" class="buttonA button2" OnClick="window.close();">Cerrar</button>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<button alt="Si deseas imprimir esta busqueda debes de dar click aqui." class="buttonA button2" OnClick="Imprimir(); return(false);">Imprimir</button>
+	</td>
+</tr>
+</TABLE>
+</div>
+</body>
+</html>
+<SCRIPT type="text/javascript">
+    function Imprimir()
+    {
+        var Botonera=document.getElementById("Botonera");
+        var htmltemp="";
+        var htmltemp=Botonera.innerHTML;
+        Botonera.innerHTML="<img src='/template/skin/fotter.jpg' alt='Los contenidos del SIL provienen de Documentos emitidos por las C&aacute;maras de Diputados y Senadores (Gaceta Parlamentaria, Diario de los Debates, Versi&oacute;n Estenogr&aacute;fica) adem&aacute;s del Diario Oficial de la Federación.' border='0' align='center'>";
+        window.print();
+        Botonera.innerHTML=htmltemp;
+    }
+</SCRIPT>

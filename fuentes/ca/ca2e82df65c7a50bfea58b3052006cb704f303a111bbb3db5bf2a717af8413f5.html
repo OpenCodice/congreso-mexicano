@@ -1,0 +1,669 @@
+<html>
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BHE22ZZ05R"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'G-BHE22ZZ05R');
+</script>
+<!-- Termina Google tag   -->
+
+<meta http-equiv="Content-Language" content="es-mx">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>
+SIL - Sistema de Información Legislativa-PopUp Historia del proceso legislativo
+</title>
+<link href="/template/skin/style.css" rel="stylesheet" type="text/css">
+</head>
+<script type="text/javascript">
+function AbrirAsunto(CveAsunto){
+	var open = window.open("/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4454581&HistoriaLeg=1&Asunto="+CveAsunto,"Seguimiento","top=0, left=0,scrollbars=yes");
+	open.focus();
+	window.location.href = "/Librerias/pp_HProcesoLegislativo.php?SID=&Seguimiento=4454581&Asunto="+CveAsunto;
+}
+</script>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table style="background-color:#14332c; width:100%; height:50px;">
+	<tr>
+		<td align="left" style="padding-top:5px; padding-right:5px; padding-bottom:5px; padding-left:5px;">
+		<a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/segob" target="_blank"><span class="logoSegob" style="background-color:#14332c;"><img height="36px" src="../../../../../mkb.app/portal/views/default/img/logoheader.svg" alt="SEGOB" />
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/tramites" target="_blank"><span>Tr&aacute;mites</span></a></td>
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/gobierno" target="_blank" >G<span>obierno</span></a></td>
+		<td style="align:right; width:20px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/busqueda?utf8=?" target="_blank" ><img height="16px" src="../../../../../mkb.app/portal/views/default/img/lupa.png" alt="Buscar" /></a></td>
+	</tr>
+</table>
+<table style="background-color:#134237; width:100%; height:50px;">
+	<tr>
+		<td>
+			<td style="align:right; width:10px;"><a style="color:#ffffff;" title="Inicio" href="http://silvmqa.gobernacion.gob.mx/portal/" target="_blank"><span>Inicio</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:10px;"><a style="color:#ffffff;" title="Contacto" href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/contactanos" target="_blank">C<span>ontacto</span></a></td>
+		</td>
+	</tr>
+</table>
+<table style="background-color:#faf8f0; width:100%; background:../../../../../mkb.app/portal/views/default/img/fondo.png;">
+	<tr><td><img width="1000" src="../../../../../mkb.app/portal/views/default/img/encabezado3.png" alt="SEGOB" /></td></tr>
+</table><br>
+<!-- Titulo principal de la pagina  -->
+<table align="center">
+    <tr>
+        <td></td>
+        <td  align="center" class='SubTitle'>Historial del proceso legislativo</td>
+    </tr>
+    <tr><td colspan="5"><hr class="divisorHead" width='980px'><br><br></td></tr>
+</table>
+<br>
+<table align='center' width='600'>
+	<tr>
+		<td class='tdcriterio' align='center'><b>Denominaci&oacute;n</b><br></td>
+	</tr>
+	<tr>
+		<td><hr class="divisor" width='100%'></td>
+	</tr>
+	<tr>
+		<td class='simpletextmayor2'><br> Contemplado en:&nbsp;Que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos en materia electoral. <br><br></td>
+	</tr>
+</table><br><br>
+<table align='center'>
+	<tr>
+		<td class='tdcriterio' width='5%' align='center'>No</td>
+		<td class='tdcriterio' width='10%' align='center'>Fecha</td>
+		<td class='tdcriterio' width='15%' align='center'>Tipo del Asunto</td>
+		<td class='tdcriterio' width='40%' align='center'>Denominaci&oacute;n del Asunto</td>
+		<td class='tdcriterio' width='20%' align='center'>Estatus</td>
+		<td class='tdcriteriogr' width='5%' align='center'>PDF</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>1</td>
+		<td class='simpletextmayor2' align='center'>28/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E1' onclick ='AbrirAsunto("4362834");'>Que reforma, deroga y adiciona diversos artículos de la Constitución Política de los Estados Unidos Mexicanos, en materia electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4362834_20220428_1651186182.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>2</td>
+		<td class='simpletextmayor2' align='center'>28/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E2' onclick ='AbrirAsunto("4362135");'>Que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma político-electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4362135_20220428_1651184370.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>3</td>
+		<td class='simpletextmayor2' align='center'>11/05/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E3' onclick ='AbrirAsunto("4364329");'>Que reforma y adiciona diversos artículos de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/05/asun_4364329_20220511_1652284999.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>4</td>
+		<td class='simpletextmayor2' align='center'>20/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E4' onclick ='AbrirAsunto("4420189");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia política electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4420189_20221020_1667234513.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>5</td>
+		<td class='simpletextmayor2' align='center'>28/10/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E5' onclick ='AbrirAsunto("4246625");'>Que reforma los artículos 41, 54 y 116 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/10/asun_4246625_20211027_1633465433.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>6</td>
+		<td class='simpletextmayor2' align='center'>04/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E6' onclick ='AbrirAsunto("4250342");'>Que reforma los artículos 52, 53 y deroga el artículo 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4250342_20211103_1635282308.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>7</td>
+		<td class='simpletextmayor2' align='center'>04/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E7' onclick ='AbrirAsunto("4250444");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4250444_20211104_1636041935.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>8</td>
+		<td class='simpletextmayor2' align='center'>09/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E8' onclick ='AbrirAsunto("4255103");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4255103_20211109_1632239216.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>9</td>
+		<td class='simpletextmayor2' align='center'>17/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E9' onclick ='AbrirAsunto("4262073");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4262073_20211117_1632869555.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>10</td>
+		<td class='simpletextmayor2' align='center'>18/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E10' onclick ='AbrirAsunto("4265038");'>Que adiciona el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4265038_20211118_1633634633.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>11</td>
+		<td class='simpletextmayor2' align='center'>15/12/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E11' onclick ='AbrirAsunto("4291284");'>Que reforma los artículos 52, 53 y 56 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/12/asun_4291284_20211215_1632869676.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>12</td>
+		<td class='simpletextmayor2' align='center'>15/12/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E12' onclick ='AbrirAsunto("4291332");'>Que reforma los artículos 52 y 53, y deroga el artículo 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/12/asun_4291332_20211215_1634060804.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>13</td>
+		<td class='simpletextmayor2' align='center'>19/01/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E13' onclick ='AbrirAsunto("4295672");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/01/asun_4295672_20220119_1642623448.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>14</td>
+		<td class='simpletextmayor2' align='center'>25/01/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E14' onclick ='AbrirAsunto("4296434");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/01/asun_4296434_20220125_1643138203.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>15</td>
+		<td class='simpletextmayor2' align='center'>01/02/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E15' onclick ='AbrirAsunto("4297636");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/02/asun_4297636_20220201_1643767054.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>16</td>
+		<td class='simpletextmayor2' align='center'>09/02/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E16' onclick ='AbrirAsunto("4300895");'>Que reforma el artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia del nombramiento o ratificación de las y los integrantes de los organismos públicos autónomos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/02/asun_4300895_20220209_1644440851.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>17</td>
+		<td class='simpletextmayor2' align='center'>10/02/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E17' onclick ='AbrirAsunto("4302277");'>Que adiciona el artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/02/asun_4302277_20220210_1643825033.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>18</td>
+		<td class='simpletextmayor2' align='center'>22/02/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E18' onclick ='AbrirAsunto("4310720");'>Que reforma el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/02/asun_4310720_20220222_1645561883.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>19</td>
+		<td class='simpletextmayor2' align='center'>03/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E19' onclick ='AbrirAsunto("4322915");'>Que reforma el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4322915_20220303_1645743928.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>20</td>
+		<td class='simpletextmayor2' align='center'>03/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E20' onclick ='AbrirAsunto("4322732");'>Que reforma el artículo 81 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4322732_20220303_1644962645.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>21</td>
+		<td class='simpletextmayor2' align='center'>03/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E21' onclick ='AbrirAsunto("4322894");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4322894_20220303_1645743173.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>22</td>
+		<td class='simpletextmayor2' align='center'>15/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E22' onclick ='AbrirAsunto("4332070");'>Que adiciona los artículos 99 y 116 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4332070_20220315_1645144982.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>23</td>
+		<td class='simpletextmayor2' align='center'>15/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E23' onclick ='AbrirAsunto("4331883");'>Que adiciona el artículo 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4331883_20220315_1644454345.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>24</td>
+		<td class='simpletextmayor2' align='center'>15/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E24' onclick ='AbrirAsunto("4331937");'>Que reforma el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4331937_20220315_1644448812.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>25</td>
+		<td class='simpletextmayor2' align='center'>15/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E25' onclick ='AbrirAsunto("4332469");'>Que reforma y adiciona diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de requisitos para ser legislador federal.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4332469_20220315_1646845214.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>26</td>
+		<td class='simpletextmayor2' align='center'>17/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E26' onclick ='AbrirAsunto("4337381");'>Que reforma y adiciona los artículos 35, 41 y 116 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4337381_20220317_1647387263.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>27</td>
+		<td class='simpletextmayor2' align='center'>23/03/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E27' onclick ='AbrirAsunto("4341028");'>Que adiciona los artículos 41, 53 y 56 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/03/asun_4341028_20220323_1647553853.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>28</td>
+		<td class='simpletextmayor2' align='center'>07/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E28' onclick ='AbrirAsunto("4351782");'>Que adiciona los artículos 52 y 56 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4351782_20220407_1648772243.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>29</td>
+		<td class='simpletextmayor2' align='center'>07/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E29' onclick ='AbrirAsunto("4351843");'>Que adiciona los artículos 52, 53 y 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4351843_20220407_1649198221.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>30</td>
+		<td class='simpletextmayor2' align='center'>07/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E30' onclick ='AbrirAsunto("4351862");'>Que reforma y adiciona diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, para incorporar el principio de inclusión de personas con discapacidad en candidaturas.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4351862_20220407_1649198288.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>31</td>
+		<td class='simpletextmayor2' align='center'>19/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E31' onclick ='AbrirAsunto("4354261");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de legisladores plurinominales.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4354261_20220419_1650300069.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>32</td>
+		<td class='simpletextmayor2' align='center'>26/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E32' onclick ='AbrirAsunto("4356925");'>Que reforma y deroga los artículos 52, 53, 54 y 56 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4356925_20220426_1650412872.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>33</td>
+		<td class='simpletextmayor2' align='center'>27/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E33' onclick ='AbrirAsunto("4359811");'>Que reforma los artículos 56 y 63 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4359811_20220427_1651080546.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>34</td>
+		<td class='simpletextmayor2' align='center'>27/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E34' onclick ='AbrirAsunto("4359919");'>Que reforma los artículos 53 y 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4359919_20220427_1651086639.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>35</td>
+		<td class='simpletextmayor2' align='center'>27/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E35' onclick ='AbrirAsunto("4359953");'>Que adiciona el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4359953_20220427_1651086804.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>36</td>
+		<td class='simpletextmayor2' align='center'>04/05/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E36' onclick ='AbrirAsunto("4363429");'>Que reforma los artículos 52 y 99 de la Constitución Política de los Estados Unidos Mexicanos, asimismo se reforman los artículos 10, 14 y se adiciona el artículo 10 bis a la Ley General de Instituciones y Procedimientos Electorales.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/05/asun_4363429_20220504_1651675812.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>37</td>
+		<td class='simpletextmayor2' align='center'>04/05/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E37' onclick ='AbrirAsunto("4363411");'>Que reforma el artículo 52, 53 y 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/05/asun_4363411_20220504_1651675754.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>38</td>
+		<td class='simpletextmayor2' align='center'>18/05/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E38' onclick ='AbrirAsunto("4365232");'>Que reforma la fracción I del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/05/asun_4365232_20220518_1652887328.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>39</td>
+		<td class='simpletextmayor2' align='center'>18/05/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E39' onclick ='AbrirAsunto("4365295");'>Que adiciona los artículos 55 y 82 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/05/asun_4365295_20220518_1652888290.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>40</td>
+		<td class='simpletextmayor2' align='center'>08/06/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E40' onclick ='AbrirAsunto("4368925");'>Que adiciona el artículo 105, fracción II, de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/06/asun_4368925_20220608_1654725134.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>41</td>
+		<td class='simpletextmayor2' align='center'>08/06/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E41' onclick ='AbrirAsunto("4368929");'>Que reforma la fracción I del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/06/asun_4368929_20220608_1654725216.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>42</td>
+		<td class='simpletextmayor2' align='center'>15/06/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E42' onclick ='AbrirAsunto("4370162");'>Que reforma la fracción I del segundo párrafo del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/06/asun_4370162_20220615_1654724963.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>43</td>
+		<td class='simpletextmayor2' align='center'>15/06/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E43' onclick ='AbrirAsunto("4370076");'>Que reforma los artículos 55, fracción II y 58 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/06/asun_4370076_20220615_1655305675.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>44</td>
+		<td class='simpletextmayor2' align='center'>13/07/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E44' onclick ='AbrirAsunto("4375291");'>Que reforma el artículo 55, fracción III, párrafo segundo y se adicionan los incisos del a) al d); y, se reforma el artículo 56, párrafo segundo, ambos de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/07/asun_4375291_20220713_1657727109.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>45</td>
+		<td class='simpletextmayor2' align='center'>13/07/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E45' onclick ='AbrirAsunto("4375309");'>Que reforma el artículo 53 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/07/asun_4375309_20220713_1657727314.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>46</td>
+		<td class='simpletextmayor2' align='center'>27/07/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E46' onclick ='AbrirAsunto("4377845");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos. </a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/07/asun_4377845_20220727_1658935084.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>47</td>
+		<td class='simpletextmayor2' align='center'>27/09/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E47' onclick ='AbrirAsunto("4397384");'>Que adiciona el artículo 52 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/09/asun_4397384_20220927_1663098237.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>48</td>
+		<td class='simpletextmayor2' align='center'>04/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E48' onclick ='AbrirAsunto("4401848");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4401848_20221004_1662487945.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>49</td>
+		<td class='simpletextmayor2' align='center'>18/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E49' onclick ='AbrirAsunto("4415991");'>Que adiciona el artículo 54 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4415991_20221018_1663863629.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>50</td>
+		<td class='simpletextmayor2' align='center'>25/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E50' onclick ='AbrirAsunto("4422254");'>Que reforma los artículos 41 y 116 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4422254_20221025_1664310476.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>51</td>
+		<td class='simpletextmayor2' align='center'>25/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E51' onclick ='AbrirAsunto("4422426");'>Que reforma el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4422426_20221025_1664909990.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>52</td>
+		<td class='simpletextmayor2' align='center'>25/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E52' onclick ='AbrirAsunto("4423707");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4423707_20221025_1666733871.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>53</td>
+		<td class='simpletextmayor2' align='center'>27/10/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E53' onclick ='AbrirAsunto("4426227");'>Que adiciona el artículo 99 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/10/asun_4426227_20221027_1666902032.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>54</td>
+		<td class='simpletextmayor2' align='center'>03/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E54' onclick ='AbrirAsunto("4429209");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos y del decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia política-electoral, publicado en el DOF el 10 de febrero de 2014.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4429209_20221103_1667517740.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>55</td>
+		<td class='simpletextmayor2' align='center'>04/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E55' onclick ='AbrirAsunto("4431614");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia del voto migrante.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4431614_20221104_1666733122.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>56</td>
+		<td class='simpletextmayor2' align='center'>08/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E56' onclick ='AbrirAsunto("4435309");'>Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos en materia de gobiernos de coalición por convenio electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4435309_20221108_1667941093.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>57</td>
+		<td class='simpletextmayor2' align='center'>08/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E57' onclick ='AbrirAsunto("4435315");'>Que reforma el artículo 35 de la Constitución Política de los Estados Unidos Mexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4435315_20221108_1667941198.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>58</td>
+		<td class='simpletextmayor2' align='center'>08/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E58' onclick ='AbrirAsunto("4435267");'>Que reforma y adiciona diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia político-electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4435267_20221108_1667587991.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>59</td>
+		<td class='simpletextmayor2' align='center'>15/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E59' onclick ='AbrirAsunto("4440401");'>Que reforma y adiciona diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos para la incorporación de la segunda vuelta en la elección presidencial.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4440401_20221115_1667941169.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>60</td>
+		<td class='simpletextmayor2' align='center'>08/06/2022</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E60' onclick ='AbrirAsunto("4368795");'>Que reforma el artículo 55 de la Constitución Política de los Estados Unidos Mexicanos. </a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/06/asun_4368795_20220608_1654722243.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>61</td>
+		<td class='simpletextmayor2' align='center'>29/11/2022</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E61' onclick ='AbrirAsunto("4451777");'>Que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos en materia electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/11/asun_4451777_20221129_1669735876.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>62</td>
+		<td class='simpletextmayor2' align='center'>06/12/2022</td>
+		<td class='simpletextmayor2' align='center'>Dictamen a discusión</td>
+		<td class='simpletextmayor2' align='left'><a href='#E62' onclick ='AbrirAsunto("4458418");'>Que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia electoral.</a></td>
+		<td class='simpletextmayor2' align='center'>Desechado en pleno origen<BR><BR>06/12/2022</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/12/asun_4458418_20221206_1670347542.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+	</table>
+<HR class="divisorBotones" width="97%"><br><br>
+<div id="Botonera" align="center">
+<TABLE align="center" width="100%">
+<tr>
+	<td align="center">
+		<button alt="Si deseas cerrar la busqueda debes de dar click aqui" class="buttonA button2" OnClick="window.close();">Cerrar</button>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<button alt="Si deseas imprimir esta busqueda debes de dar click aqui." class="buttonA button2" OnClick="Imprimir(); return(false);">Imprimir</button>
+	</td>
+</tr>
+</TABLE>
+</div>
+</body>
+</html>
+<SCRIPT type="text/javascript">
+    function Imprimir()
+    {
+        var Botonera=document.getElementById("Botonera");
+        var htmltemp="";
+        var htmltemp=Botonera.innerHTML;
+        Botonera.innerHTML="<img src='/template/skin/fotter.jpg' alt='Los contenidos del SIL provienen de Documentos emitidos por las C&aacute;maras de Diputados y Senadores (Gaceta Parlamentaria, Diario de los Debates, Versi&oacute;n Estenogr&aacute;fica) adem&aacute;s del Diario Oficial de la Federación.' border='0' align='center'>";
+        window.print();
+        Botonera.innerHTML=htmltemp;
+    }
+</SCRIPT>
