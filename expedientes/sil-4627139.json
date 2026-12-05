@@ -1,0 +1,128 @@
+{
+  "asuntos": [
+    {
+      "clave": "4025881",
+      "denominacion": "Que reforma el artículo 110 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2020-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4025881_20200324_1582059030.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4624480",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 110 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4624480_20231011_1697030768.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4636650",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 110 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4636650_20231024_1698330501.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641062",
+      "denominacion": "Que reforma el artículo 110 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641062_20231030_1698690662.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-24"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-24"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-24"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 110 de la Ley Federal del Trabajo.",
+  "id": "sil-4627139",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4627139",
+  "sources": [
+    {
+      "archivo": "fuentes/53/5338935a142bd56101898c912242ab661bf9e539c2f2b58cd977c12e14a5877e.html",
+      "consultado": "2026-12-04T22:15:26Z",
+      "sha256": "5338935a142bd56101898c912242ab661bf9e539c2f2b58cd977c12e14a5877e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4627139&Asunto=4636650"
+    },
+    {
+      "archivo": "fuentes/34/34e5164f77de70e6f920557eac39a1f5caca9100e58c20ef1662b0bf7bf2084e.html",
+      "consultado": "2026-12-04T22:15:32Z",
+      "sha256": "34e5164f77de70e6f920557eac39a1f5caca9100e58c20ef1662b0bf7bf2084e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4636650&Seguimiento=4627139"
+    }
+  ],
+  "tramites": {
+    "4636650": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Se rechazó poner a discusión la propuesta de modificación del Sen. Damián Zepeda Vidales (PAN) para que el artículo 110 quede en términos del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 34,
+          "yes": 67
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 67 En contra: 34 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4636650-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4636650",
+      "camara": "senado",
+      "fecha": "2023-10-24",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    },
+    {
+      "asunto": "4636650",
+      "camara": "senado",
+      "fecha": "2023-10-24",
+      "result": "fail",
+      "texto": "Se rechazó poner a discusión la propuesta de modificación del Sen. Damián Zepeda Vidales (PAN) para que el artículo 110 quede en términos del dictamen."
+    }
+  ]
+}

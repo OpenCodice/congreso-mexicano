@@ -1,0 +1,124 @@
+{
+  "asuntos": [
+    {
+      "clave": "3858509",
+      "denominacion": "Que reforma diversos artículos de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 10/10/2023",
+      "fecha": "2019-04-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3858509_20190411_1555082979.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4519345",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 10/10/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519345_20230322_1679511190.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4614309",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y procedimientos migratorios para personas visitantes extranjeras.",
+      "estatus": "Pendiente en comisión(es) de revisora 10/10/2023",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4614309_20231003_1679511209.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4621366",
+      "denominacion": "Que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y procedimientos migratorios para personas visitantes extranjeras.",
+      "estatus": "Pendiente en comisión(es) de revisora 10/10/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4621366_20231010_1697056820.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-03"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-03"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-03"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-10"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y procedimientos migratorios para personas visitantes extranjeras.",
+  "id": "sil-4522002",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4522002",
+  "sources": [
+    {
+      "archivo": "fuentes/43/43be2026fc3603ac28ad170eb0a95a00da7d169aa5378762fffaa5f09690a560.html",
+      "consultado": "2026-12-04T20:28:08Z",
+      "sha256": "43be2026fc3603ac28ad170eb0a95a00da7d169aa5378762fffaa5f09690a560",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4522002&Asunto=4614309"
+    },
+    {
+      "archivo": "fuentes/13/1336677804252a2a5849c70ae677b2924f80bbddc2e6e187d8fe0c8bb80b62f0.html",
+      "consultado": "2026-12-04T20:28:14Z",
+      "sha256": "1336677804252a2a5849c70ae677b2924f80bbddc2e6e187d8fe0c8bb80b62f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4614309&Seguimiento=4522002"
+    }
+  ],
+  "tramites": {
+    "4614309": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Se rechazó poner a discusión la propuesta de modificación al artículo 52 formulada por la Sen. Alejandra Noemí Reynoso Sánchez (PAN).",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 15,
+          "no": 10,
+          "yes": 48
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 3 de octubre de 2023. A Favor: 48 En contra: 10 Abstenciones 15",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 10/10/2023",
+  "votaciones": [
+    "sil-4614309-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4614309",
+      "camara": "senado",
+      "fecha": "2023-10-03",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura."
+    },
+    {
+      "asunto": "4614309",
+      "camara": "senado",
+      "fecha": "2023-10-03",
+      "result": "fail",
+      "texto": "Se rechazó poner a discusión la propuesta de modificación al artículo 52 formulada por la Sen. Alejandra Noemí Reynoso Sánchez (PAN)."
+    }
+  ]
+}

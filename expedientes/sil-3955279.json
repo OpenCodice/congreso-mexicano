@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3887869",
+      "denominacion": "Que reforma y adiciona diversos artículos de la Ley General de Turismo; y de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 07/12/2022",
+      "fecha": "2019-07-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/07/asun_3887869_20190717_1563378460.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3952437",
+      "denominacion": "Por el que adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo en materia de Turismo Médico.",
+      "estatus": "Publicado en DOF 07/12/2022",
+      "fecha": "2019-10-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3952437_20191029_1572363235.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3958117",
+      "denominacion": "Con proyecto de decreto por el que se adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo.",
+      "estatus": "Publicado en DOF 07/12/2022",
+      "fecha": "2019-11-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3958117_20191105_1572967612.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4403081",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo.",
+      "estatus": "Publicado en DOF 07/12/2022",
+      "fecha": "2022-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4403081_20221004_1664374925.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4428674",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo.",
+      "estatus": "Publicado en DOF 07/12/2022",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4428674_20221103_1664374933.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-11-03"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-11-03"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-11-03"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-12-07"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción X Bis al artículo 7 de la Ley General de Turismo.",
+  "id": "sil-3955279",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-12-07",
+  "seguimiento": "3955279",
+  "sources": [
+    {
+      "archivo": "fuentes/db/dbb0befc50ead575f88adabde0b31f5363ff65ce6a03fc88cf2a8a5f47534dde.html",
+      "consultado": "2026-12-04T06:52:26Z",
+      "sha256": "dbb0befc50ead575f88adabde0b31f5363ff65ce6a03fc88cf2a8a5f47534dde",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3955279&Asunto=4428674"
+    },
+    {
+      "archivo": "fuentes/b8/b8a3f3407b308fe4c1291650ab56f556914f34370fa6cc7b166f2d884afc8c0f.html",
+      "consultado": "2026-12-04T06:52:32Z",
+      "sha256": "b8a3f3407b308fe4c1291650ab56f556914f34370fa6cc7b166f2d884afc8c0f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4428674&Seguimiento=3955279"
+    }
+  ],
+  "tramites": {
+    "4428674": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 79
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 79 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 07/12/2022",
+  "votaciones": [
+    "sil-4428674-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4428674",
+      "camara": "senado",
+      "fecha": "2022-11-03",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

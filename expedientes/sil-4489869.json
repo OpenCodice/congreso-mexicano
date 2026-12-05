@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4422396",
+      "denominacion": "De decreto por el que se fijan las características de una moneda conmemorativa del Bicentenario de la Incorporación de Chiapas a México por voluntad libre y soberana de su pueblo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4422396_20221025_1664908335.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4489249",
+      "denominacion": "Que establece las características de una Moneda Conmemorativa alusiva al bicentenario de la incorporación de Chiapas a México por voluntad libre y soberana de su pueblo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4489249_20230209_1675969630.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4490042",
+      "denominacion": "Que establece las características de una Moneda Conmemorativa alusiva al bicentenario de la incorporación de Chiapas a México por voluntad libre y soberana de su pueblo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4490042_20230214_1676403333.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4494998",
+      "denominacion": "Con proyecto de decreto por el que se establecen las características de una moneda conmemorativa del Bicentenario de la Independencia de Chiapas a México por voluntad libre y soberana de su pueblo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4494998_20230221_1676990428.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "Que establece las características de una Moneda Conmemorativa alusiva al bicentenario de la incorporación de Chiapas a México por voluntad libre y soberana de su pueblo.",
+  "id": "sil-4489869",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4489869",
+  "sources": [
+    {
+      "archivo": "fuentes/bf/bfee606a20b92e9c72575be8a92cea2f90b591b914a0b392e995d29a0ec20533.html",
+      "consultado": "2026-12-04T19:00:38Z",
+      "sha256": "bfee606a20b92e9c72575be8a92cea2f90b591b914a0b392e995d29a0ec20533",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4489869&Asunto=4490042"
+    },
+    {
+      "archivo": "fuentes/7d/7da632426a332d682a4f78d70afedbfd4cfc5acebef2b1edbedb130a954e2996.html",
+      "consultado": "2026-12-04T19:00:44Z",
+      "sha256": "7da632426a332d682a4f78d70afedbfd4cfc5acebef2b1edbedb130a954e2996",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4490042&Seguimiento=4489869"
+    }
+  ],
+  "tramites": {
+    "4490042": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 471
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 471 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 21/02/2023",
+  "votaciones": [
+    "sil-4490042-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4490042",
+      "camara": "diputados",
+      "fecha": "2023-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

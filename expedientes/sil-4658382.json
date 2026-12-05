@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4558202",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, en materia de odio y violencia en redes sociales.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558202_20230425_1682446301.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655354",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, en materia de Redes Sociales de Internet.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655354_20231115_1700064063.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4663120",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, en materia de redes sociales de Internet.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4663120_20231123_1700761188.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4665418",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, en materia de redes sociales de Internet.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665418_20231128_1701180715.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación, en materia de redes sociales de Internet.",
+  "id": "sil-4658382",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658382",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7cfd79810f7a81b48198ac75041adae7c474fa12363f5be517735afe29e73dea.html",
+      "consultado": "2026-12-04T22:53:25Z",
+      "sha256": "7cfd79810f7a81b48198ac75041adae7c474fa12363f5be517735afe29e73dea",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658382&Asunto=4663120"
+    },
+    {
+      "archivo": "fuentes/98/98e4a6e5d4e12451a5c5a92adf1291e35c8c5fa3b28513f67a9361bf569866ac.html",
+      "consultado": "2026-12-04T22:53:31Z",
+      "sha256": "98e4a6e5d4e12451a5c5a92adf1291e35c8c5fa3b28513f67a9361bf569866ac",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4663120&Seguimiento=4658382"
+    }
+  ],
+  "tramites": {
+    "4663120": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 2,
+          "yes": 427
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 427 En contra: 2 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4663120-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4663120",
+      "camara": "diputados",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

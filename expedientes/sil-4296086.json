@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4293757",
+      "denominacion": "Por el que el Presidente de la República ha tenido bien nombrar a Félix Arturo Medina Padilla como Procurador Fiscal de la Federación.",
+      "estatus": "Toma de protesta 19/01/2022",
+      "fecha": "2022-01-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/01/asun_4293757_20220107_1641572338.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4295705",
+      "denominacion": "Con punto de acuerdo por el que se ratifica el nombramiento de Félix Arturo Medina Padilla como Procurador Fiscal de la Federación de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 19/01/2022",
+      "fecha": "2022-01-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/01/asun_4295705_20220119_1642611131.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-01-18"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-01-19"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-01-19"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-01-19"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo por el que se ratifica el nombramiento de Félix Arturo Medina Padilla como Procurador Fiscal de la Federación de la Secretaría de Hacienda y Crédito Público.",
+  "id": "sil-4296086",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4296086",
+  "sources": [
+    {
+      "archivo": "fuentes/21/21007b7c2e7b898a584c67d4f24135ac5661b170e934e14ff300f60cd4f88224.html",
+      "consultado": "2026-12-04T17:49:38Z",
+      "sha256": "21007b7c2e7b898a584c67d4f24135ac5661b170e934e14ff300f60cd4f88224",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4296086&Asunto=4295705"
+    },
+    {
+      "archivo": "fuentes/e6/e6be4b6649c9617016af23269e06c311c710a5e9f7fe5f09d26a969665ffcca4.html",
+      "consultado": "2026-12-04T17:49:44Z",
+      "sha256": "e6be4b6649c9617016af23269e06c311c710a5e9f7fe5f09d26a969665ffcca4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4295705&Seguimiento=4296086"
+    }
+  ],
+  "tramites": {
+    "4295705": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado considerar suficientemente discutido el asunto.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 7,
+          "yes": 29
+        },
+        "texto": "Aprobado A Favor: 29 En contra: 7 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "al Ejecutivo Federal.",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Félix Arturo Medina Padilla como Procurador Fiscal de la Federación de la Secretaría de Hacienda y Crédito Público.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 19/01/2022",
+  "votaciones": [
+    "sil-4295705-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4295705",
+      "camara": "permanente",
+      "fecha": "2022-01-19",
+      "result": "pass",
+      "texto": "Aprobado considerar suficientemente discutido el asunto."
+    }
+  ]
+}

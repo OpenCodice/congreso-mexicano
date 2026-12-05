@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4350178",
+      "denominacion": "Con la que remite del Ejecutivo Federal, solicitud de autorización para que permita la salida fuera de los límites del país al personal militar del Cuerpo de Fuerzas Especiales, a fin de que participen en la Competencia Internacional denominada -Ejercicio Fuerzas Comando 2022-, a realizarse en la Ciudad de Tegucigalpa, de la República de Honduras, del 13 al 23 de junio de 2022.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4350178_20220406_1649257983.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4355297",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salidafuera de los límites del país al personal militar del Cuerpo de Fuerzas Especiales, a fin de que participen en la Competencia Internacional denominada -Ejercicio Fuerzas Comando 2022-, a realizarse en la Ciudad de Tegucigalpa, de la República de Honduras, del 13 al 23 de junio de 2022.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355297_20220419_1650466017.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4355637",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salidafuera de los límites del país al personal militar del Cuerpo de Fuerzas Especiales, a fin de que participen en la Competencia Internacional denominada -Ejercicio Fuerzas Comando 2022-, a realizarse en la Ciudad de Tegucigalpa, de la República de Honduras, del 13 al 23 de junio de 2022.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355637_20220420_1650466068.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-05-19"
+    }
+  ],
+  "denominacion": "Por el que se autoriza al Presidente de la República permita la salidafuera de los límites del país al personal militar del Cuerpo de Fuerzas Especiales, a fin de que participen en la Competencia Internacional denominada -Ejercicio Fuerzas Comando 2022-, a realizarse en la Ciudad de Tegucigalpa, de la República de Honduras, del 13 al 23 de junio de 2022.",
+  "id": "sil-4356066",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-05-19",
+  "seguimiento": "4356066",
+  "sources": [
+    {
+      "archivo": "fuentes/79/79736f466ca76dcb056592e77d7b4656fd8c0dabb3d7648b20625882754e78bc.html",
+      "consultado": "2026-12-04T19:20:20Z",
+      "sha256": "79736f466ca76dcb056592e77d7b4656fd8c0dabb3d7648b20625882754e78bc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356066&Asunto=4355637"
+    },
+    {
+      "archivo": "fuentes/51/51ef09317f46b17a46095451441f9eeedfb63d605b8d6739b611ee8a4f8cf9f0.html",
+      "consultado": "2026-12-04T19:20:26Z",
+      "sha256": "51ef09317f46b17a46095451441f9eeedfb63d605b8d6739b611ee8a4f8cf9f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4355637&Seguimiento=4356066"
+    }
+  ],
+  "tramites": {
+    "4355637": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 108
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 108 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/05/2022",
+  "votaciones": [
+    "sil-4355637-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4355637",
+      "camara": "senado",
+      "fecha": "2022-04-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

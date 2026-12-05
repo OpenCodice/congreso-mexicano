@@ -1,0 +1,97 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651624",
+      "denominacion": "Con el que remite nombramiento en favor de Omar Fayad Meneses como Embajador Extraordinario y Plenipotenciario de México en el Reino de Noruega.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651624_20231114_1699977378.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4687658",
+      "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor del Omar Fayad Meneses como Embajador Extraordinario y Plenipotenciario de México en el Reino de Noruega.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4687658_20231213_1702489902.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor del Omar Fayad Meneses como Embajador Extraordinario y Plenipotenciario de México en el Reino de Noruega.",
+  "id": "sil-4687949",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4687949",
+  "sources": [
+    {
+      "archivo": "fuentes/c8/c8ef1ed805f69164d08ce7b25d9be70bff79f1f565750122bd126594c4fa0fdf.html",
+      "consultado": "2026-12-04T23:10:43Z",
+      "sha256": "c8ef1ed805f69164d08ce7b25d9be70bff79f1f565750122bd126594c4fa0fdf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687949&Asunto=4687658"
+    },
+    {
+      "archivo": "fuentes/97/971e9b5dc8f5f9e6e291c7f9d002c5ed4cd83cb22bb725a1cdd3408abc5ee0d2.html",
+      "consultado": "2026-12-04T23:11:02Z",
+      "sha256": "971e9b5dc8f5f9e6e291c7f9d002c5ed4cd83cb22bb725a1cdd3408abc5ee0d2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4687658&Seguimiento=4687949"
+    }
+  ],
+  "tramites": {
+    "4687658": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 33,
+          "yes": 73
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 73 En contra: 33 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Omar Fayad Meneses como Embajador Extraordinario y Plenipotenciario de México en el Reino de Noruega.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/12/2023",
+  "votaciones": [
+    "sil-4687658-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4687658",
+      "camara": "senado",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

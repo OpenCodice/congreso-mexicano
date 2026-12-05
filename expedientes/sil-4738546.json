@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4686062",
+      "denominacion": "Que reforma el artículo 38 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4686062_20231213_1702595499.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4736996",
+      "denominacion": "Que adiciona el artículo 38 de la Ley General de Salud, en materia de no discriminación en los seguros privados de salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4736996_20240409_1712692531.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738609",
+      "denominacion": "Que adiciona el artículo 38 de la Ley General de Salud, en materia de no discriminación en los seguros privados de salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738609_20240410_1712692532.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743302",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo al artículo 38 de la Ley General de Salud, en materia de no discriminación en los seguros privados de salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743302_20240417_1713276095.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 38 de la Ley General de Salud, en materia de no discriminación en los seguros privados de salud.",
+  "id": "sil-4738546",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738546",
+  "sources": [
+    {
+      "archivo": "fuentes/f5/f56ee0e6f20496f601369386b98e0e3caf16ca7b8ba7e3e078a7ed5ea0a8fc2e.html",
+      "consultado": "2026-12-03T23:25:14Z",
+      "sha256": "f56ee0e6f20496f601369386b98e0e3caf16ca7b8ba7e3e078a7ed5ea0a8fc2e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738546&Asunto=4738609"
+    },
+    {
+      "archivo": "fuentes/f4/f43ba5685b2aa8061d217a8a0bbf1c2713cdb3a70f41673bffb028f02da32a31.html",
+      "consultado": "2026-12-03T23:25:20Z",
+      "sha256": "f43ba5685b2aa8061d217a8a0bbf1c2713cdb3a70f41673bffb028f02da32a31",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738609&Seguimiento=4738546"
+    }
+  ],
+  "tramites": {
+    "4738609": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 425
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 425 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738609-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738609",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

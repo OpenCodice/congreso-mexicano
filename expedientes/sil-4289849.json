@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4034209",
+      "denominacion": "Que modifica el segundo párrafo del artículo 17 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2020-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/04/asun_4034209_20200420_1587490036.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4287837",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 17 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4287837_20211214_1639464945.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4298612",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 17 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4298612_20220202_1639464948.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4300659",
+      "denominacion": "Que reforma el artículo 17 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300659_20220209_1644432821.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-09"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 17 de la Ley de Aguas Nacionales.",
+  "id": "sil-4289849",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4289849",
+  "sources": [
+    {
+      "archivo": "fuentes/ce/ce03fda97a79d56707448f01a99d8c555d6ccc79d1dac000bc25401d165958e9.html",
+      "consultado": "2026-12-04T17:46:32Z",
+      "sha256": "ce03fda97a79d56707448f01a99d8c555d6ccc79d1dac000bc25401d165958e9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4289849&Asunto=4298612"
+    },
+    {
+      "archivo": "fuentes/92/923130d33e69fc9f64d56bd6333bc8e78ba5d2b13e4b08058eee1aae787627a7.html",
+      "consultado": "2026-12-04T17:46:38Z",
+      "sha256": "923130d33e69fc9f64d56bd6333bc8e78ba5d2b13e4b08058eee1aae787627a7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4298612&Seguimiento=4289849"
+    }
+  ],
+  "tramites": {
+    "4298612": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/02/2022",
+  "votaciones": [
+    "sil-4298612-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4298612",
+      "camara": "senado",
+      "fecha": "2022-02-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

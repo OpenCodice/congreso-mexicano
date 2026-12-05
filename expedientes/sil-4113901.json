@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4020201",
+      "denominacion": "Que reforma el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2020-03-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4020201_20200318_1584562970.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4113502",
+      "denominacion": "Con proyecto de decreto por el que adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2020-11-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4113502_20201124_1606242287.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4114749",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2020-11-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4114749_20201126_1606402108.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4453789",
+      "denominacion": "Con proyecto de decreto por el que adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacional.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4453789_20221129_1669745335.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4459135",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4459135_20221206_1670349941.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-01-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.",
+  "id": "sil-4113901",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-01-19",
+  "seguimiento": "4113901",
+  "sources": [
+    {
+      "archivo": "fuentes/c8/c83823d03317981990e336d184c3b6b44b7c1ecfc0aa1bd18efa7fae4a02c41b.html",
+      "consultado": "2026-12-04T07:14:43Z",
+      "sha256": "c83823d03317981990e336d184c3b6b44b7c1ecfc0aa1bd18efa7fae4a02c41b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4113901&Asunto=4459135"
+    },
+    {
+      "archivo": "fuentes/0f/0fa3d539b530b91cc97b5f284f33e4aa76a6dfd6826bc51d39eba92f6022dd77.html",
+      "consultado": "2026-12-04T07:15:02Z",
+      "sha256": "0fa3d539b530b91cc97b5f284f33e4aa76a6dfd6826bc51d39eba92f6022dd77",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4459135&Seguimiento=4113901"
+    }
+  ],
+  "tramites": {
+    "4459135": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 84
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 84 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/01/2023",
+  "votaciones": [
+    "sil-4459135-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4459135",
+      "camara": "senado",
+      "fecha": "2022-12-06",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

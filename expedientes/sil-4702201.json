@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651949",
+      "denominacion": "Que emite una moneda conmemorativa por el Bicentenario del estado de Tamaulipas.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651949_20231114_1699977299.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4700474",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del Bicentenario del Estado de Tamaulipas.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700474_20240213_1707838461.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4706875",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del Bicentenario del Estado de Tamaulipas.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4706875_20240221_1707838464.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4709420",
+      "denominacion": "Que establece las características de una moneda conmemorativa del Bicentenario del Estado de Tamaulipas.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709420_20240227_1709053146.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del Bicentenario del Estado de Tamaulipas.",
+  "id": "sil-4702201",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702201",
+  "sources": [
+    {
+      "archivo": "fuentes/fe/fe8911d1ab4eeee006653d35844ca9bf298f8d3ad1b2f88ab1d9ababd6168b40.html",
+      "consultado": "2026-12-04T02:52:38Z",
+      "sha256": "fe8911d1ab4eeee006653d35844ca9bf298f8d3ad1b2f88ab1d9ababd6168b40",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702201&Asunto=4706875"
+    },
+    {
+      "archivo": "fuentes/d6/d6808da60332faff51c4728746ef2e4cb6d53ed6a2397a4075375cbdf2fe5d2e.html",
+      "consultado": "2026-12-04T02:52:44Z",
+      "sha256": "d6808da60332faff51c4728746ef2e4cb6d53ed6a2397a4075375cbdf2fe5d2e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4706875&Seguimiento=4702201"
+    }
+  ],
+  "tramites": {
+    "4706875": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 27/02/2024",
+  "votaciones": [
+    "sil-4706875-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4706875",
+      "camara": "senado",
+      "fecha": "2024-02-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

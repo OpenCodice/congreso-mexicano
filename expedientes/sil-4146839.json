@@ -1,0 +1,129 @@
+{
+  "asuntos": [
+    {
+      "clave": "4018312",
+      "denominacion": "Que reforma el artículo 15 de la Ley General de Archivos.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2020-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4018312_20200312_1584039263.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4144377",
+      "denominacion": "Por el que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2021-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4144377_20210302_1614706693.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4147061",
+      "denominacion": "Que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2021-03-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4147061_20210303_1614787970.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4150530",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2021-03-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4150530_20210310_1615388954.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4453785",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4453785_20221129_1669745324.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4459131",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4459131_20221206_1670349928.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-01-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 15 de la Ley General de Archivos (en materia de reciclaje).",
+  "id": "sil-4146839",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-01-19",
+  "seguimiento": "4146839",
+  "sources": [
+    {
+      "archivo": "fuentes/b2/b2cbcb16cb3cf318788c641072874f39613cb7466b00eaa632bc960f5ae1df3b.html",
+      "consultado": "2026-12-04T07:54:02Z",
+      "sha256": "b2cbcb16cb3cf318788c641072874f39613cb7466b00eaa632bc960f5ae1df3b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4146839&Asunto=4459131"
+    },
+    {
+      "archivo": "fuentes/5a/5afbc13240270680270cb31ad09f69f5bac66df6d761d6cb79838ecd976d731b.html",
+      "consultado": "2026-12-04T07:54:08Z",
+      "sha256": "5afbc13240270680270cb31ad09f69f5bac66df6d761d6cb79838ecd976d731b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4459131&Seguimiento=4146839"
+    }
+  ],
+  "tramites": {
+    "4459131": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/01/2023",
+  "votaciones": [
+    "sil-4459131-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4459131",
+      "camara": "senado",
+      "fecha": "2022-12-06",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

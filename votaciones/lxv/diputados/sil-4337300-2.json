@@ -1,0 +1,41 @@
+{
+  "asunto": "4337300",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 227
+    },
+    {
+      "option": "no",
+      "value": 210
+    },
+    {
+      "option": "abstain",
+      "value": 7
+    }
+  ],
+  "expediente_id": "sil-4139766",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4337300-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que adiciona diversas disposiciones a la Ley General de Títulos y Operaciones de Crédito, a la Ley General de Organizaciones y Actividades Auxiliares del Crédito, y a la Ley de Protección y Defensa al Usuario de Servicios Financieros (en materia de crédito de nómina con cobranza delegada).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 227 En contra: 210 Abstenciones 7"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/28/28b04c9e82907827ba8bf7405284f7c766becd60eeef9b77c9b13966748407af.html",
+      "consultado": "2026-12-04T07:49:38Z",
+      "sha256": "28b04c9e82907827ba8bf7405284f7c766becd60eeef9b77c9b13966748407af",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4337300"
+    }
+  ],
+  "start_date": "2022-03-17",
+  "votes": [],
+  "votos_publicados": false
+}

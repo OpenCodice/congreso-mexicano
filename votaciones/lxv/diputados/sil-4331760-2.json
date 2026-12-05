@@ -1,0 +1,41 @@
+{
+  "asunto": "4331760",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 338
+    },
+    {
+      "option": "no",
+      "value": 102
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4331634",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4331760-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia en materia de violencia obstétrica.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 338 En contra: 102 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ecaaa2b82e903a5a1b23aca7b150bb1853079304e9e99d5055d52bba388c7c6.html",
+      "consultado": "2026-12-04T17:13:21Z",
+      "sha256": "4ecaaa2b82e903a5a1b23aca7b150bb1853079304e9e99d5055d52bba388c7c6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4331760"
+    }
+  ],
+  "start_date": "2022-03-15",
+  "votes": [],
+  "votos_publicados": false
+}

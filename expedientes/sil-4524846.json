@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4518820",
+      "denominacion": "Con el que remite solicitud de autorización para que permita la salida, fuera de los límites del país, a elementos del Ejército y Fuerza Aérea Mexicanos y del Heroico Colegio Militar, para que participen en el -Desafío Agulhas Negras-, que se realizará del 10 al 15 de septiembre de 2023, en la ciudad de Resende, Río de Janeiro, República de Brasil.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4518820_20230322_1679497346.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4524141",
+      "denominacion": "Con proyecto de decreto por el que se concede autorización al titular del Ejecutivo Federal para que permita la salida de los límites del país, a integrantes del Heroico Colegio Militar, a fin de que participen en el -Desafío Agulhas Negras-, a realizarse en la República Federativa de Brasil, del 10 al 15 de septiembre de 2023.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4524141_20230323_1679590746.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4530948",
+      "denominacion": "Con proyecto de decreto por el que se concede autorización al titular del Ejecutivo Federal para que permita la salida de los límites del país, a integrantes del Heroico Colegio Militar, a fin de que participen en el -Desafío Agulhas Negras-, a realizarse en la República Federativa de Brasil, del 10 al 15 de septiembre de 2023.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-03-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4530948_20230330_1679590748.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-04-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que se concede autorización al titular del Ejecutivo Federal para que permita la salida de los límites del país, a integrantes del Heroico Colegio Militar, a fin de que participen en el -Desafío Agulhas Negras-, a realizarse en la República Federativa de Brasil, del 10 al 15 de septiembre de 2023.",
+  "id": "sil-4524846",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-04-27",
+  "seguimiento": "4524846",
+  "sources": [
+    {
+      "archivo": "fuentes/f0/f081404218995b31f9fa027f308cdc286793c6eebd61e2d3deed083484fffe6d.html",
+      "consultado": "2026-12-04T20:30:02Z",
+      "sha256": "f081404218995b31f9fa027f308cdc286793c6eebd61e2d3deed083484fffe6d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4524846&Asunto=4530948"
+    },
+    {
+      "archivo": "fuentes/1d/1d467a35ac3e36511450c8aba9ed38ef1c9ce506bc2ad88d4fe857b23755e6ca.html",
+      "consultado": "2026-12-04T20:30:08Z",
+      "sha256": "1d467a35ac3e36511450c8aba9ed38ef1c9ce506bc2ad88d4fe857b23755e6ca",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4530948&Seguimiento=4524846"
+    }
+  ],
+  "tramites": {
+    "4530948": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 27/04/2023",
+  "votaciones": [
+    "sil-4530948-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4530948",
+      "camara": "senado",
+      "fecha": "2023-03-30",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

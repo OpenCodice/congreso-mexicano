@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4333714",
+      "denominacion": "Que declara el día 2 de mayo de cada año, como -Rompimiento del sitio de Cuautla-.",
+      "estatus": "Pendiente en comisión(es) de revisora 06/10/2022",
+      "fecha": "2022-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4333714_20220315_1646758450.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4360582",
+      "denominacion": "Con proyecto de decreto por el que se declara el 2 de mayo de cada año como -Día del Aniversario del rompimiento del Sitio de Cuautla-.",
+      "estatus": "Pendiente en comisión(es) de revisora 06/10/2022",
+      "fecha": "2022-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4360582_20220427_1651179287.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4403139",
+      "denominacion": "Con proyecto de decreto por el que declara el 2 de mayo de cada año como -Día del Aniversario del rompimiento del Sitio de Cuautla-.",
+      "estatus": "Pendiente en comisión(es) de revisora 06/10/2022",
+      "fecha": "2022-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4403139_20221004_1663099872.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4405595",
+      "denominacion": "Que declara el 2 de mayo de cada año como el -Día del Aniversario del Rompimiento del Sitio de Cuautla-.",
+      "estatus": "Pendiente en comisión(es) de revisora 06/10/2022",
+      "fecha": "2022-10-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4405595_20221006_1665066468.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-10-06"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-10-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el 2 de mayo de cada año como -Día del Aniversario del rompimiento del Sitio de Cuautla-.",
+  "id": "sil-4361251",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4361251",
+  "sources": [
+    {
+      "archivo": "fuentes/d7/d77a19eb2b5c6ad5a1ef04477f67a4f7809d9d3b3ed22c01f9b8fcfcb9a053f8.html",
+      "consultado": "2026-12-04T19:27:14Z",
+      "sha256": "d77a19eb2b5c6ad5a1ef04477f67a4f7809d9d3b3ed22c01f9b8fcfcb9a053f8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4361251&Asunto=4403139"
+    },
+    {
+      "archivo": "fuentes/47/47ef864199cd5cb4f7430ae287d7df604b3a1e960fee1468b86b859cf2dc60ad.html",
+      "consultado": "2026-12-04T19:27:20Z",
+      "sha256": "47ef864199cd5cb4f7430ae287d7df604b3a1e960fee1468b86b859cf2dc60ad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4403139&Seguimiento=4361251"
+    }
+  ],
+  "tramites": {
+    "4403139": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 06/10/2022",
+  "votaciones": [
+    "sil-4403139-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4403139",
+      "camara": "senado",
+      "fecha": "2022-10-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

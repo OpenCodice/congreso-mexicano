@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4381510",
+      "denominacion": "Que reforma el artículo 102 de la Ley Nacional de Ejecución Penal.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2022-08-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/08/asun_4381510_20220817_1660141296.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558594",
+      "denominacion": "Con proyecto de decreto por el que reforma el artículo 102 de la Ley Nacional de Ejecución Penal.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558594_20230425_1682438201.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598079",
+      "denominacion": "Con proyecto de decreto por el que reforma el artículo 102 de la Ley Nacional de Ejecución Penal.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598079_20230912_1682438205.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4603192",
+      "denominacion": "Que reforma el artículo 102 de la Ley Nacional de Ejecución Penal.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603192_20230919_1695161985.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma el artículo 102 de la Ley Nacional de Ejecución Penal.",
+  "id": "sil-4563116",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4563116",
+  "sources": [
+    {
+      "archivo": "fuentes/0e/0eebfef861d476f197b01387ddb47f2a4fc0a07e3cb5643ed66ca97447c67c1f.html",
+      "consultado": "2026-12-04T21:03:26Z",
+      "sha256": "0eebfef861d476f197b01387ddb47f2a4fc0a07e3cb5643ed66ca97447c67c1f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563116&Asunto=4598079"
+    },
+    {
+      "archivo": "fuentes/0d/0d7a97b2654cb67b3ffdcffd31441ed9bc32cef7d1eeff3d23fe1784f8c18e41.html",
+      "consultado": "2026-12-04T21:03:32Z",
+      "sha256": "0d7a97b2654cb67b3ffdcffd31441ed9bc32cef7d1eeff3d23fe1784f8c18e41",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598079&Seguimiento=4563116"
+    }
+  ],
+  "tramites": {
+    "4598079": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 19/09/2023",
+  "votaciones": [
+    "sil-4598079-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598079",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

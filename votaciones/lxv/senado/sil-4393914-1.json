@@ -1,0 +1,41 @@
+{
+  "asunto": "4393914",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 38
+    },
+    {
+      "option": "no",
+      "value": 61
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4390893",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4393914-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Reforma Constitucional",
+    "denominacion": "Con proyecto de decreto que reforma el párrafo primero y adiciona los párrafos tercero y cuarto al artículo Quinto Transitorio del -Decreto que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional-, publicado en el Diario Oficial de la Federación el 26 de marzo de 2019.",
+    "text": "Se rechazó admitir a discusión la moción suspensiva formulada por la Sen. Nadia Navarro Acevedo (PAN), a nombre de integrantes de su grupo parlamentario. A Favor: 38 En contra: 61 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/d0/d0ce6ef180777b8bcd8c4878a618f5c8ac1502a2d4aacf3377dfffaa9789d1fa.html",
+      "consultado": "2026-12-04T00:02:44Z",
+      "sha256": "d0ce6ef180777b8bcd8c4878a618f5c8ac1502a2d4aacf3377dfffaa9789d1fa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4393914"
+    }
+  ],
+  "start_date": "2022-09-21",
+  "votes": [],
+  "votos_publicados": false
+}

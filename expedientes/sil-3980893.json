@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3953566",
+      "denominacion": "Que deroga la fracción III del artículo 8º de la Ley Orgánica de la Administración Pública Federal.",
+      "estatus": "Publicado en DOF 05/04/2022",
+      "fecha": "2019-10-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3953566_20191029_1571848709.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3979349",
+      "denominacion": "Por el que adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos (en materia de derecho a la memoria histórica).",
+      "estatus": "Publicado en DOF 05/04/2022",
+      "fecha": "2019-12-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3979349_20191210_1575989623.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3981409",
+      "denominacion": "Con proyecto de decreto que adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública federal y de la Ley General de Archivos.",
+      "estatus": "Publicado en DOF 05/04/2022",
+      "fecha": "2019-12-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3981409_20191211_1576086608.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4311568",
+      "denominacion": "Con proyecto de decreto que adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos.",
+      "estatus": "Publicado en DOF 05/04/2022",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4311568_20220222_1645545393.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4313087",
+      "denominacion": "Con proyecto de decreto que adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos.",
+      "estatus": "Publicado en DOF 05/04/2022",
+      "fecha": "2022-02-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4313087_20220223_1645545394.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-02-23"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-02-23"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-02-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-04-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de Archivos.",
+  "id": "sil-3980893",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-04-05",
+  "seguimiento": "3980893",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d4d256a2e1b89bb73cce87ebd2ee9c188b14de4df33058b5489263cdb1116009.html",
+      "consultado": "2026-12-04T06:56:02Z",
+      "sha256": "d4d256a2e1b89bb73cce87ebd2ee9c188b14de4df33058b5489263cdb1116009",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3980893&Asunto=4313087"
+    },
+    {
+      "archivo": "fuentes/87/87065bf7e465690f290bc6fd08e1a70a48af17d66632f0c6dfbdd24fa7e27257.html",
+      "consultado": "2026-12-04T06:56:08Z",
+      "sha256": "87065bf7e465690f290bc6fd08e1a70a48af17d66632f0c6dfbdd24fa7e27257",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4313087&Seguimiento=3980893"
+    }
+  ],
+  "tramites": {
+    "4313087": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 05/04/2022",
+  "votaciones": [
+    "sil-4313087-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4313087",
+      "camara": "senado",
+      "fecha": "2022-02-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4029314",
+      "denominacion": "Que adiciona el artículo 261 del Código Penal Federal.",
+      "estatus": "Publicado en DOF 17/04/2024",
+      "fecha": "2020-04-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/04/asun_4029314_20200407_1586303990.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4302180",
+      "denominacion": "Con proyecto de decreto por el que adiciona un tercer párrafo al artículo 261 del Código Penal Federal (en materia penas referentes al delito de abuso sexual).",
+      "estatus": "Publicado en DOF 17/04/2024",
+      "fecha": "2022-02-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4302180_20220210_1644507466.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4307177",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo al artículo 261 del Código Penal Federal (en materia penas referentes al delito de abuso sexual).",
+      "estatus": "Publicado en DOF 17/04/2024",
+      "fecha": "2022-02-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4307177_20220216_1644935250.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4697241",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo al artículo 261 del Código Penal Federal (en materia de aumento de penas por el delito de abuso sexual).",
+      "estatus": "Publicado en DOF 17/04/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697241_20240207_1707319260.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4711545",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo al artículo 261 del Código Penal Federal (en materia de aumento de penas por el delito de abuso sexual).",
+      "estatus": "Publicado en DOF 17/04/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4711545_20240228_1707319267.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo al artículo 261 del Código Penal Federal (en materia de aumento de penas por el delito de abuso sexual).",
+  "id": "sil-4304498",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-04-17",
+  "seguimiento": "4304498",
+  "sources": [
+    {
+      "archivo": "fuentes/0d/0dc8797f684d4f492d7a779e37816b6b18b4bf671f1ae81a73c822ac0e279083.html",
+      "consultado": "2026-12-04T16:53:09Z",
+      "sha256": "0dc8797f684d4f492d7a779e37816b6b18b4bf671f1ae81a73c822ac0e279083",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4304498&Asunto=4711545"
+    },
+    {
+      "archivo": "fuentes/d8/d80c12bc1f5ac97a8a530e836d49c3503317fd2ea09eadd3bd71c13ecfc9460d.html",
+      "consultado": "2026-12-04T16:53:17Z",
+      "sha256": "d80c12bc1f5ac97a8a530e836d49c3503317fd2ea09eadd3bd71c13ecfc9460d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4711545&Seguimiento=4304498"
+    }
+  ],
+  "tramites": {
+    "4711545": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato..",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 69
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 69 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 17/04/2024",
+  "votaciones": [
+    "sil-4711545-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4711545",
+      "camara": "senado",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.."
+    }
+  ]
+}

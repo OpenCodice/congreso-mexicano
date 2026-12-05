@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4248464",
+      "denominacion": "Que inscribe con letras de bronce dorado, en el muro de honor del Senado de la República, la leyenda: -Al personal de salud, por sus incansables esfuerzos para combatir la pandemia por la covid-19-.",
+      "estatus": "Publicado en DOF 24/10/2022",
+      "fecha": "2021-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4248464_20211103_1635973863.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4396108",
+      "denominacion": "Por el que se inscribe con letras doradas, en el Muro de Honor del Senado de la República, la leyenda -Al personal de salud, por sus incansables esfuerzos para combatir la pandemia por la covid-19-.",
+      "estatus": "Publicado en DOF 24/10/2022",
+      "fecha": "2022-09-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4396108_20220927_1664290325.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4415010",
+      "denominacion": "Por el que se inscribe con letras doradas, en el Muro de Honor del Senado de la República, la leyenda -Al personal de salud, por sus incansables esfuerzos para combatir la pandemia por la Covid-19-.",
+      "estatus": "Publicado en DOF 24/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415010_20221018_1664290332.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-10-24"
+    }
+  ],
+  "denominacion": "Por el que se inscribe con letras doradas, en el Muro de Honor del Senado de la República, la leyenda -Al personal de salud, por sus incansables esfuerzos para combatir la pandemia por la Covid-19-.",
+  "id": "sil-4396694",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-10-24",
+  "seguimiento": "4396694",
+  "sources": [
+    {
+      "archivo": "fuentes/bd/bd4d716fd635ecc6f353d8a2cb115dec101ae63a00cb313d5e7c4335c794b4a5.html",
+      "consultado": "2026-12-04T18:16:02Z",
+      "sha256": "bd4d716fd635ecc6f353d8a2cb115dec101ae63a00cb313d5e7c4335c794b4a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4396694&Asunto=4415010"
+    },
+    {
+      "archivo": "fuentes/46/4619dff0b8fd76baac91bbf333a66697615d6351a045a0f54d46bd907cb967d1.html",
+      "consultado": "2026-12-04T18:16:08Z",
+      "sha256": "4619dff0b8fd76baac91bbf333a66697615d6351a045a0f54d46bd907cb967d1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4415010&Seguimiento=4396694"
+    }
+  ],
+  "tramites": {
+    "4415010": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 24/10/2022",
+  "votaciones": [
+    "sil-4415010-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4415010",
+      "camara": "senado",
+      "fecha": "2022-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

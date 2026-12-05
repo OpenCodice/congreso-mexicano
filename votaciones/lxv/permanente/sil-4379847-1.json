@@ -1,0 +1,41 @@
+{
+  "asunto": "4379847",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 32
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4380159",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4379847-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se ratifica el nombramiento de Amparo Eréndira Anguiano Rodríguez como Embajadora Extraordinaria y Plenipotenciaria de México ante Rumania y concurrente ante la República de Moldova.",
+    "text": "Aprobado en lo general y en lo particular A Favor: 32 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/dd/dd2efe9c8ee148a2dcdcbc94dd555be9988dde56420390dfab13787cbfe56dad.html",
+      "consultado": "2026-12-04T19:31:20Z",
+      "sha256": "dd2efe9c8ee148a2dcdcbc94dd555be9988dde56420390dfab13787cbfe56dad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4379847"
+    }
+  ],
+  "start_date": "2022-08-03",
+  "votes": [],
+  "votos_publicados": false
+}

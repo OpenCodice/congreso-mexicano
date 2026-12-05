@@ -1,0 +1,41 @@
+{
+  "asunto": "4480955",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 24
+    },
+    {
+      "option": "no",
+      "value": 1
+    },
+    {
+      "option": "abstain",
+      "value": 10
+    }
+  ],
+  "expediente_id": "sil-4481026",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4480955-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Sobre la designación de Omar Mejía Castelazo como miembro de la Junta de Gobierno del Banco de México, propuesta enviada por el Presidente de la República.",
+    "text": "Aprobado en lo general y en lo particular el nombramiento de Omar Mejía Castelazo como miembro de la Junta de Gobierno del Banco de México, propuesta enviada por el Presidente de la República. A Favor: 24 En contra: 1 Abstenciones 10"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/dc/dc3694ec0223c0ea533add3ef972aa2d52a10002dcb7f6148e5afc1bda17ace0.html",
+      "consultado": "2026-12-04T18:48:32Z",
+      "sha256": "dc3694ec0223c0ea533add3ef972aa2d52a10002dcb7f6148e5afc1bda17ace0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4480955"
+    }
+  ],
+  "start_date": "2023-01-18",
+  "votes": [],
+  "votos_publicados": false
+}

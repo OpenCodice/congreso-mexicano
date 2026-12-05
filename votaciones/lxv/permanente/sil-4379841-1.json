@@ -1,0 +1,41 @@
+{
+  "asunto": "4379841",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 30
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4380157",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4379841-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se ratifica el nombramiento de Carolina Zaragoza Flores como Embajadora Extraordinaria y Plenipotenciaria de México en Irlanda.",
+    "text": "Aprobado en lo general y en lo particular A Favor: 30 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/50/50728743185547d8a14926f8c10b3beb62860a4defb856cf398903610707d27b.html",
+      "consultado": "2026-12-04T19:30:20Z",
+      "sha256": "50728743185547d8a14926f8c10b3beb62860a4defb856cf398903610707d27b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4379841"
+    }
+  ],
+  "start_date": "2022-08-03",
+  "votes": [],
+  "votos_publicados": false
+}

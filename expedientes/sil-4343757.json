@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4297600",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Desarrollo Rural Sustentable.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297600_20220201_1643766462.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4342267",
+      "denominacion": "Que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable (con el objeto de incorporar y reconocer a los pueblos afromexicanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4342267_20220324_1648136664.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4343946",
+      "denominacion": "Que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable (con el objeto de incorporar y reconocer a los pueblos afromexicanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4343946_20220329_1648573162.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4347839",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable (con el objeto de incorporar y reconocer a los pueblos afromexicanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4347839_20220405_1649169644.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-05"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley de Desarrollo Rural Sustentable (con el objeto de incorporar y reconocer a los pueblos afromexicanos).",
+  "id": "sil-4343757",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4343757",
+  "sources": [
+    {
+      "archivo": "fuentes/8b/8b2451feb7abc13e2735bdfc4af4d89367fab300b94259fdb5338dd2b4733414.html",
+      "consultado": "2026-12-04T17:29:08Z",
+      "sha256": "8b2451feb7abc13e2735bdfc4af4d89367fab300b94259fdb5338dd2b4733414",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4343757&Asunto=4343946"
+    },
+    {
+      "archivo": "fuentes/bf/bf4df0bf87842196969e06b3e8eca9b70328bbd06fd26c78beeaf46e9d3f85dd.html",
+      "consultado": "2026-12-04T17:29:14Z",
+      "sha256": "bf4df0bf87842196969e06b3e8eca9b70328bbd06fd26c78beeaf46e9d3f85dd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4343946&Seguimiento=4343757"
+    }
+  ],
+  "tramites": {
+    "4343946": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 476
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 476 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/04/2022",
+  "votaciones": [
+    "sil-4343946-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4343946",
+      "camara": "diputados",
+      "fecha": "2022-03-29",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

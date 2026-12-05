@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4311290",
+      "denominacion": "Con el que remite el Protocolo de 2014 relativo al Convenio sobre el Trabajo Forzoso, 1930, adoptado en Ginebra, el once de junio de dos mil catorce.",
+      "estatus": "Publicado en DOF 06/05/2024",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4311290_20220222_1645547445.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4409003",
+      "denominacion": "Con proyecto de decreto que aprueba el Protocolo de 2014 relativo al Convenio sobre el Trabajo Forzoso, 1930, adoptado en Ginebra el 11 de junio de 2014.",
+      "estatus": "Publicado en DOF 06/05/2024",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409003_20221011_1665504823.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4411911",
+      "denominacion": "Con proyecto de decreto que aprueba el Protocolo de 2014 relativo al Convenio sobre el Trabajo Forzoso, 1930, adoptado en Ginebra el 11 de junio de 2014.",
+      "estatus": "Publicado en DOF 06/05/2024",
+      "fecha": "2022-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4411911_20221012_1665504824.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-11-10"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-05-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el Protocolo de 2014 relativo al Convenio sobre el Trabajo Forzoso, 1930, adoptado en Ginebra el 11 de junio de 2014.",
+  "id": "sil-4409855",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-05-06",
+  "seguimiento": "4409855",
+  "sources": [
+    {
+      "archivo": "fuentes/a5/a5724702076ae746e0044e7ef9d1cfab51c6df3725b0da8fc657c0c721b4ffd8.html",
+      "consultado": "2026-12-04T18:19:38Z",
+      "sha256": "a5724702076ae746e0044e7ef9d1cfab51c6df3725b0da8fc657c0c721b4ffd8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4409855&Asunto=4411911"
+    },
+    {
+      "archivo": "fuentes/a5/a50520b9dd45f99ba2bb3c31546bf55d2377d23fc7882bfa8fcdf8b608710e98.html",
+      "consultado": "2026-12-04T18:19:44Z",
+      "sha256": "a50520b9dd45f99ba2bb3c31546bf55d2377d23fc7882bfa8fcdf8b608710e98",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4411911&Seguimiento=4409855"
+    }
+  ],
+  "tramites": {
+    "4411911": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 06/05/2024",
+  "votaciones": [
+    "sil-4411911-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4411911",
+      "camara": "senado",
+      "fecha": "2022-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

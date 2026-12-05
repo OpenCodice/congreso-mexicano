@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4291984",
+      "denominacion": "Que reforma el artículo 6° de la Ley General del Sistema Nacional de Seguridad Pública.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4291984_20211215_1639525931.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4723205",
+      "denominacion": "Que reforma el artículo 6 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de respeto a los derechos humanos reconocidos en los tratados internacionales en los que el Estado Mexicano sea parte).",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4723205_20240320_1710962098.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4724088",
+      "denominacion": "Que reforma el artículo 6 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de respeto a los derechos humanos reconocidos en los tratados internacionales en los que el Estado Mexicano sea parte).",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-03-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4724088_20240321_1710962099.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4728840",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 6 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de respeto a los derechos humanos reconocidos en los tratados internacionales en los que el Estado Mexicano sea parte).",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-04-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4728840_20240402_1712072067.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-02"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-02"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 6 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de respeto a los derechos humanos reconocidos en los tratados internacionales en los que el Estado Mexicano sea parte).",
+  "id": "sil-4724005",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4724005",
+  "sources": [
+    {
+      "archivo": "fuentes/b4/b43be423b8d17422dd7b79f98ecfc1ad5615d0f824468b163dc7ee97ce9163f5.html",
+      "consultado": "2026-12-03T23:15:44Z",
+      "sha256": "b43be423b8d17422dd7b79f98ecfc1ad5615d0f824468b163dc7ee97ce9163f5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4724005&Asunto=4724088"
+    },
+    {
+      "archivo": "fuentes/2a/2af65fbba928b9ee84f1c7b9edbb99a7e7b59bbd002d9314039ba1b736c8dd93.html",
+      "consultado": "2026-12-03T23:16:02Z",
+      "sha256": "2af65fbba928b9ee84f1c7b9edbb99a7e7b59bbd002d9314039ba1b736c8dd93",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4724088&Seguimiento=4724005"
+    }
+  ],
+  "tramites": {
+    "4724088": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 446
+        },
+        "texto": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 446 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 02/04/2024",
+  "votaciones": [
+    "sil-4724088-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4724088",
+      "camara": "diputados",
+      "fecha": "2024-03-21",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

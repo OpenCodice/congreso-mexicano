@@ -1,0 +1,41 @@
+{
+  "asunto": "4349047",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 68
+    },
+    {
+      "option": "no",
+      "value": 39
+    },
+    {
+      "option": "abstain",
+      "value": 3
+    }
+  ],
+  "expediente_id": "sil-4286453",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4349047-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que expide la Ley de los Impuestos Generales de Importación y de Exportación.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea. A Favor: 68 En contra: 39 Abstenciones 3"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/de/de5d66e54934dd1b212c0d420de685883e1054541915cdb809482242583788f0.html",
+      "consultado": "2026-12-04T09:59:32Z",
+      "sha256": "de5d66e54934dd1b212c0d420de685883e1054541915cdb809482242583788f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4349047"
+    }
+  ],
+  "start_date": "2022-04-05",
+  "votes": [],
+  "votos_publicados": false
+}

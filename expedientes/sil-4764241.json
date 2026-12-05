@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4760831",
+      "denominacion": "Con el que remite 16 ascensos por méritos especiales.",
+      "estatus": "Turnado al Ejecutivo 03/07/2024",
+      "fecha": "2024-06-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/06/asun_4760831_20240612_1732304468.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4763670",
+      "denominacion": "Por el que se ratifican 16 propuestas de diversos grados navales por méritos especiales.",
+      "estatus": "Turnado al Ejecutivo 03/07/2024",
+      "fecha": "2024-07-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/07/asun_4763670_20240703_1720029261.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2024-06-26"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2024-07-03"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-07-03"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2024-07-03"
+    }
+  ],
+  "denominacion": "Por el que se ratifican 16 propuestas de diversos grados navales por méritos especiales.",
+  "id": "sil-4764241",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4764241",
+  "sources": [
+    {
+      "archivo": "fuentes/af/af9269b2b5b5130f7d185d79fedfb3dec8e97f9a438a46d7edf22e6e59b127d0.html",
+      "consultado": "2026-12-04T00:15:14Z",
+      "sha256": "af9269b2b5b5130f7d185d79fedfb3dec8e97f9a438a46d7edf22e6e59b127d0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4764241&Asunto=4763670"
+    },
+    {
+      "archivo": "fuentes/43/433170b8cfd59dfd7d60def6798bb39117152bc57d1e6bab5fc08e1c8b0a3493.html",
+      "consultado": "2026-12-04T00:15:20Z",
+      "sha256": "433170b8cfd59dfd7d60def6798bb39117152bc57d1e6bab5fc08e1c8b0a3493",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4763670&Seguimiento=4764241"
+    }
+  ],
+  "tramites": {
+    "4763670": [
+      {
+        "texto": "a los puntos resolutivos.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 1,
+          "yes": 29
+        },
+        "texto": "Aprobado A Favor: 29 En contra: 1 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 03/07/2024",
+  "votaciones": [
+    "sil-4763670-1"
+  ],
+  "votaciones_economicas": []
+}

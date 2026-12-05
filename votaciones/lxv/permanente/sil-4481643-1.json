@@ -1,0 +1,41 @@
+{
+  "asunto": "4481643",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 32
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4481866",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4481643-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Sobre la designación de Jorge Eduardo Navarrete López como vocal de la Junta de Gobierno del Instituto para la Protección del Ahorro Bancario, propuesta enviada por el Presidente de la República.",
+    "text": "Aprobado en lo general y en lo particular por mayoría calificada. A Favor: 32 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/09/09ab9ae73c899a5ff4b369846117015db3df692e69ac6e22883e8d0ec4284822.html",
+      "consultado": "2026-12-04T18:55:44Z",
+      "sha256": "09ab9ae73c899a5ff4b369846117015db3df692e69ac6e22883e8d0ec4284822",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4481643"
+    }
+  ],
+  "start_date": "2023-01-24",
+  "votes": [],
+  "votos_publicados": false
+}

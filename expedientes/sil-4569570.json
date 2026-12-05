@@ -1,0 +1,81 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566178",
+      "denominacion": "Por el que se pone a consideración del pleno la designación de un comisionado del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+      "estatus": "Desechado en pleno origen 27/04/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566178_20230427_1682628281.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-04-27"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2023-04-27"
+    }
+  ],
+  "denominacion": "Por el que se pone a consideración del pleno la designación de un comisionado del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+  "id": "sil-4569570",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4569570",
+  "sources": [
+    {
+      "archivo": "fuentes/21/21e45827cb7313f82bc70fa714e50239b8f8f6b567c553155a6270bf3230dd76.html",
+      "consultado": "2026-12-04T21:28:26Z",
+      "sha256": "21e45827cb7313f82bc70fa714e50239b8f8f6b567c553155a6270bf3230dd76",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4569570&Asunto=4566178"
+    },
+    {
+      "archivo": "fuentes/d6/d622a7d6d571432c0ee7bba44bf6561711fa838b664961500ff871543ef55af7.html",
+      "consultado": "2026-12-04T21:28:32Z",
+      "sha256": "d622a7d6d571432c0ee7bba44bf6561711fa838b664961500ff871543ef55af7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4566178&Seguimiento=4569570"
+    }
+  ],
+  "tramites": {
+    "4566178": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado los resolutivos del segundo al octavo del acuerdo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 67,
+          "yes": 43
+        },
+        "texto": "Se rechazó A Favor: 43 En contra: 67 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "para informar a la Junta de Coordinación Política para que realice una nueva propuesta.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 27/04/2023",
+  "votaciones": [
+    "sil-4566178-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4566178",
+      "camara": "senado",
+      "fecha": "2023-04-27",
+      "result": "pass",
+      "texto": "Aprobado los resolutivos del segundo al octavo del acuerdo."
+    }
+  ]
+}

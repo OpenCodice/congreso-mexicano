@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4286071",
+      "denominacion": "Que reforma el artículo 16 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2021-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4286071_20211209_1638908286.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4337297",
+      "denominacion": "Que adiciona el artículo 16 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4337297_20220317_1647532117.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4340995",
+      "denominacion": "Que adiciona el artículo 16 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (en materia de acceso a créditos en igualdad de oportunidades).",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340995_20220323_1648060375.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4344074",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo a la fracción IX del artículo 16 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (en materia de acceso a créditos en igualdad de oportunidades).",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4344074_20220329_1648563007.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-29"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 16 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (en materia de acceso a créditos en igualdad de oportunidades).",
+  "id": "sil-4339405",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4339405",
+  "sources": [
+    {
+      "archivo": "fuentes/76/76f21e2f9140b314ec2a1acf0453ed1ccaac293d85d827cb815740f2f7f7522c.html",
+      "consultado": "2026-12-04T17:21:32Z",
+      "sha256": "76f21e2f9140b314ec2a1acf0453ed1ccaac293d85d827cb815740f2f7f7522c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4339405&Asunto=4340995"
+    },
+    {
+      "archivo": "fuentes/56/5677d5a19cd388f62623bea2c59f27a3ff629c93f779c53e36381b6c10b9c55a.html",
+      "consultado": "2026-12-04T17:21:38Z",
+      "sha256": "5677d5a19cd388f62623bea2c59f27a3ff629c93f779c53e36381b6c10b9c55a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4340995&Seguimiento=4339405"
+    }
+  ],
+  "tramites": {
+    "4340995": [
+      {
+        "texto": "Aprobado para considerarlo suficientemente discutido en lo general y lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 450
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 450 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 29/03/2022",
+  "votaciones": [
+    "sil-4340995-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4340995",
+      "camara": "diputados",
+      "fecha": "2022-03-23",
+      "result": "pass",
+      "texto": "Aprobado para considerarlo suficientemente discutido en lo general y lo particular."
+    }
+  ]
+}

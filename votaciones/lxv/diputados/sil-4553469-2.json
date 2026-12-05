@@ -1,0 +1,41 @@
+{
+  "asunto": "4553469",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 296
+    },
+    {
+      "option": "no",
+      "value": 139
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4550654",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4553469-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquina para Elaborar Cápsulas, Tabletas y/o Comprimidos (en materia de combate al tráfico de drogas sintéticas).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 296 En contra: 139 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/38/3880c20284312de6e8159c22305e8fff078061e467023e0c752eafcf0b8362e4.html",
+      "consultado": "2026-12-04T21:56:02Z",
+      "sha256": "3880c20284312de6e8159c22305e8fff078061e467023e0c752eafcf0b8362e4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4553469"
+    }
+  ],
+  "start_date": "2023-04-24",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3904586",
+      "denominacion": "Que declara el día 29 de septiembre de cada año, como el Día Nacional del Maíz.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2019-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/09/asun_3904586_20190912_1568311307.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3911595",
+      "denominacion": "Con proyecto de decreto que declara el día 29 de septiembre de cada año, como el Día Nacional del Maíz.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2019-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/09/asun_3911595_20190919_1568990801.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3913628",
+      "denominacion": "Con proyecto de decreto que declara el día 29 de septiembre de cada año, como el Día Nacional del Maíz.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2019-09-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/09/asun_3913628_20190924_1568990802.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "3916556",
+      "denominacion": "Que declara el día 29 de septiembre de cada año como el -Día Nacional del Maíz-.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2019-09-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/09/asun_3916556_20190926_1569504583.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4623286",
+      "denominacion": "Que declara el 29 de septiembre de cada año como el -Día Nacional del Maíz-.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4623286_20231010_1696968372.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4624467",
+      "denominacion": "Que declara el 29 de septiembre de cada año como el -Día Nacional del Maíz-.",
+      "estatus": "Publicado en DOF 24/11/2023",
+      "fecha": "2023-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4624467_20231011_1696968373.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-11-24"
+    }
+  ],
+  "denominacion": "Que declara el 29 de septiembre de cada año como el -Día Nacional del Maíz-.",
+  "id": "sil-3911643",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-11-24",
+  "seguimiento": "3911643",
+  "sources": [
+    {
+      "archivo": "fuentes/b9/b9c1364bf9639c2f8fa3c7a4c515703761576b2a0afe7098a4c8f043299959aa.html",
+      "consultado": "2026-12-04T06:50:02Z",
+      "sha256": "b9c1364bf9639c2f8fa3c7a4c515703761576b2a0afe7098a4c8f043299959aa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3911643&Asunto=4624467"
+    },
+    {
+      "archivo": "fuentes/7a/7adb1e7383a735ed5754568fa5be5710ae9e5c9303e1a94953f64d679d71d062.html",
+      "consultado": "2026-12-04T06:50:08Z",
+      "sha256": "7adb1e7383a735ed5754568fa5be5710ae9e5c9303e1a94953f64d679d71d062",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4624467&Seguimiento=3911643"
+    }
+  ],
+  "tramites": {
+    "4624467": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 1,
+          "yes": 403
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 403 En contra: 1 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 24/11/2023",
+  "votaciones": [
+    "sil-4624467-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4624467",
+      "camara": "diputados",
+      "fecha": "2023-10-11",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

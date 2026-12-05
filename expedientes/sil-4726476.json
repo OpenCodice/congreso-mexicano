@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4427044",
+      "denominacion": "Que declara el Día Nacional del Envejecimiento Saludable.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4427044_20221103_1667496722.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4725146",
+      "denominacion": "Con proyecto de decreto que declara la el 14 de diciembre de cada año como el -Día del Envejecimiento Saludable-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-03-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4725146_20240321_1711035436.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747063",
+      "denominacion": "Con proyecto de decreto que declara el 14 de diciembre de cada año como el -Día del Envejecimiento Saludable-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747063_20240422_1711035446.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4751613",
+      "denominacion": "Por el que se declara el 14 de diciembre de cada año como el -Día Nacional del Envejecimiento Saludable-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4751613_20240424_1714030217.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-24"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-24"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 14 de diciembre de cada año como el -Día del Envejecimiento Saludable-.",
+  "id": "sil-4726476",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4726476",
+  "sources": [
+    {
+      "archivo": "fuentes/bc/bc63f29a8b587ea852632c11af48e157af15d0340dd1eae1cfb6bc6f0c896084.html",
+      "consultado": "2026-12-03T23:20:44Z",
+      "sha256": "bc63f29a8b587ea852632c11af48e157af15d0340dd1eae1cfb6bc6f0c896084",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4726476&Asunto=4747063"
+    },
+    {
+      "archivo": "fuentes/b7/b777431ff03d9c497ffb722cb8dd112d4491beb7071a0a82ab396c73e036a9e6.html",
+      "consultado": "2026-12-03T23:21:02Z",
+      "sha256": "b777431ff03d9c497ffb722cb8dd112d4491beb7071a0a82ab396c73e036a9e6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747063&Seguimiento=4726476"
+    }
+  ],
+  "tramites": {
+    "4747063": [
+      {
+        "texto": "Aprobado únicamente al encabezado.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 90
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 24/04/2024",
+  "votaciones": [
+    "sil-4747063-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747063",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado únicamente al encabezado."
+    }
+  ]
+}

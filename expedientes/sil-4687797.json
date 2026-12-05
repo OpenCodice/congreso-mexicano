@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4545710",
+      "denominacion": "Que inscribe con letras doradas en el Muro de Honor del Salón de Sesiones del Senado de la República el nombre del Senador Heberto Castillo Martínez.",
+      "estatus": "Publicado en DOF 21/12/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4545710_20230414_1680108431.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4682141",
+      "denominacion": "Con proyecto de decreto por el que inscribe con letras doradas, en el Muro de Honor del Senado de la República, el nombre de -Heberto Castillo Martínez-.",
+      "estatus": "Publicado en DOF 21/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4682141_20231213_1702486180.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4688680",
+      "denominacion": "Con proyecto de decreto por el que inscribe con letras doradas, en el Muro de Honor del Senado de la República, el nombre de -Heberto Castillo Martínez-.",
+      "estatus": "Publicado en DOF 21/12/2023",
+      "fecha": "2023-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4688680_20231214_1702486181.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-14"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-14"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-12-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que inscribe con letras doradas, en el Muro de Honor del Senado de la República, el nombre de -Heberto Castillo Martínez-.",
+  "id": "sil-4687797",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-21",
+  "seguimiento": "4687797",
+  "sources": [
+    {
+      "archivo": "fuentes/93/93c0c975854bccbd5400c21daa2f68c4706960ec1ffd1c4af3cb33a2b13799b5.html",
+      "consultado": "2026-12-04T23:07:14Z",
+      "sha256": "93c0c975854bccbd5400c21daa2f68c4706960ec1ffd1c4af3cb33a2b13799b5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687797&Asunto=4688680"
+    },
+    {
+      "archivo": "fuentes/f6/f6269af89f1f6ee5e961ad8e47b5209e6bee78825e0e932cb3ce5f0d784ca770.html",
+      "consultado": "2026-12-04T23:07:20Z",
+      "sha256": "f6269af89f1f6ee5e961ad8e47b5209e6bee78825e0e932cb3ce5f0d784ca770",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4688680&Seguimiento=4687797"
+    }
+  ],
+  "tramites": {
+    "4688680": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 65
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 65 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 21/12/2023",
+  "votaciones": [
+    "sil-4688680-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4688680",
+      "camara": "senado",
+      "fecha": "2023-12-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

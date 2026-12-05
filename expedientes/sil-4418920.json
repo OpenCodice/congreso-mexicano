@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4336108",
+      "denominacion": "Que reforma y adiciona diversas disposiciones del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 11/11/2022",
+      "fecha": "2022-03-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4336108_20220316_1647525380.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4417988",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 11/11/2022",
+      "fecha": "2022-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4417988_20221019_1666181949.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4431965",
+      "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Reglamento del Senado de la República (para fomentar el uso de medios electrónicos y digitales).",
+      "estatus": "Publicado en DOF 11/11/2022",
+      "fecha": "2022-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4431965_20221104_1667495228.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-11-11"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones del Reglamento del Senado de la República (para fomentar el uso de medios electrónicos y digitales).",
+  "id": "sil-4418920",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-11-11",
+  "seguimiento": "4418920",
+  "sources": [
+    {
+      "archivo": "fuentes/dc/dc3758c7e3d41fdd7e12e51aaf5edf8dd564e42962388661fa9c1b64e0ed0ed9.html",
+      "consultado": "2026-12-04T18:24:08Z",
+      "sha256": "dc3758c7e3d41fdd7e12e51aaf5edf8dd564e42962388661fa9c1b64e0ed0ed9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4418920&Asunto=4431965"
+    },
+    {
+      "archivo": "fuentes/4f/4f18050e9d0960138d9ef460be55f9df2f0ba0242a93a807354919ec2eba9adb.html",
+      "consultado": "2026-12-04T18:24:14Z",
+      "sha256": "4f18050e9d0960138d9ef460be55f9df2f0ba0242a93a807354919ec2eba9adb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4431965&Seguimiento=4418920"
+    }
+  ],
+  "tramites": {
+    "4431965": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 77
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 77 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 11/11/2022",
+  "votaciones": [
+    "sil-4431965-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4431965",
+      "camara": "senado",
+      "fecha": "2022-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4579646",
+      "denominacion": "Que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera.",
+      "estatus": "Publicado en DOF 27/05/2024",
+      "fecha": "2023-06-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/06/asun_4579646_20230621_1687364885.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4666344",
+      "denominacion": "Que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera (en materia de actualización de denominaciones de dependencias).",
+      "estatus": "Publicado en DOF 27/05/2024",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4666344_20231128_1701202487.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4671348",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera (en materia de actualización de denominaciones de dependencias).",
+      "estatus": "Publicado en DOF 27/05/2024",
+      "fecha": "2023-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4671348_20231129_1701305793.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4736819",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera (en materia de actualización de denominaciones de dependencias).",
+      "estatus": "Publicado en DOF 27/05/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4736819_20240409_1712670508.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4739662",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera (en materia de actualización de denominaciones de dependencias).",
+      "estatus": "Publicado en DOF 27/05/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4739662_20240410_1712670509.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-05-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 23 y 24 de la Ley de Inversión Extranjera (en materia de actualización de denominaciones de dependencias).",
+  "id": "sil-4668576",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-05-27",
+  "seguimiento": "4668576",
+  "sources": [
+    {
+      "archivo": "fuentes/17/175c1fa7443884fe6a407f8a2acb12a52c9986cc7d5d0fad8809de7316b9ccd7.html",
+      "consultado": "2026-12-04T23:03:14Z",
+      "sha256": "175c1fa7443884fe6a407f8a2acb12a52c9986cc7d5d0fad8809de7316b9ccd7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4668576&Asunto=4739662"
+    },
+    {
+      "archivo": "fuentes/3a/3aee0cc2d3d16bdde112b4ffdaa8c5140614be6e4566166d0e1f0ecfd4643353.html",
+      "consultado": "2026-12-04T23:03:20Z",
+      "sha256": "3aee0cc2d3d16bdde112b4ffdaa8c5140614be6e4566166d0e1f0ecfd4643353",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4739662&Seguimiento=4668576"
+    }
+  ],
+  "tramites": {
+    "4739662": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 27/05/2024",
+  "votaciones": [
+    "sil-4739662-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4739662",
+      "camara": "senado",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

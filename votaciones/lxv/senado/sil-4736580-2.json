@@ -1,0 +1,41 @@
+{
+  "asunto": "4736580",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 67
+    },
+    {
+      "option": "no",
+      "value": 13
+    },
+    {
+      "option": "abstain",
+      "value": 12
+    }
+  ],
+  "expediente_id": "sil-4665248",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4736580-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 253 de la Ley del Seguro Social (en materia de patrimonio institucional del IMSS).",
+    "text": "Aprobado en lo general y en lo particular A Favor: 67 En contra: 13 Abstenciones 12"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a34378ee7933642d07514362cf6a824d3f72b08b9e675dbab64e2a6d1011138a.html",
+      "consultado": "2026-12-04T23:00:44Z",
+      "sha256": "a34378ee7933642d07514362cf6a824d3f72b08b9e675dbab64e2a6d1011138a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4736580"
+    }
+  ],
+  "start_date": "2024-04-09",
+  "votes": [],
+  "votos_publicados": false
+}

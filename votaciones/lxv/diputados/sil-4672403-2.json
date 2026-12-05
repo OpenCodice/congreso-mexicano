@@ -1,0 +1,41 @@
+{
+  "asunto": "4672403",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 211
+    },
+    {
+      "option": "no",
+      "value": 152
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4668583",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4672403-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona los artículos 28 y 243 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos (en materia de pago de correspondencia del PJF).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 211 En contra: 152 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00a10cf303be8a3f7bb6bb2f72ffbfb0b35e7659518ed7c554ca08243f6560ab.html",
+      "consultado": "2026-12-04T23:28:14Z",
+      "sha256": "00a10cf303be8a3f7bb6bb2f72ffbfb0b35e7659518ed7c554ca08243f6560ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4672403"
+    }
+  ],
+  "start_date": "2023-12-05",
+  "votes": [],
+  "votos_publicados": false
+}

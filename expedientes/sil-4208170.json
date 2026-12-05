@@ -1,0 +1,132 @@
+{
+  "asuntos": [
+    {
+      "clave": "4207948",
+      "denominacion": "Que expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen 05/10/2021",
+      "fecha": "2021-09-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4207948_20210901_1630569498.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4209307",
+      "denominacion": "Con proyecto de decreto por el que se expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen 05/10/2021",
+      "fecha": "2021-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4209307_20210902_1630610478.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4211073",
+      "denominacion": "Con Proyecto de Decreto que expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen 05/10/2021",
+      "fecha": "2021-09-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4211073_20210907_1631044738.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4214421",
+      "denominacion": "Con Proyecto de decreto que expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen 05/10/2021",
+      "fecha": "2021-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4214421_20210913_1631647156.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4226982",
+      "denominacion": "Que expide la Ley Federal de Juicio Político y Declaración de Procedencia, que devuelve para los efectos de la Fracción E del artículo 72 Constitucional.",
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen 05/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226982_20211005_1633443668.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Aprobado con modificaciones en revisora",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Devuelto a origen",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Minuta recibida en origen",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de Cámara de Origen",
+      "fecha": "2021-10-05"
+    }
+  ],
+  "denominacion": "Con Proyecto de decreto que expide la Ley Federal de Juicio Político y Declaración de Procedencia.",
+  "id": "sil-4208170",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4208170",
+  "sources": [
+    {
+      "archivo": "fuentes/a4/a48e07c0c0221c6ac29b749931072a7ebdfb2dea5ce4f3a874a9494afe4a542f.html",
+      "consultado": "2026-12-04T08:12:08Z",
+      "sha256": "a48e07c0c0221c6ac29b749931072a7ebdfb2dea5ce4f3a874a9494afe4a542f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4208170&Asunto=4214421"
+    },
+    {
+      "archivo": "fuentes/d0/d02479638df9db8ab445e33cadab38e667544c7b865c55b6ae5f8594f988b0cd.html",
+      "consultado": "2026-12-04T08:12:14Z",
+      "sha256": "d02479638df9db8ab445e33cadab38e667544c7b865c55b6ae5f8594f988b0cd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4214421&Seguimiento=4208170"
+    }
+  ],
+  "tramites": {
+    "4214421": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado modificaciones al dictamen formuladas por las comisiones dictaminadoras.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 106
+        },
+        "texto": "Aprobado en lo general y en lo particular con las modificaciones formuladas por las comisiones dictaminadoras y admitidas por la asamblea. A Favor: 106 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para los efectos de la fracción e) del artículo 72 constitucional.",
+        "tipo": "Se devuelve a la Cámara de Diputados"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de Cámara de Origen Pendiente 05/10/2021",
+  "votaciones": [
+    "sil-4214421-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4214421",
+      "camara": "senado",
+      "fecha": "2021-09-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    },
+    {
+      "asunto": "4214421",
+      "camara": "senado",
+      "fecha": "2021-09-13",
+      "result": "pass",
+      "texto": "Aprobado modificaciones al dictamen formuladas por las comisiones dictaminadoras."
+    }
+  ]
+}

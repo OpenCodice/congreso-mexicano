@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4001768",
+      "denominacion": "Que reforma y adiciona diversas disposiciones a la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2020-02-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4001768_20200218_1582057366.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4235211",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de cardiopatías).",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4235211_20211014_1634221704.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4239249",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de cardiopatías).",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239249_20211018_1634221705.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4244885",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de cardiopatía.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4244885_20211026_1635279684.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-26"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-26"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de cardiopatías).",
+  "id": "sil-4236039",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4236039",
+  "sources": [
+    {
+      "archivo": "fuentes/14/142eb79721496444ab499149d969884a200b01058d077b23e016db9401b1f19b.html",
+      "consultado": "2026-12-04T08:55:01Z",
+      "sha256": "142eb79721496444ab499149d969884a200b01058d077b23e016db9401b1f19b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4236039&Asunto=4239249"
+    },
+    {
+      "archivo": "fuentes/69/6934bd00b25695a5deb38367d18c9412dbb01a91c3019eb0eee925ffc7d6cd49.html",
+      "consultado": "2026-12-04T08:55:07Z",
+      "sha256": "6934bd00b25695a5deb38367d18c9412dbb01a91c3019eb0eee925ffc7d6cd49",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4239249&Seguimiento=4236039"
+    }
+  ],
+  "tramites": {
+    "4239249": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 26/10/2021",
+  "votaciones": [
+    "sil-4239249-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4239249",
+      "camara": "senado",
+      "fecha": "2021-10-19",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

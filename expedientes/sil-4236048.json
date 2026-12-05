@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4135961",
+      "denominacion": "Que adiciona una fracción XVI ter al artículo 3º de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/02/asun_4135961_20210209_1612878426.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4235219",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XVI Ter al artículo 3° de la Ley General de Salud (sobre la detección de cáncer en la infancia y la adolescencia).",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4235219_20211014_1634221732.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4239257",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XVI Ter al artículo 3° de la Ley General de Salud (sobre la detección de cáncer en la infancia y la adolescencia).",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239257_20211018_1634221733.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4244902",
+      "denominacion": "Que adiciona la fracción XVI Ter al artículo 3o. de la Ley General de Salud, (sobre la detección de cáncer en la infancia y la adolescencia).",
+      "estatus": "Pendiente en comisión(es) de revisora 26/10/2021",
+      "fecha": "2021-10-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4244902_20211026_1635279846.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-19"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-26"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-26"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción XVI Ter al artículo 3° de la Ley General de Salud (sobre la detección de cáncer en la infancia y la adolescencia).",
+  "id": "sil-4236048",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4236048",
+  "sources": [
+    {
+      "archivo": "fuentes/d8/d8824c8ed188253319bd5cc9f028b4f0c0a484ad4e3891102f94fdbc06c94a9a.html",
+      "consultado": "2026-12-04T08:56:14Z",
+      "sha256": "d8824c8ed188253319bd5cc9f028b4f0c0a484ad4e3891102f94fdbc06c94a9a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4236048&Asunto=4239257"
+    },
+    {
+      "archivo": "fuentes/2c/2c003222a8e6e3d7b94fba9fb02e5612a29122eccf66eb3ea31e37318bf0d2d8.html",
+      "consultado": "2026-12-04T08:56:20Z",
+      "sha256": "2c003222a8e6e3d7b94fba9fb02e5612a29122eccf66eb3ea31e37318bf0d2d8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4239257&Seguimiento=4236048"
+    }
+  ],
+  "tramites": {
+    "4239257": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 26/10/2021",
+  "votaciones": [
+    "sil-4239257-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4239257",
+      "camara": "senado",
+      "fecha": "2021-10-19",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

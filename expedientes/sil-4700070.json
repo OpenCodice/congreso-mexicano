@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4474669",
+      "denominacion": "Que adiciona los artículos 192, 192 Quáter y 420 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4474669_20221215_1662162819.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4603962",
+      "denominacion": "Que reforma el artículo 192 Quáter de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603962_20230919_1695156242.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4680645",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General de Salud en materia de centros de rehabilitación.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4680645_20231212_1707421069.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4698563",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud en materia de centros de rehabilitación.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4698563_20240208_1707413471.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4700323",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700323_20240213_1707835040.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-13"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud en materia de centros de rehabilitación.",
+  "id": "sil-4700070",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4700070",
+  "sources": [
+    {
+      "archivo": "fuentes/34/34d7910a4871fb0651acb5a4dbb45515f5a92aa09b1f7de286e9eadc2144b49f.html",
+      "consultado": "2026-12-03T22:18:02Z",
+      "sha256": "34d7910a4871fb0651acb5a4dbb45515f5a92aa09b1f7de286e9eadc2144b49f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4700070&Asunto=4698563"
+    },
+    {
+      "archivo": "fuentes/ce/ce376e664aaabbfa93fdc4d216a8e682eb4639fb7a8c8a487b650cde7be90ff0.html",
+      "consultado": "2026-12-03T22:18:08Z",
+      "sha256": "ce376e664aaabbfa93fdc4d216a8e682eb4639fb7a8c8a487b650cde7be90ff0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4698563&Seguimiento=4700070"
+    }
+  ],
+  "tramites": {
+    "4698563": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 451
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 451 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/02/2024",
+  "votaciones": [
+    "sil-4698563-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4698563",
+      "camara": "diputados",
+      "fecha": "2024-02-08",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

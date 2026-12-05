@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4427038",
+      "denominacion": "Para inscribir en el muro de honor de Senado de la República la leyenda: -General Felipe Ángeles. Estratega, leal, patriota y revolucionario-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4427038_20221103_1667495121.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547086",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -General Felipe Ángeles, patriota leal y revolucionario-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547086_20230418_1681830270.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558680",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -General Felipe Ángeles, patriota leal y revolucionario-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558680_20230425_1681830271.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -General Felipe Ángeles, patriota leal y revolucionario-.",
+  "id": "sil-4549533",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-03",
+  "seguimiento": "4549533",
+  "sources": [
+    {
+      "archivo": "fuentes/05/050ab45707bcf6f9b0ea17e330f610cb056d330a341301c228395828a31e74f0.html",
+      "consultado": "2026-12-04T21:54:26Z",
+      "sha256": "050ab45707bcf6f9b0ea17e330f610cb056d330a341301c228395828a31e74f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549533&Asunto=4558680"
+    },
+    {
+      "archivo": "fuentes/46/467dcb55859765b878eaa938bca9828c67b6ac1dfda68f634367d9cc36b2e328.html",
+      "consultado": "2026-12-04T21:54:32Z",
+      "sha256": "467dcb55859765b878eaa938bca9828c67b6ac1dfda68f634367d9cc36b2e328",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558680&Seguimiento=4549533"
+    }
+  ],
+  "tramites": {
+    "4558680": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 03/05/2023",
+  "votaciones": [
+    "sil-4558680-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558680",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

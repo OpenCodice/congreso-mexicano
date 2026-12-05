@@ -1,0 +1,116 @@
+{
+  "asuntos": [
+    {
+      "clave": "4333544",
+      "denominacion": "Que propone la inscripción con letras doradas en el muro de honor del Senado de la República la leyenda: -el sitio de Cuautla, 72 días de lucha-, en virtud de que el 2 de mayo de 2022, se conmemoran 210 de años de este hecho trascendental para el movimiento por la Independencia de México.",
+      "estatus": "Publicado en DOF 10/10/2022",
+      "fecha": "2022-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4333544_20220315_1645628232.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387847",
+      "denominacion": "Con proyecto de decreto que inscribe con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Sitio de Cuautla, 72 días de lucha-.",
+      "estatus": "Publicado en DOF 10/10/2022",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387847_20220908_1662665978.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4403143",
+      "denominacion": "Con proyecto de decreto que inscribe con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Sitio de Cuautla, 72 días de lucha-.",
+      "estatus": "Publicado en DOF 10/10/2022",
+      "fecha": "2022-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4403143_20221004_1662665983.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-10-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-10-10"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Sitio de Cuautla, 72 días de lucha-.",
+  "id": "sil-4388563",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-10-10",
+  "seguimiento": "4388563",
+  "sources": [
+    {
+      "archivo": "fuentes/cd/cdc809cdb052cc3c1975cec9d657f34bbaec6a6572a8a4c25065de601558c991.html",
+      "consultado": "2026-12-04T18:11:02Z",
+      "sha256": "cdc809cdb052cc3c1975cec9d657f34bbaec6a6572a8a4c25065de601558c991",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4388563&Asunto=4403143"
+    },
+    {
+      "archivo": "fuentes/3f/3fc73d2d3e983c3da989bed1381419df238ef58da1e828cbc3a87f52a90f2a0e.html",
+      "consultado": "2026-12-04T18:11:08Z",
+      "sha256": "3fc73d2d3e983c3da989bed1381419df238ef58da1e828cbc3a87f52a90f2a0e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4403143&Seguimiento=4388563"
+    }
+  ],
+  "tramites": {
+    "4403143": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado considerarse suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 107
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 107 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 10/10/2022",
+  "votaciones": [
+    "sil-4403143-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4403143",
+      "camara": "senado",
+      "fecha": "2022-10-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    },
+    {
+      "asunto": "4403143",
+      "camara": "senado",
+      "fecha": "2022-10-04",
+      "result": "pass",
+      "texto": "Aprobado considerarse suficientemente discutido."
+    }
+  ]
+}

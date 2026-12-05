@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4562910",
+      "denominacion": "Que reforma el artículo 83 de la Ley General de Pesca y Acuacultura Sustentables.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4562910_20230426_1682617518.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4593293",
+      "denominacion": "Que reforma el artículo 83 de la Ley General de Pesca y Acuacultura Sustentables (en materia de precisiones sobre la Carta Nacional Acuícola).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593293_20230905_1693937243.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4595325",
+      "denominacion": "Que reforma el artículo 83 de la Ley General de Pesca y Acuacultura Sustentables (en materia de precisiones sobre la Carta Nacional Acuícola).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4595325_20230906_1694030856.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4596493",
+      "denominacion": "Con proyecto de decreto que reforma el segundo párrafo del artículo 83 de la Ley General de Pesca y Acuacultura Sustentables (en materia de precisiones sobre la Carta Nacional Acuícola).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4596493_20230912_1694530071.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-12"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 83 de la Ley General de Pesca y Acuacultura Sustentables (en materia de precisiones sobre la Carta Nacional Acuícola).",
+  "id": "sil-4594919",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4594919",
+  "sources": [
+    {
+      "archivo": "fuentes/99/99aa3432676816660c6d48eb77ac703847a7d44fc6e4ea8d69d55a1a3f00019f.html",
+      "consultado": "2026-12-03T22:53:08Z",
+      "sha256": "99aa3432676816660c6d48eb77ac703847a7d44fc6e4ea8d69d55a1a3f00019f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4594919&Asunto=4595325"
+    },
+    {
+      "archivo": "fuentes/f0/f0a47d205271758bc4fe6486990a590bee30fcd83415d7e72d4f9f9cf1d23eef.html",
+      "consultado": "2026-12-03T22:53:14Z",
+      "sha256": "f0a47d205271758bc4fe6486990a590bee30fcd83415d7e72d4f9f9cf1d23eef",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4595325&Seguimiento=4594919"
+    }
+  ],
+  "tramites": {
+    "4595325": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 424
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 424 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/09/2023",
+  "votaciones": [
+    "sil-4595325-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4595325",
+      "camara": "diputados",
+      "fecha": "2023-09-06",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

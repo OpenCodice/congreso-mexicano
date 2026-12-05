@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4357528",
+      "denominacion": "Que reforma el artículo 97 de la Ley de la Guardia Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4357528_20220426_1647444873.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4367748",
+      "denominacion": "Que reforma los artículos 5, 9, 89 y 92 de la Ley de la Guardia Nacional; y, 7 y 142 de la Ley General del Sistema Nacional de Seguridad Pública.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2022-05-31",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/05/asun_4367748_20220531_1654008884.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564957",
+      "denominacion": "Con proyecto de decreto que reforma la fracción IX del artículo 97 de la Ley de la Guardia Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564957_20230427_1682608817.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637623",
+      "denominacion": "Con proyecto de decreto que reforma la fracción IX del artículo 97 de la Ley de la Guardia Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637623_20231025_1682608899.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641080",
+      "denominacion": "Que reforma la fracción IX del artículo 97 de la Ley de la Guardia Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641080_20231030_1698691186.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción IX del artículo 97 de la Ley de la Guardia Nacional.",
+  "id": "sil-4567604",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4567604",
+  "sources": [
+    {
+      "archivo": "fuentes/1a/1a6d39d828f2ad0a9413431537993c6f6fd0064e4454760aaefe929879c71d28.html",
+      "consultado": "2026-12-04T21:22:19Z",
+      "sha256": "1a6d39d828f2ad0a9413431537993c6f6fd0064e4454760aaefe929879c71d28",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567604&Asunto=4637623"
+    },
+    {
+      "archivo": "fuentes/b8/b8f591d7d7283115c192a34941266c066d82d40810a8261eb77ffc88061a9836.html",
+      "consultado": "2026-12-04T21:22:25Z",
+      "sha256": "b8f591d7d7283115c192a34941266c066d82d40810a8261eb77ffc88061a9836",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637623&Seguimiento=4567604"
+    }
+  ],
+  "tramites": {
+    "4637623": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 1,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 91 En contra: 1 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4637623-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637623",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

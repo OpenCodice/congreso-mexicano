@@ -1,0 +1,111 @@
+{
+  "asuntos": [
+    {
+      "clave": "4671544",
+      "denominacion": "Con la que remite una nueva terna para la designación de una ministra de la Suprema Corte de Justicia de la Nación, que cubrirá la vacante del ministro Arturo Zaldívar Lelo de Larrea. La terna está integrada por: Bertha María Alcalde Luján, Lenia Batres Guadarrama y María Eréndira Cruz Villegas Fuentes.",
+      "estatus": "Desechado en pleno origen 13/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4671544_20231205_1701793088.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4687904",
+      "denominacion": "Por el que pronuncia sobre los requisitos de elegibilidad e idoneidad de las personas que integran la terna presentada por el titular del Ejecutivo Federal para ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación.",
+      "estatus": "Desechado en pleno origen 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4687904_20231213_1706899989.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Por el que pronuncia sobre los requisitos de elegibilidad e idoneidad de las personas que integran la terna presentada por el titular del Ejecutivo Federal para ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación.",
+  "id": "sil-4687955",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4687955",
+  "sources": [
+    {
+      "archivo": "fuentes/86/862a7ab809455c3abbdbe0f7bf9ed23190368eedc023c4046fcd7ece2df273ab.html",
+      "consultado": "2026-12-04T23:12:08Z",
+      "sha256": "862a7ab809455c3abbdbe0f7bf9ed23190368eedc023c4046fcd7ece2df273ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687955&Asunto=4687904"
+    },
+    {
+      "archivo": "fuentes/41/418f836ac4c5634c0517a658bd6430b02a96aa2a208604c9f60d9fda513b0aa0.html",
+      "consultado": "2026-12-04T23:12:14Z",
+      "sha256": "418f836ac4c5634c0517a658bd6430b02a96aa2a208604c9f60d9fda513b0aa0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4687904&Seguimiento=4687955"
+    }
+  ],
+  "tramites": {
+    "4687904": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 38,
+          "yes": 73
+        },
+        "texto": "Aprobado la idoneidad de las integrantes de la terna a ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación: Bertha María Alcalde Luján, Lenia Batres Guadarrama y María Eréndira Cruz Villegas Fuentes. A Favor: 73 En contra: 38 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 46,
+          "yes": 33
+        },
+        "texto": "Se rechazó emitieron 29 votos a favor de Bertha María Alcalde Luján; 33 votos a favor de Lenia Batres Guadarrama; 12 votos a favor de María Eréndira Cruz Villegas Fuentes; 1 voto nulo; y, 46 votos en contra de la terna, de un total de 121 votos. A Favor: 33 En contra: 46 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 46,
+          "yes": 54
+        },
+        "texto": "Se rechazó segunda votación por cédula se emitieron 16 votos a favor de Bertha María Alcalde Luján, 54 votos a favor de Lenia Batres Guadarrama, 2 votos a favor de María Eréndira Cruz Villegas Fuentes; 3 votos nulo; y, 46 votos en contra de la terna, de un total de 121 votos A Favor: 54 En contra: 46 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "para ordenar la comunicación de los resultados de la votación con el objeto de informar al Ejecutivo Federal, a efecto de que designe a la persona que ocupará el cargo de ministra de la Suprema Corte de Justicia de la Nación.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 13/12/2023",
+  "votaciones": [
+    "sil-4687904-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4687904",
+      "camara": "senado",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4299107",
+      "denominacion": "Con el que remite el Informe Anual de Actividades de la Guardia Nacional, correspondiente al año 2021.",
+      "estatus": "Publicado en DOF 22/04/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4299107_20220202_1643920187.pdf",
+      "tipo": "Informe"
+    },
+    {
+      "clave": "4333851",
+      "denominacion": "Con proyecto de decreto que aprueba el Informe que presenta el Ejecutivo Federal de las actividades desarrolladas por la Guardia Nacional durante el año inmediato anterior.",
+      "estatus": "Publicado en DOF 22/04/2022",
+      "fecha": "2022-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4333851_20220315_1647359058.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4355624",
+      "denominacion": "Con proyecto de decreto por el que se aprueba el Informe que presenta el Ejecutivo Federal de las actividades desarrolladas por la Guardia Nacional durante el año inmediato anterior.",
+      "estatus": "Publicado en DOF 22/04/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355624_20220420_1650386653.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-04-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que se aprueba el Informe que presenta el Ejecutivo Federal de las actividades desarrolladas por la Guardia Nacional durante el año inmediato anterior.",
+  "id": "sil-4334787",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-04-22",
+  "seguimiento": "4334787",
+  "sources": [
+    {
+      "archivo": "fuentes/8c/8cc62ab030cd146a0c59f85e15300ab8f52925f51ad9815c61fafb3dd57f7329.html",
+      "consultado": "2026-12-04T17:14:20Z",
+      "sha256": "8cc62ab030cd146a0c59f85e15300ab8f52925f51ad9815c61fafb3dd57f7329",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4334787&Asunto=4355624"
+    },
+    {
+      "archivo": "fuentes/15/15c5b869b0a1abc65281614a3c29eeec284ecd2799a26336a969a3a99cfda667.html",
+      "consultado": "2026-12-04T17:14:26Z",
+      "sha256": "15c5b869b0a1abc65281614a3c29eeec284ecd2799a26336a969a3a99cfda667",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4355624&Seguimiento=4334787"
+    }
+  ],
+  "tramites": {
+    "4355624": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "para integrar al Diario de los Debates la intervención del grupo parlamentario del PVEM.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 38,
+          "yes": 70
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 70 En contra: 38 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/04/2022",
+  "votaciones": [
+    "sil-4355624-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4355624",
+      "camara": "senado",
+      "fecha": "2022-04-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

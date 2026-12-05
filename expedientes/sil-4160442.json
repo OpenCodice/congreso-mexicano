@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4020216",
+      "denominacion": "Que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas.",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2020-03-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4020216_20200318_1584565597.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4158091",
+      "denominacion": "Que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas (en materia de intérpretes o traductores lingüísticos para víctimas).",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4158091_20210323_1616521415.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4161591",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas (en materia de intérpretes o traductores lingüísticos para víctimas).",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-03-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4161591_20210325_1616682823.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4282840",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas (en materia de intérpretes o traductores lingüísticos para víctimas)",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4282840_20211207_1638897683.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4287865",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas (en materia de intérpretes o traductores lingüísticos para víctimas).",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4287865_20211213_1638897685.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-02-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 166, 168 y 170 de la Ley General de Víctimas (en materia de intérpretes o traductores lingüísticos para víctimas).",
+  "id": "sil-4160442",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-02-18",
+  "seguimiento": "4160442",
+  "sources": [
+    {
+      "archivo": "fuentes/48/48c46818ccbeaf82fb89e7abfa76d02130a2e19eb202c8bbe3876ecb4caa3273.html",
+      "consultado": "2026-12-04T08:00:26Z",
+      "sha256": "48c46818ccbeaf82fb89e7abfa76d02130a2e19eb202c8bbe3876ecb4caa3273",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4160442&Asunto=4287865"
+    },
+    {
+      "archivo": "fuentes/e5/e5b46f981adf9d902c915499fb4c3c0fffba19aa7181a526330a652e6ba7421e.html",
+      "consultado": "2026-12-04T08:00:32Z",
+      "sha256": "e5b46f981adf9d902c915499fb4c3c0fffba19aa7181a526330a652e6ba7421e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4287865&Seguimiento=4160442"
+    }
+  ],
+  "tramites": {
+    "4287865": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/02/2022",
+  "votaciones": [
+    "sil-4287865-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4287865",
+      "camara": "senado",
+      "fecha": "2021-12-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

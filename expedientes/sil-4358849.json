@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4318835",
+      "denominacion": "Por el que remite nombramiento en favor de Carlos Miguel Aysa González como Embajador Extraordinario y Plenipotenciario de México en la República Dominicana.",
+      "estatus": "Toma de protesta 26/04/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4318835_20220301_1646150063.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4358499",
+      "denominacion": "Por el que se ratifica el nombramiento en favor de Carlos Miguel Aysa González como Embajador Extraordinario y Plenipotenciario de México en la República Dominicana.",
+      "estatus": "Toma de protesta 26/04/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358499_20220426_1650993316.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-04-25"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-04-26"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento en favor de Carlos Miguel Aysa González como Embajador Extraordinario y Plenipotenciario de México en la República Dominicana.",
+  "id": "sil-4358849",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4358849",
+  "sources": [
+    {
+      "archivo": "fuentes/b9/b9e6a5d0e4ea8b4ed26a5c358a4f76dbd09d87f7de8e3836c14f4942b73a5e3f.html",
+      "consultado": "2026-12-04T19:24:37Z",
+      "sha256": "b9e6a5d0e4ea8b4ed26a5c358a4f76dbd09d87f7de8e3836c14f4942b73a5e3f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4358849&Asunto=4358499"
+    },
+    {
+      "archivo": "fuentes/ea/ea1329918f0edf1a51b5f20c875c337597b5eed5fcd843313d5e08267bd987af.html",
+      "consultado": "2026-12-04T19:24:43Z",
+      "sha256": "ea1329918f0edf1a51b5f20c875c337597b5eed5fcd843313d5e08267bd987af",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358499&Seguimiento=4358849"
+    }
+  ],
+  "tramites": {
+    "4358499": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 44,
+          "yes": 64
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 64 En contra: 44 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Carlos Miguel Aysa González como Embajador Extraordinario y Plenipotenciario de México en la República Dominicana.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 26/04/2022",
+  "votaciones": [
+    "sil-4358499-1"
+  ],
+  "votaciones_economicas": []
+}

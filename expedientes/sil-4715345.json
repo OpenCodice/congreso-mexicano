@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4480220",
+      "denominacion": "De decreto por el que se declara el 23 de abril de cada año -Día del Olimpismo en México-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-01-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4480220_20230118_1674071362.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4713654",
+      "denominacion": "Que declara el 23 de abril de cada año como -Día del Olimpismo en México-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713654_20240305_1709682638.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715419",
+      "denominacion": "Que declara el 23 de abril de cada año como -Día del Olimpismo en México-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715419_20240306_1709682639.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718147",
+      "denominacion": "Con proyecto de decreto por el que declara el 23 de abril de cada año, como el -Día del Olimpismo en México-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718147_20240312_1710257200.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que declara el 23 de abril de cada año como -Día del Olimpismo en México-.",
+  "id": "sil-4715345",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4715345",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b5f1073a4fecbdcab7a8051f57c3d0e56a3fe2c7cd6ed77d77ec4c9e0ae9322b.html",
+      "consultado": "2026-12-03T22:57:38Z",
+      "sha256": "b5f1073a4fecbdcab7a8051f57c3d0e56a3fe2c7cd6ed77d77ec4c9e0ae9322b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4715345&Asunto=4715419"
+    },
+    {
+      "archivo": "fuentes/7a/7a11c3f43362a6531bfc8c454577396939d25216cf68889b987f5b6deb7b4f19.html",
+      "consultado": "2026-12-03T22:57:44Z",
+      "sha256": "7a11c3f43362a6531bfc8c454577396939d25216cf68889b987f5b6deb7b4f19",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715419&Seguimiento=4715345"
+    }
+  ],
+  "tramites": {
+    "4715419": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 436
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 436 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715419-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715419",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

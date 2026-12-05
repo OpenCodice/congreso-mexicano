@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4026184",
+      "denominacion": "Que reforma los artículos 38, 40, 42 y 43, primer párrafo y 51 Bis1; y se adicionan la fracción XIII del artículo 6, el segundo párrafo del artículo 41, el segundo párrafo del artículo 43 y el artículo 43 Bis de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/11/2021",
+      "fecha": "2020-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4026184_20200324_1585075963.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4242119",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de información de servicios privados).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/11/2021",
+      "fecha": "2021-10-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4242119_20211021_1634821826.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4254465",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de información de servicios privados).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/11/2021",
+      "fecha": "2021-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4254465_20211109_1635987917.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4261970",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de información de servicios privados).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/11/2021",
+      "fecha": "2021-11-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4261970_20211117_1637169881.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-11-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-11-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-11-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-11-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-11-17"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de información de servicios privados).",
+  "id": "sil-4242439",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4242439",
+  "sources": [
+    {
+      "archivo": "fuentes/5e/5e451e5d319b02867b2d7db5d0300860cafb978a24025b651b1d5f37854488eb.html",
+      "consultado": "2026-12-04T09:01:44Z",
+      "sha256": "5e451e5d319b02867b2d7db5d0300860cafb978a24025b651b1d5f37854488eb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4242439&Asunto=4254465"
+    },
+    {
+      "archivo": "fuentes/b0/b0fc7a95792703d791182f742eb7e9dc2cbe044e2e0994b095230d90d951fce8.html",
+      "consultado": "2026-12-04T09:02:02Z",
+      "sha256": "b0fc7a95792703d791182f742eb7e9dc2cbe044e2e0994b095230d90d951fce8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4254465&Seguimiento=4242439"
+    }
+  ],
+  "tramites": {
+    "4254465": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/11/2021",
+  "votaciones": [
+    "sil-4254465-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4254465",
+      "camara": "senado",
+      "fecha": "2021-11-09",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

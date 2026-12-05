@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4590420",
+      "denominacion": "Que adiciona el artículo 127 Bis de la Ley General de Desarrollo Forestal Sustentable.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-08-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/08/asun_4590420_20230815_1691507451.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4714648",
+      "denominacion": "Que adiciona un párrafo quinto al artículo 127 de la Ley General de Desarrollo Forestal Sustentable (en materia de reforestación urbana).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4714648_20240305_1709682750.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715450",
+      "denominacion": "Que adiciona un párrafo quinto al artículo 127 de la Ley General de Desarrollo Forestal Sustentable (en materia de reforestación urbana).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715450_20240306_1709682751.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718177",
+      "denominacion": "Con proyecto de decreto que adiciona un párrafo quinto al artículo 127 de la Ley General de Desarrollo Forestal Sustentable (en materia de reforestación urbana).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718177_20240312_1710257329.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que adiciona un párrafo quinto al artículo 127 de la Ley General de Desarrollo Forestal Sustentable (en materia de reforestación urbana).",
+  "id": "sil-4715356",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4715356",
+  "sources": [
+    {
+      "archivo": "fuentes/38/388e299f292a5d62a378391f7a8a09d455e7df557d28f699627fa3197b32f70d.html",
+      "consultado": "2026-12-03T23:03:32Z",
+      "sha256": "388e299f292a5d62a378391f7a8a09d455e7df557d28f699627fa3197b32f70d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4715356&Asunto=4715450"
+    },
+    {
+      "archivo": "fuentes/a2/a2cc3b3062bafc8122e4a28b90935df219c28ad09c053055ef78a33c156bdbd4.html",
+      "consultado": "2026-12-03T23:03:38Z",
+      "sha256": "a2cc3b3062bafc8122e4a28b90935df219c28ad09c053055ef78a33c156bdbd4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715450&Seguimiento=4715356"
+    }
+  ],
+  "tramites": {
+    "4715450": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 417
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 417 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715450-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715450",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "asuntos": [
+    {
+      "clave": "4487081",
+      "denominacion": "Que reforma el artículo 79 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4487081_20230208_1675891135.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4538683",
+      "denominacion": "Que reforma el primer párrafo del artículo 79 de la Ley General de Salud (en materia de cirugías plásticas, estéticas y reconstructivas).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4538683_20230412_1681326172.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4547849",
+      "denominacion": "Que reforma el primer párrafo del artículo 79 de la Ley General de Salud (en materia de cirugías plásticas, estéticas y reconstructivas).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547849_20230418_1681849288.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4556244",
+      "denominacion": "Con proyecto de decreto que reforma el primer párrafo del artículo 79 de la Ley General de Salud (en materia de cirugías plásticas, estéticas y reconstructivas).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4556244_20230425_1682432580.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-04-25"
+    }
+  ],
+  "denominacion": "Que reforma el primer párrafo del artículo 79 de la Ley General de Salud (en materia de cirugías plásticas, estéticas y reconstructivas).",
+  "id": "sil-4541846",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4541846",
+  "sources": [
+    {
+      "archivo": "fuentes/78/781085b033ce44d99ca13dee12dc0158d48d9dce7bfd3e4ff52bc8d1c512e536.html",
+      "consultado": "2026-12-04T20:42:31Z",
+      "sha256": "781085b033ce44d99ca13dee12dc0158d48d9dce7bfd3e4ff52bc8d1c512e536",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4541846&Asunto=4547849"
+    },
+    {
+      "archivo": "fuentes/9b/9b0d3b7f2759f7af8a6075317fc13a24519f0a1354e4bb9b2545e2e273649dd6.html",
+      "consultado": "2026-12-04T20:42:37Z",
+      "sha256": "9b0d3b7f2759f7af8a6075317fc13a24519f0a1354e4bb9b2545e2e273649dd6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4547849&Seguimiento=4541846"
+    }
+  ],
+  "tramites": {
+    "4547849": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "la presidencia de la Mesa Directiva informa que se reservó el artículo 79 de la Ley General de Salud.",
+        "tipo": "Reserva de artículos"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 1,
+          "yes": 469
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 469 En contra: 1 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Se rechazó Para admitir a discusión la propuesta de modificación presentada por el Dip. Arturo Roberto Hernández Tapia (Morena) al artículo 79 de la Ley General de Salud.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 2,
+          "yes": 477
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 477 En contra: 2 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 25/04/2023",
+  "votaciones": [
+    "sil-4547849-1",
+    "sil-4547849-2"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4547849",
+      "camara": "diputados",
+      "fecha": "2023-04-18",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    },
+    {
+      "asunto": "4547849",
+      "camara": "diputados",
+      "fecha": "2023-04-18",
+      "result": "fail",
+      "texto": "Se rechazó Para admitir a discusión la propuesta de modificación presentada por el Dip. Arturo Roberto Hernández Tapia (Morena) al artículo 79 de la Ley General de Salud."
+    }
+  ]
+}

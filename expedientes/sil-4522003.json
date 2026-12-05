@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4473777",
+      "denominacion": "Que reforma diversos artículos de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473777_20221214_1675806016.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4519366",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519366_20230322_1679511259.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4628079",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628079_20231016_1679511291.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4637998",
+      "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637998_20231025_1698253451.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+  "id": "sil-4522003",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4522003",
+  "sources": [
+    {
+      "archivo": "fuentes/ee/ee5da1c7ac882bb83aae9ead234df64231051d490c7bc2fef51893fbc0fd73cc.html",
+      "consultado": "2026-12-04T20:28:38Z",
+      "sha256": "ee5da1c7ac882bb83aae9ead234df64231051d490c7bc2fef51893fbc0fd73cc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4522003&Asunto=4628079"
+    },
+    {
+      "archivo": "fuentes/9c/9c92620e8d005df21a4cefe417938b3f9a28ac677adeb4cae676a4390baa17f1.html",
+      "consultado": "2026-12-04T20:28:44Z",
+      "sha256": "9c92620e8d005df21a4cefe417938b3f9a28ac677adeb4cae676a4390baa17f1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4628079&Seguimiento=4522003"
+    }
+  ],
+  "tramites": {
+    "4628079": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 77
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 17 de octubre de 2023. A Favor: 77 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 25/10/2023",
+  "votaciones": [
+    "sil-4628079-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4628079",
+      "camara": "senado",
+      "fecha": "2023-10-17",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4632670",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Protección al Consumidor, para cambiar las referencias de la Ley Federal sobre Metrología y Normalización.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4632670_20231018_1697651224.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4721785",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Protección al Consumidor (en materia de actualización de la denominación de la Ley de Infraestructura de la Calidad).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4721785_20240320_1710962252.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4731152",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Protección al Consumidor (en materia de actualización de la denominación de la Ley de Infraestructura de la Calidad).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-04-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4731152_20240403_1712165924.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4736295",
+      "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley Federal de Protección al Consumidor.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4736295_20240409_1712677789.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-09"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Protección al Consumidor (en materia de actualización de la denominación de la Ley de Infraestructura de la Calidad).",
+  "id": "sil-4724010",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4724010",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df2e7d322658a5ed9c85b2bdfea73682428d8c86138a41e3254e035ea159e315.html",
+      "consultado": "2026-12-03T23:19:02Z",
+      "sha256": "df2e7d322658a5ed9c85b2bdfea73682428d8c86138a41e3254e035ea159e315",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4724010&Asunto=4731152"
+    },
+    {
+      "archivo": "fuentes/22/22e6ac9631a08d1702a57a5f6350ebb9c472a33f12a2ea8b55f06512eb45ee77.html",
+      "consultado": "2026-12-03T23:19:08Z",
+      "sha256": "22e6ac9631a08d1702a57a5f6350ebb9c472a33f12a2ea8b55f06512eb45ee77",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4731152&Seguimiento=4724010"
+    }
+  ],
+  "tramites": {
+    "4731152": [
+      {
+        "texto": "Aprobado para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 456
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 456 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/04/2024",
+  "votaciones": [
+    "sil-4731152-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4731152",
+      "camara": "diputados",
+      "fecha": "2024-04-03",
+      "result": "pass",
+      "texto": "Aprobado para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

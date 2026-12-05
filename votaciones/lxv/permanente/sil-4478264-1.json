@@ -1,0 +1,41 @@
+{
+  "asunto": "4478264",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 23
+    },
+    {
+      "option": "no",
+      "value": 12
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4478833",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4478264-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que la Comisión Permanente ratifica el nombramiento que el Presidente de la República hace a favor de Carlos Manuel Joaquín González como Embajador Extraordinario y Plenipotenciario de México en Canadá.",
+    "text": "Aprobado Comuníquese al Ejecutivo Federal. A Favor: 23 En contra: 12 Abstenciones 1"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/06/063a4ac5c40d21f90df6e1f89ecfb1183a770a7f485aaaf1e42db5374e11371f.html",
+      "consultado": "2026-12-04T18:47:32Z",
+      "sha256": "063a4ac5c40d21f90df6e1f89ecfb1183a770a7f485aaaf1e42db5374e11371f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4478264"
+    }
+  ],
+  "start_date": "2023-01-05",
+  "votes": [],
+  "votos_publicados": false
+}

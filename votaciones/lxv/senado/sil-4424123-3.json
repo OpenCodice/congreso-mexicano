@@ -1,0 +1,41 @@
+{
+  "asunto": "4424123",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 45
+    },
+    {
+      "option": "no",
+      "value": 54
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4421199",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4424123-3",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, deroga y adiciona diversas disposiciones de la Ley Federal de Derechos.",
+    "text": "Se rechazó poner a discusión las modificaciones al artículo 275 formuladas por la Sen. Geovanna del Carmen Bañuelos de la Torre (PT). El dictamen queda en sus términos. A Favor: 45 En contra: 54 Abstenciones 0"
+  },
+  "orden": 3,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/58/58db1fd1aabd12b815fbca07f6e5a189908295520065b3551af8da712b9dc788.html",
+      "consultado": "2026-12-04T18:25:02Z",
+      "sha256": "58db1fd1aabd12b815fbca07f6e5a189908295520065b3551af8da712b9dc788",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4424123"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4128934",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Ciencia y Tecnología.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-01-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/01/asun_4128934_20210107_1610032547.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4289498",
+      "denominacion": "Que reforma los artículos 2, 5 y 6 de la Ley de Ciencia y Tecnología.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4289498_20211214_1639516381.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4291248",
+      "denominacion": "Que reforma los artículos 2, 5 y 6 de la Ley de Ciencia y Tecnología (promover un marco de ética y derechos humanos en la política nacional de ciencia, tecnología e innovación).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4291248_20211215_1639593938.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4297082",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones a la Ley de Ciencia y Tecnología (para promover un marco de ética y derechos humanos en la política nacional de ciencia, tecnología e innovación).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297082_20220201_1643741427.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-01"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 2, 5 y 6 de la Ley de Ciencia y Tecnología (promover un marco de ética y derechos humanos en la política nacional de ciencia, tecnología e innovación).",
+  "id": "sil-4289778",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4289778",
+  "sources": [
+    {
+      "archivo": "fuentes/8e/8e2c4caf84ada7e4744904975727077024860f1b5ed5a58ddef5be631b3e9dcd.html",
+      "consultado": "2026-12-04T17:45:02Z",
+      "sha256": "8e2c4caf84ada7e4744904975727077024860f1b5ed5a58ddef5be631b3e9dcd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4289778&Asunto=4291248"
+    },
+    {
+      "archivo": "fuentes/50/506c69bbf76da569d9850837dcc6946e96d5e6c0b22122c513555a950ce2872e.html",
+      "consultado": "2026-12-04T17:45:08Z",
+      "sha256": "506c69bbf76da569d9850837dcc6946e96d5e6c0b22122c513555a950ce2872e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4291248&Seguimiento=4289778"
+    }
+  ],
+  "tramites": {
+    "4291248": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular el dictamen que reforma los artículos 2, 5 y 6 de la Ley de Ciencia y Tecnología.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 491
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 491 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2022",
+  "votaciones": [
+    "sil-4291248-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4291248",
+      "camara": "diputados",
+      "fecha": "2021-12-15",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular el dictamen que reforma los artículos 2, 5 y 6 de la Ley de Ciencia y Tecnología."
+    }
+  ]
+}

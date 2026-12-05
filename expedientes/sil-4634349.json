@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4633077",
+      "denominacion": "Por el que propone la terna de candidatos para recibir el Reconocimiento -Jesús Kumate Rodríguez- 2023.",
+      "estatus": "Resuelto / Aprobado 18/10/2023",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4633077_20231018_1697636650.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Resuelto / Aprobado",
+      "fecha": "2023-10-18"
+    }
+  ],
+  "denominacion": "Por el que propone la terna de candidatos para recibir el Reconocimiento -Jesús Kumate Rodríguez- 2023.",
+  "id": "sil-4634349",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4634349",
+  "sources": [
+    {
+      "archivo": "fuentes/7a/7acea990957d592294b1282b2a5310cbbc950767c3d79fdb9f56702b5362a769.html",
+      "consultado": "2026-12-04T22:31:20Z",
+      "sha256": "7acea990957d592294b1282b2a5310cbbc950767c3d79fdb9f56702b5362a769",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4634349&Asunto=4633077"
+    },
+    {
+      "archivo": "fuentes/9b/9b887232dec9537f633ae7e71f0333b1bc509a79428524c5f7f802695bb9a532.html",
+      "consultado": "2026-12-04T22:31:26Z",
+      "sha256": "9b887232dec9537f633ae7e71f0333b1bc509a79428524c5f7f802695bb9a532",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4633077&Seguimiento=4634349"
+    }
+  ],
+  "tramites": {
+    "4633077": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado el dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 82
+        },
+        "texto": "Aprobado designar a Alejandro Llausas Vargas para recibir el Reconocimiento -Jesús Kumate Rodríguez- 2023. A Favor: 82 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Resuelto / Aprobado Aprobado 18/10/2023",
+  "votaciones": [
+    "sil-4633077-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4633077",
+      "camara": "senado",
+      "fecha": "2023-10-18",
+      "result": "pass",
+      "texto": "Aprobado el dictamen."
+    }
+  ]
+}

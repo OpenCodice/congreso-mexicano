@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4475873",
+      "denominacion": "Que adiciona el artículo 73 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4475873_20221215_1670957292.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4593301",
+      "denominacion": "Que reforma y adiciona el artículo 73 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de sentencias accesibles para niñas y niños y adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593301_20230905_1693937270.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4595334",
+      "denominacion": "Que reforma y adiciona el artículo 73 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de sentencias accesibles para niñas y niños y adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4595334_20230906_1694028271.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4596487",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 73 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de sentencias accesibles para niñas y niños y adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4596487_20230912_1694526392.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-12"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 73 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de sentencias accesibles para niñas y niños y adolescentes.",
+  "id": "sil-4594922",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4594922",
+  "sources": [
+    {
+      "archivo": "fuentes/3e/3e1643c5d6e8fdb63f1ed99e967c793da37a8a5f3f3f39dd404d4849334c45ae.html",
+      "consultado": "2026-12-03T22:55:02Z",
+      "sha256": "3e1643c5d6e8fdb63f1ed99e967c793da37a8a5f3f3f39dd404d4849334c45ae",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4594922&Asunto=4595334"
+    },
+    {
+      "archivo": "fuentes/64/647e52939b07899fe95b03a51af881df97fae84cbb7224157c0d5dcfcb680fc5.html",
+      "consultado": "2026-12-03T22:55:08Z",
+      "sha256": "647e52939b07899fe95b03a51af881df97fae84cbb7224157c0d5dcfcb680fc5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4595334&Seguimiento=4594922"
+    }
+  ],
+  "tramites": {
+    "4595334": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 419
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 419 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/09/2023",
+  "votaciones": [
+    "sil-4595334-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4595334",
+      "camara": "diputados",
+      "fecha": "2023-09-06",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

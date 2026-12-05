@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4298524",
+      "denominacion": "Que declara el Día Nacional del Seguro Social.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4298524_20220202_1643818173.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4417984",
+      "denominacion": "Con proyecto de decreto que declara el 19 de enero de cada año como el -Día Nacional del Seguro Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4417984_20221019_1666181883.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4431961",
+      "denominacion": "Con proyecto de decreto por el que declara el 19 de enero de cada año como el -Día Nacional del Seguro Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4431961_20221104_1667495003.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4440826",
+      "denominacion": "Que declara el 19 de enero de cada año como el -Día Nacional del Seguro Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440826_20221115_1668538434.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-15"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el 19 de enero de cada año como el -Día Nacional del Seguro Social-.",
+  "id": "sil-4418919",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4418919",
+  "sources": [
+    {
+      "archivo": "fuentes/6b/6b05e83a3656a21d90880461aabf63c9a4c932e6e493e6567c48fad13e414367.html",
+      "consultado": "2026-12-04T18:23:26Z",
+      "sha256": "6b05e83a3656a21d90880461aabf63c9a4c932e6e493e6567c48fad13e414367",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4418919&Asunto=4431961"
+    },
+    {
+      "archivo": "fuentes/2c/2cba8e6e8409745f047ad7e2db9fb3ff7284b2c864e5593ddfe7055c4edb92ac.html",
+      "consultado": "2026-12-04T18:23:32Z",
+      "sha256": "2cba8e6e8409745f047ad7e2db9fb3ff7284b2c864e5593ddfe7055c4edb92ac",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4431961&Seguimiento=4418919"
+    }
+  ],
+  "tramites": {
+    "4431961": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 71
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 71 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 15/11/2022",
+  "votaciones": [
+    "sil-4431961-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4431961",
+      "camara": "senado",
+      "fecha": "2022-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

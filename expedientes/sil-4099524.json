@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4022786",
+      "denominacion": "Que adiciona el párrafo sexto al artículo 1° de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2020-03-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4022786_20200319_1584643140.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4098488",
+      "denominacion": "Con proyecto de decreto que adiciona el párrafo sexto al artículo 1° de la Constitución Política de los Estados Unidos Mexicanos (en materia de igualdad sustantiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2020-10-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4098488_20201028_1603896494.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4289250",
+      "denominacion": "Con proyecto de decreto que adiciona el párrafo sexto al artículo 1° de la Constitución Política de los Estados Unidos Mexicanos (en materia de igualdad sustantiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4289250_20211214_1639499913.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4297537",
+      "denominacion": "Que adiciona el párrafo sexto al artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de igualdad sustantiva.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297537_20220201_1643760029.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-01"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona el párrafo sexto al artículo 1° de la Constitución Política de los Estados Unidos Mexicanos (en materia de igualdad sustantiva).",
+  "id": "sil-4099524",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4099524",
+  "sources": [
+    {
+      "archivo": "fuentes/03/03bf078c628cce51de17520534de960b170cb49cea155b9794698fddd0e16e16.html",
+      "consultado": "2026-12-04T07:11:38Z",
+      "sha256": "03bf078c628cce51de17520534de960b170cb49cea155b9794698fddd0e16e16",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4099524&Asunto=4289250"
+    },
+    {
+      "archivo": "fuentes/5f/5fc97c58e0790a3fd11ac12d6b9403e706f43814852888c603307abc045b1a32.html",
+      "consultado": "2026-12-04T07:11:43Z",
+      "sha256": "5fc97c58e0790a3fd11ac12d6b9403e706f43814852888c603307abc045b1a32",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4289250&Seguimiento=4099524"
+    }
+  ],
+  "tramites": {
+    "4289250": [
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 92
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 92 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2022",
+  "votaciones": [
+    "sil-4289250-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4289250",
+      "camara": "senado",
+      "fecha": "2021-12-14",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen."
+    }
+  ]
+}

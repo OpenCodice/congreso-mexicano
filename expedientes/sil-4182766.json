@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4181864",
+      "denominacion": "Que establece las características de una moneda de cuño corriente conmemorativa de los cien años del arribo de los Menonitas a México.",
+      "estatus": "Publicado en DOF 25/04/2022",
+      "fecha": "2021-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4181864_20210428_1619712133.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4180328",
+      "denominacion": "Que establece las características de una Moneda Conmemorativa de los Cien Años de la llegada de los Menonitas a México.",
+      "estatus": "Publicado en DOF 25/04/2022",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4180328_20210429_1619705285.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4208491",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los cien años de la llegada de los Menonitas a México.",
+      "estatus": "Publicado en DOF 25/04/2022",
+      "fecha": "2021-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4208491_20210902_1630588597.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4326550",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los cien años de la llegada de los Menonitas a México.",
+      "estatus": "Publicado en DOF 25/04/2022",
+      "fecha": "2022-03-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4326550_20220308_1646756622.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4340403",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los cien años de la llegada de los Menonitas a México.",
+      "estatus": "Publicado en DOF 25/04/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340403_20220323_1646756627.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-04-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los cien años de la llegada de los Menonitas a México.",
+  "id": "sil-4182766",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-04-25",
+  "seguimiento": "4182766",
+  "sources": [
+    {
+      "archivo": "fuentes/9d/9d40b0a10300e81430c873e238ad0d8e078051fab79060d912f2783f3d65c9f3.html",
+      "consultado": "2026-12-04T08:10:14Z",
+      "sha256": "9d40b0a10300e81430c873e238ad0d8e078051fab79060d912f2783f3d65c9f3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4182766&Asunto=4340403"
+    },
+    {
+      "archivo": "fuentes/2d/2dd58d225f27cea6b7c770de414d173eb2b83efbf75ec56a22297aa8d434f00b.html",
+      "consultado": "2026-12-04T08:10:20Z",
+      "sha256": "2dd58d225f27cea6b7c770de414d173eb2b83efbf75ec56a22297aa8d434f00b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4340403&Seguimiento=4182766"
+    }
+  ],
+  "tramites": {
+    "4340403": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 105
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 105 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 25/04/2022",
+  "votaciones": [
+    "sil-4340403-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4340403",
+      "camara": "senado",
+      "fecha": "2022-03-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

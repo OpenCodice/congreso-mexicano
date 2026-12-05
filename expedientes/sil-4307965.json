@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3839852",
+      "denominacion": "Que adiciona una fracción XXXVIII al artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2019-04-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3839852_20190402_1553788402.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4307369",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXXVIII al artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-02-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4307369_20220216_1644935497.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4321404",
+      "denominacion": "Con proyecto de decreto por el que adiciona una fracción XXXVIII al artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4321404_20220302_1646235508.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4324481",
+      "denominacion": "Que adiciona una fracción XXXVIII al artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-03-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4324481_20220303_1646406072.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-03"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que adiciona una fracción XXXVIII al artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.",
+  "id": "sil-4307965",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4307965",
+  "sources": [
+    {
+      "archivo": "fuentes/55/55fa71ce2f32ce440ff48f3b37d5002e7bd278326bf6f32151b697916d13b4ab.html",
+      "consultado": "2026-12-04T16:55:32Z",
+      "sha256": "55fa71ce2f32ce440ff48f3b37d5002e7bd278326bf6f32151b697916d13b4ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4307965&Asunto=4321404"
+    },
+    {
+      "archivo": "fuentes/64/6476eecd1963ae0fe47255a73ea9fbd77dd7a8c8564f2c32613b9d59662dd009.html",
+      "consultado": "2026-12-04T16:55:39Z",
+      "sha256": "6476eecd1963ae0fe47255a73ea9fbd77dd7a8c8564f2c32613b9d59662dd009",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4321404&Seguimiento=4307965"
+    }
+  ],
+  "tramites": {
+    "4321404": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 03/03/2022",
+  "votaciones": [
+    "sil-4321404-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4321404",
+      "camara": "senado",
+      "fecha": "2022-03-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

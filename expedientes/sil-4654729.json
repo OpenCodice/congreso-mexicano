@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4290575",
+      "denominacion": "Que inscribe en el Muro de Honor del Salón de Sesiones, en letras doradas, la leyenda: -Año 2021, 500 Años de Resistencia de los pueblos indígenas y afromexicanos-.",
+      "estatus": "Publicado en DOF 21/02/2024",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4290575_20211215_1639061293.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4587655",
+      "denominacion": "Que inscribe en el Muro de Honor del Senado de la República, la leyenda -Pueblos indígenas y afromexicanos, sustento pluricultural de la Nación-.",
+      "estatus": "Publicado en DOF 21/02/2024",
+      "fecha": "2023-08-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/08/asun_4587655_20230801_1686669762.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4654383",
+      "denominacion": "Con proyecto de decreto por el que inscribe un apotegma alegórico a los pueblos indígenas y afromexicanos en el Muro de Honor del Senado de la República.",
+      "estatus": "Publicado en DOF 21/02/2024",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4654383_20231114_1699991718.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4700570",
+      "denominacion": "Por el que se inscribe en el Muro de Honor del Senado de la República el apotegma -A 500 años los Pueblos indígenas y Afromexicanos son el sustento pluricultural de la Nación-.",
+      "estatus": "Publicado en DOF 21/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700570_20240212_1701276813.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-02-21"
+    }
+  ],
+  "denominacion": "Por el que se inscribe en el Muro de Honor del Senado de la República el apotegma -A 500 años los Pueblos indígenas y Afromexicanos son el sustento pluricultural de la Nación-.",
+  "id": "sil-4654729",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-02-21",
+  "seguimiento": "4654729",
+  "sources": [
+    {
+      "archivo": "fuentes/6e/6eaea074cff9105bf8a9f481365afab0e5570c83a59771c8f000d4473a76fd98.html",
+      "consultado": "2026-12-04T23:21:02Z",
+      "sha256": "6eaea074cff9105bf8a9f481365afab0e5570c83a59771c8f000d4473a76fd98",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4654729&Asunto=4700570"
+    },
+    {
+      "archivo": "fuentes/98/98ca71851a71f39e806f82386b67508a86728f7c967c7ab27bf6e116e1bbc816.html",
+      "consultado": "2026-12-04T23:21:08Z",
+      "sha256": "98ca71851a71f39e806f82386b67508a86728f7c967c7ab27bf6e116e1bbc816",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4700570&Seguimiento=4654729"
+    }
+  ],
+  "tramites": {
+    "4700570": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 21/02/2024",
+  "votaciones": [
+    "sil-4700570-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4700570",
+      "camara": "senado",
+      "fecha": "2024-02-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

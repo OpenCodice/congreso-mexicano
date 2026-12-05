@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4475150",
+      "denominacion": "Que adiciona el artículo 847 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4475150_20221215_1666123557.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701440",
+      "denominacion": "Que adiciona un segundo párrafo al artículo 847 de la Ley Federal del Trabajo (en materia de término para impugnar un laudo).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701440_20240213_1707869136.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702261",
+      "denominacion": "Que adiciona un segundo párrafo al artículo 847 de la Ley Federal del Trabajo (en materia de término para impugnar un laudo).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702261_20240214_1707869137.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703875",
+      "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 847 de la Ley Federal del Trabajo (en materia del término para impugnar un laudo).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703875_20240220_1708441911.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que adiciona un segundo párrafo al artículo 847 de la Ley Federal del Trabajo (en materia de término para impugnar un laudo).",
+  "id": "sil-4702210",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702210",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b6435e71d49f23a0bfdb083be9f5f56c68556c361557b908119b6ebc1b96e36b.html",
+      "consultado": "2026-12-03T22:20:38Z",
+      "sha256": "b6435e71d49f23a0bfdb083be9f5f56c68556c361557b908119b6ebc1b96e36b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702210&Asunto=4702261"
+    },
+    {
+      "archivo": "fuentes/26/26b26f631f36193c9c19d7fcf744dd1e4010c8d2a69c5b0445c8907b8c3dd34a.html",
+      "consultado": "2026-12-03T22:20:44Z",
+      "sha256": "26b26f631f36193c9c19d7fcf744dd1e4010c8d2a69c5b0445c8907b8c3dd34a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702261&Seguimiento=4702210"
+    }
+  ],
+  "tramites": {
+    "4702261": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 470
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 470 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702261-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702261",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

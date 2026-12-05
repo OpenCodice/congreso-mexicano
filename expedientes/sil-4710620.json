@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4590163",
+      "denominacion": "Que reforma el artículo 4 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2023-08-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/08/asun_4590163_20230815_1692112304.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4709551",
+      "denominacion": "Que adiciona una fracción III al artículo 4 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de definición del acoso escolar.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709551_20240227_1709071106.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4710708",
+      "denominacion": "Que adiciona una fracción III al artículo 4 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de definición del acoso escolar.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4710708_20240228_1709071107.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4713356",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción III al artículo 4 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de definición del acoso escolar.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713356_20240305_1709650496.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-05"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción III al artículo 4 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de definición del acoso escolar.",
+  "id": "sil-4710620",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4710620",
+  "sources": [
+    {
+      "archivo": "fuentes/3a/3ae05887356691cbbad509ebe1a29a0e90fd8a21c3737c6d83f415a1e0f2ba24.html",
+      "consultado": "2026-12-04T00:53:39Z",
+      "sha256": "3ae05887356691cbbad509ebe1a29a0e90fd8a21c3737c6d83f415a1e0f2ba24",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4710620&Asunto=4710708"
+    },
+    {
+      "archivo": "fuentes/a1/a170736b9a55e3c4ad85c0dce2235de8fa1860667a8d301c61574e324419a743.html",
+      "consultado": "2026-12-04T00:54:02Z",
+      "sha256": "a170736b9a55e3c4ad85c0dce2235de8fa1860667a8d301c61574e324419a743",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4710708&Seguimiento=4710620"
+    }
+  ],
+  "tramites": {
+    "4710708": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 436
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 436 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/03/2024",
+  "votaciones": [
+    "sil-4710708-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4710708",
+      "camara": "diputados",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

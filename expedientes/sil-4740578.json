@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4736268",
+      "denominacion": "Con el que remite el nombramiento en favor de Luis Javier Campuzano Piña, como Embajador Extraordinario y Plenipotenciario de México en Malasia.",
+      "estatus": "Toma de protesta 10/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4736268_20240409_1712669272.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4739905",
+      "denominacion": "Por el que se ratifica el nombramiento que el Presidente de la República hace a favor de Luis Javier Campuzano Piña, como Embajador Extraordinario y Plenipotenciario de México en Malasia.",
+      "estatus": "Toma de protesta 10/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4739905_20240410_1712762308.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2024-04-09"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2024-04-10"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento que el Presidente de la República hace a favor de Luis Javier Campuzano Piña, como Embajador Extraordinario y Plenipotenciario de México en Malasia.",
+  "id": "sil-4740578",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4740578",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6f12f03d0f90564c1e46218407cbb0b026447716eceadb63c41ecda72c2dbdb4.html",
+      "consultado": "2026-12-03T23:34:26Z",
+      "sha256": "6f12f03d0f90564c1e46218407cbb0b026447716eceadb63c41ecda72c2dbdb4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4740578&Asunto=4739905"
+    },
+    {
+      "archivo": "fuentes/6e/6e1bfd075ae799bdaab1a0b51f618a5977f2b26ab2b88881db3cff6c2d5b7350.html",
+      "consultado": "2026-12-03T23:34:32Z",
+      "sha256": "6e1bfd075ae799bdaab1a0b51f618a5977f2b26ab2b88881db3cff6c2d5b7350",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4739905&Seguimiento=4740578"
+    }
+  ],
+  "tramites": {
+    "4739905": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 83
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 83 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 10/04/2024",
+  "votaciones": [
+    "sil-4739905-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4739905",
+      "camara": "senado",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado dispensar su lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

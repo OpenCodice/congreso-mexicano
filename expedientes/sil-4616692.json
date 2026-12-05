@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4355541",
+      "denominacion": "Que adiciona el artículo 66 Bis y un segundo párrafo al artículo 101 Bis 1 a la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355541_20220420_1648662880.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4614245",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 13 y adiciona un párrafo al artículo 67 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4614245_20231003_1696341676.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4633123",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 13 y adiciona un párrafo al artículo 67 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4633123_20231018_1696341681.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641042",
+      "denominacion": "Que reforma la fracción XIV del artículo 13 y se adiciona un párrafo al artículo 67 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641042_20231030_1698690638.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 13 y adiciona un párrafo al artículo 67 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4616692",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4616692",
+  "sources": [
+    {
+      "archivo": "fuentes/ab/abeb3238cab31505785c6af6c6a8d0d230ba15cbf52600faac684082aea4e559.html",
+      "consultado": "2026-12-04T22:08:02Z",
+      "sha256": "abeb3238cab31505785c6af6c6a8d0d230ba15cbf52600faac684082aea4e559",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4616692&Asunto=4633123"
+    },
+    {
+      "archivo": "fuentes/27/2709b85b44b71e6d2cabcb203cedc8f0a8b1700f12b4d0232b16975822d276f0.html",
+      "consultado": "2026-12-04T22:08:08Z",
+      "sha256": "2709b85b44b71e6d2cabcb203cedc8f0a8b1700f12b4d0232b16975822d276f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4633123&Seguimiento=4616692"
+    }
+  ],
+  "tramites": {
+    "4633123": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 67
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 67 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4633123-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4633123",
+      "camara": "senado",
+      "fecha": "2023-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4668626",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 259
+    },
+    {
+      "option": "no",
+      "value": 209
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4668584",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4668626-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que extingue el Organismo Descentralizado de la Administración Pública Federal, No Sectorizado, Denominado Notimex, Agencia de Noticias del Estado Mexicano, y se abroga la Ley que Crea la Agencia de Noticias del Estado Mexicano.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 259 En contra: 209 Abstenciones 1"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/e7/e7118ddfc5192532e80f7e36c1b197c3801743313287d1f194f755dd35f11c45.html",
+      "consultado": "2026-12-04T02:49:02Z",
+      "sha256": "e7118ddfc5192532e80f7e36c1b197c3801743313287d1f194f755dd35f11c45",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4668626"
+    }
+  ],
+  "start_date": "2023-11-29",
+  "votes": [],
+  "votos_publicados": false
+}

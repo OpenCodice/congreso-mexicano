@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4622376",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4622376_20231010_1696978939.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4709555",
+      "denominacion": "Que reforma la fracción XI del artículo 41 de la Ley de Adquisiciones, Arrendamiento y Servicios del Sector Público (en materia de pueblos y comunidades indígenas y afromexicanas).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709555_20240227_1709071128.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715462",
+      "denominacion": "Que reforma la fracción XI del artículo 41 de la Ley de Adquisiciones, Arrendamiento y Servicios del Sector Público (en materia de adquisiciones con pueblos y comunidades indígenas y afromexicanas sin sujetarse al procedimiento de licitación pública).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715462_20240306_1709677371.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718165",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XI del artículo 41 de la Ley de Adquisiciones, Arrendamiento y Servicios del Sector Público (en materia de adquisiciones con pueblos y comunidades indígenas y afromexicanas sin sujetarse al procedimiento de licitación pública).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718165_20240312_1710257273.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que reforma la fracción XI del artículo 41 de la Ley de Adquisiciones, Arrendamiento y Servicios del Sector Público (en materia de adquisiciones con pueblos y comunidades indígenas y afromexicanas sin sujetarse al procedimiento de licitación pública).",
+  "id": "sil-4710618",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4710618",
+  "sources": [
+    {
+      "archivo": "fuentes/0f/0fcf8253e771588e1270b00ab50d9bbf7f95770a96062e039b73d535e35c9f57.html",
+      "consultado": "2026-12-03T22:44:44Z",
+      "sha256": "0fcf8253e771588e1270b00ab50d9bbf7f95770a96062e039b73d535e35c9f57",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4710618&Asunto=4715462"
+    },
+    {
+      "archivo": "fuentes/2d/2db8e83eef6ef6c03315d63ae25614b644feea9d021f211cb29cfba6a08b55c2.html",
+      "consultado": "2026-12-03T22:45:02Z",
+      "sha256": "2db8e83eef6ef6c03315d63ae25614b644feea9d021f211cb29cfba6a08b55c2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715462&Seguimiento=4710618"
+    }
+  ],
+  "tramites": {
+    "4715462": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 440
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 440 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715462-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715462",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4180915",
+      "denominacion": "Que reforma y crean diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4180915_20210429_1618494929.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4614241",
+      "denominacion": "Con proyecto de decreto que reforma y crea diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4614241_20231003_1696341727.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4633127",
+      "denominacion": "Con proyecto de decreto que reforma y crea diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4633127_20231018_1696341732.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641045",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641045_20231030_1698690646.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y crea diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4616701",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4616701",
+  "sources": [
+    {
+      "archivo": "fuentes/83/83d99c49c2ec6fa83506f66691507bed7c38e40a39b4ad7595634cf767ce5c5c.html",
+      "consultado": "2026-12-04T22:08:32Z",
+      "sha256": "83d99c49c2ec6fa83506f66691507bed7c38e40a39b4ad7595634cf767ce5c5c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4616701&Asunto=4633127"
+    },
+    {
+      "archivo": "fuentes/9b/9b98c2ded40ee8fc3aa9b9aae979891d0d8cb6a24676151d477cc3a797dcf9b5.html",
+      "consultado": "2026-12-04T22:08:38Z",
+      "sha256": "9b98c2ded40ee8fc3aa9b9aae979891d0d8cb6a24676151d477cc3a797dcf9b5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4633127&Seguimiento=4616701"
+    }
+  ],
+  "tramites": {
+    "4633127": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 71
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 18 de octubre de 2023. A Favor: 71 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4633127-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4633127",
+      "camara": "senado",
+      "fecha": "2023-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

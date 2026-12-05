@@ -1,0 +1,139 @@
+{
+  "asuntos": [
+    {
+      "clave": "4235171",
+      "denominacion": "Que reforma el párrafo primero del artículo 25 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2021-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4235171_20211014_1634220228.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4473319",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473319_20221214_1671034441.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4492760",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4492760_20230215_1671034447.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4495639",
+      "denominacion": "Que reforma el párrafo primero del artículo 25 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495639_20230221_1677001267.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-15"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-15"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-15"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración.",
+  "id": "sil-4481178",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4481178",
+  "sources": [
+    {
+      "archivo": "fuentes/36/3631e0d0b78239679c654919819dcd0c66aee35de4777cb0277b4b7de8714b56.html",
+      "consultado": "2026-12-04T18:53:07Z",
+      "sha256": "3631e0d0b78239679c654919819dcd0c66aee35de4777cb0277b4b7de8714b56",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4481178&Asunto=4492760"
+    },
+    {
+      "archivo": "fuentes/07/071368e11a3c3aa4699b60c2d1d5237ecc3514b76a6bfdbde370041744aab829.html",
+      "consultado": "2026-12-04T18:53:13Z",
+      "sha256": "071368e11a3c3aa4699b60c2d1d5237ecc3514b76a6bfdbde370041744aab829",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4492760&Seguimiento=4481178"
+    }
+  ],
+  "tramites": {
+    "4492760": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado a discusión la propuesta de modificación del Sen. Miguel Ángel Mancera Espinosa (PRD) al dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado la modificación del Sen. Miguel Ángel Mancera Espinosa (PRD) al dictamen, para sustituir la expresión -LGBTTTIQ+- por -diversidad sexual-.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular con las modificaciones propuestas por el Sen. Miguel Ángel Mancera Espinosa (PRD) y admitidas por la asamblea, para sustituir la expresión -LGBTTTIQ+- por -diversidad sexual-. A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 21/02/2023",
+  "votaciones": [
+    "sil-4492760-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4492760",
+      "camara": "senado",
+      "fecha": "2023-02-15",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    },
+    {
+      "asunto": "4492760",
+      "camara": "senado",
+      "fecha": "2023-02-15",
+      "result": "pass",
+      "texto": "Aprobado a discusión la propuesta de modificación del Sen. Miguel Ángel Mancera Espinosa (PRD) al dictamen."
+    },
+    {
+      "asunto": "4492760",
+      "camara": "senado",
+      "fecha": "2023-02-15",
+      "result": "pass",
+      "texto": "Aprobado la modificación del Sen. Miguel Ángel Mancera Espinosa (PRD) al dictamen, para sustituir la expresión -LGBTTTIQ+- por -diversidad sexual-."
+    }
+  ]
+}

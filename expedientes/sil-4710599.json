@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4458955",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Aguas Nacionales y del Código Penal Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4458955_20221206_1670348087.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4708238",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley de Aguas Nacionales y del Código Penal Federal (en materia de sanciones administrativas a quienes transgredan el derecho humano al consumo de agua libre de químicos peligrosos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708238_20240227_1709042609.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4713009",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley de Aguas Nacionales y del Código Penal Federal (en materia de sanciones administrativas a quienes transgredan el derecho humano al consumo de agua libre de químicos peligrosos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713009_20240304_1709042611.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718702",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Aguas Nacionales y del Código Penal Federal (en materia de sanciones administrativas a quienes transgredan el derecho humano al consumo de agua libre de químicos peligrosos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718702_20240312_1710265511.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley de Aguas Nacionales y del Código Penal Federal (en materia de sanciones administrativas a quienes transgredan el derecho humano al consumo de agua libre de químicos peligrosos).",
+  "id": "sil-4710599",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4710599",
+  "sources": [
+    {
+      "archivo": "fuentes/52/52040a7d38a27604606ae4a5b962bf78a7ee2694911745c71689e48ba01d894f.html",
+      "consultado": "2026-12-03T22:39:38Z",
+      "sha256": "52040a7d38a27604606ae4a5b962bf78a7ee2694911745c71689e48ba01d894f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4710599&Asunto=4713009"
+    },
+    {
+      "archivo": "fuentes/25/252669f6acdbb3c6f8b9591f9224473b8fc49eb283321674a63ef19236de75d4.html",
+      "consultado": "2026-12-03T22:39:44Z",
+      "sha256": "252669f6acdbb3c6f8b9591f9224473b8fc49eb283321674a63ef19236de75d4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4713009&Seguimiento=4710599"
+    }
+  ],
+  "tramites": {
+    "4713009": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado en lo general y en lo particular dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4713009-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4713009",
+      "camara": "senado",
+      "fecha": "2024-03-05",
+      "result": "pass",
+      "texto": "Aprobado en lo general y en lo particular dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

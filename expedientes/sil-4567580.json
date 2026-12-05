@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4321309",
+      "denominacion": "Que reforma el artículo 26 fracción I, y se deroga la fracción III del artículo 74, de la Ley de Fondos de Aseguramiento Agropecuario y Rural.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2022-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4321309_20220302_1646151817.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564945",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 87 y deroga la fracción III del artículo 74 de la Ley de Fondos de Aseguramiento Agropecuario y Rural (en materia de exclusión de extranjeros).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564945_20230427_1682608597.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637607",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 87 y deroga la fracción III del artículo 74 de la Ley de Fondos de Aseguramiento Agropecuario y Rural (en materia de exclusión de extranjeros).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637607_20231025_1682608613.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641071",
+      "denominacion": "Que reforma los artículos 26 y 87, y se deroga la fracción III del artículo 74 de la Ley de Fondos de Aseguramiento Agropecuario y Rural (en materia de exclusión de extranjeros).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641071_20231030_1698690688.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 87 y deroga la fracción III del artículo 74 de la Ley de Fondos de Aseguramiento Agropecuario y Rural (en materia de exclusión de extranjeros).",
+  "id": "sil-4567580",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4567580",
+  "sources": [
+    {
+      "archivo": "fuentes/ed/ed7014af2a18751e97af71ec0c259e830371657e3f1369a7f3b3afc9ff54261e.html",
+      "consultado": "2026-12-04T21:20:44Z",
+      "sha256": "ed7014af2a18751e97af71ec0c259e830371657e3f1369a7f3b3afc9ff54261e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567580&Asunto=4637607"
+    },
+    {
+      "archivo": "fuentes/31/31760e8932057dd40be5c426079106d2e35a12fd7194dc0b34a3d8a7c7e498f7.html",
+      "consultado": "2026-12-04T21:21:02Z",
+      "sha256": "31760e8932057dd40be5c426079106d2e35a12fd7194dc0b34a3d8a7c7e498f7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637607&Seguimiento=4567580"
+    }
+  ],
+  "tramites": {
+    "4637607": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 98
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 98 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4637607-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637607",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

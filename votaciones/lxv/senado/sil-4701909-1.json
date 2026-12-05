@@ -1,0 +1,41 @@
+{
+  "asunto": "4701909",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 49
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4566119",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4701909-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Reforma Constitucional",
+    "denominacion": "Con proyecto de decreto que reforma el artículo 123, Apartado B), fracción XIII de la Constitución Política de los Estados Unidos Mexicanos (sobre los derechos laborales de los agentes del ministerio público, los peritos y los miembros de instituciones policiales).",
+    "text": "Desechado A Favor: 49 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/17/17987160e0eb1cc931b6eb69a139f07f178a11473c816e5039aa539874808d85.html",
+      "consultado": "2026-12-04T21:15:02Z",
+      "sha256": "17987160e0eb1cc931b6eb69a139f07f178a11473c816e5039aa539874808d85",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4701909"
+    }
+  ],
+  "start_date": "2024-02-13",
+  "votes": [],
+  "votos_publicados": false
+}

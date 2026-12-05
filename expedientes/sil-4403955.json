@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4337651",
+      "denominacion": "Que declara el Día Nacional de la Mujer Afromexicana.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-03-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4337651_20220317_1645629194.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4403015",
+      "denominacion": "Con proyecto de decreto por el que declara el 6 de marzo de cada año como el -Día Nacional de la Mujer Afromexicana-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4403015_20221004_1664896705.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4431915",
+      "denominacion": "Con proyecto de decreto por el que declara el 6 de marzo de cada año como el -Día Nacional de la Mujer Afromexicana-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4431915_20221104_1664896718.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4440814",
+      "denominacion": "Que declara el 6 de marzo de cada año como el -Día Nacional de la Mujer Afromexicana-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440814_20221115_1668537989.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-15"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el 6 de marzo de cada año como el -Día Nacional de la Mujer Afromexicana-.",
+  "id": "sil-4403955",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4403955",
+  "sources": [
+    {
+      "archivo": "fuentes/ab/ab2b8b037d406101d73306d20345aaac682993143433928b2702f3b3a75cb4e0.html",
+      "consultado": "2026-12-04T18:18:26Z",
+      "sha256": "ab2b8b037d406101d73306d20345aaac682993143433928b2702f3b3a75cb4e0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4403955&Asunto=4431915"
+    },
+    {
+      "archivo": "fuentes/71/71892c39dca1d3a261e944c91f383be1041ed17d5adc6924cb77958bcc1236b7.html",
+      "consultado": "2026-12-04T18:18:32Z",
+      "sha256": "71892c39dca1d3a261e944c91f383be1041ed17d5adc6924cb77958bcc1236b7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4431915&Seguimiento=4403955"
+    }
+  ],
+  "tramites": {
+    "4431915": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 15/11/2022",
+  "votaciones": [
+    "sil-4431915-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4431915",
+      "camara": "senado",
+      "fecha": "2022-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

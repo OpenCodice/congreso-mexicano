@@ -1,0 +1,41 @@
+{
+  "asunto": "4261654",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 26
+    },
+    {
+      "option": "no",
+      "value": 46
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4245085",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4261654-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Por el que reforma y adiciona diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos (en materia de plásticos y residuos sólidos urbanos).",
+    "text": "Se rechazó admitir a discusión las reservas formuladas por el Sen. Víctor Oswaldo Fuentes Solís (PAN) al artículo Transitorio Cuarto del dictamen. A Favor: 26 En contra: 46 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/83/83e43eb0af08fc0506e5fb1851ce27fcabff8187bae2720cee9ce4ef780842f7.html",
+      "consultado": "2026-12-04T09:49:14Z",
+      "sha256": "83e43eb0af08fc0506e5fb1851ce27fcabff8187bae2720cee9ce4ef780842f7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4261654"
+    }
+  ],
+  "start_date": "2021-11-17",
+  "votes": [],
+  "votos_publicados": false
+}

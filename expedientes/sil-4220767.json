@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4220637",
+      "denominacion": "Que reforma y adiciona el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Publicado en DOF 06/10/2021",
+      "fecha": "2021-09-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4220637_20210923_1632413698.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4221296",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Publicado en DOF 06/10/2021",
+      "fecha": "2021-09-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4221296_20210923_1632429312.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4224671",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Publicado en DOF 06/10/2021",
+      "fecha": "2021-09-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4224671_20210929_1632953930.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4226564",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Publicado en DOF 06/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226564_20211005_1633447379.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-10-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+  "id": "sil-4220767",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-10-06",
+  "seguimiento": "4220767",
+  "sources": [
+    {
+      "archivo": "fuentes/f8/f8815fe4bdf919efbb921a4a17e0bb5a620bf02df9bba98e3bde8bd7425d5110.html",
+      "consultado": "2026-12-04T08:22:08Z",
+      "sha256": "f8815fe4bdf919efbb921a4a17e0bb5a620bf02df9bba98e3bde8bd7425d5110",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4220767&Asunto=4226564"
+    },
+    {
+      "archivo": "fuentes/ed/ed5046b3f52049fbf8033768963de69cf437475fe534a20cd42ad99f8c3fa807.html",
+      "consultado": "2026-12-04T08:22:14Z",
+      "sha256": "ed5046b3f52049fbf8033768963de69cf437475fe534a20cd42ad99f8c3fa807",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4226564&Seguimiento=4220767"
+    }
+  ],
+  "tramites": {
+    "4226564": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 7,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 87 En contra: 7 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 06/10/2021",
+  "votaciones": [
+    "sil-4226564-1"
+  ],
+  "votaciones_economicas": []
+}

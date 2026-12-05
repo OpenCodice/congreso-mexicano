@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4478254",
+      "denominacion": "Que reforma diversas disposiciones del Código Penal Federal, en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado al medio ambiente.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-01-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4478254_20230105_1675097391.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558590",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 254, 395, 414, 416 y 420 Quáter del Código Penal Federal (en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado al medio ambiente).",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558590_20230425_1682438173.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598075",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 254, 395, 414, 416 y 420 Quáter del Código Penal Federal (en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado al medio ambiente).",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598075_20230912_1682438177.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4603188",
+      "denominacion": "Que reforma los artículos 254, 395, 414, 416 y 420 Quáter del Código Penal Federal en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado del medio ambiente.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603188_20230919_1695145364.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 254, 395, 414, 416 y 420 Quáter del Código Penal Federal (en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado al medio ambiente).",
+  "id": "sil-4563120",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4563120",
+  "sources": [
+    {
+      "archivo": "fuentes/73/73a8555348832c1ecf812c3ec3854b3492b3d1d7a99b53cc011e5078131b4f57.html",
+      "consultado": "2026-12-04T21:04:20Z",
+      "sha256": "73a8555348832c1ecf812c3ec3854b3492b3d1d7a99b53cc011e5078131b4f57",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563120&Asunto=4598075"
+    },
+    {
+      "archivo": "fuentes/83/83722ac08ab1ea69e1dd01ddc51638a3286080aafe66bed5288f2a82502a7251.html",
+      "consultado": "2026-12-04T21:04:26Z",
+      "sha256": "83722ac08ab1ea69e1dd01ddc51638a3286080aafe66bed5288f2a82502a7251",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598075&Seguimiento=4563120"
+    }
+  ],
+  "tramites": {
+    "4598075": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 92
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 92 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 19/09/2023",
+  "votaciones": [
+    "sil-4598075-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598075",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

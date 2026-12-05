@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4392358",
+      "denominacion": "Que reforma el artículo 46 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2022-09-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4392358_20220920_1663091053.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4497543",
+      "denominacion": "Que reforma el artículo 44 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4497543_20230222_1676393969.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558578",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 44 y 46 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558578_20230425_1682438106.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637598",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 44 y 46 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637598_20231025_1682438154.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641065",
+      "denominacion": "Que reforma los artículos 44 y 46 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641065_20231030_1698690669.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 44 y 46 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+  "id": "sil-4563124",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4563124",
+  "sources": [
+    {
+      "archivo": "fuentes/a0/a0483349bdf4119dc748efd3323046b082e49a09685c1770682978ea9ff5bec8.html",
+      "consultado": "2026-12-04T21:06:14Z",
+      "sha256": "a0483349bdf4119dc748efd3323046b082e49a09685c1770682978ea9ff5bec8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563124&Asunto=4637598"
+    },
+    {
+      "archivo": "fuentes/ee/ee7b1716736a606b547cd6e653973f19154085518360bdeb1a9f530916e13c56.html",
+      "consultado": "2026-12-04T21:06:20Z",
+      "sha256": "ee7b1716736a606b547cd6e653973f19154085518360bdeb1a9f530916e13c56",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637598&Seguimiento=4563124"
+    }
+  ],
+  "tramites": {
+    "4637598": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 103
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 103 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4637598-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637598",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

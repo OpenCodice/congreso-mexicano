@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4341040",
+      "denominacion": "Que reforma y adiciona el artículo 3º de la Ley General para la Igualdad entre Mujeres y Hombres.",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4341040_20220323_1647554289.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4429324",
+      "denominacion": "Que reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres (ampliar la características para evitar actos de discriminación).",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4429324_20221103_1667508622.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4433646",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres (ampliar la características para evitar actos de discriminación).",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2022-11-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4433646_20221108_1667918125.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4607809",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres (para ampliar la características para evitar actos de discriminación).",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2023-09-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4607809_20230926_1695737375.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4652057",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres (para ampliar las características para evitar actos de discriminación).",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4652057_20231113_1695737400.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-29"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres (para ampliar las características para evitar actos de discriminación).",
+  "id": "sil-4430343",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-29",
+  "seguimiento": "4430343",
+  "sources": [
+    {
+      "archivo": "fuentes/e1/e1a3086001125804042b5baf8779db2ce124761804ab6d647868ab04c1b5f4dc.html",
+      "consultado": "2026-12-04T18:32:26Z",
+      "sha256": "e1a3086001125804042b5baf8779db2ce124761804ab6d647868ab04c1b5f4dc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4430343&Asunto=4652057"
+    },
+    {
+      "archivo": "fuentes/e5/e563a69d13bcc0c3dae4ddc29e931b6201eaf73bf5763f1d39bd2c578de291e5.html",
+      "consultado": "2026-12-04T18:32:32Z",
+      "sha256": "e563a69d13bcc0c3dae4ddc29e931b6201eaf73bf5763f1d39bd2c578de291e5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4652057&Seguimiento=4430343"
+    }
+  ],
+  "tramites": {
+    "4652057": [
+      {
+        "texto": "Aprobado omitir la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 84
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 84 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 29/12/2023",
+  "votaciones": [
+    "sil-4652057-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4652057",
+      "camara": "senado",
+      "fecha": "2023-11-14",
+      "result": "pass",
+      "texto": "Aprobado omitir la lectura del dictamen."
+    }
+  ]
+}

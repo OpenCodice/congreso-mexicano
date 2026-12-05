@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4475909",
+      "denominacion": "De Decreto por el que se emite moneda conmemorativa con motivo de la celebración de los 500 años de la fundación de la Primera Villa de Colima.",
+      "estatus": "Publicado en DOF 22/03/2024",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4475909_20221215_1670957971.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4520970",
+      "denominacion": "Que establece las características de una moneda conmemorativa de los 500 años de la fundación de la primera Villa de Colima.",
+      "estatus": "Publicado en DOF 22/03/2024",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4520970_20230322_1679508955.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4529165",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los 500 años de la fundación de la Primera Villa de Colima.",
+      "estatus": "Publicado en DOF 22/03/2024",
+      "fecha": "2023-03-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4529165_20230330_1680115201.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4682133",
+      "denominacion": "Con proyecto de decreto por el que establecen las características de una moneda conmemorativa de los 500 años de la fundación de la Primera Villa de Colima.",
+      "estatus": "Publicado en DOF 22/03/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4682133_20231213_1702486156.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4706879",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los 500 años de la fundación de la Primera Villa de Colima.",
+      "estatus": "Publicado en DOF 22/03/2024",
+      "fecha": "2024-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4706879_20240221_1702486164.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-03-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa de los 500 años de la fundación de la Primera Villa de Colima.",
+  "id": "sil-4521518",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-03-22",
+  "seguimiento": "4521518",
+  "sources": [
+    {
+      "archivo": "fuentes/36/365c72b1cb73b740ee4727cec9b8908787e255f934e8147cb708a1926e457592.html",
+      "consultado": "2026-12-04T20:24:20Z",
+      "sha256": "365c72b1cb73b740ee4727cec9b8908787e255f934e8147cb708a1926e457592",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4521518&Asunto=4706879"
+    },
+    {
+      "archivo": "fuentes/6d/6d8d43387a4a2e1813808f999c2a9ff2c769d9bac631e2ad541c6185e71f15fc.html",
+      "consultado": "2026-12-04T20:24:26Z",
+      "sha256": "6d8d43387a4a2e1813808f999c2a9ff2c769d9bac631e2ad541c6185e71f15fc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4706879&Seguimiento=4521518"
+    }
+  ],
+  "tramites": {
+    "4706879": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 77
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 77 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/03/2024",
+  "votaciones": [
+    "sil-4706879-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4706879",
+      "camara": "senado",
+      "fecha": "2024-02-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

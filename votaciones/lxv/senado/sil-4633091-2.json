@@ -1,0 +1,41 @@
+{
+  "asunto": "4633091",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 40
+    },
+    {
+      "option": "no",
+      "value": 31
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4467079",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4633091-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley Orgánica de la Armada de México (en materia de infraestructura, vigilancia y protección de áreas estratégicas y prioritarias).",
+    "text": "Aprobado en lo general y en lo particular A Favor: 40 En contra: 31 Abstenciones 1"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/d3/d3a678507ca4bc7fd8f88d86b6d8a3671b8b51cfe22e49ab9f846caf5bc82a8e.html",
+      "consultado": "2026-12-04T18:42:02Z",
+      "sha256": "d3a678507ca4bc7fd8f88d86b6d8a3671b8b51cfe22e49ab9f846caf5bc82a8e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4633091"
+    }
+  ],
+  "start_date": "2023-10-18",
+  "votes": [],
+  "votos_publicados": false
+}

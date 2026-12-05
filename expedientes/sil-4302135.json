@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4053554",
+      "denominacion": "Que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "estatus": "Publicado en DOF 24/03/2023",
+      "fecha": "2020-07-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/07/asun_4053554_20200720_1594838364.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4300683",
+      "denominacion": "Con proyecto de decreto que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "estatus": "Publicado en DOF 24/03/2023",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300683_20220209_1644431325.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4303563",
+      "denominacion": "Con proyecto de decreto que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "estatus": "Publicado en DOF 24/03/2023",
+      "fecha": "2022-02-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4303563_20220210_1644513827.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4464211",
+      "denominacion": "Con proyecto de decreto por el que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "estatus": "Publicado en DOF 24/03/2023",
+      "fecha": "2022-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4464211_20221207_1670429257.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4484319",
+      "denominacion": "Con proyecto de decreto por el que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+      "estatus": "Publicado en DOF 24/03/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484319_20230202_1670429260.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-03-24"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma la fracción III del artículo 10 de la Ley de Educación Naval.",
+  "id": "sil-4302135",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-03-24",
+  "seguimiento": "4302135",
+  "sources": [
+    {
+      "archivo": "fuentes/57/57e829db7f7088a4e2388a7564af24685cbdc2f4702acceeed60554b3aac6d7a.html",
+      "consultado": "2026-12-04T10:52:02Z",
+      "sha256": "57e829db7f7088a4e2388a7564af24685cbdc2f4702acceeed60554b3aac6d7a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4302135&Asunto=4484319"
+    },
+    {
+      "archivo": "fuentes/5e/5edfc2e9a252e1ec145ad915d32a0fa7ba9df599d660478353ae6dedad422351.html",
+      "consultado": "2026-12-04T10:52:08Z",
+      "sha256": "5edfc2e9a252e1ec145ad915d32a0fa7ba9df599d660478353ae6dedad422351",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4484319&Seguimiento=4302135"
+    }
+  ],
+  "tramites": {
+    "4484319": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 24/03/2023",
+  "votaciones": [
+    "sil-4484319-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4484319",
+      "camara": "senado",
+      "fecha": "2023-02-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

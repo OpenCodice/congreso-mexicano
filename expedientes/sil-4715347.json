@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4561581",
+      "denominacion": "Que reforma el artículo 16 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4561581_20230426_1676575745.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4713656",
+      "denominacion": "Que reforma el artículo 16 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (en materia de incorporar el lenguaje incluyente para incentivar la participación de la mujer en el Ejército y la Fuerza Aérea).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713656_20240305_1709682648.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715422",
+      "denominacion": "Que reforma el artículo 16 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (en materia de incorporar el lenguaje incluyente para incentivar la participación de la mujer en el Ejército y la Fuerza Aérea).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715422_20240306_1709682649.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718150",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 16 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (en materia de incorporar el lenguaje incluyente para incentivar la participación de la mujer en el Ejército y la Fuerza Aérea).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718150_20240312_1710257213.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 16 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos (en materia de incorporar el lenguaje incluyente para incentivar la participación de la mujer en el Ejército y la Fuerza Aérea).",
+  "id": "sil-4715347",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4715347",
+  "sources": [
+    {
+      "archivo": "fuentes/d9/d994470f9611f3c574b0825eaf7c832601b1f22d25109a249aceaa717378686d.html",
+      "consultado": "2026-12-03T22:58:20Z",
+      "sha256": "d994470f9611f3c574b0825eaf7c832601b1f22d25109a249aceaa717378686d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4715347&Asunto=4715422"
+    },
+    {
+      "archivo": "fuentes/35/35fc38d52d02255efa226a43e0635b50a1fdedd291285aa85d03e507a432aa4a.html",
+      "consultado": "2026-12-03T22:58:26Z",
+      "sha256": "35fc38d52d02255efa226a43e0635b50a1fdedd291285aa85d03e507a432aa4a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715422&Seguimiento=4715347"
+    }
+  ],
+  "tramites": {
+    "4715422": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 431
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 431 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715422-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715422",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

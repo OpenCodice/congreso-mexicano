@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3928005",
+      "denominacion": "Que reforma y adiciona diversos artículos de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2019-10-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3928005_20191008_1570114710.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4284944",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley de Migración (en materia de lenguaje incluyente).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4284944_20211209_1639065059.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4287878",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley de Migración (en materia de lenguaje incluyente).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4287878_20211213_1639065060.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4297558",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Migración, en materia de armonización legislativa.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297558_20220201_1643761230.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-01"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley de Migración (en materia de lenguaje incluyente).",
+  "id": "sil-4287231",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4287231",
+  "sources": [
+    {
+      "archivo": "fuentes/92/92cb02dfd6eadad156d5b6f61a1dfaf57c60113f074ab1b497b76a0836e70b89.html",
+      "consultado": "2026-12-04T10:00:43Z",
+      "sha256": "92cb02dfd6eadad156d5b6f61a1dfaf57c60113f074ab1b497b76a0836e70b89",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4287231&Asunto=4287878"
+    },
+    {
+      "archivo": "fuentes/70/70f5bacf09871729c5b6c4e2e51769bcd2438c6637516edb239d5d36d645de48.html",
+      "consultado": "2026-12-04T10:01:02Z",
+      "sha256": "70f5bacf09871729c5b6c4e2e51769bcd2438c6637516edb239d5d36d645de48",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4287878&Seguimiento=4287231"
+    }
+  ],
+  "tramites": {
+    "4287878": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 90
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2022",
+  "votaciones": [
+    "sil-4287878-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4287878",
+      "camara": "senado",
+      "fecha": "2021-12-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

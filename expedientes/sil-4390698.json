@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4385175",
+      "denominacion": "En favor de Alicia Isabel Adriana Bárcena Ibarra, como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+      "estatus": "Toma de protesta 13/09/2022",
+      "fecha": "2022-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4385175_20220906_1662488993.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4390014",
+      "denominacion": "Por el que se ratifica a Alicia Isabel Adriana Bárcena Ibarra, como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+      "estatus": "Toma de protesta 13/09/2022",
+      "fecha": "2022-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4390014_20220913_1663086500.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-09-09"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-09-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-09-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-09-13"
+    }
+  ],
+  "denominacion": "Por el que se ratifica a Alicia Isabel Adriana Bárcena Ibarra, como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+  "id": "sil-4390698",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4390698",
+  "sources": [
+    {
+      "archivo": "fuentes/13/1337ca0a7da6819976c5b7a2e959206e483efbf59c08526087223058181fe498.html",
+      "consultado": "2026-12-04T18:13:25Z",
+      "sha256": "1337ca0a7da6819976c5b7a2e959206e483efbf59c08526087223058181fe498",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4390698&Asunto=4390014"
+    },
+    {
+      "archivo": "fuentes/85/856a175cde3ce99ccc9b520701cefe76b7db02cc9acf77d7b65475b7f19a1c8c.html",
+      "consultado": "2026-12-04T18:13:31Z",
+      "sha256": "856a175cde3ce99ccc9b520701cefe76b7db02cc9acf77d7b65475b7f19a1c8c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4390014&Seguimiento=4390698"
+    }
+  ],
+  "tramites": {
+    "4390014": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 99
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 99 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/09/2022",
+  "votaciones": [
+    "sil-4390014-1"
+  ],
+  "votaciones_economicas": []
+}

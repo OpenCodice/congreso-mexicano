@@ -1,0 +1,41 @@
+{
+  "asunto": "4379683",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 32
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4379871",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4379683-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se ratifica el nombramiento de Mauricio Márquez Corona como miembro de la Junta de Gobierno del Instituto Nacional de Estadística y Geografía.",
+    "text": "Aprobado en lo general y en lo particular A Favor: 32 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/93/937b1e9e9a0020050b97ae1ab48723d8c962033ed060d0ceb1ecc0ed1f92ae5f.html",
+      "consultado": "2026-12-04T19:29:20Z",
+      "sha256": "937b1e9e9a0020050b97ae1ab48723d8c962033ed060d0ceb1ecc0ed1f92ae5f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4379683"
+    }
+  ],
+  "start_date": "2022-08-03",
+  "votes": [],
+  "votos_publicados": false
+}

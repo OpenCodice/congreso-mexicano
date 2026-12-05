@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4670498",
+      "denominacion": "Que inscribe con letras doradas la leyenda -Xicoténcatl Axayacatzin, guerrero tlaxcalteca indómito- en el muro de honor del salón de sesiones del Senado de la República.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4670498_20231129_1701287823.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4684196",
+      "denominacion": "Con proyecto de decreto por el que se inscribe en el Muro de Honor del Senado de la República: Xicotencatl Axayacatzin, guerrero tlaxcalteca indómito.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684196_20231213_1702505646.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4704166",
+      "denominacion": "Con proyecto de decreto que inscribe en el muro de honor la leyenda -Xicoténcatl Axayacatzin, guerrero tlaxcalteca indómito-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704166_20240219_1707254832.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-03-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el muro de honor la leyenda -Xicoténcatl Axayacatzin, guerrero tlaxcalteca indómito-.",
+  "id": "sil-4687950",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-03-06",
+  "seguimiento": "4687950",
+  "sources": [
+    {
+      "archivo": "fuentes/91/91cefbc92afdc8a8e78a27464b601b32069814eb367486cc38f6bb16e913c53a.html",
+      "consultado": "2026-12-04T23:11:26Z",
+      "sha256": "91cefbc92afdc8a8e78a27464b601b32069814eb367486cc38f6bb16e913c53a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687950&Asunto=4704166"
+    },
+    {
+      "archivo": "fuentes/d8/d80a61a348e4a9b378f9d6120601cf9e5f88751dae1b8d6a83aaa52dd5908c3d.html",
+      "consultado": "2026-12-04T23:11:32Z",
+      "sha256": "d80a61a348e4a9b378f9d6120601cf9e5f88751dae1b8d6a83aaa52dd5908c3d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4704166&Seguimiento=4687950"
+    }
+  ],
+  "tramites": {
+    "4704166": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 06/03/2024",
+  "votaciones": [
+    "sil-4704166-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4704166",
+      "camara": "senado",
+      "fecha": "2024-02-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

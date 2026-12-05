@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4593148",
+      "denominacion": "Con el que remite nombramiento en favor de Laura Beatriz Moreno Rodríguez como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+      "estatus": "Toma de protesta 06/09/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593148_20230905_1693926766.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4595041",
+      "denominacion": "Con punto de acuerdo por el que se ratifica el nombramiento expedido por el Titular del Ejecutivo Federal, en favor de Laura Beatriz Moreno Rodríguez como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+      "estatus": "Toma de protesta 06/09/2023",
+      "fecha": "2023-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4595041_20230906_1694008327.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-09-05"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-09-06"
+    }
+  ],
+  "denominacion": "Con punto de acuerdo por el que se ratifica el nombramiento expedido por el Titular del Ejecutivo Federal, en favor de Laura Beatriz Moreno Rodríguez como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+  "id": "sil-4595948",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4595948",
+  "sources": [
+    {
+      "archivo": "fuentes/ea/ea301f457e6e5ea650d3e47abddda26ed1800a4bd811e59b03ac9a39549e5381.html",
+      "consultado": "2026-12-04T21:59:45Z",
+      "sha256": "ea301f457e6e5ea650d3e47abddda26ed1800a4bd811e59b03ac9a39549e5381",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4595948&Asunto=4595041"
+    },
+    {
+      "archivo": "fuentes/d0/d0a6c20a723d57e73eb44fa1ecd2c7e8a689a5bc5be3fcf2a563d565696e159a.html",
+      "consultado": "2026-12-04T22:00:02Z",
+      "sha256": "d0a6c20a723d57e73eb44fa1ecd2c7e8a689a5bc5be3fcf2a563d565696e159a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4595041&Seguimiento=4595948"
+    }
+  ],
+  "tramites": {
+    "4595041": [
+      {
+        "texto": "únicamente a su parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado conforme a lo publicado en Gaceta del Senado de la República del 6 de septiembre de 2023. A Favor: 87 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Laura Beatriz Moreno Rodríguez como Embajadora Extraordinaria y Plenipotenciaria de México en la República de Chile.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 06/09/2023",
+  "votaciones": [
+    "sil-4595041-1"
+  ],
+  "votaciones_economicas": []
+}

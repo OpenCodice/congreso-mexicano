@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4246890",
+      "denominacion": "Que adiciona el artículo 9º de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Publicado en DOF 04/12/2023",
+      "fecha": "2021-10-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4246890_20211027_1634612548.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4310055",
+      "denominacion": "Que adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (nuevos elementos de discriminación).",
+      "estatus": "Publicado en DOF 04/12/2023",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4310055_20220222_1645566474.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4318922",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (nuevos elementos de discriminación).",
+      "estatus": "Publicado en DOF 04/12/2023",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4318922_20220301_1646147952.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4558566",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (nuevos elementos de discriminación).",
+      "estatus": "Publicado en DOF 04/12/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558566_20230425_1682438061.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637584",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (nuevos elementos de discriminación).",
+      "estatus": "Publicado en DOF 04/12/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637584_20231025_1682438151.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-04"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona el artículo 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (nuevos elementos de discriminación).",
+  "id": "sil-4312723",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-04",
+  "seguimiento": "4312723",
+  "sources": [
+    {
+      "archivo": "fuentes/42/4239b545b5e5ccf5b7f95db4dda34c4ff3aee43a1367a10240c0887c5c295d3e.html",
+      "consultado": "2026-12-04T16:59:02Z",
+      "sha256": "4239b545b5e5ccf5b7f95db4dda34c4ff3aee43a1367a10240c0887c5c295d3e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4312723&Asunto=4637584"
+    },
+    {
+      "archivo": "fuentes/05/05f83a0a515ebaef5b5efe3d9f9c09e701894db582476de3e357741c32ef455b.html",
+      "consultado": "2026-12-04T16:59:09Z",
+      "sha256": "05f83a0a515ebaef5b5efe3d9f9c09e701894db582476de3e357741c32ef455b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637584&Seguimiento=4312723"
+    }
+  ],
+  "tramites": {
+    "4637584": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 04/12/2023",
+  "votaciones": [
+    "sil-4637584-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637584",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

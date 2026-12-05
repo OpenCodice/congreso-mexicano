@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4181119",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4181119_20210429_1619099885.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353706",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353706_20220419_1650384766.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358036",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358036_20220426_1650384768.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4361760",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361760_20220428_1651161651.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.",
+  "id": "sil-4354829",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4354829",
+  "sources": [
+    {
+      "archivo": "fuentes/34/3407196d2ef08ebc7fe704c9f555ee4475e8df9a2d7404b9d01f27d12b98de3d.html",
+      "consultado": "2026-12-04T17:56:32Z",
+      "sha256": "3407196d2ef08ebc7fe704c9f555ee4475e8df9a2d7404b9d01f27d12b98de3d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354829&Asunto=4358036"
+    },
+    {
+      "archivo": "fuentes/7f/7fdc5ec41a1c659d35dbdfb6f43f80a4b3891ea304b99ad40feb6698197229d0.html",
+      "consultado": "2026-12-04T17:56:38Z",
+      "sha256": "7fdc5ec41a1c659d35dbdfb6f43f80a4b3891ea304b99ad40feb6698197229d0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358036&Seguimiento=4354829"
+    }
+  ],
+  "tramites": {
+    "4358036": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 100
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 100 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/04/2022",
+  "votaciones": [
+    "sil-4358036-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358036",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

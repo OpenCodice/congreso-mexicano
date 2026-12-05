@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566747",
+      "denominacion": "Que inscribe en letras doradas en el Muro de Honor del Salón de Sesiones del Senado de la República: -Dr. Belisario Domínguez Palencia, Médico del Pueblo-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566747_20230427_1683839750.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655759",
+      "denominacion": "Con proyecto de decreto por el que inscribe en el Muro de Honor del Senado de la República la leyenda -Dr. Belisario Domínguez Palencia, Médico del pueblo-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655759_20231115_1700060963.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4704158",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Dr. Belisario Domínguez Palencia, Médico del pueblo-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704158_20240219_1700060995.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-03-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Dr. Belisario Domínguez Palencia, Médico del pueblo-.",
+  "id": "sil-4658469",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-03-06",
+  "seguimiento": "4658469",
+  "sources": [
+    {
+      "archivo": "fuentes/f2/f28907a487c1dec325a28d8eeb72bc0767898ad12832f4277bbf54ff1d2f3656.html",
+      "consultado": "2026-12-04T22:56:07Z",
+      "sha256": "f28907a487c1dec325a28d8eeb72bc0767898ad12832f4277bbf54ff1d2f3656",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658469&Asunto=4704158"
+    },
+    {
+      "archivo": "fuentes/31/31d92fb6769a29df2b3a80de85e9b860c33ba7ae19e80847cb38d4b788ba2eb6.html",
+      "consultado": "2026-12-04T22:56:09Z",
+      "sha256": "31d92fb6769a29df2b3a80de85e9b860c33ba7ae19e80847cb38d4b788ba2eb6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4704158&Seguimiento=4658469"
+    }
+  ],
+  "tramites": {
+    "4704158": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 06/03/2024",
+  "votaciones": [
+    "sil-4704158-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4704158",
+      "camara": "senado",
+      "fecha": "2024-02-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen de inmediato."
+    }
+  ]
+}

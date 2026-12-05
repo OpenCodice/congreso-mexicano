@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4360533",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación y la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4360533_20220427_1651152150.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387835",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 73 de la Ley General de Educación y 58 de la Ley de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387835_20220908_1662665915.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4436898",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 73 de la Ley General de Educación y 58 de la Ley de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4436898_20221109_1665588449.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4447002",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación y de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4447002_20221123_1669227754.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 73 de la Ley General de Educación y 58 de la Ley de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4388556",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4388556",
+  "sources": [
+    {
+      "archivo": "fuentes/22/228c3392ed4f477bdbaf22cfd0f2011f4602e8843d1282905733de180427a759.html",
+      "consultado": "2026-12-04T18:09:08Z",
+      "sha256": "228c3392ed4f477bdbaf22cfd0f2011f4602e8843d1282905733de180427a759",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4388556&Asunto=4436898"
+    },
+    {
+      "archivo": "fuentes/57/5780b3796bf2af1823902ea288def0f97094ed41a1112af7591f9c152a06cef9.html",
+      "consultado": "2026-12-04T18:09:14Z",
+      "sha256": "5780b3796bf2af1823902ea288def0f97094ed41a1112af7591f9c152a06cef9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4436898&Seguimiento=4388556"
+    }
+  ],
+  "tramites": {
+    "4436898": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 83
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 83 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 23/11/2022",
+  "votaciones": [
+    "sil-4436898-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4436898",
+      "camara": "senado",
+      "fecha": "2022-11-09",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

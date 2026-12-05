@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3798253",
+      "denominacion": "Que reforma los artículos 132 y 994 de la Ley Federal del Trabajo.",
+      "estatus": "Publicado en DOF 04/04/2024",
+      "fecha": "2018-12-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/12/asun_3798253_20181221_1548454378.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3971689",
+      "denominacion": "Por el que se reforma la fracción III del artículo 994 de la Ley Federal del Trabajo.",
+      "estatus": "Publicado en DOF 04/04/2024",
+      "fecha": "2019-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3971689_20191128_1574954033.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3973710",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 994 de la Ley Federal del Trabajo.",
+      "estatus": "Publicado en DOF 04/04/2024",
+      "fecha": "2019-12-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3973710_20191203_1575395321.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4682129",
+      "denominacion": "Con proyecto de decreto por el que reforma la fracción III del artículo 994 de la Ley Federal del Trabajo.",
+      "estatus": "Publicado en DOF 04/04/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4682129_20231213_1702486144.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4704117",
+      "denominacion": "Con proyecto de decreto que reforma la fracción III del artículo 994 de la Ley Federal del Trabajo.",
+      "estatus": "Publicado en DOF 04/04/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704117_20240219_1702486151.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-04-04"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción III del artículo 994 de la Ley Federal del Trabajo.",
+  "id": "sil-3972808",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-04-04",
+  "seguimiento": "3972808",
+  "sources": [
+    {
+      "archivo": "fuentes/34/344a2ed93d7b47aa4dcf553022772726c7b6da1cb51a2b930a29394e6744bc70.html",
+      "consultado": "2026-12-04T06:53:25Z",
+      "sha256": "344a2ed93d7b47aa4dcf553022772726c7b6da1cb51a2b930a29394e6744bc70",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3972808&Asunto=4704117"
+    },
+    {
+      "archivo": "fuentes/7f/7f526e9844f12311314512960089557e53534540862b3ad7f6c8b7351ba8954d.html",
+      "consultado": "2026-12-04T06:53:31Z",
+      "sha256": "7f526e9844f12311314512960089557e53534540862b3ad7f6c8b7351ba8954d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4704117&Seguimiento=3972808"
+    }
+  ],
+  "tramites": {
+    "4704117": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 96
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 96 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 04/04/2024",
+  "votaciones": [
+    "sil-4704117-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4704117",
+      "camara": "senado",
+      "fecha": "2024-02-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

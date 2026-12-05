@@ -1,0 +1,41 @@
+{
+  "asunto": "4602873",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 95
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4568615",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4602873-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que contiene proyecto de Ley General de la Alimentación Adecuada y Sostenible.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea a los artículos 1, 21, 22 y 34; y, los artículos 7, 37, 55 y séptimo transitorio en términos del dictamen. A Favor: 95 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/34/34c054d92ac1746b8a5fe763195f9b8d4f4ca1f8066f80710efb17c1bd1b44df.html",
+      "consultado": "2026-12-04T21:25:32Z",
+      "sha256": "34c054d92ac1746b8a5fe763195f9b8d4f4ca1f8066f80710efb17c1bd1b44df",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4602873"
+    }
+  ],
+  "start_date": "2023-09-19",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4181050",
+      "denominacion": "Que adiciona una fracción VIII al numeral 1 del artículo 56, y el artículo 56 Quinquies, ambos del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4181050_20210429_1620150228.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564977",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564977_20230427_1682608881.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598115",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598115_20230912_1682608884.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-09-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción VIII al numeral 1 del artículo 56 y un artículo 56 Quinquies al Reglamento del Senado de la República.",
+  "id": "sil-4567607",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-09-22",
+  "seguimiento": "4567607",
+  "sources": [
+    {
+      "archivo": "fuentes/f6/f6064262ba5050e13caa4a308cb4b0ece5b2216421b1466491f03b4977371fe8.html",
+      "consultado": "2026-12-04T21:23:44Z",
+      "sha256": "f6064262ba5050e13caa4a308cb4b0ece5b2216421b1466491f03b4977371fe8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567607&Asunto=4598115"
+    },
+    {
+      "archivo": "fuentes/4c/4cbd623e3c3929ee2ec74ddc1cd1e16af27b0c56d0d90bdb023e78f372baeb11.html",
+      "consultado": "2026-12-04T21:24:02Z",
+      "sha256": "4cbd623e3c3929ee2ec74ddc1cd1e16af27b0c56d0d90bdb023e78f372baeb11",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598115&Seguimiento=4567607"
+    }
+  ],
+  "tramites": {
+    "4598115": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/09/2023",
+  "votaciones": [
+    "sil-4598115-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598115",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

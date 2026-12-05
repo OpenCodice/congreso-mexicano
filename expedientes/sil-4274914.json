@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4261955",
+      "denominacion": "De Pablo Gómez Álvarez como titular de la Unidad de Inteligencia Financiera de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-11-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4261955_20211117_1637162745.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4273163",
+      "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo federal expidió a favor de Pablo Gómez Álvarez como titular de la Unidad de Inteligencia Financiera de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-11-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4273163_20211125_1637856314.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-11-23"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2021-11-25"
+    }
+  ],
+  "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo federal expidió a favor de Pablo Gómez Álvarez como titular de la Unidad de Inteligencia Financiera de la Secretaría de Hacienda y Crédito Público.",
+  "id": "sil-4274914",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4274914",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3ced87b2fe32ff97544a1eea23148b5b7631af254a4e32e6429181ee46868304.html",
+      "consultado": "2026-12-04T09:12:38Z",
+      "sha256": "3ced87b2fe32ff97544a1eea23148b5b7631af254a4e32e6429181ee46868304",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4274914&Asunto=4273163"
+    },
+    {
+      "archivo": "fuentes/1c/1c4a783e61dc15dd0cc4b048fd5d47b54afb13bfe982cbd816e1bc848166f210.html",
+      "consultado": "2026-12-04T09:12:44Z",
+      "sha256": "1c4a783e61dc15dd0cc4b048fd5d47b54afb13bfe982cbd816e1bc848166f210",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4273163&Seguimiento=4274914"
+    }
+  ],
+  "tramites": {
+    "4273163": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 35,
+          "no": 95,
+          "yes": 304
+        },
+        "texto": "Aprobado A Favor: 304 En contra: 95 Abstenciones 35",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      },
+      {
+        "texto": "de Pablo Gómez Álvarez como titular de la Unidad de Inteligencia Financiera de la Secretaría de Hacienda y Crédito Público.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 25/11/2021",
+  "votaciones": [
+    "sil-4273163-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4273163",
+      "camara": "diputados",
+      "fecha": "2021-11-25",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido."
+    }
+  ]
+}

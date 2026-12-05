@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4161405",
+      "denominacion": "Que reforma el artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2021-03-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4161405_20210325_1616707250.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4300686",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300686_20220209_1644431332.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4303566",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2022-02-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4303566_20220210_1644513843.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4504927",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2023-03-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4504927_20230307_1678236329.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598099",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598099_20230912_1678236350.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción XV del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+  "id": "sil-4302136",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-10-18",
+  "seguimiento": "4302136",
+  "sources": [
+    {
+      "archivo": "fuentes/f3/f3b5b3760d20d2887ffc0c4bf5527381f31ae6faf84b9541ae35dd6e423af247.html",
+      "consultado": "2026-12-04T10:52:32Z",
+      "sha256": "f3b5b3760d20d2887ffc0c4bf5527381f31ae6faf84b9541ae35dd6e423af247",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4302136&Asunto=4598099"
+    },
+    {
+      "archivo": "fuentes/c9/c92e7fa7790987213ae903da612e28c91ad9d3bfc9abfc50d4c7399dc1ba5dba.html",
+      "consultado": "2026-12-04T16:52:24Z",
+      "sha256": "c92e7fa7790987213ae903da612e28c91ad9d3bfc9abfc50d4c7399dc1ba5dba",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598099&Seguimiento=4302136"
+    }
+  ],
+  "tramites": {
+    "4598099": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para los efectos del artículo 72 constitucional.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/10/2023",
+  "votaciones": [
+    "sil-4598099-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598099",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

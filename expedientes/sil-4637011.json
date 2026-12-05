@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4349803",
+      "denominacion": "Sobre los servicios aéreos entre el gobierno de los Estados Unidos Mexicanos y el Gobierno de Islandia, hecho en Copenhague el veintinueve de noviembre de 2021.",
+      "estatus": "Publicado en DOF 11/04/2024",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4349803_20220405_1649250147.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4636034",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo sobre Servicios Aéreos entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de Islandia, hecho en Copenhague el 29 de noviembre de 2021, y su Anexo.",
+      "estatus": "Publicado en DOF 11/04/2024",
+      "fecha": "2023-10-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4636034_20231024_1698153011.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637982",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo sobre Servicios Aéreos entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de Islandia, hecho en Copenhague el 29 de noviembre de 2021, y su Anexo.",
+      "estatus": "Publicado en DOF 11/04/2024",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637982_20231025_1698153012.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-11-24"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-04-11"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el Acuerdo sobre Servicios Aéreos entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de Islandia, hecho en Copenhague el 29 de noviembre de 2021, y su Anexo.",
+  "id": "sil-4637011",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-04-11",
+  "seguimiento": "4637011",
+  "sources": [
+    {
+      "archivo": "fuentes/35/359aef32f02ab0f64719a822ed3da76e81d43f47e212b4b5ec64606c33b2d869.html",
+      "consultado": "2026-12-04T22:33:02Z",
+      "sha256": "359aef32f02ab0f64719a822ed3da76e81d43f47e212b4b5ec64606c33b2d869",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4637011&Asunto=4637982"
+    },
+    {
+      "archivo": "fuentes/1b/1bc30f51900a580c12cfec95557bd1a972c0d3975b65a77a8fb15e420772d552.html",
+      "consultado": "2026-12-04T22:33:08Z",
+      "sha256": "1bc30f51900a580c12cfec95557bd1a972c0d3975b65a77a8fb15e420772d552",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637982&Seguimiento=4637011"
+    }
+  ],
+  "tramites": {
+    "4637982": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 101
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 101 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para efectos del artículo 72 constitucional.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 11/04/2024",
+  "votaciones": [
+    "sil-4637982-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637982",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

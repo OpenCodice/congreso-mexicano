@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4384158",
+      "denominacion": "Que reforma el artículo 15 del Código Penal Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4384158_20220902_1662157565.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701434",
+      "denominacion": "Que reforma el artículo 15 del Código Penal Federal (en materia de causales de exclusión del delito).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701434_20240213_1707866653.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702252",
+      "denominacion": "Que reforma el artículo 15 del Código Penal Federal (en materia de establecer como causa de exclusión del delito, el padecer discapacidad mental o intelectual).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702252_20240214_1707866654.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703857",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 15 del Código Penal Federal (para establecer como causa de exclusión del delito, el padecer discapacidad mental o intelectual).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703857_20240220_1708441792.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 15 del Código Penal Federal (en materia de establecer como causa de exclusión del delito, el padecer discapacidad mental o intelectual).",
+  "id": "sil-4702206",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702206",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37aee451e3c9982a7de1b3d3d964ee8ba21f45f10b6fedc035e5f023d3b2584.html",
+      "consultado": "2026-12-03T21:51:31Z",
+      "sha256": "a37aee451e3c9982a7de1b3d3d964ee8ba21f45f10b6fedc035e5f023d3b2584",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702206&Asunto=4702252"
+    },
+    {
+      "archivo": "fuentes/85/85c20f7941aa6ccf16c27ed60caf361ff06884fabc7d5cc100f410d7e138b7da.html",
+      "consultado": "2026-12-03T21:51:37Z",
+      "sha256": "85c20f7941aa6ccf16c27ed60caf361ff06884fabc7d5cc100f410d7e138b7da",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702252&Seguimiento=4702206"
+    }
+  ],
+  "tramites": {
+    "4702252": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 460
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 460 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702252-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702252",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

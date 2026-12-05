@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4255549",
+      "denominacion": "Que reforma el artículo 54 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/03/2023",
+      "fecha": "2021-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4255549_20211109_1636048594.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4520954",
+      "denominacion": "Que reforma el artículo 54 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B del artículo 123 Constitucional, (en materia de sindicatos).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4520954_20230322_1679509195.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4525017",
+      "denominacion": "Que reforma el artículo 54 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B del artículo 123 Constitucional, (en materia de sindicatos).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/03/2023",
+      "fecha": "2023-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4525017_20230323_1679613706.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4529195",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 54 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional (en materia de sindicatos).",
+      "estatus": "Pendiente en comisión(es) de revisora 30/03/2023",
+      "fecha": "2023-03-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4529195_20230330_1680115305.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-03-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-03-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-30"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 54 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B del artículo 123 Constitucional, (en materia de sindicatos).",
+  "id": "sil-4521532",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4521532",
+  "sources": [
+    {
+      "archivo": "fuentes/ca/ca037206e14c71a6220b677e347bd3effec93495ca96a2e8da68b80ca0686171.html",
+      "consultado": "2026-12-04T20:26:44Z",
+      "sha256": "ca037206e14c71a6220b677e347bd3effec93495ca96a2e8da68b80ca0686171",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4521532&Asunto=4525017"
+    },
+    {
+      "archivo": "fuentes/c8/c8e55d92dbf5ced4c47a0fb3b6a9bd25d3b9d2f391bda375d0f0378b2a35f869.html",
+      "consultado": "2026-12-04T20:27:02Z",
+      "sha256": "c8e55d92dbf5ced4c47a0fb3b6a9bd25d3b9d2f391bda375d0f0378b2a35f869",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4525017&Seguimiento=4521532"
+    }
+  ],
+  "tramites": {
+    "4525017": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 1,
+          "yes": 471
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 471 En contra: 1 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/03/2023",
+  "votaciones": [
+    "sil-4525017-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4525017",
+      "camara": "diputados",
+      "fecha": "2023-03-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

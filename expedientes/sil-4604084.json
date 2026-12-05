@@ -1,0 +1,116 @@
+{
+  "asuntos": [
+    {
+      "clave": "4278586",
+      "denominacion": "Por el que se convoca a las ciudadanas y ciudadanos interesados en ocupar el cargo de Consejera/Consejero de la Judicatura Federal.",
+      "estatus": "Toma de protesta 19/09/2023",
+      "fecha": "2021-11-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4278586_20211130_1638309923.pdf",
+      "tipo": "Designación de servidores públicos"
+    },
+    {
+      "clave": "4602803",
+      "denominacion": "Por el que se propone al Pleno del Senado de la República el nombramiento de una Consejera o un Consejero de la Judicatura Federal.",
+      "estatus": "Toma de protesta 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4602803_20230919_1695231503.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Por el que se propone al Pleno del Senado de la República el nombramiento de una Consejera o un Consejero de la Judicatura Federal.",
+  "id": "sil-4604084",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4604084",
+  "sources": [
+    {
+      "archivo": "fuentes/47/47860ee8428f167753ede9742efce453663e8da0a6424b4f8850df8f056d3690.html",
+      "consultado": "2026-12-04T22:04:02Z",
+      "sha256": "47860ee8428f167753ede9742efce453663e8da0a6424b4f8850df8f056d3690",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4604084&Asunto=4602803"
+    },
+    {
+      "archivo": "fuentes/8b/8b13a4f84f87a74fd10134795da20e0adfa33c8a512fe34422919ab7d388282b.html",
+      "consultado": "2026-12-04T22:04:08Z",
+      "sha256": "8b13a4f84f87a74fd10134795da20e0adfa33c8a512fe34422919ab7d388282b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4602803&Seguimiento=4604084"
+    }
+  ],
+  "tramites": {
+    "4602803": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "para dar cuenta que se votarán de manera económica los resolutivos 1, 3, 4 y 5; y, de manera nominal el resolutivo segundo.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "Aprobado los resolutivos 1, 3, 4 y 5 del acuerdo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado considerar suficientemente discutido el acuerdo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 31,
+          "yes": 71
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 19 de septiembre de 2023. A Favor: 71 En contra: 31 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Celia Maya García como Consejera de la Judicatura Federal.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 19/09/2023",
+  "votaciones": [
+    "sil-4602803-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4602803",
+      "camara": "senado",
+      "fecha": "2023-09-19",
+      "result": "pass",
+      "texto": "Aprobado los resolutivos 1, 3, 4 y 5 del acuerdo."
+    },
+    {
+      "asunto": "4602803",
+      "camara": "senado",
+      "fecha": "2023-09-19",
+      "result": "pass",
+      "texto": "Aprobado considerar suficientemente discutido el acuerdo."
+    }
+  ]
+}

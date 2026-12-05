@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4243467",
+      "denominacion": "Por el que el presidente de la República nombra al ciudadano Fernando Renoir Baca Rivera como jefe de la Unidad de Coordinación con Entidades Federativas de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-10-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4243467_20211026_1635294290.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4273169",
+      "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expidió a favor de Fernando Renoir Baca Rivera como Jefe de la Unidad de Coordinación con Entidades Federativas de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-11-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4273169_20211125_1637857231.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2021-11-25"
+    }
+  ],
+  "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expidió a favor de Fernando Renoir Baca Rivera como Jefe de la Unidad de Coordinación con Entidades Federativas de la Secretaría de Hacienda y Crédito Público.",
+  "id": "sil-4275512",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4275512",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ffc4406ae4997064010b4b27ea09677625eae0d3d02f8f365982edf33d5e5d38.html",
+      "consultado": "2026-12-04T09:14:37Z",
+      "sha256": "ffc4406ae4997064010b4b27ea09677625eae0d3d02f8f365982edf33d5e5d38",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4275512&Asunto=4273169"
+    },
+    {
+      "archivo": "fuentes/9b/9bcfa48fd200346a0c390c8b8125e95d78f7651d6f85474514095e722e8903fa.html",
+      "consultado": "2026-12-04T09:14:43Z",
+      "sha256": "9bcfa48fd200346a0c390c8b8125e95d78f7651d6f85474514095e722e8903fa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4273169&Seguimiento=4275512"
+    }
+  ],
+  "tramites": {
+    "4273169": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 13,
+          "no": 1,
+          "yes": 423
+        },
+        "texto": "Aprobado A Favor: 423 En contra: 1 Abstenciones 13",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      },
+      {
+        "texto": "de Fernando Renoir Baca Rivera como jefe de la Unidad de Coordinación con Entidades Federativas de la Secretaría de Hacienda y Crédito Público.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 25/11/2021",
+  "votaciones": [
+    "sil-4273169-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4273169",
+      "camara": "diputados",
+      "fecha": "2021-11-25",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido."
+    }
+  ]
+}

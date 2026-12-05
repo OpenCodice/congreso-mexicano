@@ -1,0 +1,41 @@
+{
+  "asunto": "4281014",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 34
+    },
+    {
+      "option": "no",
+      "value": 63
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4281775",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4281014-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se ratifica el nombramiento de Victoria Rodríguez Ceja como miembro integrante de la Junta de Gobierno del Banco de México.",
+    "text": "Se rechazó admitir a discusión las propuestas de modificación del Sen. Gustavo Enrique Madero Muñoz (Sin Partido) del dictamen. A Favor: 34 En contra: 63 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/c5/c5e44c72b8761b28d9ea3e2aa9d882fd2c770d8d5fc408ddb0e8d275ad076551.html",
+      "consultado": "2026-12-04T09:55:13Z",
+      "sha256": "c5e44c72b8761b28d9ea3e2aa9d882fd2c770d8d5fc408ddb0e8d275ad076551",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4281014"
+    }
+  ],
+  "start_date": "2021-12-02",
+  "votes": [],
+  "votos_publicados": false
+}

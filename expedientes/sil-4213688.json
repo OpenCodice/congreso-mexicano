@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4165844",
+      "denominacion": "Que declara la última semana del mes de febrero de cada año, como la Semana Nacional de Concientización y Prevención de la Covid-19.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-04-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4165844_20210408_1614700365.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4212003",
+      "denominacion": "Con proyecto de decreto que declara la última semana del mes de febrero de cada año, como la Semana Nacional de Concientización y Prevención de la Covid-19.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-09-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4212003_20210909_1631192235.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4214409",
+      "denominacion": "Con proyecto de decreto que declara la última semana del mes de febrero de cada año, como la Semana Nacional de Concientización y Prevención de la Covid-19.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4214409_20210912_1631192236.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4226970",
+      "denominacion": "Que declara la última semana del mes de febrero de cada año, como la -Semana Nacional de Concientización y Prevención de la Covid-19-.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226970_20211005_1633444742.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-09-13"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara la última semana del mes de febrero de cada año, como la Semana Nacional de Concientización y Prevención de la Covid-19.",
+  "id": "sil-4213688",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4213688",
+  "sources": [
+    {
+      "archivo": "fuentes/f5/f54afe5bf109ac70afdf9657b86cf2e333d530a7eda3b2533836f1afee153e1f.html",
+      "consultado": "2026-12-04T08:17:38Z",
+      "sha256": "f54afe5bf109ac70afdf9657b86cf2e333d530a7eda3b2533836f1afee153e1f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4213688&Asunto=4214409"
+    },
+    {
+      "archivo": "fuentes/cd/cd64c8e06e0774807851daf3d8729a4c1e470197278badbb30aeaf72e3a3e7a4.html",
+      "consultado": "2026-12-04T08:17:44Z",
+      "sha256": "cd64c8e06e0774807851daf3d8729a4c1e470197278badbb30aeaf72e3a3e7a4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4214409&Seguimiento=4213688"
+    }
+  ],
+  "tramites": {
+    "4214409": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/10/2021",
+  "votaciones": [
+    "sil-4214409-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4214409",
+      "camara": "senado",
+      "fecha": "2021-09-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

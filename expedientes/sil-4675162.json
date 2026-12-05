@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4474778",
+      "denominacion": "Que reforma los artículos 60 y 61 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4474778_20221215_1663097876.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4674070",
+      "denominacion": "Con proyecto de decreto por el que reforma el artículo 61 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar el derecho de niñas, niños y adolescentes al descanso y el esparcimiento).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4674070_20231205_1701807292.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4675264",
+      "denominacion": "Con proyecto de decreto por el que reforma el artículo 61 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar el derecho de niñas, niños y adolescentes al descanso y el esparcimiento).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4675264_20231206_1701898178.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4681426",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 61 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (para garantizar el derecho de niñas, niños y adolescentes al descanso y el esparcimiento).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4681426_20231213_1702478227.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma el artículo 61 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar el derecho de niñas, niños y adolescentes al descanso y el esparcimiento).",
+  "id": "sil-4675162",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675162",
+  "sources": [
+    {
+      "archivo": "fuentes/e7/e731dc47cb8a277b31c71a20390ffbf77062baa30a3c3d35379234ad8493c1fd.html",
+      "consultado": "2026-12-04T23:36:26Z",
+      "sha256": "e731dc47cb8a277b31c71a20390ffbf77062baa30a3c3d35379234ad8493c1fd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675162&Asunto=4675264"
+    },
+    {
+      "archivo": "fuentes/f7/f7edd97e9f0170e8d159ec33d4e0ddffeb547f478750039b17ea22dcbb5b54c3.html",
+      "consultado": "2026-12-04T23:36:32Z",
+      "sha256": "f7edd97e9f0170e8d159ec33d4e0ddffeb547f478750039b17ea22dcbb5b54c3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4675264&Seguimiento=4675162"
+    }
+  ],
+  "tramites": {
+    "4675264": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 444
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 444 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/12/2023",
+  "votaciones": [
+    "sil-4675264-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4675264",
+      "camara": "diputados",
+      "fecha": "2023-12-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

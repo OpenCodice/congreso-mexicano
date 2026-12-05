@@ -1,0 +1,41 @@
+{
+  "asunto": "4744939",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 67
+    },
+    {
+      "option": "no",
+      "value": 38
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4746330",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4744939-3",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma los artículos 129 y 148 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos (en materia de suspensión del acto reclamado e inconstitucionalidad de normas generales).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 129 y 148 en términos del dictamen. A Favor: 67 En contra: 38 Abstenciones 0"
+  },
+  "orden": 3,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b560874be6a969da8b1818821324607634d45001a31619293296f73b424620fa.html",
+      "consultado": "2026-12-03T23:39:08Z",
+      "sha256": "b560874be6a969da8b1818821324607634d45001a31619293296f73b424620fa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4744939"
+    }
+  ],
+  "start_date": "2024-04-17",
+  "votes": [],
+  "votos_publicados": false
+}

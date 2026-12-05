@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4261611",
+      "denominacion": "Que reforma el artículo 30 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2021-11-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4261611_20211117_1637164149.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387839",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 30 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387839_20220908_1662665928.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4409087",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 30 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409087_20221011_1662665935.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4415553",
+      "denominacion": "Que adiciona un segundo párrafo al artículo 30 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415553_20221018_1666142477.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 30 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+  "id": "sil-4388559",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4388559",
+  "sources": [
+    {
+      "archivo": "fuentes/ec/ecc5714068f88b6586bbe447183e5b859ee35124ea69f0a46b24a260a1152261.html",
+      "consultado": "2026-12-04T18:09:38Z",
+      "sha256": "ecc5714068f88b6586bbe447183e5b859ee35124ea69f0a46b24a260a1152261",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4388559&Asunto=4409087"
+    },
+    {
+      "archivo": "fuentes/9c/9cc6fc23df70c8616248412fba57370b1712fdcc4bc82e07d6585298ebd659cc.html",
+      "consultado": "2026-12-04T18:09:44Z",
+      "sha256": "9cc6fc23df70c8616248412fba57370b1712fdcc4bc82e07d6585298ebd659cc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4409087&Seguimiento=4388559"
+    }
+  ],
+  "tramites": {
+    "4409087": [
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2022",
+  "votaciones": [
+    "sil-4409087-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4409087",
+      "camara": "senado",
+      "fecha": "2022-10-11",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

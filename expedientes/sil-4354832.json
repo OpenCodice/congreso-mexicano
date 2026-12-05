@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4089619",
+      "denominacion": "Que deroga el artículo 275 del Código de Justicia Militar y adiciona el artículo 63 de la Ley del Servicio Militar Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2020-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4089619_20201013_1599609104.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353710",
+      "denominacion": "Con proyecto de decreto que deroga el cuarto y quinto párrafo del artículo 275 del Código de Justicia Militar y se reforma el artículo 63 de la Ley del Servicio Militar Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353710_20220419_1650384813.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358040",
+      "denominacion": "Con proyecto de decreto que deroga el cuarto y quinto párrafo del artículo 275 del Código de Justicia Militar y se reforma el artículo 63 de la Ley del Servicio Militar Nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358040_20220426_1650384815.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4361763",
+      "denominacion": "Que reforma el artículo 63 de la Ley del Servicio Militar y se derogan el Cuarto y Quinto párrafo del artículo 275 del Código de Justicia Militar.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361763_20220428_1651161719.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que deroga el cuarto y quinto párrafo del artículo 275 del Código de Justicia Militar y se reforma el artículo 63 de la Ley del Servicio Militar Nacional.",
+  "id": "sil-4354832",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4354832",
+  "sources": [
+    {
+      "archivo": "fuentes/1d/1d9bb2b9f5df7899c03de6d1d2b6eff0fa884b0b9c82c9a2536b0c5de235e9cb.html",
+      "consultado": "2026-12-04T17:57:14Z",
+      "sha256": "1d9bb2b9f5df7899c03de6d1d2b6eff0fa884b0b9c82c9a2536b0c5de235e9cb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354832&Asunto=4358040"
+    },
+    {
+      "archivo": "fuentes/3a/3a832fab1bdb19662ebf15928580f54863283cc9f873e409a74a3cd4c270dec1.html",
+      "consultado": "2026-12-04T17:57:20Z",
+      "sha256": "3a832fab1bdb19662ebf15928580f54863283cc9f873e409a74a3cd4c270dec1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358040&Seguimiento=4354832"
+    }
+  ],
+  "tramites": {
+    "4358040": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 106
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 106 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/04/2022",
+  "votaciones": [
+    "sil-4358040-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358040",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

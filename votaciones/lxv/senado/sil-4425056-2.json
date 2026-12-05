@@ -1,0 +1,41 @@
+{
+  "asunto": "4425056",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 56
+    },
+    {
+      "option": "no",
+      "value": 29
+    },
+    {
+      "option": "abstain",
+      "value": 4
+    }
+  ],
+  "expediente_id": "sil-4400262",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4425056-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto por el que expide la Ley de los Husos Horarios en los Estados Unidos Mexicanos.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados de los artículos 3, 5 y 6 en los términos del dictamen. A Favor: 56 En contra: 29 Abstenciones 4"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/2a/2a4b581e5d7241f5b7c693977fbc1ef0da124989805ac15c460502314be4f502.html",
+      "consultado": "2026-12-04T18:16:44Z",
+      "sha256": "2a4b581e5d7241f5b7c693977fbc1ef0da124989805ac15c460502314be4f502",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4425056"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

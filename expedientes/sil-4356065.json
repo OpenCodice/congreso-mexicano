@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4349812",
+      "denominacion": "Solicitud de autorización para permitir la salida de elementos del Ejército y Fuerza Aérea Mexicanos para que participen en el ejercicio de adiestramiento -Cambrian Patrol 2022- que se llevará a cabo del siete al dieciséis de octubre de 2022 en Brecon, Gales, Reino Unido.",
+      "estatus": "Publicado en DOF 16/05/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4349812_20220405_1649250217.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4355294",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salida de elementos del Ejército y Fuerza Aérea Mexicanos fuera de los límites del país, para que participen en el Ejercicio de adiestramiento Cambrian Patrol 2022, que se llevará a cabo del 7 al 16 de octubre de 2022, en Brecon, Gales, Reino Unido.",
+      "estatus": "Publicado en DOF 16/05/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355294_20220419_1650466006.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4355634",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salida de elementos del Ejército y Fuerza Aérea Mexicanos fuera de los límites del país, para que participen en el Ejercicio de adiestramiento Cambrian Patrol 2022, que se llevará a cabo del 7 al 16 de octubre de 2022, en Brecon, Gales, Reino Unido.",
+      "estatus": "Publicado en DOF 16/05/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355634_20220420_1650466057.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-05-16"
+    }
+  ],
+  "denominacion": "Por el que se autoriza al Presidente de la República permita la salida de elementos del Ejército y Fuerza Aérea Mexicanos fuera de los límites del país, para que participen en el Ejercicio de adiestramiento Cambrian Patrol 2022, que se llevará a cabo del 7 al 16 de octubre de 2022, en Brecon, Gales, Reino Unido.",
+  "id": "sil-4356065",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-05-16",
+  "seguimiento": "4356065",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94cc4eb9e13ef480c5428efdbccb433f6963c6354618fa74630b704c13a2b095.html",
+      "consultado": "2026-12-04T19:19:38Z",
+      "sha256": "94cc4eb9e13ef480c5428efdbccb433f6963c6354618fa74630b704c13a2b095",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356065&Asunto=4355634"
+    },
+    {
+      "archivo": "fuentes/87/87a08547fd804e45ca86351a24cb4009d647f01997845edea8df01110667e3ab.html",
+      "consultado": "2026-12-04T19:19:44Z",
+      "sha256": "87a08547fd804e45ca86351a24cb4009d647f01997845edea8df01110667e3ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4355634&Seguimiento=4356065"
+    }
+  ],
+  "tramites": {
+    "4355634": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 109
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 109 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 16/05/2022",
+  "votaciones": [
+    "sil-4355634-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4355634",
+      "camara": "senado",
+      "fecha": "2022-04-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4284100",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 87
+    },
+    {
+      "option": "no",
+      "value": 6
+    },
+    {
+      "option": "abstain",
+      "value": 3
+    }
+  ],
+  "expediente_id": "sil-4287544",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4284100-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Designación de servidores públicos",
+    "denominacion": "Por el que se proponen nueve ternas de candidaturas para integrar el Consejo Consultivo de la Comisión Nacional de los Derechos Humanos.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b0e4bc5d73db55ee86654faacc1fda5561b1cb85a3ddb848dc993d6184b10fe5.html",
+      "consultado": "2026-12-04T17:38:38Z",
+      "sha256": "b0e4bc5d73db55ee86654faacc1fda5561b1cb85a3ddb848dc993d6184b10fe5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4284100"
+    }
+  ],
+  "start_date": "2021-12-07",
+  "votes": [],
+  "votos_publicados": false
+}

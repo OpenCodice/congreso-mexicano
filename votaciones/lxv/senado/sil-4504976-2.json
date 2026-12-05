@@ -1,0 +1,41 @@
+{
+  "asunto": "4504976",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 88
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-3978377",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4504976-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma los artículos 85 Bis fracción I, inciso e) y 310 del Código Penal Federal.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea a la reserva formulada por el Sen. Miguel Ángel Mancera Espinosa (PRD) al segundo párrafo de la fracción V del artículo 310 del Código Penal Federal, para integrar al principio del párrafo la expresión: Independientemente de cualquier otra circunstancia. A Favor: 88 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/35/35f087a59f61b02b31996ef4a2adb2fcc0eec47e11722090e538d811c1f818d9.html",
+      "consultado": "2026-12-04T06:55:32Z",
+      "sha256": "35f087a59f61b02b31996ef4a2adb2fcc0eec47e11722090e538d811c1f818d9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4504976"
+    }
+  ],
+  "start_date": "2023-03-07",
+  "votes": [],
+  "votos_publicados": false
+}

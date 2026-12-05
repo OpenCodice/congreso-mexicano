@@ -1,0 +1,41 @@
+{
+  "asunto": "4636862",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 36
+    },
+    {
+      "option": "no",
+      "value": 56
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4627105",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4636862-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 224 de la Ley Orgánica del Poder Judicial de la Federación.",
+    "text": "Se rechazó poner a discusión la moción suspensiva presentada por la Sen. Bertha Xóchitl Gálvez Ruiz (PAN), a nombre de su grupo parlamentario. A Favor: 36 En contra: 56 Abstenciones 1"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/f6/f6ffb52ce9237cd664c995a6554164c65197c8c0aacb0729d4cab9ad168ba269.html",
+      "consultado": "2026-12-04T22:14:26Z",
+      "sha256": "f6ffb52ce9237cd664c995a6554164c65197c8c0aacb0729d4cab9ad168ba269",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4636862"
+    }
+  ],
+  "start_date": "2023-10-24",
+  "votes": [],
+  "votos_publicados": false
+}

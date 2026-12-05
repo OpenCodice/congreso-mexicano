@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4006849",
+      "denominacion": "Que reforma la fracción V del artículo 6º de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2020-02-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4006849_20200225_1582653033.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4633066",
+      "denominacion": "Con proyecto de decreto que reforma la fracción V del artículo 6 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4633066_20231018_1697634771.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4659038",
+      "denominacion": "Con proyecto de decreto que reforma la fracción V del artículo 6 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4659038_20231121_1697634778.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4667446",
+      "denominacion": "Que reforma la fracción V del artículo 6 de la Ley del Instituto Nacional de los Pueblos Indígenas (en materia de integrar las figuras de la biodiversidad y el patrimonio ambiental, histórico y cultural en los principios del INPI).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4667446_20231128_1701193705.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción V del artículo 6 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+  "id": "sil-4633630",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4633630",
+  "sources": [
+    {
+      "archivo": "fuentes/48/48f9e06d7e1fa9ef4e5c51b1a55d5b99ac4496bfe64181c976ff0f888d8ee0ee.html",
+      "consultado": "2026-12-04T22:30:38Z",
+      "sha256": "48f9e06d7e1fa9ef4e5c51b1a55d5b99ac4496bfe64181c976ff0f888d8ee0ee",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4633630&Asunto=4659038"
+    },
+    {
+      "archivo": "fuentes/80/8079275db7c56092fbdd095dd967b9cb0cd0c10400f157e5a34c40f26bc0c6f4.html",
+      "consultado": "2026-12-04T22:30:44Z",
+      "sha256": "8079275db7c56092fbdd095dd967b9cb0cd0c10400f157e5a34c40f26bc0c6f4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4659038&Seguimiento=4633630"
+    }
+  ],
+  "tramites": {
+    "4659038": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 75
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 75 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4659038-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4659038",
+      "camara": "senado",
+      "fecha": "2023-11-22",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

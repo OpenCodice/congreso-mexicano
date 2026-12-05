@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4498634",
+      "denominacion": "Que adiciona el artículo 4° de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4498634_20230223_1675361027.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4713660",
+      "denominacion": "Que reforma el cuarto párrafo del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de garantizar que niños, niñas y adolescentes con discapacidad gocen plenamente y en igualdad de condiciones de los derechos humanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713660_20240305_1709682666.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715428",
+      "denominacion": "Que reforma el cuarto párrafo del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de garantizar que niños, niñas y adolescentes con discapacidad gocen plenamente y en igualdad de condiciones de los derechos humanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715428_20240306_1709682667.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718156",
+      "denominacion": "Con proyecto de decreto reforma el cuarto párrafo del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de garantizar que niños, niñas y adolescentes con discapacidad gocen plenamente y en igualdad de condiciones de los derechos humanos).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718156_20240312_1710257239.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que reforma el cuarto párrafo del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de garantizar que niños, niñas y adolescentes con discapacidad gocen plenamente y en igualdad de condiciones de los derechos humanos).",
+  "id": "sil-4715349",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4715349",
+  "sources": [
+    {
+      "archivo": "fuentes/22/2232a52a7cce66651cc0e6d04c314bc1565fa1649d30bc25154e538c62d0812e.html",
+      "consultado": "2026-12-03T23:00:32Z",
+      "sha256": "2232a52a7cce66651cc0e6d04c314bc1565fa1649d30bc25154e538c62d0812e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4715349&Asunto=4715428"
+    },
+    {
+      "archivo": "fuentes/49/49db611add47697f4965c6dff169612e595780a6ba9ecf85fc0b0d7c2a242cb1.html",
+      "consultado": "2026-12-03T23:00:38Z",
+      "sha256": "49db611add47697f4965c6dff169612e595780a6ba9ecf85fc0b0d7c2a242cb1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715428&Seguimiento=4715349"
+    }
+  ],
+  "tramites": {
+    "4715428": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 434
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 434 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715428-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715428",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

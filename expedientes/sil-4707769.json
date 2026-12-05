@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4662285",
+      "denominacion": "Con la que remite la convocatoria para la -Medalla de Honor Armada de México-.",
+      "estatus": "Resuelto / Aprobado 21/02/2024",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4662285_20231123_1700750339.pdf",
+      "tipo": "Comunicado"
+    },
+    {
+      "clave": "4706971",
+      "denominacion": "Por el que se otorga la -Medalla de Honor Armada de México-.",
+      "estatus": "Resuelto / Aprobado 21/02/2024",
+      "fecha": "2024-02-21",
+      "pdf": null,
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Resuelto / Aprobado",
+      "fecha": "2024-02-21"
+    }
+  ],
+  "denominacion": "Por el que se otorga la -Medalla de Honor Armada de México-.",
+  "id": "sil-4707769",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4707769",
+  "sources": [
+    {
+      "archivo": "fuentes/2e/2e54e875b84650ed9142e024aa95ed6e1e661e70a0b10ee66fabc6cebc2e4c26.html",
+      "consultado": "2026-12-03T22:38:28Z",
+      "sha256": "2e54e875b84650ed9142e024aa95ed6e1e661e70a0b10ee66fabc6cebc2e4c26",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4707769&Asunto=4706971"
+    },
+    {
+      "archivo": "fuentes/4f/4f4c8b9dc792ed4b05bba521b520d88710be65041002e90956a94fdbf021583b.html",
+      "consultado": "2026-12-03T22:38:32Z",
+      "sha256": "4f4c8b9dc792ed4b05bba521b520d88710be65041002e90956a94fdbf021583b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4706971&Seguimiento=4707769"
+    }
+  ],
+  "tramites": {
+    "4706971": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado los resolutivos 2, 3 y 4 del dictamen con punto de acuerdo por el que se otorga la -Medalla de Honor Armada de México, 2023-.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular el primer resolutivo del dictamen con punto de acuerdo por el que se otorga la -Medalla de Honor Armada de México, 2023-. A Favor: 78 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "para instruir a la Comisión de Marina del Senado de la República notifique a José Rafael Ojeda Durán, Almirante de la Secretaría de Marina, sobre el otorgamiento de la presea Medalla de Honor Armada de México e informar que se acordará la fecha y formato para realizar sesión solemne para tal efecto.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      }
+    ]
+  },
+  "ultimo_estatus": "Resuelto / Aprobado Aprobado 21/02/2024",
+  "votaciones": [
+    "sil-4706971-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4706971",
+      "camara": "senado",
+      "fecha": "2024-02-21",
+      "result": "pass",
+      "texto": "Aprobado los resolutivos 2, 3 y 4 del dictamen con punto de acuerdo por el que se otorga la -Medalla de Honor Armada de México, 2023-."
+    }
+  ]
+}

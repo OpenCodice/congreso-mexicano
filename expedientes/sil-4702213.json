@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4630239",
+      "denominacion": "De Decreto por el que se declara el 16 de octubre de cada año como el -Día Nacional del Síndrome de Rett-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4630239_20231017_1697644554.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701444",
+      "denominacion": "Que declara el 17 de octubre de cada año como el -Día de la Atención Oportuna del Síndrome de Rett-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701444_20240213_1707869157.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702267",
+      "denominacion": "Que declara el 17 de octubre de cada año como el -Día de la Atención Oportuna del Síndrome de Rett-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702267_20240214_1707869158.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703869",
+      "denominacion": "Con proyecto de decreto que declara el 17 de octubre de cada año, como el -Día de la Atención Oportuna del Síndrome de Rett-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703869_20240220_1708441868.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que declara el 17 de octubre de cada año como el -Día de la Atención Oportuna del Síndrome de Rett-.",
+  "id": "sil-4702213",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702213",
+  "sources": [
+    {
+      "archivo": "fuentes/eb/eb7b3e8fc9ce00be5ddf02e5b979e449f8730155f00dada7aa6363334e34c6c8.html",
+      "consultado": "2026-12-03T22:22:32Z",
+      "sha256": "eb7b3e8fc9ce00be5ddf02e5b979e449f8730155f00dada7aa6363334e34c6c8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702213&Asunto=4702267"
+    },
+    {
+      "archivo": "fuentes/29/29cca7a2b5682ca8ec06b12649564f1576ab3bf1471a8622307fa4295b84eab0.html",
+      "consultado": "2026-12-03T22:22:38Z",
+      "sha256": "29cca7a2b5682ca8ec06b12649564f1576ab3bf1471a8622307fa4295b84eab0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702267&Seguimiento=4702213"
+    }
+  ],
+  "tramites": {
+    "4702267": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 449
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 449 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702267-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702267",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

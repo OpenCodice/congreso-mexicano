@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4360365",
+      "denominacion": "Que emite una moneda conmemorativa del centenario de la muerte de José Doroteo Arango Arámbula, mejor conocido como el General Francisco Villa.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2022-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4360365_20220427_1651002946.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4499984",
+      "denominacion": "Con proyecto de decreto por el que establecen las características de una moneda conmemorativa del centenario de la muerte del General Francisco Villa.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4499984_20230228_1677597641.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4515629",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del centenario de la muerte del General Francisco Villa.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4515629_20230315_1677597646.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4519541",
+      "denominacion": "Que establece las características de una moneda conmemorativa del centenario de la muerte del General Francisco Villa.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519541_20230322_1679505375.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-15"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-03-15"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-03-15"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del centenario de la muerte del General Francisco Villa.",
+  "id": "sil-4501507",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4501507",
+  "sources": [
+    {
+      "archivo": "fuentes/31/31ccd1e51438e884e6d878aaf1748357b7f0e7e6c66919da622f4fb5cd7d957b.html",
+      "consultado": "2026-12-04T19:40:32Z",
+      "sha256": "31ccd1e51438e884e6d878aaf1748357b7f0e7e6c66919da622f4fb5cd7d957b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4501507&Asunto=4515629"
+    },
+    {
+      "archivo": "fuentes/ad/ad7f7bd3b5806fe17391b5c7eaca08d4cce545591c4a4df24c4e67090daa860c.html",
+      "consultado": "2026-12-04T19:40:38Z",
+      "sha256": "ad7f7bd3b5806fe17391b5c7eaca08d4cce545591c4a4df24c4e67090daa860c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4515629&Seguimiento=4501507"
+    }
+  ],
+  "tramites": {
+    "4515629": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado se dispensa segunda lectura del dictamen y se pone a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 4,
+          "no": 2,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 2 Abstenciones 4",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 22/03/2023",
+  "votaciones": [
+    "sil-4515629-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4515629",
+      "camara": "senado",
+      "fecha": "2023-03-15",
+      "result": "pass",
+      "texto": "Aprobado se dispensa segunda lectura del dictamen y se pone a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4523305",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, en materia de igualdad de oportunidades y la paridad entre mujeres y hombres en el momento de adjudicar las licitaciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4523305_20230323_1679602449.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4597253",
+      "denominacion": "Que reforma el segundo párrafo del artículo 14 y el segundo párrafo del artículo 40 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público en materia de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597253_20230912_1694530311.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4622628",
+      "denominacion": "Que reforma el segundo párrafo del artículo 14 y el segundo párrafo del artículo 40 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público en materia de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4622628_20231010_1695832492.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4628566",
+      "denominacion": "Con proyecto de decreto que reforma el segundo párrafo del artículo 14 y el segundo párrafo del artículo 40 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628566_20231017_1697550882.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Que reforma el segundo párrafo del artículo 14 y el segundo párrafo del artículo 40 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público en materia de género.",
+  "id": "sil-4599826",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4599826",
+  "sources": [
+    {
+      "archivo": "fuentes/83/8318e39998223e9e597dca43d6b3f93248ef43b42a7164fb225cca13521ba5a2.html",
+      "consultado": "2026-12-04T22:25:02Z",
+      "sha256": "8318e39998223e9e597dca43d6b3f93248ef43b42a7164fb225cca13521ba5a2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4599826&Asunto=4622628"
+    },
+    {
+      "archivo": "fuentes/bc/bc97468b205a88d4762b1a5914fb3695b809d6e92c543aca8c18059b1f8b0d75.html",
+      "consultado": "2026-12-04T22:25:08Z",
+      "sha256": "bc97468b205a88d4762b1a5914fb3695b809d6e92c543aca8c18059b1f8b0d75",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4622628&Seguimiento=4599826"
+    }
+  ],
+  "tramites": {
+    "4622628": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 426
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 426 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4622628-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4622628",
+      "camara": "diputados",
+      "fecha": "2023-10-10",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

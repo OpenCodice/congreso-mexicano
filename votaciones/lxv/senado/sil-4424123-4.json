@@ -1,0 +1,41 @@
+{
+  "asunto": "4424123",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 64
+    },
+    {
+      "option": "no",
+      "value": 40
+    },
+    {
+      "option": "abstain",
+      "value": 2
+    }
+  ],
+  "expediente_id": "sil-4421199",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4424123-4",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, deroga y adiciona diversas disposiciones de la Ley Federal de Derechos.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 23, 195 J, 195 Z, 4, 275, 288, 288 A-1, 288 A-2 y transitorio segundo, en términos del dictamen. A Favor: 64 En contra: 40 Abstenciones 2"
+  },
+  "orden": 4,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/58/58db1fd1aabd12b815fbca07f6e5a189908295520065b3551af8da712b9dc788.html",
+      "consultado": "2026-12-04T18:25:02Z",
+      "sha256": "58db1fd1aabd12b815fbca07f6e5a189908295520065b3551af8da712b9dc788",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4424123"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

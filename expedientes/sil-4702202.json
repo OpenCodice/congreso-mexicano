@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4689883",
+      "denominacion": "Que emite una moneda conmemorativa con motivo del bicentenario de la instauración del Senado de la República y del sesquicentenario de su restauración.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2023-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4689883_20231214_1702995318.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4700478",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del bicentenario de la instauración del Senado de la República y del sesquicentenario de su restauración.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700478_20240213_1707838491.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4706871",
+      "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del bicentenario de la instauración del Senado de la República y del sesquicentenario de su restauración.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4706871_20240221_1707838494.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4709417",
+      "denominacion": "Que establece las características de una moneda conmemorativa del Bicentenario de la Instauración del Senado de la República y del Sesquicentenario de su restauración.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709417_20240227_1709053046.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que establece las características de una moneda conmemorativa del bicentenario de la instauración del Senado de la República y del sesquicentenario de su restauración.",
+  "id": "sil-4702202",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702202",
+  "sources": [
+    {
+      "archivo": "fuentes/1f/1f0de90767b56666ebe808e14594ac0081b7a6c72ba761e6e751f82d8c59cd40.html",
+      "consultado": "2026-12-04T02:53:20Z",
+      "sha256": "1f0de90767b56666ebe808e14594ac0081b7a6c72ba761e6e751f82d8c59cd40",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702202&Asunto=4706871"
+    },
+    {
+      "archivo": "fuentes/c5/c5e4d2ede83dc36de272aa37882eecb57c45ef7b1faf88329c7e05b482b07ec3.html",
+      "consultado": "2026-12-04T02:53:26Z",
+      "sha256": "c5e4d2ede83dc36de272aa37882eecb57c45ef7b1faf88329c7e05b482b07ec3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4706871&Seguimiento=4702202"
+    }
+  ],
+  "tramites": {
+    "4706871": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 27/02/2024",
+  "votaciones": [
+    "sil-4706871-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4706871",
+      "camara": "senado",
+      "fecha": "2024-02-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

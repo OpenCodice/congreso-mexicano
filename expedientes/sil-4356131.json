@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4318826",
+      "denominacion": "Por el que remite nombramiento en favor de Guillermo Zamora y Villa como Embajador Extraordinario y Plenipotenciario de México en la República de Nicaragua.",
+      "estatus": "Toma de protesta 20/04/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4318826_20220301_1646149975.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4356070",
+      "denominacion": "Que ratifica el nombramiento que el Presidente de la República hace a favor de Guillermo Zamora y Villa, como embajador extraordinario y plenipotenciario de México en la República de Nicaragua.",
+      "estatus": "Toma de protesta 20/04/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4356070_20220420_1650472952.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-04-19"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-04-20"
+    }
+  ],
+  "denominacion": "Que ratifica el nombramiento que el Presidente de la República hace a favor de Guillermo Zamora y Villa, como embajador extraordinario y plenipotenciario de México en la República de Nicaragua.",
+  "id": "sil-4356131",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4356131",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b0b58ecf0d71d51e4c2a43182f37f0c090eee1d5dc353cd593f6032cca079f2a.html",
+      "consultado": "2026-12-04T19:22:16Z",
+      "sha256": "b0b58ecf0d71d51e4c2a43182f37f0c090eee1d5dc353cd593f6032cca079f2a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356131&Asunto=4356070"
+    },
+    {
+      "archivo": "fuentes/2a/2a73e91169dc9e78b80e250ea1e3a0e90df857265a620895a7aca4dcc54dd03f.html",
+      "consultado": "2026-12-04T19:22:20Z",
+      "sha256": "2a73e91169dc9e78b80e250ea1e3a0e90df857265a620895a7aca4dcc54dd03f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4356070&Seguimiento=4356131"
+    }
+  ],
+  "tramites": {
+    "4356070": [
+      {
+        "texto": "únicamente a los puntos resolutivos del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 7,
+          "yes": 100
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 100 En contra: 7 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Guillermo Zamora y Villa, como embajador extraordinario y plenipotenciario de México en la República de Nicaragua.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 20/04/2022",
+  "votaciones": [
+    "sil-4356070-1"
+  ],
+  "votaciones_economicas": []
+}

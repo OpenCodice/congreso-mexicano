@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4091278",
+      "denominacion": "Que deroga la fracción IX del artículo 223 de la Ley Federal de Telecomunicaciones y Radiodifusión.",
+      "estatus": "Pendiente en comisión(es) de revisora 10/02/2022",
+      "fecha": "2020-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4091278_20201014_1601485699.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4288349",
+      "denominacion": "Que deroga la fracción IX del artículo 223 de la Ley Federal de Telecomunicaciones y Radiodifusión (para fortalecer la libertad de expresión).",
+      "estatus": "Pendiente en comisión(es) de revisora 10/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4288349_20211214_1639497535.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4300689",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción X al artículo 223 de la Ley Federal de Telecomunicaciones y Radiodifusión (para fortalecer la libertad de expresión).",
+      "estatus": "Pendiente en comisión(es) de revisora 10/02/2022",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300689_20220209_1644433103.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4303569",
+      "denominacion": "Con proyecto de decreto que deroga la fracción IX del artículo 223 de la Ley Federal de Telecomunicaciones y Radiodifusión (para fortalecer la libertad de expresión).",
+      "estatus": "Pendiente en comisión(es) de revisora 10/02/2022",
+      "fecha": "2022-02-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4303569_20220210_1644513868.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-02-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-02-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-02-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-10"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-10"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción X al artículo 223 de la Ley Federal de Telecomunicaciones y Radiodifusión (para fortalecer la libertad de expresión).",
+  "id": "sil-4289773",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4289773",
+  "sources": [
+    {
+      "archivo": "fuentes/d8/d84dab62776012b46c391bf292616ed5228b93f8c374e7345d2019d65d2a48d2.html",
+      "consultado": "2026-12-04T17:40:32Z",
+      "sha256": "d84dab62776012b46c391bf292616ed5228b93f8c374e7345d2019d65d2a48d2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4289773&Asunto=4300689"
+    },
+    {
+      "archivo": "fuentes/e4/e457cc6e01c643662d30b508a1ceb3675a03e689ee295608d609d50ed7e285e1.html",
+      "consultado": "2026-12-04T17:40:38Z",
+      "sha256": "e457cc6e01c643662d30b508a1ceb3675a03e689ee295608d609d50ed7e285e1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4300689&Seguimiento=4289773"
+    }
+  ],
+  "tramites": {
+    "4300689": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 74,
+          "no": 9,
+          "yes": 367
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 367 En contra: 9 Abstenciones 74",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 10/02/2022",
+  "votaciones": [
+    "sil-4300689-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4300689",
+      "camara": "diputados",
+      "fecha": "2022-02-09",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

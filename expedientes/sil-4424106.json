@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4075617",
+      "denominacion": "Que reforma y adiciona diversos artículos a la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2020-09-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/09/asun_4075617_20200922_1600786834.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4084022",
+      "denominacion": "Que reforma los artículos 5, 9, 14 Bis 5, 15, 84 Bis y 96 Bis 2 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2020-10-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4084022_20201006_1600875844.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4421737",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4421737_20221025_1666700002.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4440501",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440501_20221115_1666700007.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4446951",
+      "denominacion": "Que reforma diversas disposiciones de la Ley de Aguas Nacionales, en materia de captación de aguas de lluvia.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446951_20221123_1669228460.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley de Aguas Nacionales.",
+  "id": "sil-4424106",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4424106",
+  "sources": [
+    {
+      "archivo": "fuentes/85/85cbed066de05f66e1fdd8d4699c3122fc5c88d83ccb2a815b6b648e988854fa.html",
+      "consultado": "2026-12-04T18:28:44Z",
+      "sha256": "85cbed066de05f66e1fdd8d4699c3122fc5c88d83ccb2a815b6b648e988854fa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4424106&Asunto=4440501"
+    },
+    {
+      "archivo": "fuentes/2c/2c08a22d097f466ce6eba6938bc857db68091034fe733c681ee6eca212932952.html",
+      "consultado": "2026-12-04T18:29:02Z",
+      "sha256": "2c08a22d097f466ce6eba6938bc857db68091034fe733c681ee6eca212932952",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4440501&Seguimiento=4424106"
+    }
+  ],
+  "tramites": {
+    "4440501": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 89
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 89 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 23/11/2022",
+  "votaciones": [
+    "sil-4440501-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4440501",
+      "camara": "senado",
+      "fecha": "2022-11-15",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

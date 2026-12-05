@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4509307",
+      "denominacion": "Que adiciona el artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-03-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4509307_20230309_1675987206.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4674082",
+      "denominacion": "Con proyecto de decreto por el que reforma la fracción VIII del artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de nutrición.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4674082_20231205_1701807344.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4698557",
+      "denominacion": "Que reforma la fracción VIII del artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes en materia de nutrición.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4698557_20240208_1707413128.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4700332",
+      "denominacion": "Con proyecto de decreto que reforma la fracción VIII del artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700332_20240213_1707835111.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-13"
+    }
+  ],
+  "denominacion": "Que reforma la fracción VIII del artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes en materia de nutrición.",
+  "id": "sil-4675165",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675165",
+  "sources": [
+    {
+      "archivo": "fuentes/50/507727a8d6e6e80c79ab28ead5a24eaa56fd73f75913298480b9370a53fa529f.html",
+      "consultado": "2026-12-04T23:39:02Z",
+      "sha256": "507727a8d6e6e80c79ab28ead5a24eaa56fd73f75913298480b9370a53fa529f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675165&Asunto=4698557"
+    },
+    {
+      "archivo": "fuentes/66/6692be1cb1e5b7ff276ef17522de83ca4a5ca08fbbf60d284020d788752a488f.html",
+      "consultado": "2026-12-04T23:39:08Z",
+      "sha256": "6692be1cb1e5b7ff276ef17522de83ca4a5ca08fbbf60d284020d788752a488f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4698557&Seguimiento=4675165"
+    }
+  ],
+  "tramites": {
+    "4698557": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 451
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 451 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/02/2024",
+  "votaciones": [
+    "sil-4698557-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4698557",
+      "camara": "diputados",
+      "fecha": "2024-02-08",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

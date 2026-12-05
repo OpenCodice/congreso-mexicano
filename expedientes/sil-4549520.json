@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4484134",
+      "denominacion": "Para inscribir con letras de oro en el Muro de Honor del Senado de la República, la leyenda: -Carlos Pellicer Cámara, el Poeta de América-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484134_20230202_1675359377.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547078",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Pellicer Cámara, el poeta de América-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547078_20230418_1681830294.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558673",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Pellicer Cámara, el poeta de América-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558673_20230425_1681830295.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Pellicer Cámara, el poeta de América-.",
+  "id": "sil-4549520",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-03",
+  "seguimiento": "4549520",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b5e3c3a029befb22a910fa6933e1a180751f7c95e13ba749ba3d322206dba33f.html",
+      "consultado": "2026-12-04T21:51:19Z",
+      "sha256": "b5e3c3a029befb22a910fa6933e1a180751f7c95e13ba749ba3d322206dba33f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549520&Asunto=4558673"
+    },
+    {
+      "archivo": "fuentes/e0/e00cfbd7f6d76c76df5f5ee7eeb9f9e0b33a4905d15f17c522587da685f4d4d9.html",
+      "consultado": "2026-12-04T21:51:25Z",
+      "sha256": "e00cfbd7f6d76c76df5f5ee7eeb9f9e0b33a4905d15f17c522587da685f4d4d9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558673&Seguimiento=4549520"
+    }
+  ],
+  "tramites": {
+    "4558673": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 03/05/2023",
+  "votaciones": [
+    "sil-4558673-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558673",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

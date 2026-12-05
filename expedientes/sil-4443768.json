@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3655513",
+      "denominacion": "Que reforma el artículo 25 de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2018-01-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/01/asun_3655513_20180105_1513788533.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4440465",
+      "denominacion": "Con proyecto de decreto por el que reforma el párrafo tercero del artículo 25 de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440465_20221115_1668527127.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4443830",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 25 de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4443830_20221116_1668527128.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4446960",
+      "denominacion": "Que reforma el párrafo tercero del artículo 25 de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446960_20221123_1669228784.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 25 de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+  "id": "sil-4443768",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4443768",
+  "sources": [
+    {
+      "archivo": "fuentes/17/177c6352d71145821271c4c650bea6cfbd4daa16e239166a7da408585364c13d.html",
+      "consultado": "2026-12-04T19:55:02Z",
+      "sha256": "177c6352d71145821271c4c650bea6cfbd4daa16e239166a7da408585364c13d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4443768&Asunto=4443830"
+    },
+    {
+      "archivo": "fuentes/77/77207591a54410370b71ee23423db7b9202dca5e9681d5e2f6107b661e1917f8.html",
+      "consultado": "2026-12-04T19:55:08Z",
+      "sha256": "77207591a54410370b71ee23423db7b9202dca5e9681d5e2f6107b661e1917f8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4443830&Seguimiento=4443768"
+    }
+  ],
+  "tramites": {
+    "4443830": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 23/11/2022",
+  "votaciones": [
+    "sil-4443830-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4443830",
+      "camara": "senado",
+      "fecha": "2022-11-16",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

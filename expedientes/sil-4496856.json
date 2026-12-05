@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4239811",
+      "denominacion": "Con el que remite el Acuerdo de Asociación Estratégica entre los Estados Unidos Mexicanos y la República de Panamá.",
+      "estatus": "Publicado en DOF 12/05/2023",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239811_20211019_1634666708.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4495030",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo de Asociación Estratégica entre los Estados Unidos Mexicanos y la República de Panamá, firmado en la Ciudad de México, el veintitrés de julio de dos mil veintiuno.",
+      "estatus": "Publicado en DOF 12/05/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495030_20230221_1676990518.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4501790",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo de Asociación Estratégica entre los Estados Unidos Mexicanos y la República de Panamá, firmado en la Ciudad de México, el veintitrés de julio de dos mil veintiuno.",
+      "estatus": "Publicado en DOF 12/05/2023",
+      "fecha": "2023-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4501790_20230301_1676990521.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-04-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el Acuerdo de Asociación Estratégica entre los Estados Unidos Mexicanos y la República de Panamá, firmado en la Ciudad de México, el veintitrés de julio de dos mil veintiuno.",
+  "id": "sil-4496856",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-12",
+  "seguimiento": "4496856",
+  "sources": [
+    {
+      "archivo": "fuentes/ab/ab545c9d291bfff73c2b4081b44572d52dafceb6988eddfeb72933883eca1091.html",
+      "consultado": "2026-12-04T19:37:26Z",
+      "sha256": "ab545c9d291bfff73c2b4081b44572d52dafceb6988eddfeb72933883eca1091",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4496856&Asunto=4501790"
+    },
+    {
+      "archivo": "fuentes/23/23fe5b9d466b61c314054b34c2a3fd0f8baf5cfab4872dd63cb4dd073291a4c7.html",
+      "consultado": "2026-12-04T19:37:32Z",
+      "sha256": "23fe5b9d466b61c314054b34c2a3fd0f8baf5cfab4872dd63cb4dd073291a4c7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4501790&Seguimiento=4496856"
+    }
+  ],
+  "tramites": {
+    "4501790": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 12/05/2023",
+  "votaciones": [
+    "sil-4501790-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4501790",
+      "camara": "senado",
+      "fecha": "2023-03-01",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

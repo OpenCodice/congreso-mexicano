@@ -1,0 +1,41 @@
+{
+  "asunto": "4675258",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 444
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4675160",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4675258-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto por el que reforma y adiciona diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de discriminación laboral por embarazo.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 444 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/47/471f4c9ec843326652f3b2e0c8a4623eb9b57121275e06448ad6d9689a6c8420.html",
+      "consultado": "2026-12-04T23:35:08Z",
+      "sha256": "471f4c9ec843326652f3b2e0c8a4623eb9b57121275e06448ad6d9689a6c8420",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4675258"
+    }
+  ],
+  "start_date": "2023-12-06",
+  "votes": [],
+  "votos_publicados": false
+}

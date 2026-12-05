@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4588960",
+      "denominacion": "Que adiciona una fracción II Ter al artículo 64 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2023-08-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/08/asun_4588960_20230808_1691506920.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4725080",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción II Ter al artículo 64 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-03-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4725080_20240321_1711035214.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747055",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción II Ter al artículo 64 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747055_20240422_1711035224.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4751599",
+      "denominacion": "Que adiciona una fracción II Ter al artículo 64 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4751599_20240424_1714030201.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-24"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-24"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción II Ter al artículo 64 de la Ley General de Salud.",
+  "id": "sil-4726460",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4726460",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3f4e32226e59de962de4027b3e782b8ab634adfac04d6228969ef4202fdf722f.html",
+      "consultado": "2026-12-03T23:19:32Z",
+      "sha256": "3f4e32226e59de962de4027b3e782b8ab634adfac04d6228969ef4202fdf722f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4726460&Asunto=4747055"
+    },
+    {
+      "archivo": "fuentes/cd/cd909aca524d47769634dd0cfa83d145126d1058575ff8db5a011a20428000ee.html",
+      "consultado": "2026-12-03T23:19:38Z",
+      "sha256": "cd909aca524d47769634dd0cfa83d145126d1058575ff8db5a011a20428000ee",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747055&Seguimiento=4726460"
+    }
+  ],
+  "tramites": {
+    "4747055": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 90
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 24/04/2024",
+  "votaciones": [
+    "sil-4747055-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747055",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

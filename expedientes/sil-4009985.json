@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3871959",
+      "denominacion": "Que declara el 24 de abril de cada año como el -Día Nacional de la Música Tradicional Mexicana-.",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2019-04-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3871959_20190430_1558538399.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4008580",
+      "denominacion": "Por el que declara el 24 de abril de cada año como el -Día Nacional de la Música Tradicional Mexicana-.",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2020-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4008580_20200227_1582816632.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4010678",
+      "denominacion": "Con proyecto de decreto por el que el Honorable Congreso de la Unión declara el 24 de abril de cada año, como el -Día Nacional de la Música Tradicional Mexicana-",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2020-03-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4010678_20200303_1583245938.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4282872",
+      "denominacion": "Con proyecto de decreto que declara el 24 de abril de cada año, como el -Día Nacional de la Música Tradicional Mexicana-.",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4282872_20211207_1638453497.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4290671",
+      "denominacion": "Con proyecto de decreto que declara el 24 de abril de cada año, como el -Día Nacional de la Música Tradicional Mexicana-.",
+      "estatus": "Publicado en DOF 18/02/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4290671_20211215_1638453500.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-02-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 24 de abril de cada año, como el -Día Nacional de la Música Tradicional Mexicana-.",
+  "id": "sil-4009985",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-02-18",
+  "seguimiento": "4009985",
+  "sources": [
+    {
+      "archivo": "fuentes/51/510b3a0e4f4b81569e08d02607aaf721e350cebcb30c310235f818053054c6a5.html",
+      "consultado": "2026-12-04T07:01:02Z",
+      "sha256": "510b3a0e4f4b81569e08d02607aaf721e350cebcb30c310235f818053054c6a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4009985&Asunto=4290671"
+    },
+    {
+      "archivo": "fuentes/55/55e2a37d4dfff74c2777f994d5d78634a9fd89b2c5bf7400695bb59f30df8e5c.html",
+      "consultado": "2026-12-04T07:01:08Z",
+      "sha256": "55e2a37d4dfff74c2777f994d5d78634a9fd89b2c5bf7400695bb59f30df8e5c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4290671&Seguimiento=4009985"
+    }
+  ],
+  "tramites": {
+    "4290671": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/02/2022",
+  "votaciones": [
+    "sil-4290671-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4290671",
+      "camara": "senado",
+      "fecha": "2021-12-15",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

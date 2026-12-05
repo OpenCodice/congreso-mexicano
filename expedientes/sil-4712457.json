@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4706663",
+      "denominacion": "Con la que remite el nombramiento de María Teresa Mercado Pérez, como Subsecretaria de Relaciones Exteriores.",
+      "estatus": "Toma de protesta 28/02/2024",
+      "fecha": "2024-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4706663_20240221_1708528798.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4711719",
+      "denominacion": "Por el que ratifica el nombramiento de María Teresa Mercado Pérez, como Subsecretaria de Relaciones Exteriores de la Secretaría de Relaciones Exteriores.",
+      "estatus": "Toma de protesta 28/02/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4711719_20240228_1709135904.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2024-02-28"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento de María Teresa Mercado Pérez, como Subsecretaria de Relaciones Exteriores de la Secretaría de Relaciones Exteriores.",
+  "id": "sil-4712457",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4712457",
+  "sources": [
+    {
+      "archivo": "fuentes/d6/d655b4c150ffbfe65b81fa65049837802a2dad08998c01273bf6d07dafa5d286.html",
+      "consultado": "2026-12-04T00:55:40Z",
+      "sha256": "d655b4c150ffbfe65b81fa65049837802a2dad08998c01273bf6d07dafa5d286",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4712457&Asunto=4711719"
+    },
+    {
+      "archivo": "fuentes/bf/bfd1c44d086928b4b55634fc3f090bde95e0654b9fd80263606a2a73afc92702.html",
+      "consultado": "2026-12-04T00:56:02Z",
+      "sha256": "bfd1c44d086928b4b55634fc3f090bde95e0654b9fd80263606a2a73afc92702",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4711719&Seguimiento=4712457"
+    }
+  ],
+  "tramites": {
+    "4711719": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de María Teresa Mercado Pérez, como Subsecretaria de Relaciones Exteriores.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 28/02/2024",
+  "votaciones": [
+    "sil-4711719-1"
+  ],
+  "votaciones_economicas": []
+}

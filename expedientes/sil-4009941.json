@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3923856",
+      "denominacion": "Que reforma y adiciona los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Publicado en DOF 15/03/2022",
+      "fecha": "2019-10-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3923856_20191002_1569339641.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4008586",
+      "denominacion": "Por el que reforma los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (garantizar infraestructura educativa óptima).",
+      "estatus": "Publicado en DOF 15/03/2022",
+      "fecha": "2020-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4008586_20200227_1582817334.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4010672",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Publicado en DOF 15/03/2022",
+      "fecha": "2020-03-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4010672_20200303_1583245918.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4284928",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Publicado en DOF 15/03/2022",
+      "fecha": "2021-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4284928_20211209_1639065012.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4298580",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Publicado en DOF 15/03/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4298580_20220202_1639065016.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-03-15"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 59 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4009941",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-03-15",
+  "seguimiento": "4009941",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b58ab400b2e9565b1792ed205f53e1f2bab3ae03a9a7a7f3cc09d89aa3454d5d.html",
+      "consultado": "2026-12-04T07:00:20Z",
+      "sha256": "b58ab400b2e9565b1792ed205f53e1f2bab3ae03a9a7a7f3cc09d89aa3454d5d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4009941&Asunto=4298580"
+    },
+    {
+      "archivo": "fuentes/7e/7ef99b29da06666acc49129920268db5a43c576c0668713d04e1b80a6648a32c.html",
+      "consultado": "2026-12-04T07:00:26Z",
+      "sha256": "7ef99b29da06666acc49129920268db5a43c576c0668713d04e1b80a6648a32c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4298580&Seguimiento=4009941"
+    }
+  ],
+  "tramites": {
+    "4298580": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 15/03/2022",
+  "votaciones": [
+    "sil-4298580-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4298580",
+      "camara": "senado",
+      "fecha": "2022-02-02",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen."
+    }
+  ]
+}

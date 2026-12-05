@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4610724",
+      "denominacion": "Con el que remite nombramiento en favor de Eduardo Sosa Cuevas como Embajador Extraordinario y Plenipotenciario de México en el Estado Plurinacional de Bolivia.",
+      "estatus": "Toma de protesta 24/10/2023",
+      "fecha": "2023-09-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4610724_20230927_1695825423.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4636513",
+      "denominacion": "Por el que se ratifica el nombramiento expedido a favor de Eduardo Sosa Cuevas, como Embajador Extraordinario y Plenipotenciario de México en el Estado Plurinacional de Bolivia.",
+      "estatus": "Toma de protesta 24/10/2023",
+      "fecha": "2023-10-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4636513_20231024_1698156733.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-10-24"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-10-24"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-10-24"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento expedido a favor de Eduardo Sosa Cuevas, como Embajador Extraordinario y Plenipotenciario de México en el Estado Plurinacional de Bolivia.",
+  "id": "sil-4636627",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4636627",
+  "sources": [
+    {
+      "archivo": "fuentes/19/199ec81d5c4927479a9e53057f0f555632d662bac699bcaac2f4fddb15863145.html",
+      "consultado": "2026-12-04T22:32:02Z",
+      "sha256": "199ec81d5c4927479a9e53057f0f555632d662bac699bcaac2f4fddb15863145",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4636627&Asunto=4636513"
+    },
+    {
+      "archivo": "fuentes/4c/4c607817ad7fbc469daa56619268b829ab5b5d13c1844059076b7499c1b87948.html",
+      "consultado": "2026-12-04T22:32:08Z",
+      "sha256": "4c607817ad7fbc469daa56619268b829ab5b5d13c1844059076b7499c1b87948",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4636513&Seguimiento=4636627"
+    }
+  ],
+  "tramites": {
+    "4636513": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 100
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 24 de octubre de 2023. A Favor: 100 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Eduardo Sosa Cuevas como Embajador Extraordinario y Plenipotenciario de México en el Estado Plurinacional de Bolivia.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 24/10/2023",
+  "votaciones": [
+    "sil-4636513-1"
+  ],
+  "votaciones_economicas": []
+}

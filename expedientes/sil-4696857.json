@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566480",
+      "denominacion": "Que declara el 22 de febrero de cada año como el -Día Nacional del Periodista Deportivo-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566480_20230427_1680110516.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4696197",
+      "denominacion": "Con proyecto de decreto que declara el 22 de febrero de cada año, como el -Día Nacional de la y el Periodista Deportivo-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696197_20240201_1706811413.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4708266",
+      "denominacion": "Con proyecto de decreto que declara el 22 de febrero de cada año, como el -Día Nacional de la y el Periodista Deportivo-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708266_20240226_1706811420.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718684",
+      "denominacion": "Que declara el 22 de febrero de cada año como -Día Nacional de la y el Periodista Deportivo-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718684_20240312_1710265051.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 22 de febrero de cada año, como el -Día Nacional de la y el Periodista Deportivo-.",
+  "id": "sil-4696857",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4696857",
+  "sources": [
+    {
+      "archivo": "fuentes/0e/0eae7171d8c3b76362cf9e9ba9854b16a2ef51d390850c5bf892053e16c494dd.html",
+      "consultado": "2026-12-04T23:51:08Z",
+      "sha256": "0eae7171d8c3b76362cf9e9ba9854b16a2ef51d390850c5bf892053e16c494dd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4696857&Asunto=4708266"
+    },
+    {
+      "archivo": "fuentes/01/01ba22247a25f5862f08cd9ffb5fd00aaa6e145b8edcd88da6b033c299b72549.html",
+      "consultado": "2026-12-04T23:51:14Z",
+      "sha256": "01ba22247a25f5862f08cd9ffb5fd00aaa6e145b8edcd88da6b033c299b72549",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4708266&Seguimiento=4696857"
+    }
+  ],
+  "tramites": {
+    "4708266": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4708266-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4708266",
+      "camara": "senado",
+      "fecha": "2024-02-27",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

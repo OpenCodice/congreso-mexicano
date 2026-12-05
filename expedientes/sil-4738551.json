@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4684891",
+      "denominacion": "Que reforma el artículo 7° de la Ley del Instituto Nacional de las Mujeres.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684891_20231213_1693956468.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4737788",
+      "denominacion": "Que adiciona una fracción XXV al artículo 7 de la Ley del Instituto Nacional de las Mujeres (en materia de servicios de transporte digno y seguro).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4737788_20240409_1712701533.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738628",
+      "denominacion": "Que adiciona una fracción XXV al artículo 7 de la Ley del Instituto Nacional de las Mujeres (en materia de servicios de transporte digno y seguro).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738628_20240410_1712701534.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743318",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXV al artículo 7 de la Ley del Instituto Nacional de las Mujeres (en materia de servicios de transporte digno y seguro).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743318_20240417_1713276154.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción XXV al artículo 7 de la Ley del Instituto Nacional de las Mujeres (en materia de servicios de transporte digno y seguro).",
+  "id": "sil-4738551",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738551",
+  "sources": [
+    {
+      "archivo": "fuentes/bf/bfdb7b117010df856a035491f882fa72e0d4d84e53103e3e1b6b91d6550cd1ff.html",
+      "consultado": "2026-12-03T23:30:32Z",
+      "sha256": "bfdb7b117010df856a035491f882fa72e0d4d84e53103e3e1b6b91d6550cd1ff",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738551&Asunto=4738628"
+    },
+    {
+      "archivo": "fuentes/49/49d97e23db0228ee2fbc7910ad456c68acda8bdb3bb89ea4180c0aa228eda4b5.html",
+      "consultado": "2026-12-03T23:30:38Z",
+      "sha256": "49d97e23db0228ee2fbc7910ad456c68acda8bdb3bb89ea4180c0aa228eda4b5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738628&Seguimiento=4738551"
+    }
+  ],
+  "tramites": {
+    "4738628": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 442
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 442 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738628-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738628",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

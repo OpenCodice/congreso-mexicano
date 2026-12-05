@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3999217",
+      "denominacion": "Que declara el mes de julio de cada año como el -Mes de la Catarata-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2020-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_3999217_20200213_1581460004.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4226540",
+      "denominacion": "Con proyecto de decreto por el que se declara el mes de julio de cada año como -Mes de la Catarata-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226540_20211005_1633437190.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4232143",
+      "denominacion": "Con proyecto de decreto por el que se declara el mes de julio de cada año como -Mes de la Catarata-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4232143_20211012_1633437191.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4237023",
+      "denominacion": "Que declara el mes de julio de cada año como el -Mes de la Catarata-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4237023_20211018_1634590596.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que se declara el mes de julio de cada año como -Mes de la Catarata-.",
+  "id": "sil-4228733",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4228733",
+  "sources": [
+    {
+      "archivo": "fuentes/5f/5fbcade28a3b385454555bce378693fd4cfa64b8f1b570458e001b102929ddd4.html",
+      "consultado": "2026-12-04T08:47:25Z",
+      "sha256": "5fbcade28a3b385454555bce378693fd4cfa64b8f1b570458e001b102929ddd4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4228733&Asunto=4232143"
+    },
+    {
+      "archivo": "fuentes/55/55e9e264e64e64be1f5c77819ad83b4aa475d636fe2fff5506c22b86d3a995b0.html",
+      "consultado": "2026-12-04T08:47:31Z",
+      "sha256": "55e9e264e64e64be1f5c77819ad83b4aa475d636fe2fff5506c22b86d3a995b0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4232143&Seguimiento=4228733"
+    }
+  ],
+  "tramites": {
+    "4232143": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 90
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2021",
+  "votaciones": [
+    "sil-4232143-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4232143",
+      "camara": "senado",
+      "fecha": "2021-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

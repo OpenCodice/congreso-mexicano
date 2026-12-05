@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4453459",
+      "denominacion": "Que declara al 2023, como -Año de Francisco Villa, General Revolucionario de la Patria-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4453459_20221129_1669744501.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4523589",
+      "denominacion": "Que propone la inscripción en el muro de honor del Senado de la República la leyenda: -Francisco Villa, el revolucionario del pueblo-",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4523589_20230323_1680307142.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547090",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Francisco Villa, general revolucionario del pueblo-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547090_20230418_1681830258.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558683",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Francisco Villa, general revolucionario del pueblo-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558683_20230425_1681830259.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Francisco Villa, general revolucionario del pueblo-.",
+  "id": "sil-4549521",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-03",
+  "seguimiento": "4549521",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d4f9efe83322d7400a5e0f857653417f2a7117240f68b57d0f8121e8ec90ed09.html",
+      "consultado": "2026-12-04T21:52:02Z",
+      "sha256": "d4f9efe83322d7400a5e0f857653417f2a7117240f68b57d0f8121e8ec90ed09",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549521&Asunto=4558683"
+    },
+    {
+      "archivo": "fuentes/97/97b843887d281e8ea55c0e7a8ad0357852034f0ee56c2f2f0778f9d9fcd8f61b.html",
+      "consultado": "2026-12-04T21:52:08Z",
+      "sha256": "97b843887d281e8ea55c0e7a8ad0357852034f0ee56c2f2f0778f9d9fcd8f61b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558683&Seguimiento=4549521"
+    }
+  ],
+  "tramites": {
+    "4558683": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 03/05/2023",
+  "votaciones": [
+    "sil-4558683-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558683",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

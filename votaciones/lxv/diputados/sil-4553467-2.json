@@ -1,0 +1,41 @@
+{
+  "asunto": "4553467",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 452
+    },
+    {
+      "option": "no",
+      "value": 26
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4553356",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4553467-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona los artículos 418, 419 y 423 del Código Penal Federal, en materia de tala ilegal.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 452 En contra: 26 Abstenciones 1"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/4d/4dc73b1264227179480dcfbadd9961f31cb990435f6ee5c214fbba57f41a1c0f.html",
+      "consultado": "2026-12-04T20:46:44Z",
+      "sha256": "4dc73b1264227179480dcfbadd9961f31cb990435f6ee5c214fbba57f41a1c0f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4553467"
+    }
+  ],
+  "start_date": "2023-04-24",
+  "votes": [],
+  "votos_publicados": false
+}

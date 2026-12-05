@@ -1,0 +1,139 @@
+{
+  "asuntos": [
+    {
+      "clave": "3980450",
+      "denominacion": "Que adiciona el artículo 84 Bis y reforma los artículos 85 y 380 del Código de Comercio.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2019-12-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3980450_20191210_1606342066.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4651988",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 380 del Código de Comercio (para introducir una tasa de interés equivalente al aumento inflacionario).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651988_20231114_1699970224.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4697717",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 380 del Código de Comercio (para introducir una tasa de interés equivalente al aumento inflacionario).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697717_20240207_1699970250.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704978",
+      "denominacion": "Que reforma el artículo 380 del Código de Comercio (para introducir una tasa de interés equivalente al aumento inflacionario).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704978_20240220_1708454698.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 380 del Código de Comercio (para introducir una tasa de interés equivalente al aumento inflacionario).",
+  "id": "sil-4654725",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4654725",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cbee839e0f0873cf227801edb8d576d18c523c2a5fc4aed06f7c5083b72b6fdb.html",
+      "consultado": "2026-12-04T22:44:26Z",
+      "sha256": "cbee839e0f0873cf227801edb8d576d18c523c2a5fc4aed06f7c5083b72b6fdb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4654725&Asunto=4697717"
+    },
+    {
+      "archivo": "fuentes/3e/3e6f62cc1e6cc1859ac8ae8c8cf88160292ceae730bd2556e13f717fbfb11d26.html",
+      "consultado": "2026-12-04T22:44:32Z",
+      "sha256": "3e6f62cc1e6cc1859ac8ae8c8cf88160292ceae730bd2556e13f717fbfb11d26",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4697717&Seguimiento=4654725"
+    }
+  ],
+  "tramites": {
+    "4697717": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado se admiten a discusión, las reservas presentadas por el Sen. Gilberto Herrera Ruiz (Morena) al dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado las modificaciones formuladas por el Sen. Gilberto Herrera Ruiz (Morena) al artículo 380 del Código de Comercio, para puntualizar que los pagos deberán realizarse en un plazo que no exceda de los cuarenta y cinco días naturales, a partir de entregada la mercancía.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4697717-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4697717",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    },
+    {
+      "asunto": "4697717",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado se admiten a discusión, las reservas presentadas por el Sen. Gilberto Herrera Ruiz (Morena) al dictamen."
+    },
+    {
+      "asunto": "4697717",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado las modificaciones formuladas por el Sen. Gilberto Herrera Ruiz (Morena) al artículo 380 del Código de Comercio, para puntualizar que los pagos deberán realizarse en un plazo que no exceda de los cuarenta y cinco días naturales, a partir de entregada la mercancía."
+    }
+  ]
+}

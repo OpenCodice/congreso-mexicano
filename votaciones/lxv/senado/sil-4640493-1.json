@@ -1,0 +1,41 @@
+{
+  "asunto": "4640493",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 34
+    },
+    {
+      "option": "no",
+      "value": 59
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4631388",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4640493-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley Federal de Derechos.",
+    "text": "Se rechazó poner a discusión la propuesta de moción suspensiva, formulada por el Sen. Julen Rementería Del Puerto (PAN), a nombre de su grupo parlamentario. A Favor: 34 En contra: 59 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c9d4a7b7b840cd6d235ad45cce2082992222c4108ddcf1974764ac3e80ca3bd.html",
+      "consultado": "2026-12-04T22:29:38Z",
+      "sha256": "7c9d4a7b7b840cd6d235ad45cce2082992222c4108ddcf1974764ac3e80ca3bd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4640493"
+    }
+  ],
+  "start_date": "2023-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

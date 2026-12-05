@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4226521",
+      "denominacion": "Que reforma el artículo 6 y las fracciones I, IV y V del artículo 11; y adiciona la fracción VI al artículo 11 de la Ley General de Desarrollo Social.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226521_20211005_1633442990.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4658998",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 6 y la fracción I del artículo 11 de la Ley General de Desarrollo Social.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4658998_20231122_1700663714.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4697729",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 6 y la fracción I del artículo 11 de la Ley General de Desarrollo Social.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697729_20240207_1700663725.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704987",
+      "denominacion": "Que reforma el artículo 6 y la fracción I del artículo 11 de la Ley General de Desarrollo Social en materia de derechos humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704987_20240220_1708456018.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 6 y la fracción I del artículo 11 de la Ley General de Desarrollo Social.",
+  "id": "sil-4662220",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4662220",
+  "sources": [
+    {
+      "archivo": "fuentes/a1/a1658fd347795620c16673c1a470bc2f4094c89366341f8e4fc403bf4a22b681.html",
+      "consultado": "2026-12-04T00:11:08Z",
+      "sha256": "a1658fd347795620c16673c1a470bc2f4094c89366341f8e4fc403bf4a22b681",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4662220&Asunto=4697729"
+    },
+    {
+      "archivo": "fuentes/5f/5f3a2f312df5412ca70d0e2055234106d328a8f7ff0ab51189b978e153a26cfe.html",
+      "consultado": "2026-12-04T00:11:14Z",
+      "sha256": "5f3a2f312df5412ca70d0e2055234106d328a8f7ff0ab51189b978e153a26cfe",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4697729&Seguimiento=4662220"
+    }
+  ],
+  "tramites": {
+    "4697729": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4697729-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4697729",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

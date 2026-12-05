@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4288293",
+      "denominacion": "Por el que el presidente de la República, Andrés Manuel López Obrador, ha tenido a bien nombrar a Juan Pablo de Botton Falcón como Subsecretario de Egresos de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 01/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4288293_20211214_1639497391.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4297524",
+      "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expide a favor de Juan Pablo de Botton Falcón, como Subsecretario de Egresos de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 01/02/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297524_20220201_1643745733.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-02-01"
+    }
+  ],
+  "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expide a favor de Juan Pablo de Botton Falcón, como Subsecretario de Egresos de la Secretaría de Hacienda y Crédito Público.",
+  "id": "sil-4298455",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4298455",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b5da6ec58a2d3b88337263c72bc412bc7fd41d7a6cf6686afd57ce44f2a76aa9.html",
+      "consultado": "2026-12-04T10:51:07Z",
+      "sha256": "b5da6ec58a2d3b88337263c72bc412bc7fd41d7a6cf6686afd57ce44f2a76aa9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4298455&Asunto=4297524"
+    },
+    {
+      "archivo": "fuentes/30/304f9a2a861c25f609110a0cdde85f7eadb813c8efd09f142e2313a5aaa5937f.html",
+      "consultado": "2026-12-04T10:51:13Z",
+      "sha256": "304f9a2a861c25f609110a0cdde85f7eadb813c8efd09f142e2313a5aaa5937f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4297524&Seguimiento=4298455"
+    }
+  ],
+  "tramites": {
+    "4297524": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 97,
+          "yes": 346
+        },
+        "texto": "Aprobado A Favor: 346 En contra: 97 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Al Ejecutivo federal.",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "Se designa comisión de cortesía para acompañar a Juan Pablo de Botton Falcón.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "de Juan Pablo de Botton Falcón como Subsecretario de Egresos de la Secretaría de Hacienda y Crédito Público.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 01/02/2022",
+  "votaciones": [
+    "sil-4297524-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4297524",
+      "camara": "diputados",
+      "fecha": "2022-02-01",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido."
+    }
+  ]
+}

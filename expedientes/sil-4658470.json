@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4600289",
+      "denominacion": "Que inscribe en letras doradas la leyenda -Carlos Monsiváis, cronista del México Contemporáneo-, en el Muro de Honor del Salón de Sesiones del Senado de la República.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4600289_20230913_1694535165.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655763",
+      "denominacion": "Con proyecto de decreto por el que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Monsiváis, Cronista del México contemporáneo-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655763_20231115_1700060976.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4704162",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Monsiváis, Cronista del México contemporáneo-.",
+      "estatus": "Publicado en DOF 06/03/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704162_20240219_1700060996.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-03-06"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Carlos Monsiváis, Cronista del México contemporáneo-.",
+  "id": "sil-4658470",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-03-06",
+  "seguimiento": "4658470",
+  "sources": [
+    {
+      "archivo": "fuentes/22/226272bedc998d5bab734081b901631fe67509104ee394ac03f6adc5907e991c.html",
+      "consultado": "2026-12-04T22:56:33Z",
+      "sha256": "226272bedc998d5bab734081b901631fe67509104ee394ac03f6adc5907e991c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658470&Asunto=4704162"
+    },
+    {
+      "archivo": "fuentes/74/742fb8af8e5da3b08290fe99ffe4aa4a454138e28b37666da948b456b944f02e.html",
+      "consultado": "2026-12-04T22:56:39Z",
+      "sha256": "742fb8af8e5da3b08290fe99ffe4aa4a454138e28b37666da948b456b944f02e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4704162&Seguimiento=4658470"
+    }
+  ],
+  "tramites": {
+    "4704162": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 1,
+          "yes": 79
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 79 En contra: 1 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 06/03/2024",
+  "votaciones": [
+    "sil-4704162-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4704162",
+      "camara": "senado",
+      "fecha": "2024-02-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen de inmediato."
+    }
+  ]
+}

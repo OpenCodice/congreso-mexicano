@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4369947",
+      "denominacion": "Remite nombramiento en favor de Mauricio Márquez Corona como miembro de la Junta de Gobierno del Instituto Nacional de Estadística y Geografía.",
+      "estatus": "Toma de protesta 03/08/2022",
+      "fecha": "2022-06-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/06/asun_4369947_20220615_1655303807.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4379683",
+      "denominacion": "Por el que se ratifica el nombramiento de Mauricio Márquez Corona como miembro de la Junta de Gobierno del Instituto Nacional de Estadística y Geografía.",
+      "estatus": "Toma de protesta 03/08/2022",
+      "fecha": "2022-08-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/08/asun_4379683_20220803_1659542948.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-08-02"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-08-03"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-08-03"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-08-03"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento de Mauricio Márquez Corona como miembro de la Junta de Gobierno del Instituto Nacional de Estadística y Geografía.",
+  "id": "sil-4379871",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4379871",
+  "sources": [
+    {
+      "archivo": "fuentes/65/6514806c2934215b34238284c73c280e4a32dfb186cca401deccfe4de4c7c7a7.html",
+      "consultado": "2026-12-04T19:29:08Z",
+      "sha256": "6514806c2934215b34238284c73c280e4a32dfb186cca401deccfe4de4c7c7a7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4379871&Asunto=4379683"
+    },
+    {
+      "archivo": "fuentes/23/23b823b36923c1be65bb9a69a894c745992542ff148f507eab700ee9481dafcd.html",
+      "consultado": "2026-12-04T19:29:14Z",
+      "sha256": "23b823b36923c1be65bb9a69a894c745992542ff148f507eab700ee9481dafcd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4379683&Seguimiento=4379871"
+    }
+  ],
+  "tramites": {
+    "4379683": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 32
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 32 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Mauricio Márquez Corona como miembro de la Junta de Gobierno del INEGI.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 03/08/2022",
+  "votaciones": [
+    "sil-4379683-1"
+  ],
+  "votaciones_economicas": []
+}

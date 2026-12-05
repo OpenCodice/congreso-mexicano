@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4209873",
+      "denominacion": "Que reforma los artículos 5 y 17 de la Ley de Caminos y Puentes de Autotransporte Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2021-09-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4209873_20210907_1630601270.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564933",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 5 y 17 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564933_20230427_1682608471.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4617613",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 5 y 17 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4617613_20231004_1682608481.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4629022",
+      "denominacion": "Que reforma los artículos 5o. y 17 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4629022_20231017_1697568350.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 5 y 17 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "id": "sil-4567547",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4567547",
+  "sources": [
+    {
+      "archivo": "fuentes/a1/a18fb0a10be27b0f1d1eb7c87368ffe5bad8d6442f7261c3a182cf13897260a1.html",
+      "consultado": "2026-12-04T21:19:02Z",
+      "sha256": "a18fb0a10be27b0f1d1eb7c87368ffe5bad8d6442f7261c3a182cf13897260a1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567547&Asunto=4617613"
+    },
+    {
+      "archivo": "fuentes/1d/1dce4c2739fef24326973e90f1032c64e05fa0fcfa3d49aa3e6c70dfe4e45b2b.html",
+      "consultado": "2026-12-04T21:19:08Z",
+      "sha256": "1dce4c2739fef24326973e90f1032c64e05fa0fcfa3d49aa3e6c70dfe4e45b2b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4617613&Seguimiento=4567547"
+    }
+  ],
+  "tramites": {
+    "4617613": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 4 de octubre de 2023. A Favor: 78 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4617613-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4617613",
+      "camara": "senado",
+      "fecha": "2023-10-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura."
+    }
+  ]
+}

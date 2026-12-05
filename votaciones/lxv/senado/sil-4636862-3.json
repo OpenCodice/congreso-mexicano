@@ -1,0 +1,41 @@
+{
+  "asunto": "4636862",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 67
+    },
+    {
+      "option": "no",
+      "value": 49
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4627105",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4636862-3",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 224 de la Ley Orgánica del Poder Judicial de la Federación.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados en términos del dictamen. A Favor: 67 En contra: 49 Abstenciones 0"
+  },
+  "orden": 3,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/f6/f6ffb52ce9237cd664c995a6554164c65197c8c0aacb0729d4cab9ad168ba269.html",
+      "consultado": "2026-12-04T22:14:26Z",
+      "sha256": "f6ffb52ce9237cd664c995a6554164c65197c8c0aacb0729d4cab9ad168ba269",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4636862"
+    }
+  ],
+  "start_date": "2023-10-24",
+  "votes": [],
+  "votos_publicados": false
+}

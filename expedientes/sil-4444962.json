@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4437642",
+      "denominacion": "Por el que determina el ascenso al grado inmediato de ochenta y siete grados navales.",
+      "estatus": "Turnado al Ejecutivo 16/11/2022",
+      "fecha": "2022-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4437642_20221109_1668726876.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4443800",
+      "denominacion": "Por el que se ratifican 87 ascensos de diversos grados navales.",
+      "estatus": "Turnado al Ejecutivo 16/11/2022",
+      "fecha": "2022-11-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4443800_20221116_1668624690.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-11-16"
+    }
+  ],
+  "denominacion": "Por el que se ratifican 87 ascensos de diversos grados navales.",
+  "id": "sil-4444962",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4444962",
+  "sources": [
+    {
+      "archivo": "fuentes/c5/c5114eeef5ba98b8f265e06edee9b68945be4de5812d8cc5b1322d6020e63cbe.html",
+      "consultado": "2026-12-04T19:56:44Z",
+      "sha256": "c5114eeef5ba98b8f265e06edee9b68945be4de5812d8cc5b1322d6020e63cbe",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4444962&Asunto=4443800"
+    },
+    {
+      "archivo": "fuentes/5b/5bf9886293d8e0b4285cd0952113f6bb8dc6f3e8442a8dac3fbc6332ef3cea81.html",
+      "consultado": "2026-12-04T19:57:02Z",
+      "sha256": "5bf9886293d8e0b4285cd0952113f6bb8dc6f3e8442a8dac3fbc6332ef3cea81",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4443800&Seguimiento=4444962"
+    }
+  ],
+  "tramites": {
+    "4443800": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 8,
+          "no": 7,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 7 Abstenciones 8",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 16/11/2022",
+  "votaciones": [
+    "sil-4443800-1"
+  ],
+  "votaciones_economicas": []
+}

@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4156418",
+      "denominacion": "Que adiciona diversas disposiciones a la Ley de Recompensas de la Armada de México.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-03-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4156418_20210318_1616095996.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4180331",
+      "denominacion": "Que adiciona diversas disposiciones a la Ley de Recompensas de la Armada de México.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4180331_20210429_1619705302.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4208464",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones a la Ley de Recompensas de la Armada de México (para crear la Condecoración Bicentenario).",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4208464_20210902_1630588512.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4241506",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley de Recompensas de la Armada de México (para crear la Condecoración Bicentenario).",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-10-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4241506_20211021_1634821802.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4249839",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley de Recompensas de la Armada de México (para crear la Condecoración Bicentenario).",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4249839_20211103_1635987769.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-11-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley de Recompensas de la Armada de México (para crear la Condecoración Bicentenario).",
+  "id": "sil-4182776",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-11-22",
+  "seguimiento": "4182776",
+  "sources": [
+    {
+      "archivo": "fuentes/cd/cdc7fb4a0c11d71be1e1218d0d7ed310b0f8fa6aa15beebba7cdabbf6ffd2f9b.html",
+      "consultado": "2026-12-04T08:10:44Z",
+      "sha256": "cdc7fb4a0c11d71be1e1218d0d7ed310b0f8fa6aa15beebba7cdabbf6ffd2f9b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4182776&Asunto=4249839"
+    },
+    {
+      "archivo": "fuentes/05/056622d084e080921e6a18558d4f148bf1fc47d296240ddd64ad2420b02e2ed2.html",
+      "consultado": "2026-12-04T08:11:02Z",
+      "sha256": "056622d084e080921e6a18558d4f148bf1fc47d296240ddd64ad2420b02e2ed2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4249839&Seguimiento=4182776"
+    }
+  ],
+  "tramites": {
+    "4249839": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/11/2021",
+  "votaciones": [
+    "sil-4249839-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4249839",
+      "camara": "senado",
+      "fecha": "2021-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

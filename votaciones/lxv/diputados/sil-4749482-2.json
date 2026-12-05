@@ -1,0 +1,41 @@
+{
+  "asunto": "4749482",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 250
+    },
+    {
+      "option": "no",
+      "value": 197
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4746395",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4749482-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que adiciona un artículo 9 a la Ley de Amnistía, en materia de otorgamiento de amnistía de manera directa.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados En términos del dictamen. A Favor: 250 En contra: 197 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/41/4151230a2849614484327cfa8a29bf408419eb47bb60e0f225ad394b89b3143b.html",
+      "consultado": "2026-12-04T02:58:20Z",
+      "sha256": "4151230a2849614484327cfa8a29bf408419eb47bb60e0f225ad394b89b3143b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4749482"
+    }
+  ],
+  "start_date": "2024-04-24",
+  "votes": [],
+  "votos_publicados": false
+}

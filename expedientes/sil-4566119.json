@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4067688",
+      "denominacion": "Que reforma el artículo 123 apartado B fracción XIII de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Devuelto a comisión(es) de origen 14/02/2024",
+      "fecha": "2020-09-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/09/asun_4067688_20200908_1599061381.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564913",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 123, Apartado B), fracción XIII de la Constitución Política de los Estados Unidos Mexicanos (sobre los derechos laborales de los agentes del ministerio público, los peritos y los miembros de instituciones policiales.",
+      "estatus": "Devuelto a comisión(es) de origen 14/02/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564913_20230427_1682608413.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4701909",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 123, Apartado B), fracción XIII de la Constitución Política de los Estados Unidos Mexicanos (sobre los derechos laborales de los agentes del ministerio público, los peritos y los miembros de instituciones policiales).",
+      "estatus": "Devuelto a comisión(es) de origen 14/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701909_20240213_1707861381.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703019",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 123, Apartado B), fracción XIII de la Constitución Política de los Estados Unidos Mexicanos (sobre los derechos laborales de los agentes del ministerio público, los peritos y los miembros de instituciones policiales).",
+      "estatus": "Devuelto a comisión(es) de origen 14/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703019_20240214_1707861382.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Devuelto a comisión(es) de origen",
+      "fecha": "2024-02-14"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 123, Apartado B), fracción XIII de la Constitución Política de los Estados Unidos Mexicanos (sobre los derechos laborales de los agentes del ministerio público, los peritos y los miembros de instituciones policiales).",
+  "id": "sil-4566119",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4566119",
+  "sources": [
+    {
+      "archivo": "fuentes/3e/3e6851a0aa9b575654633923a1f2345bda265a2bdef49a34d413e81b210b4bd7.html",
+      "consultado": "2026-12-04T21:14:37Z",
+      "sha256": "3e6851a0aa9b575654633923a1f2345bda265a2bdef49a34d413e81b210b4bd7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4566119&Asunto=4701909"
+    },
+    {
+      "archivo": "fuentes/75/758e918f7484b53ea8de1a54eb91d35f83beeb9554893f5b11b177cf11683ec7.html",
+      "consultado": "2026-12-04T21:14:43Z",
+      "sha256": "758e918f7484b53ea8de1a54eb91d35f83beeb9554893f5b11b177cf11683ec7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4701909&Seguimiento=4566119"
+    }
+  ],
+  "tramites": {
+    "4701909": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 49
+        },
+        "texto": "Desechado A Favor: 49 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Pendiente por no cumplir las dos terceras partes"
+      },
+      {
+        "texto": "para levantar la sesión, toda vez que no se registra el quórum reglamentario para continuar con el desahogo de los asuntos.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      }
+    ],
+    "4703019": [
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 38,
+          "yes": 44
+        },
+        "texto": "Regresa a Comisiones A Favor: 44 En contra: 38 Abstenciones 1",
+        "tipo": "Votación nominal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Devuelto a comisión(es) de origen Pendiente 14/02/2024",
+  "votaciones": [
+    "sil-4701909-1",
+    "sil-4703019-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4701909",
+      "camara": "senado",
+      "fecha": "2024-02-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

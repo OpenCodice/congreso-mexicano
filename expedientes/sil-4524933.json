@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4499637",
+      "denominacion": "Con el que remite, del Ejecutivo Federal, la terna que contiene los nombres de las personas propuestas para cubrir una vacante de Comisionado de la Comisión Nacional de Hidrocarburos.",
+      "estatus": "Toma de protesta 23/03/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4499637_20230228_1677599544.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4523671",
+      "denominacion": "El que contiene puntos de acuerdo por el que se declara la idoneidad de las personas propuestas para ocupar el cargo de Comisionada o Comisionado de la Comisión Nacional de Hidrocarburos.",
+      "estatus": "Toma de protesta 23/03/2023",
+      "fecha": "2023-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4523671_20230323_1679591107.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-03-07"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-03-23"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-03-23"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-03-23"
+    }
+  ],
+  "denominacion": "El que contiene puntos de acuerdo por el que se declara la idoneidad de las personas propuestas para ocupar el cargo de Comisionada o Comisionado de la Comisión Nacional de Hidrocarburos.",
+  "id": "sil-4524933",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4524933",
+  "sources": [
+    {
+      "archivo": "fuentes/84/84012c933c4c3cd48a31950e145ab1b186f3d99441e8055106f01b79cb36bb59.html",
+      "consultado": "2026-12-04T20:33:08Z",
+      "sha256": "84012c933c4c3cd48a31950e145ab1b186f3d99441e8055106f01b79cb36bb59",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4524933&Asunto=4523671"
+    },
+    {
+      "archivo": "fuentes/88/88e9c2803bfba818a86390f9f8a43492fbaad5286ea7ce07ec6b5ac27398c755.html",
+      "consultado": "2026-12-04T20:33:14Z",
+      "sha256": "88e9c2803bfba818a86390f9f8a43492fbaad5286ea7ce07ec6b5ac27398c755",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4523671&Seguimiento=4524933"
+    }
+  ],
+  "tramites": {
+    "4523671": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado que son idóneos para ocupar el cargo de comisionada y comisionados de la Comisión Nacional de Hidrocarburos: 1) Elizabeth Mar Juárez; 2) Salvador Ortuño Arzate; y, 3) Marco Vázquez García.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular 19 votos a favor de Elizabeth Mar Juárez; 67 votos a favor de Salvador Ortuño Arzate; 1 voto a favor de Marco Vázquez García; y, 2 votos nulos. A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Salvador Ortuño Arzate como Comisionado de la Comisión Nacional de Hidrocarburos.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 23/03/2023",
+  "votaciones": [
+    "sil-4523671-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4523671",
+      "camara": "senado",
+      "fecha": "2023-03-23",
+      "result": "pass",
+      "texto": "Aprobado que son idóneos para ocupar el cargo de comisionada y comisionados de la Comisión Nacional de Hidrocarburos: 1) Elizabeth Mar Juárez; 2) Salvador Ortuño Arzate; y, 3) Marco Vázquez García."
+    }
+  ]
+}

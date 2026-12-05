@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4210011",
+      "denominacion": "Que reforma los artículos 2, 27, 31 y 33 de la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/02/2022",
+      "fecha": "2021-09-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4210011_20210907_1631037320.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4307365",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 2, 27, 28, 31 y 33 de la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/02/2022",
+      "fecha": "2022-02-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4307365_20220216_1644935482.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4311611",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 2, 27, 28, 31 y 33 de la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/02/2022",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4311611_20220222_1644935483.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4317382",
+      "denominacion": "Que reforma los artículos 2, 27, 28, 31 y 33 de la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/02/2022",
+      "fecha": "2022-02-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4317382_20220224_1645750395.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-02-22"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-02-22"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-02-22"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-24"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-24"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 2, 27, 28, 31 y 33 de la Ley General de Protección Civil.",
+  "id": "sil-4307964",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4307964",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b72ab87697ec301b399805e556b73bdd77c92b47a9c29cf9084ef0f4d5ec047f.html",
+      "consultado": "2026-12-04T16:54:39Z",
+      "sha256": "b72ab87697ec301b399805e556b73bdd77c92b47a9c29cf9084ef0f4d5ec047f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4307964&Asunto=4311611"
+    },
+    {
+      "archivo": "fuentes/cf/cf44a43d26547828ae4b831f0220dd9d23e6987f4618155d63485a470622150f.html",
+      "consultado": "2026-12-04T16:55:02Z",
+      "sha256": "cf44a43d26547828ae4b831f0220dd9d23e6987f4618155d63485a470622150f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4311611&Seguimiento=4307964"
+    }
+  ],
+  "tramites": {
+    "4311611": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 24/02/2022",
+  "votaciones": [
+    "sil-4311611-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4311611",
+      "camara": "senado",
+      "fecha": "2022-02-22",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

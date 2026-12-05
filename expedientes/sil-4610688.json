@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4025956",
+      "denominacion": "Que reforma el inciso b) de la fracción XI del artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2020-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4025956_20200324_1582653883.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4607801",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la fracción XI del artículo 34 de la Ley General para la Igualdad entre Hombres y Mujeres.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-09-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4607801_20230926_1696429612.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4652049",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la fracción XI del artículo 34 de la Ley General para la Igualdad entre Hombres y Mujeres.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4652049_20231113_1696429027.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4659446",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la fracción XI del artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres (en materia de igualdad sustantiva entre mujeres y hombres).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4659446_20231122_1700669248.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la fracción XI del artículo 34 de la Ley General para la Igualdad entre Hombres y Mujeres.",
+  "id": "sil-4610688",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4610688",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75b2541a4574f3697657bceb142fee4909d49aeced58d55e918cfbc499b9fab9.html",
+      "consultado": "2026-12-04T22:04:32Z",
+      "sha256": "75b2541a4574f3697657bceb142fee4909d49aeced58d55e918cfbc499b9fab9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4610688&Asunto=4652049"
+    },
+    {
+      "archivo": "fuentes/5b/5b5ff5824e9fbe5bce1e27c92c735ec6b553d21e7c3b150ea7fef42d283b9ca3.html",
+      "consultado": "2026-12-04T22:05:02Z",
+      "sha256": "5b5ff5824e9fbe5bce1e27c92c735ec6b553d21e7c3b150ea7fef42d283b9ca3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4652049&Seguimiento=4610688"
+    }
+  ],
+  "tramites": {
+    "4652049": [
+      {
+        "texto": "Aprobado omitir la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 84
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 84 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 22/11/2023",
+  "votaciones": [
+    "sil-4652049-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4652049",
+      "camara": "senado",
+      "fecha": "2023-11-14",
+      "result": "pass",
+      "texto": "Aprobado omitir la lectura del dictamen."
+    }
+  ]
+}

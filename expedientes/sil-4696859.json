@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4404798",
+      "denominacion": "Que declara el Día Nacional del Beisbolista.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2022-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4404798_20221005_1664989701.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4696201",
+      "denominacion": "Con proyecto de decreto que declara el 20 de febrero de cada año, como el -Día Nacional de las y los Beisbolistas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696201_20240201_1706811430.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4708270",
+      "denominacion": "Con proyecto de decreto que declara el 20 de febrero de cada año, como el -Día Nacional de las y los Beisbolistas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708270_20240226_1706811437.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718687",
+      "denominacion": "Que declara el 20 de febrero de cada año como -Día Nacional de las y los Beisbolistas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718687_20240312_1710265129.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 20 de febrero de cada año, como el -Día Nacional de las y los Beisbolistas-.",
+  "id": "sil-4696859",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4696859",
+  "sources": [
+    {
+      "archivo": "fuentes/a5/a58adb9ec66de7de8699ef4ca6f83c3b11b596cb1b0e7b7e4b8cb502905a978a.html",
+      "consultado": "2026-12-04T23:51:38Z",
+      "sha256": "a58adb9ec66de7de8699ef4ca6f83c3b11b596cb1b0e7b7e4b8cb502905a978a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4696859&Asunto=4708270"
+    },
+    {
+      "archivo": "fuentes/4b/4be60251b3a949b004e22147483918c354d2a36e494c586479ceaaf17dca9e3e.html",
+      "consultado": "2026-12-04T23:51:44Z",
+      "sha256": "4be60251b3a949b004e22147483918c354d2a36e494c586479ceaaf17dca9e3e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4708270&Seguimiento=4696859"
+    }
+  ],
+  "tramites": {
+    "4708270": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4708270-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4708270",
+      "camara": "senado",
+      "fecha": "2024-02-27",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

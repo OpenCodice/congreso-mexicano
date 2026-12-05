@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3936253",
+      "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley del Servicio Militar.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2019-10-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3936253_20191015_1569959594.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4144365",
+      "denominacion": "Por el que reforma y deroga diversas disposiciones de la Ley del Servicio Militar (eliminar la posibilidad de admitir a menores de 18 años en el servicio militar y establecer como edad máxima los 40 años).",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2021-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4144365_20210302_1614706297.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4150551",
+      "denominacion": "Con proyecto de decreto que reforma y deroga diversas disposiciones de la Ley del Servicio Militar (para eliminar la posibilidad de admitir a menores de 18 años en el servicio militar y establecer como edad máxima los 40 años).",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2021-03-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4150551_20210310_1615388892.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4353702",
+      "denominacion": "Con proyecto de decreto que reforma y deroga diversas disposiciones de la Ley del Servicio Militar.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353702_20220419_1650384754.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358032",
+      "denominacion": "Con proyecto de decreto que reforma y deroga diversas disposiciones de la Ley del Servicio Militar.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358032_20220426_1650384756.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-05-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y deroga diversas disposiciones de la Ley del Servicio Militar.",
+  "id": "sil-4146826",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-05-18",
+  "seguimiento": "4146826",
+  "sources": [
+    {
+      "archivo": "fuentes/0e/0e3acc8078c0f247e9fee583fed56937b36752e8ca60e4b6882818c9474a133d.html",
+      "consultado": "2026-12-04T07:51:25Z",
+      "sha256": "0e3acc8078c0f247e9fee583fed56937b36752e8ca60e4b6882818c9474a133d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4146826&Asunto=4358032"
+    },
+    {
+      "archivo": "fuentes/27/278481e9fb028a3e649c2481c82a134bb2288ce2b5a378afb715b983e6bdc2f6.html",
+      "consultado": "2026-12-04T07:51:31Z",
+      "sha256": "278481e9fb028a3e649c2481c82a134bb2288ce2b5a378afb715b983e6bdc2f6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358032&Seguimiento=4146826"
+    }
+  ],
+  "tramites": {
+    "4358032": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 102
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 102 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/05/2022",
+  "votaciones": [
+    "sil-4358032-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358032",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

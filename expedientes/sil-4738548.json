@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4481476",
+      "denominacion": "Que reforma el artículo 15 de la Ley de Cooperación Internacional para el Desarrollo.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2023-01-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4481476_20230124_1674073749.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4737002",
+      "denominacion": "Que reforma el artículo 15 de la Ley de Cooperación Internacional para el Desarrollo (en materia de actualización de denominaciones de dependencias federales).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4737002_20240409_1712692579.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738615",
+      "denominacion": "Que reforma el artículo 15 de la Ley de Cooperación Internacional para el Desarrollo (en materia de actualización de denominaciones de dependencias federales).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738615_20240410_1712692580.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743308",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 15 de la Ley de Cooperación Internacional para el Desarrollo (en materia de actualización de denominaciones de dependencias federales).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743308_20240417_1713276118.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 15 de la Ley de Cooperación Internacional para el Desarrollo (en materia de actualización de denominaciones de dependencias federales).",
+  "id": "sil-4738548",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738548",
+  "sources": [
+    {
+      "archivo": "fuentes/2a/2a7600689db577ddc0a097a77c287b793b20a9c31b5d8360a013acc98b288235.html",
+      "consultado": "2026-12-03T23:28:02Z",
+      "sha256": "2a7600689db577ddc0a097a77c287b793b20a9c31b5d8360a013acc98b288235",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738548&Asunto=4738615"
+    },
+    {
+      "archivo": "fuentes/8f/8fc7022561e365933e1676a184e5058bbbc21132099a74aa620d2b8a8ec272b3.html",
+      "consultado": "2026-12-03T23:28:08Z",
+      "sha256": "8fc7022561e365933e1676a184e5058bbbc21132099a74aa620d2b8a8ec272b3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738615&Seguimiento=4738548"
+    }
+  ],
+  "tramites": {
+    "4738615": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 434
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 434 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738615-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738615",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

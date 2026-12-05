@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4475867",
+      "denominacion": "Que adiciona el artículo 3° de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4475867_20221215_1670957254.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4597265",
+      "denominacion": "Que adiciona una fracción XXX Bis al artículo 3 de la Ley de Aguas Nacionales (en materia de la creación del Inventario Nacional de Humedales).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597265_20230912_1694530440.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4624454",
+      "denominacion": "Que adiciona una fracción XXX Bis al artículo 3 de la Ley de Aguas Nacionales (en materia de la creación del Inventario Nacional de Humedales).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4624454_20231011_1694530444.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4628581",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXX Bis al artículo 3 de la Ley de Aguas Nacionales en materia de la creación del Inventario Nacional de Humedales.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628581_20231017_1697551005.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción XXX Bis al artículo 3 de la Ley de Aguas Nacionales (en materia de la creación del Inventario Nacional de Humedales).",
+  "id": "sil-4599832",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4599832",
+  "sources": [
+    {
+      "archivo": "fuentes/1d/1de04f171189660d2227b81b642e186ec428565f590911a3ba2c349400f46ed6.html",
+      "consultado": "2026-12-04T22:01:08Z",
+      "sha256": "1de04f171189660d2227b81b642e186ec428565f590911a3ba2c349400f46ed6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4599832&Asunto=4624454"
+    },
+    {
+      "archivo": "fuentes/12/12043646043288e61813b27463b9abec93801d00396909baa6f550c823bd2886.html",
+      "consultado": "2026-12-04T22:01:14Z",
+      "sha256": "12043646043288e61813b27463b9abec93801d00396909baa6f550c823bd2886",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4624454&Seguimiento=4599832"
+    }
+  ],
+  "tramites": {
+    "4624454": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 399
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 399 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4624454-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4624454",
+      "camara": "diputados",
+      "fecha": "2023-10-11",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

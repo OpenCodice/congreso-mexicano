@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4438991",
+      "denominacion": "Con el que remite el Acuerdo Presidencial por el que, de conformidad con la fracción IV del artículo 89 de la Constitución, el Presidente de la República determina el ascenso de 302 grados militares, para los efectos de la fracción II del artículo 76 de la Constitución.",
+      "estatus": "Turnado al Ejecutivo 16/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4438991_20221115_1668528552.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4443807",
+      "denominacion": "Por el que se ratifican 302 ascensos de diversos grados del Ejército y Fuerza Aérea Mexicanos.",
+      "estatus": "Turnado al Ejecutivo 16/11/2022",
+      "fecha": "2022-11-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4443807_20221116_1668614176.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-11-16"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-11-16"
+    }
+  ],
+  "denominacion": "Por el que se ratifican 302 ascensos de diversos grados del Ejército y Fuerza Aérea Mexicanos.",
+  "id": "sil-4444963",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4444963",
+  "sources": [
+    {
+      "archivo": "fuentes/04/047431a15b53ad76746a3eaa6b5d2ffdbca36c508059eaee6eb5c725c676f0a5.html",
+      "consultado": "2026-12-04T19:57:26Z",
+      "sha256": "047431a15b53ad76746a3eaa6b5d2ffdbca36c508059eaee6eb5c725c676f0a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4444963&Asunto=4443807"
+    },
+    {
+      "archivo": "fuentes/a0/a0ed4af722fcd663799b4d8eab907957e606cf9a930ad5885521ea2fbf90138e.html",
+      "consultado": "2026-12-04T19:57:32Z",
+      "sha256": "a0ed4af722fcd663799b4d8eab907957e606cf9a930ad5885521ea2fbf90138e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4443807&Seguimiento=4444963"
+    }
+  ],
+  "tramites": {
+    "4443807": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 9,
+          "yes": 75
+        },
+        "texto": "Aprobado en lo general y en lo particular se dio cuenta del registro del voto en sentido negativo del Sen. Emilio Álvarez Icaza Longoria (Sin Partido) por la promoción de: Saúl Hirám Parra de la Rocha, Claudio Edmundo Huizar de la Torre y Ma. Dolores Domínguez Rocha. A Favor: 75 En contra: 9 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 16/11/2022",
+  "votaciones": [
+    "sil-4443807-1"
+  ],
+  "votaciones_economicas": []
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4409937",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 59
+    },
+    {
+      "option": "no",
+      "value": 2
+    },
+    {
+      "option": "abstain",
+      "value": 15
+    }
+  ],
+  "expediente_id": "sil-4079170",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4409937-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que adiciona un Capítulo IX denominado Delitos contra la Orientación Sexual o la Identidad de Género de las Personas al Título Octavo, en el que se reforma el artículo 209 Ter y se adiciona el artículo 209 Quáter del Código Penal Federal y un artículo 465 Bis a la Ley General de Salud.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 209 Ter del Código Penal Federal y 465 Bis de la Ley General de Salud, en términos del dictamen. A Favor: 59 En contra: 2 Abstenciones 15"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d413fd987333beeddeb29fde5cf7c792cb82aadc880f6227bda0e9d8b235b959.html",
+      "consultado": "2026-12-04T07:05:38Z",
+      "sha256": "d413fd987333beeddeb29fde5cf7c792cb82aadc880f6227bda0e9d8b235b959",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4409937"
+    }
+  ],
+  "start_date": "2022-10-11",
+  "votes": [],
+  "votos_publicados": false
+}

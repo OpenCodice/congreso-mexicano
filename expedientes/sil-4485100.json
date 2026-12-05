@@ -1,0 +1,112 @@
+{
+  "asuntos": [
+    {
+      "clave": "4482392",
+      "denominacion": "Con el que remite nombramiento en favor de Giovanni Tapia Lezama como Comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+      "estatus": "Toma de protesta 02/02/2023",
+      "fecha": "2023-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4482392_20230201_1675275758.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4484980",
+      "denominacion": "De Giovanni Tapia Lezama como comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+      "estatus": "Toma de protesta 02/02/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484980_20230202_1675440500.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-02-02"
+    }
+  ],
+  "denominacion": "De Giovanni Tapia Lezama como comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+  "id": "sil-4485100",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4485100",
+  "sources": [
+    {
+      "archivo": "fuentes/48/487e5ebf7412046e790a70b6a027e2cd493a362c578543ed63c69c98ea68e9ed.html",
+      "consultado": "2026-12-04T18:57:32Z",
+      "sha256": "487e5ebf7412046e790a70b6a027e2cd493a362c578543ed63c69c98ea68e9ed",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4485100&Asunto=4484980"
+    },
+    {
+      "archivo": "fuentes/c2/c2c4c786371e7332d23c2af92ac35691f0dec449cd7b173c343de061a5c24420.html",
+      "consultado": "2026-12-04T18:57:38Z",
+      "sha256": "c2c4c786371e7332d23c2af92ac35691f0dec449cd7b173c343de061a5c24420",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4484980&Seguimiento=4485100"
+    }
+  ],
+  "tramites": {
+    "4484980": [
+      {
+        "texto": "Aprobado integrar el asunto al orden del día.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado sobre la idoneidad de Giovanni Tapia Lezama como Comisionado de la Comisión Federal de Competencia Económica.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 1,
+          "yes": 92
+        },
+        "texto": "Aprobado en lo general y en lo particular la ratificación del nombramiento de Giovanni Tapia Lezama, como Comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años. A Favor: 92 En contra: 1 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Giovanni Tapia Lezama, como Comisionado de la Comisión Federal de Competencia Económica.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 02/02/2023",
+  "votaciones": [
+    "sil-4484980-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4484980",
+      "camara": "senado",
+      "fecha": "2023-02-02",
+      "result": "pass",
+      "texto": "Aprobado integrar el asunto al orden del día."
+    },
+    {
+      "asunto": "4484980",
+      "camara": "senado",
+      "fecha": "2023-02-02",
+      "result": "pass",
+      "texto": "Aprobado sobre la idoneidad de Giovanni Tapia Lezama como Comisionado de la Comisión Federal de Competencia Económica."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4629084",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 361
+    },
+    {
+      "option": "no",
+      "value": 82
+    },
+    {
+      "option": "abstain",
+      "value": 15
+    }
+  ],
+  "expediente_id": "sil-4620068",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4629084-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Otro",
+    "denominacion": "Que reforma y adiciona diversas disposiciones del Reglamento de la Cámara de Diputados en materia de sesiones y reuniones semipresenciales.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados De los artículos 291, 292, 293, 295, 298, 299, 300, 303 y 312 en los términos del dictamen. Es mayoría calificada. A Favor: 361 En contra: 82 Abstenciones 15"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/88/883c2e2f567efd16bab043aca0595c4f45fc05607c4a07958a0cc2c13851b31d.html",
+      "consultado": "2026-12-04T22:11:20Z",
+      "sha256": "883c2e2f567efd16bab043aca0595c4f45fc05607c4a07958a0cc2c13851b31d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4629084"
+    }
+  ],
+  "start_date": "2023-10-17",
+  "votes": [],
+  "votos_publicados": false
+}

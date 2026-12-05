@@ -1,0 +1,41 @@
+{
+  "asunto": "4249835",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 40
+    },
+    {
+      "option": "no",
+      "value": 47
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4219207",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4249835-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de derechos de la comunidad sorda en el país).",
+    "text": "Se rechazó admitir a discusión las reservas formuladas por el Sen. Emilio Álvarez Icaza Longoria (Sin Partido) a los artículos 2, 7, 12 y 14. A Favor: 40 En contra: 47 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/bd/bd71c521edc959fd02ab9944a92457cc4628388afad917bd16f7da88cc64e967.html",
+      "consultado": "2026-12-04T08:21:38Z",
+      "sha256": "bd71c521edc959fd02ab9944a92457cc4628388afad917bd16f7da88cc64e967",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4249835"
+    }
+  ],
+  "start_date": "2021-11-04",
+  "votes": [],
+  "votos_publicados": false
+}

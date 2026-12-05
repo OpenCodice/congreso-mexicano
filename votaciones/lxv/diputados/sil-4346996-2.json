@@ -1,0 +1,41 @@
+{
+  "asunto": "4346996",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 358
+    },
+    {
+      "option": "no",
+      "value": 107
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4140313",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4346996-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud, en materia de Salud Mental y Adicciones.",
+    "text": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 358 En contra: 107 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270879ed59fad5b7a85f0a4fbcdb30530d9e53fa8802e6a80ef6e7dd02508766.html",
+      "consultado": "2026-12-03T23:50:26Z",
+      "sha256": "270879ed59fad5b7a85f0a4fbcdb30530d9e53fa8802e6a80ef6e7dd02508766",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4346996"
+    }
+  ],
+  "start_date": "2022-03-31",
+  "votes": [],
+  "votos_publicados": false
+}

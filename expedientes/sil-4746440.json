@@ -1,0 +1,124 @@
+{
+  "asuntos": [
+    {
+      "clave": "4671869",
+      "denominacion": "Que se inscribe en el Muro de Honor del Senado de la República la leyenda -A las Sufragistas que nunca se rindieron ni abandonaron la lucha por la libertad-.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4671869_20231205_1701791920.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4689726",
+      "denominacion": "Que inscriba con letras de oro en el muro de honor del Senado de la República, la leyenda -A las sufragistas que nunca se rindieron ni abandonaron la lucha-.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2023-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4689726_20231214_1703175632.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4743605",
+      "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda -A las sufragistas que nunca se rindieron ni abandonaron la Lucha por la Libertad-.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743605_20240417_1713280597.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747029",
+      "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda -A las sufragistas que nunca se rindieron ni abandonaron la Lucha por la Libertad-.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747029_20240422_1713280599.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-05-02"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda -A las sufragistas que nunca se rindieron ni abandonaron la Lucha por la Libertad-.",
+  "id": "sil-4746440",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-05-02",
+  "seguimiento": "4746440",
+  "sources": [
+    {
+      "archivo": "fuentes/f1/f11d05c847927e67ae33800f597e69730c009f06c59d2958051637cb461fde89.html",
+      "consultado": "2026-12-03T23:40:38Z",
+      "sha256": "f11d05c847927e67ae33800f597e69730c009f06c59d2958051637cb461fde89",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4746440&Asunto=4747029"
+    },
+    {
+      "archivo": "fuentes/dd/dd8591c260d1e346dbbb7e0f12a48162dd1f8f14bc419a6bba2e6f0bb665aed2.html",
+      "consultado": "2026-12-03T23:40:44Z",
+      "sha256": "dd8591c260d1e346dbbb7e0f12a48162dd1f8f14bc419a6bba2e6f0bb665aed2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747029&Seguimiento=4746440"
+    }
+  ],
+  "tramites": {
+    "4747029": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 101
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 101 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 02/05/2024",
+  "votaciones": [
+    "sil-4747029-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747029",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen."
+    },
+    {
+      "asunto": "4747029",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4311287",
+      "denominacion": "Con el que remite el Protocolo que modifica el Acuerdo del 9 de julio de 2008 entre los Estados Unidos Mexicanos y la República Federal de Alemania para Evitar la Doble Imposición y la Evasión Fiscal en Materia de Impuestos sobre la Renta y sobre el Patrimonio, hecho en la Ciudad de México el 8 de octubre de 2021.",
+      "estatus": "Publicado en DOF 04/08/2023",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4311287_20220222_1645547116.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4540182",
+      "denominacion": "Con proyecto de decreto que aprueba el protocolo que modifica el Acuerdo del 9 de julio de 2008 entre los Estados Unidos Mexicanos y la República Federal de Alemania para evitar la doble imposición y la evasión fiscal en materia de impuestos sobre la renta y sobre patrimonio, hecho en la Ciudad de México el ocho de octubre de dos mil veintiuno.",
+      "estatus": "Publicado en DOF 04/08/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4540182_20230412_1681310946.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558761",
+      "denominacion": "Con proyecto de decreto que aprueba el protocolo que modifica el Acuerdo del 9 de julio de 2008 entre los Estados Unidos Mexicanos y la República Federal de Alemania para evitar la doble imposición y la evasión fiscal en materia de impuestos sobre la renta y sobre patrimonio, hecho en la Ciudad de México el ocho de octubre de dos mil veintiuno.",
+      "estatus": "Publicado en DOF 04/08/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558761_20230425_1681310949.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-06-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-08-04"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el protocolo que modifica el Acuerdo del 9 de julio de 2008 entre los Estados Unidos Mexicanos y la República Federal de Alemania para evitar la doble imposición y la evasión fiscal en materia de impuestos sobre la renta y sobre patrimonio, hecho en la Ciudad de México el ocho de octubre de dos mil veintiuno.",
+  "id": "sil-4541856",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-08-04",
+  "seguimiento": "4541856",
+  "sources": [
+    {
+      "archivo": "fuentes/63/6314bf0d4c6dfecb9e0f495992369f886ebcddb6e0d7604e5385106e61caf338.html",
+      "consultado": "2026-12-04T20:43:44Z",
+      "sha256": "6314bf0d4c6dfecb9e0f495992369f886ebcddb6e0d7604e5385106e61caf338",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4541856&Asunto=4558761"
+    },
+    {
+      "archivo": "fuentes/56/566f5fcb2654bc21e05cbfcffecd1b3469d7e41583b4e0bb66331a83f7ecd4b7.html",
+      "consultado": "2026-12-04T20:44:02Z",
+      "sha256": "566f5fcb2654bc21e05cbfcffecd1b3469d7e41583b4e0bb66331a83f7ecd4b7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558761&Seguimiento=4541856"
+    }
+  ],
+  "tramites": {
+    "4558761": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 04/08/2023",
+  "votaciones": [
+    "sil-4558761-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558761",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

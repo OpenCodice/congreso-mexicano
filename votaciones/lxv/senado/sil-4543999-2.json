@@ -1,0 +1,41 @@
+{
+  "asunto": "4543999",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 81
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4515013",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4543999-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 81 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/f7/f7292f3193dccf8134b1ab97abd30b947a0590a35869b8475b8eb1689936b65a.html",
+      "consultado": "2026-12-04T19:53:37Z",
+      "sha256": "f7292f3193dccf8134b1ab97abd30b947a0590a35869b8475b8eb1689936b65a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4543999"
+    }
+  ],
+  "start_date": "2023-04-13",
+  "votes": [],
+  "votos_publicados": false
+}

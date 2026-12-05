@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3749460",
+      "denominacion": "Que adiciona diversas disposiciones de la Ley Federal del Trabajo y de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional, en materia de permiso laboral para la detección oportuna del cáncer.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2018-10-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/10/asun_3749460_20181009_1539115161.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4473271",
+      "denominacion": "Con proyecto de decreto que adiciona un artículo 75 Bis a la Ley Federal del Trabajo y un artículo 31 Bis a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria de Apartado B) del artículo 123 Constitucional.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473271_20221214_1671033319.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4488384",
+      "denominacion": "Con proyecto de decreto que adiciona un artículo 75 Bis a la Ley Federal del Trabajo y un artículo 31 Bis a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria de Apartado B) del artículo 123 Constitucional.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4488384_20230209_1671033322.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4495642",
+      "denominacion": "Que adiciona un artículo 75 Bis a la Ley Federal del Trabajo y un artículo 31 Bis a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentario del Apartado B) del artículo 123 Constitucional.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495642_20230221_1677001302.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un artículo 75 Bis a la Ley Federal del Trabajo y un artículo 31 Bis a la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria de Apartado B) del artículo 123 Constitucional.",
+  "id": "sil-4478003",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4478003",
+  "sources": [
+    {
+      "archivo": "fuentes/93/93177d50bc4e457e6cecb134caf7b8e67ca2737f760655762768b35d5bd32c98.html",
+      "consultado": "2026-12-04T18:44:44Z",
+      "sha256": "93177d50bc4e457e6cecb134caf7b8e67ca2737f760655762768b35d5bd32c98",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4478003&Asunto=4488384"
+    },
+    {
+      "archivo": "fuentes/17/17e7af113f4a0acc85665c139ff84e955dead35823fedbd344fe234c9ca9b690.html",
+      "consultado": "2026-12-04T18:45:02Z",
+      "sha256": "17e7af113f4a0acc85665c139ff84e955dead35823fedbd344fe234c9ca9b690",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4488384&Seguimiento=4478003"
+    }
+  ],
+  "tramites": {
+    "4488384": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado se aprueba dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 21/02/2023",
+  "votaciones": [
+    "sil-4488384-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4488384",
+      "camara": "senado",
+      "fecha": "2023-02-09",
+      "result": "pass",
+      "texto": "Aprobado se aprueba dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

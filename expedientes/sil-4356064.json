@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4349806",
+      "denominacion": "Solicitud de autorización para permitir la salida de la compañía de fusileros de la brigada de fusileros paracaidistas para que participen en la actividad de adiestramiento en el Centro de Entrenamiento Conjunto de Preparación (JRTC), a realizarse el ocho de julio al cuatro de agosto de 2022 en Fuerte Polk, Louisiana, Estados Unidos de América.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4349806_20220405_1649250163.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4355291",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salida fuera de los límites del País al personal militar de la Compañía de Fusileros de la Brigada de Fusileros Paracaidistas, para que participen en la actividad de adiestramiento en el Centro de Entrenamiento Conjunto de Preparación (JRTC), del 8 de julio de 2022 al 4 de agosto de 2022, en Fuerte Polk, Louisiana, Estados Unidos de América.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355291_20220419_1650465996.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4355631",
+      "denominacion": "Por el que se autoriza al Presidente de la República permita la salida fuera de los límites del País al personal militar de la Compañía de Fusileros de la Brigada de Fusileros Paracaidistas, para que participen en la actividad de adiestramiento en el Centro de Entrenamiento Conjunto de Preparación (JRTC), del 8 de julio de 2022 al 4 de agosto de 2022, en Fuerte Polk, Louisiana, Estados Unidos de América.",
+      "estatus": "Publicado en DOF 19/05/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355631_20220420_1650466047.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-05-19"
+    }
+  ],
+  "denominacion": "Por el que se autoriza al Presidente de la República permita la salida fuera de los límites del País al personal militar de la Compañía de Fusileros de la Brigada de Fusileros Paracaidistas, para que participen en la actividad de adiestramiento en el Centro de Entrenamiento Conjunto de Preparación (JRTC), del 8 de julio de 2022 al 4 de agosto de 2022, en Fuerte Polk, Louisiana, Estados Unidos de América.",
+  "id": "sil-4356064",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-05-19",
+  "seguimiento": "4356064",
+  "sources": [
+    {
+      "archivo": "fuentes/a1/a194113223025c8207c02042845f0ba6353f15d1707096c9ef6e7ccaf4672d03.html",
+      "consultado": "2026-12-04T19:19:08Z",
+      "sha256": "a194113223025c8207c02042845f0ba6353f15d1707096c9ef6e7ccaf4672d03",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356064&Asunto=4355631"
+    },
+    {
+      "archivo": "fuentes/19/193c3f054cd4c019918f289e2c926b00874006f906bde3efb9a35cc341bd5c08.html",
+      "consultado": "2026-12-04T19:19:14Z",
+      "sha256": "193c3f054cd4c019918f289e2c926b00874006f906bde3efb9a35cc341bd5c08",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4355631&Seguimiento=4356064"
+    }
+  ],
+  "tramites": {
+    "4355631": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 110
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 110 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/05/2022",
+  "votaciones": [
+    "sil-4355631-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4355631",
+      "camara": "senado",
+      "fecha": "2022-04-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

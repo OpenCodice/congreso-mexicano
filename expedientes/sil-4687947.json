@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651618",
+      "denominacion": "Con la que remite nombramiento en favor de Olga Beatriz García Guillén como Cónsul General de México en Vancouver, Columbia Británica, Canadá.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651618_20231114_1699977312.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4687742",
+      "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Olga Beatriz García Guillén, como Cónsul General de México en Vancouver, Columbia Británica, Canadá.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4687742_20231213_1702490814.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Olga Beatriz García Guillén, como Cónsul General de México en Vancouver, Columbia Británica, Canadá.",
+  "id": "sil-4687947",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4687947",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e3bdc31a64d25e03f0cea8cd1aca5a369eabd2c9881cf7ad2353ab74f6771d06.html",
+      "consultado": "2026-12-04T23:09:38Z",
+      "sha256": "e3bdc31a64d25e03f0cea8cd1aca5a369eabd2c9881cf7ad2353ab74f6771d06",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687947&Asunto=4687742"
+    },
+    {
+      "archivo": "fuentes/7c/7ce846426114cf8c3726d21d8de8b46e058b4bc0c0cb0f70080a5e6eef105896.html",
+      "consultado": "2026-12-04T23:09:44Z",
+      "sha256": "7ce846426114cf8c3726d21d8de8b46e058b4bc0c0cb0f70080a5e6eef105896",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4687742&Seguimiento=4687947"
+    }
+  ],
+  "tramites": {
+    "4687742": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 111
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 111 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Olga Beatriz García Guillén como Cónsul General de México en Vancouver, Columbia Británica, Canadá.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/12/2023",
+  "votaciones": [
+    "sil-4687742-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4687742",
+      "camara": "senado",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

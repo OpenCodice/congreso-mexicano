@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4474736",
+      "denominacion": "Que reforma el artículo 56 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4474736_20221215_1662654658.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4597263",
+      "denominacion": "Que adiciona una fracción X al artículo 56 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de acceso a personal capacitado en lenguas originarias en los refugios para las víctimas de violencia).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597263_20230912_1694530428.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4624451",
+      "denominacion": "Que adiciona una fracción X al artículo 56 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de acceso a personal capacitado en lenguas originarias en los refugios para las víctimas de violencia).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4624451_20231011_1695832753.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4628584",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción X al artículo 56 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia en materia de acceso a personal capacitado en lenguas originarias en los refugios para las víctimas de violencia.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628584_20231017_1697551078.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción X al artículo 56 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de acceso a personal capacitado en lenguas originarias en los refugios para las víctimas de violencia).",
+  "id": "sil-4599831",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4599831",
+  "sources": [
+    {
+      "archivo": "fuentes/e8/e81bac7bc77b01c7403401adcaf1e032cf1da4e8b08199af5d841e0ddb972f11.html",
+      "consultado": "2026-12-04T22:28:02Z",
+      "sha256": "e81bac7bc77b01c7403401adcaf1e032cf1da4e8b08199af5d841e0ddb972f11",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4599831&Asunto=4624451"
+    },
+    {
+      "archivo": "fuentes/41/413a1570425e97ebcea4b83829b8063f5134f109df3a2575cae6cbaeb50eff1c.html",
+      "consultado": "2026-12-04T22:28:08Z",
+      "sha256": "413a1570425e97ebcea4b83829b8063f5134f109df3a2575cae6cbaeb50eff1c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4624451&Seguimiento=4599831"
+    }
+  ],
+  "tramites": {
+    "4624451": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 393
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 393 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4624451-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4624451",
+      "camara": "diputados",
+      "fecha": "2023-10-11",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

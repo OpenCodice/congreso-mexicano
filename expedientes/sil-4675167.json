@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4561901",
+      "denominacion": "Que reforma los artículos 17, 45 y 46 de la Ley General de Cambio Climático.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4561901_20230426_1678324671.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4674086",
+      "denominacion": "Con proyecto de decreto por el que reforma los artículos 17, 45, 46 y 47 de la Ley General de Cambio Climático (con el objeto de incorporar al Inmujeres a la Comisión Intersecretarial de Cambio Climático).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4674086_20231205_1701807372.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4679166",
+      "denominacion": "Con proyecto de decreto por el que reforma los artículos 17, 45, 46 y 47 de la Ley General de Cambio Climático (con el objeto de incorporar al Inmujeres a la Comisión Intersecretarial de Cambio Climático).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4679166_20231212_1701807374.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4684005",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 17, 45, 46 y 47 de la Ley General de Cambio Climático (con el objeto de incorporar al Inmujeres a la Comisión Intersecretarial de Cambio Climático).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684005_20231213_1705359201.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma los artículos 17, 45, 46 y 47 de la Ley General de Cambio Climático (con el objeto de incorporar al Inmujeres a la Comisión Intersecretarial de Cambio Climático).",
+  "id": "sil-4675167",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675167",
+  "sources": [
+    {
+      "archivo": "fuentes/73/7333ebcabfe81ba1cc011f13a168837a75fa029d6a8c1dbee7ea424aa0bc9dd0.html",
+      "consultado": "2026-12-04T23:40:31Z",
+      "sha256": "7333ebcabfe81ba1cc011f13a168837a75fa029d6a8c1dbee7ea424aa0bc9dd0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675167&Asunto=4679166"
+    },
+    {
+      "archivo": "fuentes/b4/b4f789f15020500d9773fd6a5f9bad703f30e5974673194760ccc4d39c1da33b.html",
+      "consultado": "2026-12-04T23:40:37Z",
+      "sha256": "b4f789f15020500d9773fd6a5f9bad703f30e5974673194760ccc4d39c1da33b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4679166&Seguimiento=4675167"
+    }
+  ],
+  "tramites": {
+    "4679166": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 411
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 411 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/12/2023",
+  "votaciones": [
+    "sil-4679166-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4679166",
+      "camara": "diputados",
+      "fecha": "2023-12-12",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

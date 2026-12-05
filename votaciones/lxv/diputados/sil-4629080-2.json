@@ -1,0 +1,41 @@
+{
+  "asunto": "4629080",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 260
+    },
+    {
+      "option": "no",
+      "value": 196
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4627105",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4629080-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que adiciona un segundo párrafo al artículo 224 de la Ley Orgánica del Poder Judicial de la Federación.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 260 En contra: 196 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/75/7560558da12572948568fcff10d89bb9a9566f4d8b65abac85262931b6a56294.html",
+      "consultado": "2026-12-04T02:03:02Z",
+      "sha256": "7560558da12572948568fcff10d89bb9a9566f4d8b65abac85262931b6a56294",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4629080"
+    }
+  ],
+  "start_date": "2023-10-17",
+  "votes": [],
+  "votos_publicados": false
+}

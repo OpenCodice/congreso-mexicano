@@ -1,0 +1,41 @@
+{
+  "asunto": "4337868",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 67
+    },
+    {
+      "option": "no",
+      "value": 34
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4330969",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4337868-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto por el que se interpreta el alcance del concepto de propaganda gubernamental, principio de imparcialidad y aplicación de sanciones contenidas en los artículos 449, numeral 1, incisos b), c), d) y e) de la Ley General de Instituciones y Procedimientos Electorales; y 33, párrafos quinto, sexto y séptimo y 61 de la Ley Federal de Revocación de Mandato.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados en términos del dictamen. A Favor: 67 En contra: 34 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/9a/9ab6208df04d6f6ca2777d3b97a4b1f03284336ab3568e099ceb807eaf6ed691.html",
+      "consultado": "2026-12-04T17:12:08Z",
+      "sha256": "9ab6208df04d6f6ca2777d3b97a4b1f03284336ab3568e099ceb807eaf6ed691",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4337868"
+    }
+  ],
+  "start_date": "2022-03-17",
+  "votes": [],
+  "votos_publicados": false
+}

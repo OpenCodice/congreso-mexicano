@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4473078",
+      "denominacion": "Que deroga el artículo 158 del Código Civil Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473078_20221214_1662482683.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4697229",
+      "denominacion": "Con proyecto de decreto que deroga el artículo 158 del Código Civil Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697229_20240207_1707319167.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4711531",
+      "denominacion": "Con proyecto de decreto que deroga el artículo 158 del Código Civil Federal (en materia de igualdad de género).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4711531_20240228_1707319174.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4713610",
+      "denominacion": "Que deroga el artículo 158 del Código Civil Federal en materia de igualdad de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713610_20240305_1709656814.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que deroga el artículo 158 del Código Civil Federal (en materia de igualdad de género).",
+  "id": "sil-4698396",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4698396",
+  "sources": [
+    {
+      "archivo": "fuentes/25/25f5f3ddcae84677eef5d5899a2e496e972f1e0c0c57ed16fb9d75726b68ef0d.html",
+      "consultado": "2026-12-04T23:52:20Z",
+      "sha256": "25f5f3ddcae84677eef5d5899a2e496e972f1e0c0c57ed16fb9d75726b68ef0d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4698396&Asunto=4711531"
+    },
+    {
+      "archivo": "fuentes/cf/cfefc6a3ab1124e143ea8aa38175e67d449cc146b974c48061bcaf908edc0e5f.html",
+      "consultado": "2026-12-03T22:16:44Z",
+      "sha256": "cfefc6a3ab1124e143ea8aa38175e67d449cc146b974c48061bcaf908edc0e5f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4711531&Seguimiento=4698396"
+    }
+  ],
+  "tramites": {
+    "4711531": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/03/2024",
+  "votaciones": [
+    "sil-4711531-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4711531",
+      "camara": "senado",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

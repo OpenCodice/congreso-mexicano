@@ -1,0 +1,111 @@
+{
+  "asuntos": [
+    {
+      "clave": "4658401",
+      "denominacion": "Envía terna para ocupar el cargo de ministro de la Suprema Corte de Justicia de la Nación, en virtud de la renuncia de Arturo Zaldívar Lelo de Larrea.",
+      "estatus": "Desechado en pleno origen 29/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4658401_20231115_1700092946.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4670206",
+      "denominacion": "Por el que se pronuncia sobre los requisitos de elegibilidad e idoneidad de las personas que integran la terna presentada por el titular del Ejecutivo Federal para ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación.",
+      "estatus": "Desechado en pleno origen 29/11/2023",
+      "fecha": "2023-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4670206_20231129_1701717939.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-11-27"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-11-29"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2023-11-29"
+    }
+  ],
+  "denominacion": "Por el que se pronuncia sobre los requisitos de elegibilidad e idoneidad de las personas que integran la terna presentada por el titular del Ejecutivo Federal para ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación.",
+  "id": "sil-4671438",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4671438",
+  "sources": [
+    {
+      "archivo": "fuentes/49/493892a32a1168f8300a8c982db907b83f3d8b0ad0061fdbbfc78073bce1b426.html",
+      "consultado": "2026-12-04T23:29:44Z",
+      "sha256": "493892a32a1168f8300a8c982db907b83f3d8b0ad0061fdbbfc78073bce1b426",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4671438&Asunto=4670206"
+    },
+    {
+      "archivo": "fuentes/9f/9fbd994c0ff635b5c0ed568fe6ee45047c047df9995a21b869abe6ffddd43b1a.html",
+      "consultado": "2026-12-04T23:30:02Z",
+      "sha256": "9fbd994c0ff635b5c0ed568fe6ee45047c047df9995a21b869abe6ffddd43b1a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4670206&Seguimiento=4671438"
+    }
+  ],
+  "tramites": {
+    "4670206": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado considerarse suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 44,
+          "yes": 70
+        },
+        "texto": "Aprobado en lo general y en lo particular el dictamen de elegibilidad e idoneidad de las personas que integran la terna presentada por el Ejecutivo Federal para ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación: Bertha María Alcalde Luján, Lenia Batres Guadarrama y María Estela Ríos González. A Favor: 70 En contra: 44 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 44,
+          "yes": 58
+        },
+        "texto": "Se rechazó 58 votos a favor de Bertha María Alcalde Luján, 5 a favor de Lenia Batres Guadarrama, 2 a favor de María Estela Ríos González, 3 votos nulos, 0 en abstención y 44 votos en contra de toda la terna de candidatas a ocupar el cargo de ministra de la Suprema Corte de Justicia de la Nación. A Favor: 58 En contra: 44 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 40,
+          "yes": 68
+        },
+        "texto": "Se rechazó 68 a favor de Bertha María Alcalde Luján, 2 a favor de Lenia Batres Guadarrama, 3 a favor de María Estela Ríos González, 0 votos nulos, 40 votos en contra de toda la terna y 0 en abstención. A Favor: 68 En contra: 40 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "al Ejecutivo Federal, a efecto de que cumpla con lo dispuesto en el párrafo segundo del artículo 96 Constitucional, para que presente una nueva terna.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 29/11/2023",
+  "votaciones": [
+    "sil-4670206-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4670206",
+      "camara": "senado",
+      "fecha": "2023-11-29",
+      "result": "pass",
+      "texto": "Aprobado considerarse suficientemente discutido."
+    }
+  ]
+}

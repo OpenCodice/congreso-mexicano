@@ -1,0 +1,111 @@
+{
+  "asuntos": [
+    {
+      "clave": "4275143",
+      "denominacion": "Por el que remite propuesta de nombramiento de Victoria Rodríguez Ceja como integrante de la Junta de Gobierno del Banco de México.",
+      "estatus": "Toma de protesta 02/12/2021",
+      "fecha": "2021-11-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4275143_20211125_1703279236.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4281014",
+      "denominacion": "Por el que se ratifica el nombramiento de Victoria Rodríguez Ceja como miembro integrante de la Junta de Gobierno del Banco de México.",
+      "estatus": "Toma de protesta 02/12/2021",
+      "fecha": "2021-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4281014_20211202_1638545795.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-12-02"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-12-02"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-12-02"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2021-12-02"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento de Victoria Rodríguez Ceja como miembro integrante de la Junta de Gobierno del Banco de México.",
+  "id": "sil-4281775",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4281775",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1ed9ebcb5482b863bd7feff7acc7f2665b3b31edad6bc542fe79fbe5955daa73.html",
+      "consultado": "2026-12-04T09:55:01Z",
+      "sha256": "1ed9ebcb5482b863bd7feff7acc7f2665b3b31edad6bc542fe79fbe5955daa73",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4281775&Asunto=4281014"
+    },
+    {
+      "archivo": "fuentes/d2/d274919cfdb105669e06a22d6fcf9abc2804ccd470709cc7cffb0754723d0f2f.html",
+      "consultado": "2026-12-04T09:55:07Z",
+      "sha256": "d274919cfdb105669e06a22d6fcf9abc2804ccd470709cc7cffb0754723d0f2f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4281014&Seguimiento=4281775"
+    }
+  ],
+  "tramites": {
+    "4281014": [
+      {
+        "texto": "Aprobado para integrar el dictamen al orden del día.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 63,
+          "yes": 34
+        },
+        "texto": "Se rechazó admitir a discusión las propuestas de modificación del Sen. Gustavo Enrique Madero Muñoz (Sin Partido) del dictamen. A Favor: 34 En contra: 63 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "conteos": {
+          "abstain": 10,
+          "no": 21,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 21 Abstenciones 10",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Victoria Rodríguez Ceja como integrante de la Junta de Gobierno del Banco de México, a partir del 1 de enero de 2022.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 02/12/2021",
+  "votaciones": [
+    "sil-4281014-1",
+    "sil-4281014-2"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4281014",
+      "camara": "senado",
+      "fecha": "2021-12-02",
+      "result": "pass",
+      "texto": "Aprobado para integrar el dictamen al orden del día."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4572085",
+      "denominacion": "Que deroga porción normativa del párrafo cuarto del artículo 110 de la Ley General del Sistema Nacional de Seguridad Pública.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-05-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/05/asun_4572085_20230524_1684338128.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655356",
+      "denominacion": "Que reforma el párrafo cuarto del artículo 110 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de precisar la reserva de información de las bases de datos de las instituciones de seguridad pública).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655356_20231115_1700064077.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4663114",
+      "denominacion": "Que reforma el párrafo cuarto del artículo 110 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de precisar la reserva de información de las bases de datos de las instituciones de seguridad pública).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4663114_20231123_1700761121.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4665412",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo cuarto del artículo 110 de la Ley General del Sistema Nacional de Seguridad Pública (para precisar la reserva de información de las bases de datos de las instituciones de seguridad pública).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665412_20231128_1701180692.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Que reforma el párrafo cuarto del artículo 110 de la Ley General del Sistema Nacional de Seguridad Pública (en materia de precisar la reserva de información de las bases de datos de las instituciones de seguridad pública).",
+  "id": "sil-4658385",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658385",
+  "sources": [
+    {
+      "archivo": "fuentes/8d/8d81921bd25a83573f090c4fc4589fd4bfa82aa4951c07a143509038507d3067.html",
+      "consultado": "2026-12-04T22:54:08Z",
+      "sha256": "8d81921bd25a83573f090c4fc4589fd4bfa82aa4951c07a143509038507d3067",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658385&Asunto=4663114"
+    },
+    {
+      "archivo": "fuentes/13/13424408d5eae13b71b80033caf7f99d50318c8bc802e9650c2086ffa6038743.html",
+      "consultado": "2026-12-04T22:54:14Z",
+      "sha256": "13424408d5eae13b71b80033caf7f99d50318c8bc802e9650c2086ffa6038743",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4663114&Seguimiento=4658385"
+    }
+  ],
+  "tramites": {
+    "4663114": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 1,
+          "yes": 440
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 440 En contra: 1 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4663114-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4663114",
+      "camara": "diputados",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

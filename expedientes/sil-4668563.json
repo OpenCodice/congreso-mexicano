@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4654020",
+      "denominacion": "Con el que remite la designación de Antonio Echevarría García, como Consejero Independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+      "estatus": "Toma de protesta 28/11/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4654020_20231114_1699980828.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4665770",
+      "denominacion": "Por el que se acuerda la idoneidad de Antonio Echevarría García para ocupar el cargo de Consejero Independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+      "estatus": "Toma de protesta 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665770_20231128_1701180787.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Por el que se acuerda la idoneidad de Antonio Echevarría García para ocupar el cargo de Consejero Independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+  "id": "sil-4668563",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4668563",
+  "sources": [
+    {
+      "archivo": "fuentes/44/44746cbbc886db381b0b8d27507c27845e18976636e2d60d7125f0720b0c9b54.html",
+      "consultado": "2026-12-04T23:01:38Z",
+      "sha256": "44746cbbc886db381b0b8d27507c27845e18976636e2d60d7125f0720b0c9b54",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4668563&Asunto=4665770"
+    },
+    {
+      "archivo": "fuentes/c6/c6590fa49cdf8654a3ac1c79ab39f12684f74b6c37ff667671cf26f0ce2248ae.html",
+      "consultado": "2026-12-04T23:01:44Z",
+      "sha256": "c6590fa49cdf8654a3ac1c79ab39f12684f74b6c37ff667671cf26f0ce2248ae",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4665770&Seguimiento=4668563"
+    }
+  ],
+  "tramites": {
+    "4665770": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 27,
+          "yes": 64
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 64 En contra: 27 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Antonio Echevarría García como consejero independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 28/11/2023",
+  "votaciones": [
+    "sil-4665770-1"
+  ],
+  "votaciones_economicas": []
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4477721",
+      "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-12-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4477721_20221221_1675105308.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4674084",
+      "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en materia de inclusión financiera con perspectiva de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4674084_20231205_1701807364.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4703618",
+      "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en materia de inclusión financiera con perspectiva de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703618_20240214_1708026736.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703845",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en materia de inclusión financiera con perspectiva de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703845_20240220_1708441686.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en materia de inclusión financiera con perspectiva de género.",
+  "id": "sil-4675166",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675166",
+  "sources": [
+    {
+      "archivo": "fuentes/62/62165f5745c3aba3805082d9c2e0fc4d535b528f61dbfb24ba179844df4363ab.html",
+      "consultado": "2026-12-04T23:39:32Z",
+      "sha256": "62165f5745c3aba3805082d9c2e0fc4d535b528f61dbfb24ba179844df4363ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675166&Asunto=4703618"
+    },
+    {
+      "archivo": "fuentes/75/75ab987a7a5f4af9febe6f20d0d46531bc49dbaf889eedda9695b240e4908e7d.html",
+      "consultado": "2026-12-04T23:39:38Z",
+      "sha256": "75ab987a7a5f4af9febe6f20d0d46531bc49dbaf889eedda9695b240e4908e7d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4703618&Seguimiento=4675166"
+    }
+  ],
+  "tramites": {
+    "4703618": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 431
+        },
+        "texto": "Aprobado A Favor: 431 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4703618-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4703618",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

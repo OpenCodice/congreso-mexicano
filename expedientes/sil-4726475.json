@@ -1,0 +1,132 @@
+{
+  "asuntos": [
+    {
+      "clave": "4543734",
+      "denominacion": "Que declara la Semana Nacional de la Lactancia Materna.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2023-04-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4543734_20230413_1679506119.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4725142",
+      "denominacion": "Con proyecto de decreto que declara la primera semana de agosto de cada año como la -Semana nacional de la lactancia materna-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-03-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4725142_20240321_1711035420.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747059",
+      "denominacion": "Con proyecto de decreto que declara la primera semana de agosto de cada año como la -Semana nacional de la lactancia materna-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747059_20240422_1711035430.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4751609",
+      "denominacion": "Por el que se declara la primera semana de agosto de cada año como la -Semana Nacional de la Lactancia Materna-.",
+      "estatus": "Pendiente en comisión(es) de revisora 24/04/2024",
+      "fecha": "2024-04-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4751609_20240424_1714030209.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-24"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-24"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara la primera semana de agosto de cada año como la -Semana nacional de la lactancia materna-.",
+  "id": "sil-4726475",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4726475",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e46e710f898da69289ba82e1ce220888e2d0caf84e7830247c52aea46b820a6c.html",
+      "consultado": "2026-12-03T23:20:14Z",
+      "sha256": "e46e710f898da69289ba82e1ce220888e2d0caf84e7830247c52aea46b820a6c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4726475&Asunto=4747059"
+    },
+    {
+      "archivo": "fuentes/15/155d823a86254ae129216d631f4df089136eec6bb5e26f4d58572443ef59ed77.html",
+      "consultado": "2026-12-03T23:20:20Z",
+      "sha256": "155d823a86254ae129216d631f4df089136eec6bb5e26f4d58572443ef59ed77",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747059&Seguimiento=4726475"
+    }
+  ],
+  "tramites": {
+    "4747059": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 90
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 24/04/2024",
+  "votaciones": [
+    "sil-4747059-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747059",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen."
+    },
+    {
+      "asunto": "4747059",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

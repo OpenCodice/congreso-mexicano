@@ -1,0 +1,41 @@
+{
+  "asunto": "4286329",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 76
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4287241",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4286329-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "El que contiene puntos de acuerdo relativos a la elegibilidad de las personas aspirantes a la titularidad de la Comisión Ejecutiva de Atención a Víctimas.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cbdfbf5fa71b32b41c4fa96c320f30b2c4fe138c90bb04811b352a7ff7b9345c.html",
+      "consultado": "2026-12-04T17:37:32Z",
+      "sha256": "cbdfbf5fa71b32b41c4fa96c320f30b2c4fe138c90bb04811b352a7ff7b9345c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4286329"
+    }
+  ],
+  "start_date": "2021-12-09",
+  "votes": [],
+  "votos_publicados": false
+}

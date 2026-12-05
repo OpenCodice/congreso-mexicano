@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3787349",
+      "denominacion": "Que reforma el artículo 21 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/11/2022",
+      "fecha": "2018-12-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/12/asun_3787349_20181204_1543942029.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4440453",
+      "denominacion": "Con proyecto de decreto que modifica el artículo 21 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440453_20221115_1668527086.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4446929",
+      "denominacion": "Con proyecto de decreto que se reforma los artículos 21 y 44 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446929_20221123_1668527088.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4451738",
+      "denominacion": "Que reforma los artículos 21 y 44 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/11/2022",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4451738_20221129_1669737368.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-29"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-29"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que se reforma los artículos 21 y 44 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+  "id": "sil-4443767",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4443767",
+  "sources": [
+    {
+      "archivo": "fuentes/36/36eafd20d136d68ee8644c1870e1a9f9cd1bbb8ba87f1b980645073cb03fd113.html",
+      "consultado": "2026-12-04T19:54:20Z",
+      "sha256": "36eafd20d136d68ee8644c1870e1a9f9cd1bbb8ba87f1b980645073cb03fd113",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4443767&Asunto=4446929"
+    },
+    {
+      "archivo": "fuentes/2d/2dd7fc421186f83db5ed02ec975412cc22b00fa68e4b4defd2d4cda51c739da5.html",
+      "consultado": "2026-12-04T19:54:26Z",
+      "sha256": "2dd7fc421186f83db5ed02ec975412cc22b00fa68e4b4defd2d4cda51c739da5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4446929&Seguimiento=4443767"
+    }
+  ],
+  "tramites": {
+    "4446929": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 70
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 70 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 29/11/2022",
+  "votaciones": [
+    "sil-4446929-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4446929",
+      "camara": "senado",
+      "fecha": "2022-11-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura y poner a discusión el dictamen."
+    }
+  ]
+}

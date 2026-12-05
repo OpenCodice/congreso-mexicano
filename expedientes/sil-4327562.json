@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3929614",
+      "denominacion": "Que reforma el artículo 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; y el artículo 17 de la Ley del Sistema Nacional de Información Estadística y Geográfica.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2019-10-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3929614_20191008_1570549928.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4326546",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y el artículo 31 de la Ley del Sistema Nacional de Información Estadística y Geográfica.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4326546_20220308_1646756609.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4340399",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y el artículo 31 de la Ley del Sistema Nacional de Información Estadística y Geográfica.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340399_20220323_1646756614.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4343907",
+      "denominacion": "Que reforma el artículo 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; y el artículo 31 de la Ley del Sistema Nacional de Información Estadística y Geográfica, en materia de seguimiento de los objetivos del desarrollo sostenibles.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4343907_20220329_1648570517.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-29"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 159 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y el artículo 31 de la Ley del Sistema Nacional de Información Estadística y Geográfica.",
+  "id": "sil-4327562",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4327562",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87e2d13e49ab084895221966416700bbcedafdb454999090361ad5e4092188f5.html",
+      "consultado": "2026-12-04T17:09:21Z",
+      "sha256": "87e2d13e49ab084895221966416700bbcedafdb454999090361ad5e4092188f5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4327562&Asunto=4340399"
+    },
+    {
+      "archivo": "fuentes/66/660a5130149fb51f4ae70a24dfb9cfd27eb8e2a9e2151dc8b922af942504212c.html",
+      "consultado": "2026-12-04T17:09:26Z",
+      "sha256": "660a5130149fb51f4ae70a24dfb9cfd27eb8e2a9e2151dc8b922af942504212c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4340399&Seguimiento=4327562"
+    }
+  ],
+  "tramites": {
+    "4340399": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 98
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 98 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 29/03/2022",
+  "votaciones": [
+    "sil-4340399-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4340399",
+      "camara": "senado",
+      "fecha": "2022-03-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

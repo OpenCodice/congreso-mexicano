@@ -1,0 +1,112 @@
+{
+  "asuntos": [
+    {
+      "clave": "4539394",
+      "denominacion": "Que reforma y adiciona los artículos 5º y 8º al Decreto por el que se expiden los Criterios para las Inscripciones de Honor en la Cámara de Diputados, publicado en el DOF el 3 de octubre de 2011.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4539394_20230412_1678329002.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4742430",
+      "denominacion": "Que expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, y se reforma el artículo 262 del Reglamento de la Cámara de Diputados.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-04-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4742430_20240416_1713295239.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747793",
+      "denominacion": "Que expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, y se reforma el artículo 262 del Reglamento de la Cámara de Diputados.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747793_20240423_1713904997.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-05-02"
+    }
+  ],
+  "denominacion": "Que expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, y se reforma el artículo 262 del Reglamento de la Cámara de Diputados.",
+  "id": "sil-4743158",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-05-02",
+  "seguimiento": "4743158",
+  "sources": [
+    {
+      "archivo": "fuentes/19/199ce8467ec936370dff8e1bc6ee4e04abd903ab4a56251f0a6c136259fe451c.html",
+      "consultado": "2026-12-03T23:36:20Z",
+      "sha256": "199ce8467ec936370dff8e1bc6ee4e04abd903ab4a56251f0a6c136259fe451c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4743158&Asunto=4747793"
+    },
+    {
+      "archivo": "fuentes/10/10bc49fed0ee1bb6f4a8152c3c9dc8a44fed9441f6ebddf03158fa158d64a7f9.html",
+      "consultado": "2026-12-03T23:36:26Z",
+      "sha256": "10bc49fed0ee1bb6f4a8152c3c9dc8a44fed9441f6ebddf03158fa158d64a7f9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747793&Seguimiento=4743158"
+    }
+  ],
+  "tramites": {
+    "4747793": [
+      {
+        "texto": "Se rechazó Para aceptar e incorporar la modificación propuesta por la Dip. Rosalba Valencia Cruz (Morena) al dictamen por el que se expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, y se reforma el artículo 262 del Reglamento de la Cámara de Diputados.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 380
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 380 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 02/05/2024",
+  "votaciones": [
+    "sil-4747793-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747793",
+      "camara": "diputados",
+      "fecha": "2024-04-23",
+      "result": "fail",
+      "texto": "Se rechazó Para aceptar e incorporar la modificación propuesta por la Dip. Rosalba Valencia Cruz (Morena) al dictamen por el que se expide el Reglamento para las Inscripciones de Honor en el Recinto de la Cámara de Diputados, y se reforma el artículo 262 del Reglamento de la Cámara de Diputados."
+    },
+    {
+      "asunto": "4747793",
+      "camara": "diputados",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

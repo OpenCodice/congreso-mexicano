@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4061102",
+      "denominacion": "Por el que remite la Enmienda del Convenio de Basilea sobre Control de los Movimientos Transfronterizos de los Desechos Peligrosos y su Eliminación.",
+      "estatus": "Publicado en DOF 08/08/2022",
+      "fecha": "2020-08-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/08/asun_4061102_20200819_1597851973.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4243074",
+      "denominacion": "Con proyecto de decreto que aprueba la Enmienda al Convenio de Basilea sobre el Control de los Movimientos Transfronterizos de los Desechos Peligrosos y su Eliminación.",
+      "estatus": "Publicado en DOF 08/08/2022",
+      "fecha": "2021-10-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4243074_20211026_1635256079.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4249851",
+      "denominacion": "Con proyecto de decreto que aprueba la Enmienda al Convenio de Basilea sobre el Control de los Movimientos Transfronterizos de los Desechos Peligrosos y su Eliminación.",
+      "estatus": "Publicado en DOF 08/08/2022",
+      "fecha": "2021-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4249851_20211103_1635987839.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-12-01"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-08-08"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba la Enmienda al Convenio de Basilea sobre el Control de los Movimientos Transfronterizos de los Desechos Peligrosos y su Eliminación.",
+  "id": "sil-4245071",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-08-08",
+  "seguimiento": "4245071",
+  "sources": [
+    {
+      "archivo": "fuentes/42/42ed6697bc1a480415295560ca26b25622e0f2ce9e9df280d54bee1a5bbf449c.html",
+      "consultado": "2026-12-04T09:03:38Z",
+      "sha256": "42ed6697bc1a480415295560ca26b25622e0f2ce9e9df280d54bee1a5bbf449c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4245071&Asunto=4249851"
+    },
+    {
+      "archivo": "fuentes/8c/8c4071bb22fc745550d5bbf1edab4c9bc9a33fe1ec2e0cdd44077b4fc50d1a57.html",
+      "consultado": "2026-12-04T09:03:44Z",
+      "sha256": "8c4071bb22fc745550d5bbf1edab4c9bc9a33fe1ec2e0cdd44077b4fc50d1a57",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4249851&Seguimiento=4245071"
+    }
+  ],
+  "tramites": {
+    "4249851": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 08/08/2022",
+  "votaciones": [
+    "sil-4249851-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4249851",
+      "camara": "senado",
+      "fecha": "2021-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

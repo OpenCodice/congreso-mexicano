@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4127657",
+      "denominacion": "Que modifica diversas disposiciones de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2020-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/12/asun_4127657_20201216_1607611584.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4499976",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 8° y 10 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4499976_20230228_1677597618.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4511906",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 8° y 10 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4511906_20230314_1677597622.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4519538",
+      "denominacion": "Que reforma los artículos 8o. y 10 de la Ley Federal del Trabajo, en materia de armonización de conceptos de lenguaje incluyente.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519538_20230322_1679505367.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 8° y 10 de la Ley Federal del Trabajo.",
+  "id": "sil-4501505",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4501505",
+  "sources": [
+    {
+      "archivo": "fuentes/af/afc7cff809cc57c7c78ce8af31a5aca3099b241d9398d3a006b9c202b0270ae6.html",
+      "consultado": "2026-12-04T19:39:20Z",
+      "sha256": "afc7cff809cc57c7c78ce8af31a5aca3099b241d9398d3a006b9c202b0270ae6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4501505&Asunto=4511906"
+    },
+    {
+      "archivo": "fuentes/a6/a6c91dc025eda5f94e9f8c66611beb0ca74653f08ee3987548d75819b872ad48.html",
+      "consultado": "2026-12-04T19:39:26Z",
+      "sha256": "a6c91dc025eda5f94e9f8c66611beb0ca74653f08ee3987548d75819b872ad48",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4511906&Seguimiento=4501505"
+    }
+  ],
+  "tramites": {
+    "4511906": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado se dispensa la segunda lectura y se pone a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 22/03/2023",
+  "votaciones": [
+    "sil-4511906-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4511906",
+      "camara": "senado",
+      "fecha": "2023-03-14",
+      "result": "pass",
+      "texto": "Aprobado se dispensa la segunda lectura y se pone a discusión de inmediato."
+    }
+  ]
+}

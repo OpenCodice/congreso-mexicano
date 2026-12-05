@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4482395",
+      "denominacion": "Con el que remite nombramiento en favor de Alejandro Bichir Batres como Embajador Extraordinario y Plenipotenciario de México en la República de Panamá.",
+      "estatus": "Toma de protesta 21/02/2023",
+      "fecha": "2023-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4482395_20230201_1675276429.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4495040",
+      "denominacion": "El que contiene punto de acuerdo por el que se ratifica el nombramiento a favor de Alejandro Bichir Batres como Embajador Extraordinario y Plenipotenciario de México en la República de Panamá.",
+      "estatus": "Toma de protesta 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495040_20230221_1676990550.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-02-16"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "El que contiene punto de acuerdo por el que se ratifica el nombramiento a favor de Alejandro Bichir Batres como Embajador Extraordinario y Plenipotenciario de México en la República de Panamá.",
+  "id": "sil-4496870",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4496870",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e2b868754558e6200841f731d6c1f60116a8a4f15246d40639abdcff8f64bef2.html",
+      "consultado": "2026-12-04T19:38:37Z",
+      "sha256": "e2b868754558e6200841f731d6c1f60116a8a4f15246d40639abdcff8f64bef2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4496870&Asunto=4495040"
+    },
+    {
+      "archivo": "fuentes/64/6482a6f60d3d87ca7082552ef1aeb31c8821e656416b214973342475132c081a.html",
+      "consultado": "2026-12-04T19:38:43Z",
+      "sha256": "6482a6f60d3d87ca7082552ef1aeb31c8821e656416b214973342475132c081a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4495040&Seguimiento=4496870"
+    }
+  ],
+  "tramites": {
+    "4495040": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 12,
+          "no": 5,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 5 Abstenciones 12",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Alejandro Bichir Batres como Embajador Extraordinario y Plenipotenciario de México en la República de Panamá.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 21/02/2023",
+  "votaciones": [
+    "sil-4495040-1"
+  ],
+  "votaciones_economicas": []
+}
