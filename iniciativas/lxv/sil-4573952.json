@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4573952",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "1.-Diputados -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "2.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de la Comisión Federal de Electricidad y de la Ley de Petróleos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-05-31",
+  "id": "sil-4573952",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227857",
+      "nombre_fuente": "Dip. Olga Luz Espinosa Morales",
+      "person_id": "olga-luz-espinosa-morales",
+      "referencia_sil": "9227857",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4577603",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0.html.gz",
+      "consultado": "2026-12-04T00:20:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2023",
+        "FECHA_INIC": "01/05/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Energía",
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

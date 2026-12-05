@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4337360",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 4° de la Ley de Fiscalización y Rendición de Cuentas de la Federación.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-17",
+  "id": "sil-4337360",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226443",
+      "nombre_fuente": "Dip. Margarita García García",
+      "person_id": "margarita-garcia-garcia",
+      "referencia_sil": "9226443",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4339838",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4653925",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "De decreto por el que se declara el 24 de julio de cada año -Día Nacional del Tequila-.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2026-05-28",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 28-MAY-2026"
+  },
+  "expediente_id": "sil-4702208",
+  "fecha_presentacion": "2023-11-14",
+  "id": "sil-4653925",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227699",
+      "nombre_fuente": "Dip. Laura Lorena Haro Ramírez",
+      "person_id": "laura-lorena-haro-ramirez",
+      "referencia_sil": "9227699",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4702208",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Iniciativa"
+}

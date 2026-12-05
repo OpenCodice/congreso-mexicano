@@ -1,0 +1,71 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4325428",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Régimen, Reglamentos y Prácticas Parlamentarias",
+      "referencia": "2085427",
+      "texto": "1.-Diputados -Régimen, Reglamentos y Prácticas Parlamentarias.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 78 del Reglamento de la Cámara de Diputados.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-03-07",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 07-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-08",
+  "id": "sil-4325428",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9227840",
+      "nombre_fuente": "Dip. José Elías Lixa Abimerhi",
+      "person_id": "jose-elias-lixa-abimerhi",
+      "referencia_sil": "9227840",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4501464",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Iniciativa"
+}

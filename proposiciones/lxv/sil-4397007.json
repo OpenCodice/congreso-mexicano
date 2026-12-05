@@ -1,0 +1,69 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4397007",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SHCP a hacer pública la información respecto al uso y destino de los recursos públicos tras la extinción de fideicomisos, que era exclusivamente para la compra de vacunas o biológicos contra el Covid-19 y programas sociales del bienestar.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-27",
+  "id": "sil-4397007",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227720",
+      "nombre_fuente": "Dip. Jorge Álvarez Máynez",
+      "person_id": "jorge-alvarez-maynez",
+      "referencia_sil": "9227720",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4400315",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social",
+    "Hacienda Pública",
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

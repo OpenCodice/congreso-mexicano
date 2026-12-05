@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4691921",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Protección Civil y Prevención de Desastres",
+      "referencia": "2085422",
+      "texto": "1.-Diputados -Protección Civil y Prevención de Desastres.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 7º de la Ley General de Protección Civil.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-01-10",
+  "id": "sil-4691921",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226453",
+      "nombre_fuente": "Dip. Ángel Benjamín Robles Montoya",
+      "person_id": "angel-benjamin-robles-montoya",
+      "referencia_sil": "9226453",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4692705",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002.html.gz",
+      "consultado": "2026-12-04T00:21:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Protección Civil"
+  ],
+  "tipo": "Iniciativa"
+}

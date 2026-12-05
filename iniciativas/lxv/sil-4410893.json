@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4410893",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona las fracciones X y XI del artículo 5, los artículos 50 bis, 50 ter, 50 quáter, 51 bis y reforma los artículos 37 y 61 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-12",
+  "id": "sil-4410893",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225186",
+      "nombre_fuente": "Sen. Eli César Eduardo Cervantes Rojas",
+      "person_id": "eli-cesar-eduardo-cervantes-rojas",
+      "referencia_sil": "9225186",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4420383",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Iniciativa"
+}

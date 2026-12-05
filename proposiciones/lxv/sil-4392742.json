@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4392742",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Guardia Nacional, para que, en coordinación con los Ángeles Verdes fortalezcan la vigilancia de la normatividad en materia de seguridad, así como de las condiciones físicas de los vehículos de autotransporte federal, y en especial, de los límites de velocidad en las carreteras y autopistas federales de nuestro país.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-10-12",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 12-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-20",
+  "id": "sil-4392742",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225279",
+      "nombre_fuente": "Sen. Geovanna del Carmen Bañuelos de la Torre",
+      "person_id": "geovanna-del-carmen-banuelos-de-la-torre",
+      "referencia_sil": "9225279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4413481",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

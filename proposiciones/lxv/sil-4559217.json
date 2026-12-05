@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4559217",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Medio Ambiente y Recursos Naturales y al Congreso local de Baja California Sur, a valorar contar con centros industriales de compostaje.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-25",
+  "id": "sil-4559217",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225106",
+      "nombre_fuente": "Sen. Ricardo Velázquez Meza",
+      "person_id": "ricardo-velazquez-meza",
+      "referencia_sil": "9225106",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4569327",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

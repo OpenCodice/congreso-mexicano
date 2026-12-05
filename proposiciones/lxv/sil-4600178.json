@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4600178",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Salud y a la Comisión Nacional de Salud Mental y Adicciones para que fortalezcan las medidas de prevención, detección y tratamiento contra el suicidio.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-11-22",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 22-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-13",
+  "id": "sil-4600178",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227159",
+      "nombre_fuente": "Sen. Freyda Marybel Villegas Canché",
+      "person_id": "freyda-marybel-villegas-canche",
+      "referencia_sil": "9227159",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4662236",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

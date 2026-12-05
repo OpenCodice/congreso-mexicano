@@ -1,0 +1,75 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4381543",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "2.-Diputados -Trabajo y Previsión Social.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-05-08",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 08-MAY-2023"
+  },
+  "expediente_id": "sil-4550658",
+  "fecha_presentacion": "2022-08-17",
+  "id": "sil-4381543",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227009",
+      "nombre_fuente": "Dip. Laura Imelda Pérez Segura",
+      "person_id": "laura-imelda-perez-segura",
+      "referencia_sil": "9227009",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4550658",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Salud",
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

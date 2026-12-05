@@ -1,0 +1,75 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4585603",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Igualdad de Género",
+      "referencia": "2085413",
+      "texto": "2.-Diputados -Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un artículo 58 Bis a la Ley General de Responsabilidades Administrativas y un segundo párrafo al artículo 20 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-18",
+  "id": "sil-4585603",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225794",
+      "nombre_fuente": "Dip. Moisés Ignacio Mier Velazco",
+      "person_id": "moises-ignacio-mier-velazco",
+      "referencia_sil": "9225794",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4587452",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552.html.gz",
+      "consultado": "2026-12-04T00:20:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Poder Ejecutivo",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4761460",
+  "comisiones": [
+    {
+      "referencia": "2085473",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2024-31/08/2024).-Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Cámara de Diputados a ampliar el diálogo entre todos los sectores de la sociedad para analizar y discutir los proyectos de reformas constitucionales presentadas por el titular del Ejecutivo Federal el 5 de febrero de 2024, especialmente la que corresponde a la reforma al Poder Judicial.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-06-19",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 19-JUN-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-06-12",
+  "id": "sil-4761460",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PT",
+      "organization_id": "partido-pt",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4762616",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b008aa313a026d5a73dea7735f9ee10a35d0b580d0daa577e3a50052bdd558d0.html.gz",
+      "consultado": "2026-12-04T01:01:25Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2024",
+        "FECHA_INIC": "01/06/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b008aa313a026d5a73dea7735f9ee10a35d0b580d0daa577e3a50052bdd558d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Judicial",
+    "Poder Legislativo",
+    "Trámites Legislativos"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

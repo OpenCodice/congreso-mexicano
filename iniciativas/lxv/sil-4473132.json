@@ -1,0 +1,72 @@
+{
+  "camara_origen": "senado",
+  "clave": "4473132",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085269",
+      "texto": "1.-Senado -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el séptimo párrafo de la fracción VIII, del apartado A, del artículo 6º de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-14",
+  "id": "sil-4473132",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4477472",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Reformas constitucionales",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

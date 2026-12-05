@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4716261",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 5° de la Ley de Seguridad Nacional.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-06",
+  "id": "sil-4716261",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227364",
+      "nombre_fuente": "Dip. Kenia del Refugio Hernández Guerrero",
+      "person_id": "kenia-del-refugio-hernandez-guerrero",
+      "referencia_sil": "9227364",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4717380",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21.html.gz",
+      "consultado": "2026-12-04T00:32:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

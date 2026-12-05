@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4483903",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la CONAGUA, al Gobierno de Chiapas y al ayuntamiento de San Cristóbal de las Casas a fortalecer las políticas públicas en materia de saneamiento de los ríos amarillo y fogótico en beneficio de los habitantes.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-02-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 02-FEB-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-02",
+  "id": "sil-4483903",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227722",
+      "nombre_fuente": "Dip. María Elena Limón García",
+      "person_id": "maria-elena-limon-garcia",
+      "referencia_sil": "9227722",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4486007",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

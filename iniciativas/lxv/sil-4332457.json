@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4332457",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Asociaciones Público Privadas.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-06-16",
+    "resultado": "retirado",
+    "texto": "Retirada el 16-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4332457",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226581",
+      "nombre_fuente": "Dip. Raquel Bonilla Herrera",
+      "person_id": "raquel-bonilla-herrera",
+      "referencia_sil": "9226581",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4338868",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

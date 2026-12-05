@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4362195",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-04-25",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 25-ABR-2023"
+  },
+  "expediente_id": "sil-4533611",
+  "fecha_presentacion": "2022-04-28",
+  "id": "sil-4362195",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226431",
+      "nombre_fuente": "Dip. José Guadalupe Ambrocio Gachuz",
+      "person_id": "jose-guadalupe-ambrocio-gachuz",
+      "referencia_sil": "9226431",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4533611",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Poder Legislativo",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

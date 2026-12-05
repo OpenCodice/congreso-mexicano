@@ -1,0 +1,75 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4408294",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Igualdad de Género",
+      "referencia": "2085413",
+      "texto": "2.-Diputados -Igualdad de Género.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones a la Constitución Política de los Estados Unidos Mexicanos, en materia de prevención de la violencia contra las mujeres.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-05-29",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 29-MAY-2023"
+  },
+  "expediente_id": "sil-4533608",
+  "fecha_presentacion": "2022-10-11",
+  "id": "sil-4408294",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227937",
+      "nombre_fuente": "Dip. Elizabeth Pérez Valdez",
+      "person_id": "elizabeth-perez-valdez",
+      "referencia_sil": "9227937",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4533608",
+  "sources": [
+    {
+      "archivo": "fuentes/cb/cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7.html.gz",
+      "consultado": "2026-12-04T00:19:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cb502f8aff7d49b15d13f6d5700e6ac538c638b941dc9188c3e82193b2b300d7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Derechos Humanos",
+    "Reformas constitucionales",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

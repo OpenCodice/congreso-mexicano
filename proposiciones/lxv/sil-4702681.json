@@ -1,0 +1,69 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4702681",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a distintas autoridades a establecer los mecanismos para la coordinación con los gobiernos estatales, municipales y alcaldías en un programa emergente para prevenir y atender la próxima temporada de estiaje severa, así como atenuar las consecuencias negativas derivadas de la escasez de recursos hídricos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-14",
+  "id": "sil-4702681",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227942",
+      "nombre_fuente": "Dip. Javier Joaquín López Casarín",
+      "person_id": "javier-joaquin-lopez-casarin",
+      "referencia_sil": "9227942",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4703808",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Medio Ambiente",
+    "Protección Civil",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

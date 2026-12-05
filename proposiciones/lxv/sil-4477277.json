@@ -1,0 +1,76 @@
+{
+  "camara_origen": "senado",
+  "clave": "4477277",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Economía",
+      "referencia": "2085280",
+      "texto": "1.-Senado -Economía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que exhorta a la Fiscalía General de la Ciudad de México; a los municipios; a las entidades federativas; así como a la Procuraduría Federal del Consumidor y, a la Comisión Federal de Competencia Económica para que remitan a esta Soberanía, un informe de las acciones realizadas, en el ámbito de sus respetivas competencias, con motivo de los hechos sucedidos el 9 y 10 de diciembre de 2022, en el que cientos de consumidores resultaron afectados por la sobreventa, reventa ilegal y falsificación de boletos de la empresa Ticketmaster, para acceder al concierto realizado en el Estadio Azteca, en la Ciudad de México.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-14",
+  "id": "sil-4477277",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PES",
+  "presentadores": [
+    {
+      "nombre_fuente": "MC",
+      "organization_id": "partido-mc",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225311",
+      "nombre_fuente": "Sen. Eunice Renata Romo Molina",
+      "person_id": "eunice-renata-romo-molina",
+      "referencia_sil": "9225311",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477296",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

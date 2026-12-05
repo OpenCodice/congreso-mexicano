@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4227491",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Jalisco a focalizar los recursos materiales, económicos y humanos en las zonas del estado donde se ha presentado un incremento significativo de contagios de covid-19 y a informar sobre el ejercicio de la deuda pública adquirida durante la pandemia.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-03-04",
+    "resultado": "desechado",
+    "texto": "Desechado el 04-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-05",
+  "id": "sil-4227491",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227009",
+      "nombre_fuente": "Dip. Laura Imelda Pérez Segura",
+      "person_id": "laura-imelda-perez-segura",
+      "referencia_sil": "9227009",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4228922",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

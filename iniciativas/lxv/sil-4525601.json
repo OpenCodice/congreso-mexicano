@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4525601",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 88 de la Ley Federal de Procedimiento Administrativo.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-03-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-28",
+  "id": "sil-4525601",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224849",
+      "nombre_fuente": "Dip. Socorro Irma Andazola Gómez",
+      "person_id": "socorro-irma-andazola-gomez",
+      "referencia_sil": "9224849",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4528619",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f.html.gz",
+      "consultado": "2026-12-04T00:19:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da751098422d68339c338b5678b4ba98f9c10ea0b3e8d066ba025e1bd378dd3f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

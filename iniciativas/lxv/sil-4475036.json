@@ -1,0 +1,80 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4475036",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "2.-Diputados -Justicia.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "3.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General de Ciberseguridad.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2024-02-27",
+    "resultado": "retirado",
+    "texto": "Retirada el 27-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-15",
+  "id": "sil-4475036",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226427",
+      "nombre_fuente": "Dip. Juanita Guerra Mena",
+      "person_id": "juanita-guerra-mena",
+      "referencia_sil": "9226427",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4485692",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Nacional"
+  ],
+  "tipo": "Iniciativa"
+}

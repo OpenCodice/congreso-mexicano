@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4288006",
+  "comisiones": [],
+  "denominacion": "El que contiene punto de acuerdo por el que se desecha la iniciativa con proyecto de decreto por el que se declaraba el 2020 como el -Año de Venustiano Carranza-.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2021-12-14",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 14-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-14",
+  "id": "sil-4288006",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Primera",
+      "referencias_comision": [
+        "2085283"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Gobernación",
+      "referencias_comision": [
+        "2085279"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4292602",
+  "sources": [
+    {
+      "archivo": "fuentes/32/320111206edf42091ac57e8cbfb054958b53ddc7914979ff46ca60464f09600f.html.gz",
+      "consultado": "2026-12-04T01:02:32Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "320111206edf42091ac57e8cbfb054958b53ddc7914979ff46ca60464f09600f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

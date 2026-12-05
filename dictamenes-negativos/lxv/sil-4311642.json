@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4311642",
+  "comisiones": [],
+  "denominacion": "Por el que desecha la minuta con proyecto de decreto por el que se adiciona un artículo 20 bis a la Ley General en Materia de Delitos Electorales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-02-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-22",
+  "id": "sil-4311642",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos",
+      "referencias_comision": [
+        "2085284"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Gobernación",
+      "referencias_comision": [
+        "2085279"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "3972840",
+  "sources": [
+    {
+      "archivo": "fuentes/f6/f6202b5b8a6911153d622234095d112fe46ecc1df77ea5c1936b1dfc9fa53ac3.html.gz",
+      "consultado": "2026-12-04T01:03:02Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "f6202b5b8a6911153d622234095d112fe46ecc1df77ea5c1936b1dfc9fa53ac3",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

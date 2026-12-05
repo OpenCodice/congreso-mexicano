@@ -1,0 +1,77 @@
+{
+  "camara_origen": "senado",
+  "clave": "4216479",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al gobierno federal para que, a través de la Secretaría de Hacienda y Crédito Público, destine los recursos necesarios de manera urgente y expedita para hacer frente a la contingencia y fortalecer las etapas de auxilio y recuperación de viviendas, así como la actividad económica afectada por el desbordamiento de los ríos Tula y Rosas en el estado de Hidalgo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-14",
+  "id": "sil-4216479",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225255",
+      "nombre_fuente": "Sen. Miguel Ángel Osorio Chong",
+      "person_id": "miguel-angel-osorio-chong",
+      "referencia_sil": "9225255",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4219442",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Protección Civil"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

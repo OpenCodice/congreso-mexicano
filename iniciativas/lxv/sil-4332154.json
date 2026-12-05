@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4332154",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Vivienda",
+      "referencia": "2085436",
+      "texto": "1.-Diputados -Vivienda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 6°, 8° y 12 de la Ley de Vivienda.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-03-07",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 07-MAR-2023"
+  },
+  "expediente_id": "sil-4492080",
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4332154",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227289",
+      "nombre_fuente": "Dip. Lilia Aguilar Gil",
+      "person_id": "lilia-aguilar-gil",
+      "referencia_sil": "9227289",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4492080",
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d.html.gz",
+      "consultado": "2026-12-04T00:18:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b067ba6b67ef6d5c2a2d8fdabaa9fcff7d850e75235db7026e5b55772ac4149d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

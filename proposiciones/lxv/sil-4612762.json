@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4612762",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Cámara de Diputados, para que en la discusión del Presupuesto de Egresos de la Federación 2024, destinen mayores recursos al Programa de Apoyo a la Vivienda con el objetivo de mejorar las condiciones de los hogares de entidades con mayor vulnerabilidad como Guerrero, Oaxaca, Chiapas y Tabasco.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-09-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 27-SEP-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-27",
+  "id": "sil-4612762",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225037",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9225037",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4620157",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública",
+    "Vivienda"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

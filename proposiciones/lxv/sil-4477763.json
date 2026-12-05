@@ -1,0 +1,64 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4477763",
+  "comisiones": [
+    {
+      "referencia": "2085459",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (21/12/2022-31/01/2023).-Para dictamen"
+    }
+  ],
+  "denominacion": "Para condenar el atentado fallido que sufriera el periodista Ciro Gómez Leyva y para que el gobierno active en su favor, el mecanismo de protección para periodistas y defensores de derechos humanos.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-01-24",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 24-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-21",
+  "id": "sil-4477763",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225255",
+      "nombre_fuente": "Sen. Miguel Ángel Osorio Chong",
+      "person_id": "miguel-angel-osorio-chong",
+      "referencia_sil": "9225255",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4482322",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Gobernación",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

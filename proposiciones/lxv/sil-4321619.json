@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4321619",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Recursos Hidráulicos",
+      "referencia": "2085268",
+      "texto": "1.-Senado -Recursos Hidráulicos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Comisión Nacional del Agua para que, remita a esta Soberanía un informe de la revisión hidrológica de las 210 principales presas del país, con el propósito de conocer sus condiciones físicas, hidráulicas e hidrológicas.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-12-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-02",
+  "id": "sil-4321619",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225120",
+      "nombre_fuente": "Sen. Rafael Espino De la Peña",
+      "person_id": "rafael-espino-de-la-pena",
+      "referencia_sil": "9225120",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477188",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

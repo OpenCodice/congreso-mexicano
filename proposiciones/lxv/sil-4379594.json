@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4379594",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Presidente de la República a que fortalezca el Sistema Nacional de Salud para proteger a la población mexicana contra la viruela del mono, declarada como emergencia sanitaria internacional por la Organización Mundial de la Salud, y a los titulares de la Secretaría de Salud y de la Comisión Federal para la Protección contra Riesgos Sanitarios, a informar a esta Soberanía, las acciones sanitarias que están realizando en tal sentido.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-12-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-03",
+  "id": "sil-4379594",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224901",
+      "nombre_fuente": "Sen. María Guadalupe Saldaña Cisneros",
+      "person_id": "maria-guadalupe-saldana-cisneros",
+      "referencia_sil": "9224901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477235",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

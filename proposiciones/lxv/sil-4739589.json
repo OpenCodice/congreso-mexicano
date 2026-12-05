@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4739589",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Salud a realizar campañas dirigidas a docentes de escuelas de nivel básico, medio y medio superior respecto a los diferentes trastornos de neurodesarrollo que pueden padecer las y los estudiantes y como poder detectarlos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-10",
+  "id": "sil-4739589",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227466",
+      "nombre_fuente": "Dip. Marco Antonio Natale Gutiérrez",
+      "person_id": "marco-antonio-natale-gutierrez",
+      "referencia_sil": "9227466",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4740711",
+  "sources": [
+    {
+      "archivo": "fuentes/6b/6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05.html.gz",
+      "consultado": "2026-12-04T01:01:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

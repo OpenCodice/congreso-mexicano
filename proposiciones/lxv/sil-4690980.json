@@ -1,0 +1,71 @@
+{
+  "camara_origen": "senado",
+  "clave": "4690980",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Sistema Nacional de Salud para diseñar políticas públicas con perspectiva de género y de interseccionalidad que favorezcan la detección temprana, el diagnóstico y el acceso a tratamientos que mejoren la atención y control del cáncer de mama y de ovario; y se exhorta a la Secretaría de Salud para que actualice las Guías de práctica Clínica y Protocolos de atención con relación al cáncer de ovario.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-12-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 14-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-14",
+  "id": "sil-4690980",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9224929",
+      "nombre_fuente": "Sen. Alejandra Noemí Reynoso Sánchez",
+      "person_id": "alejandra-noemi-reynoso-sanchez",
+      "referencia_sil": "9224929",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4691032",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

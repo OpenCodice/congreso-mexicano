@@ -1,0 +1,81 @@
+{
+  "camara_origen": "senado",
+  "clave": "4689911",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Derechos de la Niñez y de la Adolescencia",
+      "referencia": "2085310",
+      "texto": "2.-Senado -Derechos de la Niñez y de la Adolescencia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "3.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversos artículos del Código Penal Federal y de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-14",
+  "id": "sil-4689911",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224968",
+      "nombre_fuente": "Sen. Estrella Rojas Loreto",
+      "person_id": "estrella-rojas-loreto",
+      "referencia_sil": "9224968",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4690466",
+  "sources": [
+    {
+      "archivo": "fuentes/ae/ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c.html.gz",
+      "consultado": "2026-12-04T00:20:48Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

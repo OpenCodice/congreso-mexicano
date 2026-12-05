@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4271522",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Mesa Directiva Cámara de Diputados LXV Año I (29/08/2021-31/08/2022)",
+      "referencia": "2207",
+      "texto": "1.-Diputados -Mesa Directiva Cámara de Diputados LXV Año I (29/08/2021-31/08/2022).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Relativo a la apertura del servicio de Bibliotecas Legislativa y General de esta Soberanía para el fortalecimiento de los trabajos de investigación legislativa de los diputados y sus equipos de trabajo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-24",
+  "id": "sil-4271522",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226319",
+      "nombre_fuente": "Dip. Dionicia Vázquez García",
+      "person_id": "dionicia-vazquez-garcia",
+      "referencia_sil": "9226319",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4275647",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

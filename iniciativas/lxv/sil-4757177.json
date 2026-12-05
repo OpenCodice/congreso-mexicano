@@ -1,0 +1,72 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4757177",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Agricultura, Ganadería y Desarrollo Rural",
+      "referencia": "2085301",
+      "texto": "1.-Senado -Agricultura, Ganadería y Desarrollo Rural.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Primera",
+      "referencia": "2085283",
+      "texto": "2.-Senado -Estudios Legislativos, Primera.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 16, segundo párrafo de la Ley de Desarrollo Rural Sustentable.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2025-04-22",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 22-ABR-2025"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-05-15",
+  "id": "sil-4757177",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "chihuahua",
+      "nombre_fuente": "Congreso de Chihuahua",
+      "organization_id": "congreso-chihuahua",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4882509",
+  "sources": [
+    {
+      "archivo": "fuentes/63/63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1.html.gz",
+      "consultado": "2026-12-04T00:32:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2024",
+        "FECHA_INIC": "01/05/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "63e9bf4fc26a7952cdcabdef70f476403b073e81ff0fa63e9101b22f8639f8e1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Campo"
+  ],
+  "tipo": "Iniciativa"
+}

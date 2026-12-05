@@ -1,0 +1,69 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4311149",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Asuntos Migratorios",
+      "referencia": "2085393",
+      "texto": "1.-Diputados -Asuntos Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SEGOB, a la STPS, a la Secretaría de Salud y al INM a fortalecer las acciones de atención y reconocimiento de refugiados en México.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-28",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-22",
+  "id": "sil-4311149",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228023",
+      "nombre_fuente": "Dip. Ma Teresa Rosaura Ochoa Mejía",
+      "person_id": "ma-teresa-rosaura-ochoa-mejia",
+      "referencia_sil": "9228023",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363121",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Laboral",
+    "Migración",
+    "Salud",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

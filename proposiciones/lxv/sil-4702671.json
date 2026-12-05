@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4702671",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Reforma Política-Electoral",
+      "referencia": "2085447",
+      "texto": "1.-Diputados -Reforma Política-Electoral.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades a garantizar la seguridad y la legalidad del proceso electoral 2024.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-04-03",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 03-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-14",
+  "id": "sil-4702671",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227879",
+      "nombre_fuente": "Dip. Carmen Patricia Armendáriz Guerra",
+      "person_id": "carmen-patricia-armendariz-guerra",
+      "referencia_sil": "9227879",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4734593",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

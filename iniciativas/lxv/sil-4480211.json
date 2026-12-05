@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4480211",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-01-18",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 18-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-18",
+  "id": "sil-4480211",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227754",
+      "nombre_fuente": "Dip. Andrea Chávez Treviño",
+      "person_id": "andrea-chavez-trevino",
+      "referencia_sil": "9227754",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4481189",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

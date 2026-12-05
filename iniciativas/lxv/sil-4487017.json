@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4487017",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 55, 91 y 116 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-06-06",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 06-JUN-2023"
+  },
+  "expediente_id": "sil-4533626",
+  "fecha_presentacion": "2023-02-08",
+  "id": "sil-4487017",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227754",
+      "nombre_fuente": "Dip. Andrea Chávez Treviño",
+      "person_id": "andrea-chavez-trevino",
+      "referencia_sil": "9227754",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4533626",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c.html.gz",
+      "consultado": "2026-12-04T00:19:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Electoral",
+    "Poder Legislativo",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

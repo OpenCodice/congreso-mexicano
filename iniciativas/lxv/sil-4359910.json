@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4359910",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-05-03",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 03-MAY-2023"
+  },
+  "expediente_id": "sil-4550654",
+  "fecha_presentacion": "2022-04-27",
+  "id": "sil-4359910",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228039",
+      "nombre_fuente": "Dip. Jaime Martínez López",
+      "person_id": "jaime-martinez-lopez",
+      "referencia_sil": "9228039",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4550654",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

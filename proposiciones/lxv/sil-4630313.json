@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4630313",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "1.-Diputados -Medio Ambiente y Recursos Naturales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para exhortar la a Semar y de la Semarnat, a hacer pública la información referente al tratamiento que se le está dando al sargazo tras ser recolectado, el lugar donde se deposita y las medidas que se toman para evitar emisión de gases tóxicos al ambiente y residuos a los cuerpos de agua de Quintana Roo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-17",
+  "id": "sil-4630313",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227511",
+      "nombre_fuente": "Dip. Laura Lynn Fernández Piña",
+      "person_id": "laura-lynn-fernandez-pina",
+      "referencia_sil": "9227511",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4635153",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Nacional",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

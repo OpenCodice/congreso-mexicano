@@ -1,0 +1,71 @@
+{
+  "camara_origen": "senado",
+  "clave": "4350473",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Social",
+      "referencia": "2085299",
+      "texto": "1.-Senado -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un párrafo cuarto al artículo 40–C a la Ley del Seguro Social y se adiciona un párrafo onceavo al artículo 21 del Código Fiscal de la Federación.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-04-06",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 06-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-06",
+  "id": "sil-4350473",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4351543",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

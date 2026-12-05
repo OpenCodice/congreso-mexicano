@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4300546",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022)",
+      "referencia": "2208",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaria de Salud Federal, para que acelere el proceso de vacunación contra el covid-19 en el estado de Quintana Roo, a fin de disminuir el número de contagios y garantizar un mayor campo de protección a la salud; así como a la Secretaría de Turismo, para que implemente un programa especial de promoción de los destinos turísticos de Quintana Roo, que permita recobrar el número de turistas extranjeros que tenía antes de la pandemia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-02-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 09-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-09",
+  "id": "sil-4300546",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224969",
+      "nombre_fuente": "Sen. Mayuli Latifa Martínez Simón",
+      "person_id": "mayuli-latifa-martinez-simon",
+      "referencia_sil": "9224969",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4304562",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

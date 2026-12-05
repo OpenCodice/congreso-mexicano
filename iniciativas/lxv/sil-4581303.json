@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4581303",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 142, 144, 145, 146 y 147 de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-06-28",
+  "id": "sil-4581303",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227328",
+      "nombre_fuente": "Dip. Ana María Esquivel Arrona",
+      "person_id": "ana-maria-esquivel-arrona",
+      "referencia_sil": "9227328",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4583746",
+  "sources": [
+    {
+      "archivo": "fuentes/76/763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb.html.gz",
+      "consultado": "2026-12-04T00:20:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2023",
+        "FECHA_INIC": "01/06/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

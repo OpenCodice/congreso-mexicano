@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4416652",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Bienestar",
+      "referencia": "2085403",
+      "texto": "1.-Diputados -Bienestar.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para exhortar a la Secretaría de Bienestar a modificar las reglas de operación del programa Sembrando Vida, a fin de reducir el número de hectáreas requeridas para que más familias puedan ser beneficiarias del mismo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-18",
+  "id": "sil-4416652",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227673",
+      "nombre_fuente": "Dip. Itzel Alelí Domínguez Zopiyactle",
+      "person_id": "itzel-aleli-dominguez-zopiyactle",
+      "referencia_sil": "9227673",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4419011",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

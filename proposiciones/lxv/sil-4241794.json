@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4241794",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Salud para que, en coordinación con sus homólogas en las 32 entidades federativas, diseñen e implementen políticas públicas para atender la adicción a los videojuegos; y a la Secretaría de Gobernación para que, refuerce los lineamientos de clasificación de los videojuegos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-21",
+  "id": "sil-4241794",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225073",
+      "nombre_fuente": "Sen. Sylvana Beltrones Sánchez",
+      "person_id": "sylvana-beltrones-sanchez",
+      "referencia_sil": "9225073",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4246110",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

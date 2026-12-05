@@ -1,0 +1,81 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4714069",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "1.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "2.-Diputados -Atención a Grupos Vulnerables.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "3.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General para el Acceso Pleno a los Derechos de las Personas Neurodivergentes.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-05",
+  "id": "sil-4714069",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227724",
+      "nombre_fuente": "Dip. Salvador Caro Cabrera",
+      "person_id": "salvador-caro-cabrera",
+      "referencia_sil": "9227724",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4715093",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21.html.gz",
+      "consultado": "2026-12-04T00:32:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

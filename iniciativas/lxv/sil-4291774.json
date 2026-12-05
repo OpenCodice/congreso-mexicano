@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4291774",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 87 de la Ley Federal del Trabajo.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4291774",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227244",
+      "nombre_fuente": "Dip. Reynel Rodríguez Muñoz",
+      "person_id": "reynel-rodriguez-munoz",
+      "referencia_sil": "9227244",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363048",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0.html.gz",
+      "consultado": "2026-12-04T00:17:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

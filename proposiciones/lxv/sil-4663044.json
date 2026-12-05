@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4663044",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular de la Procuraduría Federal de Protección al Ambiente para que informe a esta Soberanía sobre las acciones que ha emprendido, con el objeto de proteger a los dos delfines que habitan en el Parque Acuático -El Rollo-, en Acapulco, Guerrero, después del huracán -Otis-, que azotó al puerto el mes de octubre.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-11-23",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 23-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-23",
+  "id": "sil-4663044",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225111",
+      "nombre_fuente": "Sen. Cecilia Margarita Sánchez García",
+      "person_id": "cecilia-margarita-sanchez-garcia",
+      "referencia_sil": "9225111",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4671467",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

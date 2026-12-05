@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4280701",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno del estado de México a dar respuesta a la solicitud del alcalde Juan Hugo de la Rosa García para la donación de un predio localizado en el municipio de Nezahualcóyotl que será utilizado para la construcción de un hospital del IMSS.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-02-10",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 10-FEB-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-02",
+  "id": "sil-4280701",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227901",
+      "nombre_fuente": "Dip. Angélica Ivonne Cisneros Lujan",
+      "person_id": "angelica-ivonne-cisneros-lujan",
+      "referencia_sil": "9227901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4304001",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Federalismo",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

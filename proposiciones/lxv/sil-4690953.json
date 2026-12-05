@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4690953",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que solicita al Instituto Nacional Electoral, implemente una campaña de información a la ciudadanía dentro del marco del Proceso Electoral Federal 2023-2024, con el propósito de informar que los apoyos económicos que, vía programas sociales, otorga el Gobierno Federal es un derecho de los ciudadanos y no se pueden condicionar electoralmente.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-12-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 14-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-14",
+  "id": "sil-4690953",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225231",
+      "nombre_fuente": "Sen. Damián Zepeda Vidales",
+      "person_id": "damian-zepeda-vidales",
+      "referencia_sil": "9225231",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4691024",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

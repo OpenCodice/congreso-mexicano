@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4384136",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "2.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 4º y 73 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-04-25",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 25-ABR-2023"
+  },
+  "expediente_id": "sil-4533611",
+  "fecha_presentacion": "2022-09-02",
+  "id": "sil-4384136",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227490",
+      "nombre_fuente": "Dip. Mario Gerardo Riestra Piña",
+      "person_id": "mario-gerardo-riestra-pina",
+      "referencia_sil": "9227490",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4533611",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada.html.gz",
+      "consultado": "2026-12-04T00:18:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Reformas constitucionales",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

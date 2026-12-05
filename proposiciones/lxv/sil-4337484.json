@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4337484",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la CNDH a contar con servidores públicos con el perfil académico y profesional requerido, así como implementar capacitación continua para ellos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-17",
+  "id": "sil-4337484",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227328",
+      "nombre_fuente": "Dip. Ana María Esquivel Arrona",
+      "person_id": "ana-maria-esquivel-arrona",
+      "referencia_sil": "9227328",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4339849",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Derechos Humanos",
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

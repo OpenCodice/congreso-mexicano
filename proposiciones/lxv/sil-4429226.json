@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4429226",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno y a la Secretaría de Educación Pública de Tlaxcala a resolver las demandas de la comunidad estudiantil de la Escuela Normal Rural Benito Juárez de Panotla.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-03",
+  "id": "sil-4429226",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227708",
+      "nombre_fuente": "Dip. Mariano González Aguirre",
+      "person_id": "mariano-gonzalez-aguirre",
+      "referencia_sil": "9227708",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4432457",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Educación y Cultura",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

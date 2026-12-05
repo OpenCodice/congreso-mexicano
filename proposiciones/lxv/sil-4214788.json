@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4214788",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "1.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Cámara de Diputados, para efectos de que en el Presupuesto de Egresos de la Federación para el Ejercicio Fiscal de 2022, se autorice un aumento de recursos presupuestales para la operación y los programas de apoyo directo, operados por el Instituto Nacional de los Pueblos Indígenas, al menos a la misma cantidad que contemplaba el Presupuesto de Egresos de la Federación para el Ejercicio Fiscal de 2018.",
+  "estatus": {
+    "estado": "Atendida",
+    "fecha": "2021-11-10",
+    "resultado": "atendido",
+    "texto": "Atendida el 10-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-13",
+  "id": "sil-4214788",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224915",
+      "nombre_fuente": "Sen. Bertha Xóchitl Gálvez Ruiz",
+      "person_id": "bertha-xochitl-galvez-ruiz",
+      "referencia_sil": "9224915",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4215386",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

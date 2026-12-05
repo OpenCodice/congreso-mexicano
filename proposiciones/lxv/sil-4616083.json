@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4616083",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Protección Civil y Prevención de Desastres",
+      "referencia": "2085422",
+      "texto": "1.-Diputados -Protección Civil y Prevención de Desastres.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Jalisco a hacer públicas las medidas y trabajos preventivos realizados en el municipio de Autlán de Navarro para evitar el desbordamiento del arroyo -El Jocolote-.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-03",
+  "id": "sil-4616083",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227746",
+      "nombre_fuente": "Dip. Cecilia Márquez Alkadef Cortes",
+      "person_id": "cecilia-marquez-alkadef-cortes",
+      "referencia_sil": "9227746",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4620060",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

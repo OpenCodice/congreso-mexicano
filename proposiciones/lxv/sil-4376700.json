@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4376700",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Asuntos Fronterizos y Migratorios",
+      "referencia": "2085253",
+      "texto": "1.-Senado -Asuntos Fronterizos y Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno federal, para que, atienda y regule el flujo migratorio que atraviesa el país, así como en conjunto con estados y municipios, otorguen condiciones a los migrantes que atraviesan el país, los cuales se establecen de manera irregular en los municipios fronterizos, esperando poder ingresar a los Estados Unidos de América.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-04",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 04-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-20",
+  "id": "sil-4376700",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225025",
+      "nombre_fuente": "Sen. Verónica Martínez García",
+      "person_id": "veronica-martinez-garcia",
+      "referencia_sil": "9225025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4433394",
+  "sources": [
+    {
+      "archivo": "fuentes/bb/bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4.html.gz",
+      "consultado": "2026-12-04T00:57:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Migración"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

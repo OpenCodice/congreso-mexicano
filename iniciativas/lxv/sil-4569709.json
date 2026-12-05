@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4569709",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Vivienda",
+      "referencia": "2085436",
+      "texto": "2.-Diputados -Vivienda.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 20 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-07-05",
+    "resultado": "retirado",
+    "texto": "Retirada el 05-JUL-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-05-09",
+  "id": "sil-4569709",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227320",
+      "nombre_fuente": "Dip. Gina Gerardina Campuzano González",
+      "person_id": "gina-gerardina-campuzano-gonzalez",
+      "referencia_sil": "9227320",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4571771",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0.html.gz",
+      "consultado": "2026-12-04T00:20:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2023",
+        "FECHA_INIC": "01/05/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4766697",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Energía",
+      "referencia": "2085285",
+      "texto": "1.-Senado -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 105 de la Ley de la Comisión Federal de Electricidad.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-07-31",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 31-JUL-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-07-31",
+  "id": "sil-4766697",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225037",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9225037",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4767339",
+  "sources": [
+    {
+      "archivo": "fuentes/0d/0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1.html.gz",
+      "consultado": "2026-12-04T00:32:38Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2024",
+        "FECHA_INIC": "01/07/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Energía",
+    "Protección Civil"
+  ],
+  "tipo": "Iniciativa"
+}

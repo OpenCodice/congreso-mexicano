@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4622823",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Cambio Climático y Sostenibilidad",
+      "referencia": "2085444",
+      "texto": "1.-Diputados -Cambio Climático y Sostenibilidad.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Conanp, a implementar una estrategia de mitigación de los efectos del cambio climático en los santuarios de la mariposa monarca en Michoacán y Edomex.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2024-04-03",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 03-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-10",
+  "id": "sil-4622823",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRD",
+      "organization_id": "partido-prd",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4734696",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

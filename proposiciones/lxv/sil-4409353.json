@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4409353",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Social",
+      "referencia": "2085299",
+      "texto": "1.-Senado -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se recomienda al Instituto Mexicano del Seguro Social a rehabilitar y mejorar la infraestructura del Hospital General de Zona con Medicina Familiar No. 7 en Monclova, Coahuila.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-11",
+  "id": "sil-4409353",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225127",
+      "nombre_fuente": "Sen. Eva Eugenia Galaz Caletti",
+      "person_id": "eva-eugenia-galaz-caletti",
+      "referencia_sil": "9225127",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4420351",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

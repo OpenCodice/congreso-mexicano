@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4247235",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "1.-Diputados -Medio Ambiente y Recursos Naturales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades ambientales a implementar acciones relativas a la protección del Parque Nacional -El Veladero-, en Acapulco, Guerrero.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-12-09",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 09-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-28",
+  "id": "sil-4247235",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228020",
+      "nombre_fuente": "Dip. Karen Castrejón Trujillo",
+      "person_id": "karen-castrejon-trujillo",
+      "referencia_sil": "9228020",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4286658",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

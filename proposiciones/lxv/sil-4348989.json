@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4348989",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a los congresos estatales a instalar comisiones legislativas encargadas de vigilar e impulsar el cumplimiento de los objetivos de la Agenda 2030.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-28",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-05",
+  "id": "sil-4348989",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227254",
+      "nombre_fuente": "Dip. Carlos Sánchez Barrios",
+      "person_id": "carlos-sanchez-barrios",
+      "referencia_sil": "9227254",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363163",
+  "sources": [
+    {
+      "archivo": "fuentes/2b/2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664.html.gz",
+      "consultado": "2026-12-04T00:57:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

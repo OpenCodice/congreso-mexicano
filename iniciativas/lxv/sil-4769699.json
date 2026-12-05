@@ -1,0 +1,93 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4769699",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que expide la Ley General de Cáncer.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-08-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 27-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-08-27",
+  "id": "sil-4769699",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "PRD",
+      "organization_id": "partido-prd",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9224929",
+      "nombre_fuente": "Sen. Alejandra Noemí Reynoso Sánchez",
+      "person_id": "alejandra-noemi-reynoso-sanchez",
+      "referencia_sil": "9224929",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4770091",
+  "sources": [
+    {
+      "archivo": "fuentes/25/2537c6a5927aba618920b96a8c70b83c10f5b831757ca614271d0f064976f3f5.html.gz",
+      "consultado": "2026-12-04T00:32:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2024",
+        "FECHA_INIC": "01/08/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2537c6a5927aba618920b96a8c70b83c10f5b831757ca614271d0f064976f3f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

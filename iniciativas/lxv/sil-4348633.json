@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4348633",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "2.-Diputados -Trabajo y Previsión Social.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-06-12",
+    "resultado": "retirado",
+    "texto": "Retirada el 12-JUN-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-05",
+  "id": "sil-4348633",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227944",
+      "nombre_fuente": "Dip. Magdalena del Socorro Núñez Monreal",
+      "person_id": "magdalena-del-socorro-nunez-monreal",
+      "referencia_sil": "9227944",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4351454",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Laboral",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

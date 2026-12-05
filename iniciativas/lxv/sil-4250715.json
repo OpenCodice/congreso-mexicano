@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4250715",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Vivienda",
+      "referencia": "2085436",
+      "texto": "1.-Diputados -Vivienda.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Bienestar",
+      "referencia": "2085403",
+      "texto": "2.-Diputados -Bienestar.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley de Vivienda y de la Ley General de Desarrollo Social.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-06-02",
+    "resultado": "retirado",
+    "texto": "Retirada el 02-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-04",
+  "id": "sil-4250715",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226267",
+      "nombre_fuente": "Dip. Flor Ivone Morales Miranda",
+      "person_id": "flor-ivone-morales-miranda",
+      "referencia_sil": "9226267",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4251880",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962.html.gz",
+      "consultado": "2026-12-04T00:17:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

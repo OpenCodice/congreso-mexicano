@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4347233",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Nuevo León a hacer público un informe sobre el estado jurídico de la Siderúrgica de Linares, con el fin de que se ponga en conocimiento las acciones y mecanismos establecidos para la atención, planeación y regulación del parque industrial de esta ciudad.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-04-27",
+    "resultado": "retirado",
+    "texto": "Retirada el 27-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-31",
+  "id": "sil-4347233",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227833",
+      "nombre_fuente": "Dip. Karla Estrella Diaz García",
+      "person_id": "karla-estrella-diaz-garcia",
+      "referencia_sil": "9227833",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4352504",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

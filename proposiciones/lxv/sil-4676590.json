@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4676590",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Conagua, a publicar en el DOF, el Acuerdo de carácter general de emergencia por ocurrencia de sequía, debido a la existencia de este fenómeno natural en su modalidad moderada D1, severa D2 y extrema D3, en más de la mitad del país y que manifiesta fuertes pérdidas económicas en los sectores agrícola y ganadero.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-06",
+  "id": "sil-4676590",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227694",
+      "nombre_fuente": "Dip. Juan Carlos Maturino Manzanera",
+      "person_id": "juan-carlos-maturino-manzanera",
+      "referencia_sil": "9227694",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4679002",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4688432",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Recursos Hidráulicos",
+      "referencia": "2085268",
+      "texto": "1.-Senado -Recursos Hidráulicos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que se exhorta a las autoridades competentes de los tres órdenes de gobierno a que dejen sin efectos o, en su caso, no otorguen permisos, autorizaciones o licencias a la empresa Niagara Bottling para la construcción y operación de una planta embotelladora en el municipio de Mexicali, Baja California.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-12-14",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 14-DIC-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-14",
+  "id": "sil-4688432",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225103",
+      "nombre_fuente": "Sen. Alejandra del Carmen León Gastélum",
+      "person_id": "alejandra-del-carmen-leon-gastelum",
+      "referencia_sil": "9225103",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4690296",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Poder Legislativo",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

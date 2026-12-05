@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4444046",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Comisión Nacional Bancaria y de Valores, a cumplir con sus objetivos de inclusión financiera, promoviendo la digitalización y adopción de tecnologías en el sector de finanzas populares, dando celeridad a los procesos de autorización y supervisión de las Sociedades Financieras Populares, así como favorecer una regulación a favor de la innovación en el sector para disminuir la brecha financiera y digital en las poblaciones vulnerables.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-16",
+  "id": "sil-4444046",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225129",
+      "nombre_fuente": "Sen. Joel Padilla Peña",
+      "person_id": "joel-padilla-pena",
+      "referencia_sil": "9225129",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4445064",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4474946",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Juventud",
+      "referencia": "2085417",
+      "texto": "1.-Diputados -Juventud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley General de Juventudes.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-03-30",
+    "resultado": "retirado",
+    "texto": "Retirada el 30-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-15",
+  "id": "sil-4474946",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228025",
+      "nombre_fuente": "Dip. Rodrigo Herminio Samperio Chaparro",
+      "person_id": "rodrigo-herminio-samperio-chaparro",
+      "referencia_sil": "9228025",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4485639",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a.html.gz",
+      "consultado": "2026-12-04T00:19:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "9cfc8d15ffcdd8db20a646a55f5bce97de1e891d34ca8cb739e42ddc12bf2c6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

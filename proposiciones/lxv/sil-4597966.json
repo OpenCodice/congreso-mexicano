@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4597966",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Ciencia, Tecnología e Innovación",
+      "referencia": "2085395",
+      "texto": "1.-Diputados -Ciencia, Tecnología e Innovación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SHCP y al Conahcyt a analizar y resolver la problemática referente a las becas para estudiantes de posgrado.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-12",
+  "id": "sil-4597966",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225824",
+      "nombre_fuente": "Dip. Lidia García Anaya",
+      "person_id": "lidia-garcia-anaya",
+      "referencia_sil": "9225824",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4601626",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

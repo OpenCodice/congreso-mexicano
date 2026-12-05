@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4562549",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos Humanos",
+      "referencia": "2085401",
+      "texto": "1.-Diputados -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "2.-Diputados -Atención a Grupos Vulnerables.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación y de la Ley General para la Inclusión de las Personas con Discapacidad, en materia de animales de servicio.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-08-30",
+    "resultado": "retirado",
+    "texto": "Retirada el 30-AGO-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-26",
+  "id": "sil-4562549",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227354",
+      "nombre_fuente": "Dip. Taygete Irisay Rodríguez González",
+      "person_id": "taygete-irisay-rodriguez-gonzalez",
+      "referencia_sil": "9227354",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4577440",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos",
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

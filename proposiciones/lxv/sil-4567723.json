@@ -1,0 +1,64 @@
+{
+  "camara_origen": "senado",
+  "clave": "4567723",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Ejecutivo Federal para que, en consulta con expertos, académicos, sociedad civil y con mujeres usuarias de medios de transporte, para construir políticas públicas y mecanismos, cuya premisa sea un desplazamiento seguro para las usuarias del transporte público, reconociendo a este servicio como un derecho humano básico, que mejore sustancialmente la seguridad en favor de las mujeres.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-27",
+  "id": "sil-4567723",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4569478",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

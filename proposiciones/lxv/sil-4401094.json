@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4401094",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Congreso de Tlaxcala a dar celeridad a los expedientes LXIV 080/2021 y LXIV 102/2021, a fin de atender la problemática del municipio de Xicohtzinco, Tlaxcala, y garantizar el pronto proceso legislativo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-29",
+  "id": "sil-4401094",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227708",
+      "nombre_fuente": "Dip. Mariano González Aguirre",
+      "person_id": "mariano-gonzalez-aguirre",
+      "referencia_sil": "9227708",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4401641",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4299910",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al gobierno del estado, y a la Fiscalía General de Justicia del estado de Morelos, para que en el ámbito de sus competencias, atiendan con celeridad el caso del niño Ricardo Martínez acaecido el día 16 de enero del 2022, en la comunidad de Tlayehualco, Tlalquiltenango en Morelos.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-03-23",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 23-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-02",
+  "id": "sil-4299910",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226973",
+      "nombre_fuente": "Sen. Ángel García Yáñez",
+      "person_id": "angel-garcia-yanez",
+      "referencia_sil": "9226973",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4342037",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

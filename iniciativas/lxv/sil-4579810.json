@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4579810",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "2.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que incorpora una fracción XXIX Ter al artículo 132 de la Ley Federal del Trabajo y un artículo 37 Ter a la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-06-21",
+  "id": "sil-4579810",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227770",
+      "nombre_fuente": "Dip. Mariela López Sosa",
+      "person_id": "mariela-lopez-sosa",
+      "referencia_sil": "9227770",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4582175",
+  "sources": [
+    {
+      "archivo": "fuentes/76/763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb.html.gz",
+      "consultado": "2026-12-04T00:20:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2023",
+        "FECHA_INIC": "01/06/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

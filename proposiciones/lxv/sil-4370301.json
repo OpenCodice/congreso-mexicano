@@ -1,0 +1,64 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4370301",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Instituto Nacional Electoral, a investigar y sancionar el evento organizado por Morena en Toluca, estado de México, al constituir actos anticipados de campaña y de precampaña, que ponen en riesgo el principio de equidad en la contienda para los procesos electorales de 2023 y 2024.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-15",
+  "id": "sil-4370301",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4372410",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

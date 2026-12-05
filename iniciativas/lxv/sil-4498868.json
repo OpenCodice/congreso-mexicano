@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4498868",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 129 de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-28",
+  "id": "sil-4498868",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227647",
+      "nombre_fuente": "Dip. Armando Antonio Gómez Betancourt",
+      "person_id": "armando-antonio-gomez-betancourt",
+      "referencia_sil": "9227647",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4502537",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c.html.gz",
+      "consultado": "2026-12-04T00:19:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

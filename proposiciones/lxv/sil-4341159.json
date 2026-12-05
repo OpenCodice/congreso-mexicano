@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4341159",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la ASF a realizar una auditoría de desempeño relativa a la cancelación del proyecto del Aeropuerto de Texcoco, asimismo a la SFP a investigar los posibles actos irregulares dentro de la adjudicación de contratos en el AIFA.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-23",
+  "id": "sil-4341159",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227720",
+      "nombre_fuente": "Dip. Jorge Álvarez Máynez",
+      "person_id": "jorge-alvarez-maynez",
+      "referencia_sil": "9227720",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4343281",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

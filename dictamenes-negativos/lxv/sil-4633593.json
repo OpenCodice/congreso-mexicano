@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4633593",
+  "comisiones": [],
+  "denominacion": "Por el que desecha iniciativa con proyecto de decreto por el que se reformaban y adicionaban diversas disposiciones de la Ley Minera y de la Ley General de Bienes Nacionales.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2023-10-18",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 18-OCT-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-18",
+  "id": "sil-4633593",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Segunda",
+      "referencias_comision": [
+        "2085282"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Minería y Desarrollo Regional",
+      "referencias_comision": [
+        "2085292"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4634760",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c65afded57bd22376d00c6ea0080ae749d515c3d37c93b53653a07cbb90cf6a8.html.gz",
+      "consultado": "2026-12-04T02:08:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c65afded57bd22376d00c6ea0080ae749d515c3d37c93b53653a07cbb90cf6a8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

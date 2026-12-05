@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4606712",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SFP a hacer público un informe detallado sobre el ejercicio de los recursos públicos ejercidos por la titular de la Conade.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-20",
+  "id": "sil-4606712",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227443",
+      "nombre_fuente": "Dip. Andrés Pintos Caballero",
+      "person_id": "andres-pintos-caballero",
+      "referencia_sil": "9227443",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4607633",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

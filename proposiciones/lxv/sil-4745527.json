@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4745527",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085278",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Ejecutivo Federal y a la LXVI legislatura de la Cámara de Diputados del Congreso de la Unión, a prever en el Presupuesto de Egresos de la Federación para el año 2025, la construcción y funcionamiento de un hospital del tercer nivel de alta especialidad, en el municipio de Paracho, Michoacán.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-04-17",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 17-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-17",
+  "id": "sil-4745527",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224968",
+      "nombre_fuente": "Sen. Estrella Rojas Loreto",
+      "person_id": "estrella-rojas-loreto",
+      "referencia_sil": "9224968",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4754034",
+  "sources": [
+    {
+      "archivo": "fuentes/6b/6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05.html.gz",
+      "consultado": "2026-12-04T01:01:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

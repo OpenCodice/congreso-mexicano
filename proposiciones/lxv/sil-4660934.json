@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4660934",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Dirección General del Banco del Bienestar, a informar a la opinión pública sobre las razones por las cuáles se contratan despachos para la defensa de sus intereses legales, así como las razones por las cuales existen más de 80 procesos legales en materia laboral en su contra.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-11-22",
+  "id": "sil-4660934",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227578",
+      "nombre_fuente": "Dip. Héctor Saúl Téllez Hernández",
+      "person_id": "hector-saul-tellez-hernandez",
+      "referencia_sil": "9227578",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4665032",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f.html.gz",
+      "consultado": "2026-12-04T01:00:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3fdadb89db7fa7eaee7bcd89b212714609ee8af7fd4292272cf33a55fe742e9f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

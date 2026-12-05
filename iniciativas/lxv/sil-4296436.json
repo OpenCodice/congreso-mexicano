@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4296436",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "2.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley del Seguro Social, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y de la Ley Federal del Trabajo, para crear una licencia por cuidados médicos para hijos menores de dieciséis años.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-03-31",
+    "resultado": "retirado",
+    "texto": "Retirada el 31-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-25",
+  "id": "sil-4296436",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227780",
+      "nombre_fuente": "Dip. Noemi Berenice Luna Ayala",
+      "person_id": "noemi-berenice-luna-ayala",
+      "referencia_sil": "9227780",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4296822",
+  "sources": [
+    {
+      "archivo": "fuentes/75/754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b.html.gz",
+      "consultado": "2026-12-04T00:17:40Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "754afbe5a6172c4feea089a370e36a6ab46bcf9ca61d1a9651f6bc2ca553f89b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

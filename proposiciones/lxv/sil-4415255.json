@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4415255",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023)",
+      "referencia": "2213",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Mesa Directiva del Senado de la República a cumplir con el acuerdo aprobado el 25 de abril de 2019, en materia de reconocimiento postmortem a la defensora de derechos humanos -Digna Ochoa y Plácido-, así como a víctimas de personas defensoras de derechos humanos, mediante la colocación de una placa en el espacio denominado -La Cuña-.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-10-18",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 18-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-18",
+  "id": "sil-4415255",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224901",
+      "nombre_fuente": "Sen. María Guadalupe Saldaña Cisneros",
+      "person_id": "maria-guadalupe-saldana-cisneros",
+      "referencia_sil": "9224901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4421625",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

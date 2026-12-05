@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4673724",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Mesa Directiva Cámara de Diputados LXV Año III (31/08/2023-31/08/2024)",
+      "referencia": "2219",
+      "texto": "1.-Diputados -Mesa Directiva Cámara de Diputados LXV Año III (31/08/2023-31/08/2024).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Jucopo y a la Mesa Directiva a cumplir con lo establecido en el artículo 29, numeral 4, del Reglamento de la Cámara de Diputados.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-05",
+  "id": "sil-4673724",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228058",
+      "nombre_fuente": "Dip. Favio Castellanos Polanco",
+      "person_id": "favio-castellanos-polanco",
+      "referencia_sil": "9228058",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4679037",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9.html.gz",
+      "consultado": "2026-12-04T01:00:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "90ab2becab595641297c136f5ce969d4e07fbe81b81d67ebd3d85f90655e4ca9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

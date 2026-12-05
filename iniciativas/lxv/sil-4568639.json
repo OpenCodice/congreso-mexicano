@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4568639",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 45 de la Ley General del Sistema Nacional de Seguridad Pública.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-04-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 02-ABR-2024"
+  },
+  "expediente_id": "sil-4702204",
+  "fecha_presentacion": "2023-04-25",
+  "id": "sil-4568639",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224893",
+      "nombre_fuente": "Sen. Martha Cecilia Márquez Alvarado",
+      "person_id": "martha-cecilia-marquez-alvarado",
+      "referencia_sil": "9224893",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4702204",
+  "sources": [
+    {
+      "archivo": "fuentes/24/24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152.html.gz",
+      "consultado": "2026-12-04T00:19:45Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "24c5146f2b5df4d106298f9555a904fe2d1046c6acbd8c8906e8435fb93e2152",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

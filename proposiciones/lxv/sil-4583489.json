@@ -1,0 +1,58 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4583489",
+  "comisiones": [],
+  "denominacion": "Por la que exhorta al legislador federal Santiago Creel Miranda, a que solicite licencia como diputado federal de la LXV Legislatura del Congreso de la Unión y, en consecuencia, se separe de su cargo como presidente de la Mesa Directiva de la Cámara de Diputados, a efecto de que pueda participar dentro de los procesos internos de la fuerza política a la que pertenece sin poner en riesgo la conducción y eficiencia del cumplimiento de las funciones constitucionales de la Cámara en comento.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-07-05",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 05-JUL-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-05",
+  "id": "sil-4583489",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226263",
+      "nombre_fuente": "Dip. Aleida Alavez Ruiz",
+      "person_id": "aleida-alavez-ruiz",
+      "referencia_sil": "9226263",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4583493",
+  "sources": [
+    {
+      "archivo": "fuentes/ca/ca00ff5204361db236985b216ff8479820efbe5358ea72b1f66b4c7cef9c4f5a.html.gz",
+      "consultado": "2026-12-04T00:59:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ca00ff5204361db236985b216ff8479820efbe5358ea72b1f66b4c7cef9c4f5a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

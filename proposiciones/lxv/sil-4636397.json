@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4636397",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Gobernación, a la Secretaría de Hacienda y Crédito Público, a la Secretaría de Agricultura y Desarrollo Rural, a la Secretaría de Medio Ambiente y Recursos Naturales, a la Comisión Intersecretarial de Cambio Climático, a la Comisión Nacional de Zonas Áridas, al Instituto Mexicano de Tecnología del Agua y a la Comisión Nacional del Agua para que se impulsen las acciones necesarias para atender la grave crisis provocada por la sequía, en diversas entidades de México y evaluar sus impactos ambientales, económicos y sociales y en consecuencia solicitar ser declaradas entidades en estado de emergencia.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-11-22",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 22-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-24",
+  "id": "sil-4636397",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225666",
+      "nombre_fuente": "Sen. Nancy Guadalupe Sánchez Arredondo",
+      "person_id": "nancy-guadalupe-sanchez-arredondo",
+      "referencia_sil": "9225666",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4662243",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Campo",
+    "Hacienda Pública",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

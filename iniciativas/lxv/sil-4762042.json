@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4762042",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085256",
+      "texto": "1.-Senado -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el primer párrafo y se adiciona un párrafo segundo, recorriéndose los párrafos subsiguientes, del artículo 118 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-06-19",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 19-JUN-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-06-19",
+  "id": "sil-4762042",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225111",
+      "nombre_fuente": "Sen. Cecilia Margarita Sánchez García",
+      "person_id": "cecilia-margarita-sanchez-garcia",
+      "referencia_sil": "9225111",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4762664",
+  "sources": [
+    {
+      "archivo": "fuentes/14/141335e3b134ea4f07c031b6956724bb2d14475dce7873c220eeb93d4397a6ef.html.gz",
+      "consultado": "2026-12-04T00:32:33Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2024",
+        "FECHA_INIC": "01/06/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "141335e3b134ea4f07c031b6956724bb2d14475dce7873c220eeb93d4397a6ef",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Gobernación"
+  ],
+  "tipo": "Iniciativa"
+}

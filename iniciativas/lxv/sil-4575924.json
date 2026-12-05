@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4575924",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "2.-Diputados -Presupuesto y Cuenta Pública.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que expide la Ley para Proteger las Obras Estratégicas del Estado Mexicano.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-08-31",
+    "resultado": "retirado",
+    "texto": "Retirada el 31-AGO-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-06-06",
+  "id": "sil-4575924",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227959",
+      "nombre_fuente": "Dip. Manuel Alejandro Robles Gómez",
+      "person_id": "manuel-alejandro-robles-gomez",
+      "referencia_sil": "9227959",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4579394",
+  "sources": [
+    {
+      "archivo": "fuentes/76/763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb.html.gz",
+      "consultado": "2026-12-04T00:20:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2023",
+        "FECHA_INIC": "01/06/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Poder Ejecutivo"
+  ],
+  "tipo": "Iniciativa"
+}

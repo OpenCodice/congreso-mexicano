@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4273662",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Defensa Nacional",
+      "referencia": "2085398",
+      "texto": "1.-Diputados -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 18 y 138 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2021-11-25",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 25-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-25",
+  "id": "sil-4273662",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227997",
+      "nombre_fuente": "Dip. Ricardo Aguilar Castillo",
+      "person_id": "ricardo-aguilar-castillo",
+      "referencia_sil": "9227997",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4275561",
+  "sources": [
+    {
+      "archivo": "fuentes/b7/b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962.html.gz",
+      "consultado": "2026-12-04T00:17:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b7a170e5ab2a6a34a6bf50e5b663b3deb21053e52ca897656fbeefd9232d1962",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

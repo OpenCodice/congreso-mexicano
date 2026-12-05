@@ -1,0 +1,65 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4382688",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Anticorrupción, Transparencia y Participación Ciudadana",
+      "referencia": "2085307",
+      "texto": "1.-Senado -Anticorrupción, Transparencia y Participación Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de la Función Pública, a la Secretaría de Bienestar, a la Fiscalía Especializada en Delitos Electorales, al Instituto Nacional Electoral y al Instituto Nacional de Transparencia, acceso a la Información y Protección de Datos Personales, con motivo de los delitos y faltas administrativas cometidos por funcionarias y funcionarios públicos federales en el uso y destino de recursos públicos, de programas sociales y del Padrón Único de Beneficiarios del gobierno federal, en el marco de los procesos electorales que se están desarrollando en diversas entidades federativas y en favor de candidatas y candidatos a diversos cargos de elección popular del partido político Movimiento de Regeneración Nacional.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4382688",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4383711",
+  "sources": [
+    {
+      "archivo": "fuentes/87/87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588.html.gz",
+      "consultado": "2026-12-04T00:57:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "87024c07190bc80e3c060769be0796bb505f7dc0b23e7f774b0bd12657a63588",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Desarrollo Social",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

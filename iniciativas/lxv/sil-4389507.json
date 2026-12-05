@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4389507",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 12 de la Ley del Seguro Social.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2023-12-01",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 01-DIC-2023"
+  },
+  "expediente_id": "sil-4448341",
+  "fecha_presentacion": "2022-09-13",
+  "id": "sil-4389507",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227774",
+      "nombre_fuente": "Dip. Paulina Aguado Romero",
+      "person_id": "paulina-aguado-romero",
+      "referencia_sil": "9227774",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4448341",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada.html.gz",
+      "consultado": "2026-12-04T00:18:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

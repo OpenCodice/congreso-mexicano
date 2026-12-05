@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4593508",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "2.-Diputados -Atención a Grupos Vulnerables.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona el artículo 14 de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-11-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 28-NOV-2023"
+  },
+  "expediente_id": "sil-4658374",
+  "fecha_presentacion": "2023-09-05",
+  "id": "sil-4593508",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226605",
+      "nombre_fuente": "Dip. Valentín Reyes López",
+      "person_id": "valentin-reyes-lopez",
+      "referencia_sil": "9226605",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4658374",
+  "sources": [
+    {
+      "archivo": "fuentes/19/19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387.html.gz",
+      "consultado": "2026-12-04T00:20:28Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

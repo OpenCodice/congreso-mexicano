@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4282311",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de derechos laborales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2021-12-07",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 07-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-07",
+  "id": "sil-4282311",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227365",
+      "nombre_fuente": "Dip. Horacio Fernández Castillo",
+      "person_id": "horacio-fernandez-castillo",
+      "referencia_sil": "9227365",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4283773",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0.html.gz",
+      "consultado": "2026-12-04T00:17:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Laboral",
+    "Reformas constitucionales",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

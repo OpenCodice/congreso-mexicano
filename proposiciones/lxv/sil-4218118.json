@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4218118",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al gobierno de México y a la Secretaría de Relaciones Exteriores a suspender las donaciones de vacunas contra la enfermedad covid-19 a otros países hasta que toda la población mexicana cuente con el esquema completo de vacunación y al gobierno de México y a la Secretaría de Salud a permitir que las entidades federativas lleven a cabo las gestiones necesarias para recibir donativos de dosis de vacunas contra la enfermedad covid-19 para completar las dosis necesarias y que toda la población mexicana se encuentre protegida.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-11-24",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-21",
+  "id": "sil-4218118",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224953",
+      "nombre_fuente": "Sen. Víctor Oswaldo Fuentes Solís",
+      "person_id": "victor-oswaldo-fuentes-solis",
+      "referencia_sil": "9224953",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4451469",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Relaciones exteriores",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

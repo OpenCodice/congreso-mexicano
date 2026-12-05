@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4230799",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "1.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Hacienda y Crédito Público y a la Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados del honorable Congreso de la Unión para que, en el Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022, se incrementen los recursos asignados a la Secretaría de Educación Pública y así asegurar sus funciones y la continuidad de programas de apoyo vitales para el desarrollo de la educación en México.",
+  "estatus": {
+    "estado": "Atendida",
+    "fecha": "2021-11-10",
+    "resultado": "atendido",
+    "texto": "Atendida el 10-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-12",
+  "id": "sil-4230799",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224931",
+      "nombre_fuente": "Sen. José Erandi Bermúdez Méndez",
+      "person_id": "jose-erandi-bermudez-mendez",
+      "referencia_sil": "9224931",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4232675",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4250571",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Salud, a la Comisión Nacional contra las Adicciones, a los Gobernadores de las entidades federativas y de la Ciudad de México, así como a la Comisión Nacional de Derechos Humanos para que, de manera coordinada, se instrumente un plan de acción que permita la implementación de brigadas de vacunación en los centros de rehabilitación para personas con problemas de adicción, que se encuentran internadas de manera prolongada por así requerirlo su proceso de rehabilitación.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-03-23",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 23-MAR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-04",
+  "id": "sil-4250571",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225666",
+      "nombre_fuente": "Sen. Nancy Guadalupe Sánchez Arredondo",
+      "person_id": "nancy-guadalupe-sanchez-arredondo",
+      "referencia_sil": "9225666",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4342049",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

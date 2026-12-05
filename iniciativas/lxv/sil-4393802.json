@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4393802",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 39 de la Ley General del Sistema Nacional de Seguridad Pública.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de Cámara de Origen",
+    "fecha": "2024-04-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de Cámara de Origen el 09-ABR-2024"
+  },
+  "expediente_id": "sil-4700202",
+  "fecha_presentacion": "2022-09-21",
+  "id": "sil-4393802",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227576",
+      "nombre_fuente": "Dip. Olimpia Tamara Girón Hernández",
+      "person_id": "olimpia-tamara-giron-hernandez",
+      "referencia_sil": "9227576",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4700202",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada.html.gz",
+      "consultado": "2026-12-04T00:18:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

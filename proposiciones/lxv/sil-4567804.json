@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4567804",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Educación",
+      "referencia": "2085287",
+      "texto": "1.-Senado -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta a la Secretaría de Educación Pública, y a sus homólogas en las 32 entidades federativas, para que, se implementen y en su caso, se fortalezcan los programas de prevención del acoso escolar; así como a la Fiscalía General de Justicia del Estado de México para que, realice una escrupulosa investigación sobre el homicidio de la estudiante Norma Lizbeth Ramos, una adolescente de 14 años.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-27",
+  "id": "sil-4567804",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225225",
+      "nombre_fuente": "Sen. Josefina Eugenia Vázquez Mota",
+      "person_id": "josefina-eugenia-vazquez-mota",
+      "referencia_sil": "9225225",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4569567",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

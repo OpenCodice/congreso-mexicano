@@ -1,0 +1,82 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4731842",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "2.-Diputados -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Cambio Climático y Sostenibilidad",
+      "referencia": "2085444",
+      "texto": "3.-Diputados -Cambio Climático y Sostenibilidad.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de la Industria Eléctrica, de la Ley de Hidrocarburos y de la Ley General de Cambio Climático, en materia de cero neto emisiones.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-03",
+  "id": "sil-4731842",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227926",
+      "nombre_fuente": "Dip. Eduardo Enrique Murat Hinojosa",
+      "person_id": "eduardo-enrique-murat-hinojosa",
+      "referencia_sil": "9227926",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4736180",
+  "sources": [
+    {
+      "archivo": "fuentes/04/043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048.html.gz",
+      "consultado": "2026-12-04T00:32:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Energía",
+    "Poder Ejecutivo",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4751669",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma la fracción XVI, reforma el párrafo primero, adiciona un tercer párrafo y se recorre el subsecuente al artículo 50 y adiciona el artículo 50 Bis de la Ley General de los Derechos de Niñas, Niños y Adolescentes; adiciona un segundo párrafo al artículo 103 y se recorre el subsecuente, adiciona un segundo párrafo al artículo 115 y se recorre el subsecuente de la Ley General de Educación; y se adiciona un párrafo al artículo 73 y un párrafo al artículo 73 Bis de la Ley General de Salud.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-25",
+  "id": "sil-4751669",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224894",
+      "nombre_fuente": "Sen. Adriana Guadalupe Jurado Valadez",
+      "person_id": "adriana-guadalupe-jurado-valadez",
+      "referencia_sil": "9224894",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4754073",
+  "sources": [
+    {
+      "archivo": "fuentes/04/043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048.html.gz",
+      "consultado": "2026-12-04T00:32:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura",
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4478254",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "2.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones del Código Penal Federal, en materia de delitos contra el consumo, la riqueza nacional, el patrimonio y el cuidado al medio ambiente.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-09-19",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 19-SEP-2023"
+  },
+  "expediente_id": "sil-4563120",
+  "fecha_presentacion": "2023-01-05",
+  "id": "sil-4478254",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225120",
+      "nombre_fuente": "Sen. Rafael Espino De la Peña",
+      "person_id": "rafael-espino-de-la-pena",
+      "referencia_sil": "9225120",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4563120",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

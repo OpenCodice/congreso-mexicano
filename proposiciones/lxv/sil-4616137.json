@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4616137",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Asuntos Migratorios",
+      "referencia": "2085393",
+      "texto": "1.-Diputados -Asuntos Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Gobierno federal a liberar recursos extraordinarios e implementar acciones urgentes para atender la crisis migratoria que azota diversos estados fronterizos del país.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-15",
+    "resultado": "desechado",
+    "texto": "Desechado el 15-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-03",
+  "id": "sil-4616137",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227310",
+      "nombre_fuente": "Dip. Jaime Bueno Zertuche",
+      "person_id": "jaime-bueno-zertuche",
+      "referencia_sil": "9227310",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4620089",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Migración"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,65 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4600611",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 4º de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-06-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-JUN-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-13",
+  "id": "sil-4600611",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4601728",
+  "sources": [
+    {
+      "archivo": "fuentes/19/19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387.html.gz",
+      "consultado": "2026-12-04T00:20:28Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "19237903c2ef8e55883dc955f569f5052b87fdbbdd73321508f57e5f2ea87387",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Derechos Humanos",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

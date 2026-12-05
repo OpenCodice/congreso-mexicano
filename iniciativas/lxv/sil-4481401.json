@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4481401",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que deroga la fracción IV del artículo 38 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-09",
+    "resultado": "desechado",
+    "texto": "Desechado el 09-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-24",
+  "id": "sil-4481401",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227720",
+      "nombre_fuente": "Dip. Jorge Álvarez Máynez",
+      "person_id": "jorge-alvarez-maynez",
+      "referencia_sil": "9227720",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4482294",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

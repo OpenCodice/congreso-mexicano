@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4234696",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "1.-Diputados -Atención a Grupos Vulnerables.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "En el marco de la conmemoración del Día Internacional de las Personas Sordas.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-28",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-14",
+  "id": "sil-4234696",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228005",
+      "nombre_fuente": "Dip. Norma Angélica Aceves García",
+      "person_id": "norma-angelica-aceves-garcia",
+      "referencia_sil": "9228005",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363051",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Desarrollo Social",
+    "Población y Asuntos Religiosos"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

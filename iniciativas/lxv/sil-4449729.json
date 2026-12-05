@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4449729",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Infraestructura",
+      "referencia": "2085414",
+      "texto": "1.-Diputados -Infraestructura.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "2.-Diputados -Transparencia y Anticorrupción.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, en materia del derecho a la accesibilidad.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-24",
+  "id": "sil-4449729",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228005",
+      "nombre_fuente": "Dip. Norma Angélica Aceves García",
+      "person_id": "norma-angelica-aceves-garcia",
+      "referencia_sil": "9228005",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4451699",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a.html.gz",
+      "consultado": "2026-12-04T00:19:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}

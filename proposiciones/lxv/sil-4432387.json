@@ -1,0 +1,58 @@
+{
+  "camara_origen": "senado",
+  "clave": "4432387",
+  "comisiones": [],
+  "denominacion": "Por la que exhorta a la Cámara de Diputados del H. Congreso de la Unión a establecer en el Presupuesto de Egresos de la Federación para el año 2023, un programa social para las familias en pobreza y pobreza extrema, que les permita adquirir la canasta básica mientras dure la inflación.",
+  "estatus": {
+    "estado": "Turnado a Colegisladora por no competencia",
+    "fecha": "2022-11-04",
+    "resultado": null,
+    "texto": "Turnado a Colegisladora por no competencia el 04-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-04",
+  "id": "sil-4432387",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224989",
+      "nombre_fuente": "Sen. Julen Rementería Del Puerto",
+      "person_id": "julen-rementeria-del-puerto",
+      "referencia_sil": "9224989",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4438879",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

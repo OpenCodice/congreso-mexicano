@@ -1,0 +1,56 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4361835",
+  "comisiones": [],
+  "denominacion": "Que desecha iniciativa con proyecto de decreto por el que se reforma y adiciona el artículo 9 de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-28",
+  "id": "sil-4361835",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Diputados: Educación",
+      "referencias_comision": [
+        "2085407"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4363085",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67f197fa2aecdfce925f66f560408a5c2407d63d349199bfde62ed1888906ba8.html.gz",
+      "consultado": "2026-12-04T01:03:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67f197fa2aecdfce925f66f560408a5c2407d63d349199bfde62ed1888906ba8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

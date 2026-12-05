@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4393607",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 70 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-09-21",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 21-SEP-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-21",
+  "id": "sil-4393607",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227821",
+      "nombre_fuente": "Dip. Saúl Hernández Hernández",
+      "person_id": "saul-hernandez-hernandez",
+      "referencia_sil": "9227821",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4394289",
+  "sources": [
+    {
+      "archivo": "fuentes/b6/b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada.html.gz",
+      "consultado": "2026-12-04T00:18:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b64c0749ea29b93c19cb3669cc08c84d9a4f6aa81346112ad9390b9e8d84cada",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}

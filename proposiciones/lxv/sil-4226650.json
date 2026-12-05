@@ -1,0 +1,68 @@
+{
+  "camara_origen": "senado",
+  "clave": "4226650",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Asuntos Fronterizos y Migratorios",
+      "referencia": "2085253",
+      "texto": "1.-Senado -Asuntos Fronterizos y Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Instituto Nacional de Migración y a la Secretaría de Gobernación a garantizar los derechos humanos de niñas y niños migrantes.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-11-11",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 11-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-05",
+  "id": "sil-4226650",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225154",
+      "nombre_fuente": "Sen. Martha Guerrero Sánchez",
+      "person_id": "martha-guerrero-sanchez",
+      "referencia_sil": "9225154",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4259969",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe.html.gz",
+      "consultado": "2026-12-04T00:56:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3d0ae304a13d42bcc85279441583c55fcab33cd8898cee2992f03e0aa74b22fe",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Migración",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

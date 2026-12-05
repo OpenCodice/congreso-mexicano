@@ -1,0 +1,80 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4374149",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085426",
+      "texto": "2.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Cambio Climático y Sostenibilidad",
+      "referencia": "2085444",
+      "texto": "3.-Diputados -Cambio Climático y Sostenibilidad.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción LXVII al artículo 3 de la Ley de Aguas Nacionales; los artículos 16 y 45 de la Ley Orgánica de la Administración Pública Federal; y la fracción XI del artículo 30 de la Ley General de Cambio Climático.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-06",
+  "id": "sil-4374149",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227985",
+      "nombre_fuente": "Dip. Leticia Zepeda Martínez",
+      "person_id": "leticia-zepeda-martinez",
+      "referencia_sil": "9227985",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4376290",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9.html.gz",
+      "consultado": "2026-12-04T00:18:30Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

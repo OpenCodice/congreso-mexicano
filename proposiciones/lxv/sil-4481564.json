@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4481564",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SICT a remitir a esta Soberanía un informe de la factibilidad del proyecto de la carretera Willy-Huachinera y en su caso, el estatus de registro en la cartera de proyectos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-24",
+  "id": "sil-4481564",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225120",
+      "nombre_fuente": "Sen. Rafael Espino De la Peña",
+      "person_id": "rafael-espino-de-la-pena",
+      "referencia_sil": "9225120",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4485482",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b.html.gz",
+      "consultado": "2026-12-04T00:58:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4575948",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "1.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "2.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 145 del Código Fiscal de la Federación y el artículo 13 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-06-06",
+  "id": "sil-4575948",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227989",
+      "nombre_fuente": "Dip. Julia Licet Jiménez Angulo",
+      "person_id": "julia-licet-jimenez-angulo",
+      "referencia_sil": "9227989",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4579399",
+  "sources": [
+    {
+      "archivo": "fuentes/76/763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb.html.gz",
+      "consultado": "2026-12-04T00:20:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2023",
+        "FECHA_INIC": "01/06/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Sistema Financiero"
+  ],
+  "tipo": "Iniciativa"
+}

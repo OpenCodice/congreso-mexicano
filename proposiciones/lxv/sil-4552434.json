@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4552434",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "1.-Diputados -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SENER a una reunión de trabajo con las Comisiones Unidas de Cambio Climático, de Medio Ambiente y Recursos Naturales y de Energía, de esta Soberanía, a explicar el proceso de adquisición de las plantas de energía de Iberdrola y los impactos en la política ambiental y energética del país.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-20",
+  "id": "sil-4552434",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227718",
+      "nombre_fuente": "Dip. Mirza Flores Gómez",
+      "person_id": "mirza-flores-gomez",
+      "referencia_sil": "9227718",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4555000",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

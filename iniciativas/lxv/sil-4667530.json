@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4667530",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "1.-Diputados -Medio Ambiente y Recursos Naturales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley General de Desarrollo Forestal Sustentable, en materia del fortalecimiento y actualización de la política nacional de suelos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2025-11-19",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 19-NOV-2025"
+  },
+  "expediente_id": "sil-4702207",
+  "fecha_presentacion": "2023-11-28",
+  "id": "sil-4667530",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227926",
+      "nombre_fuente": "Dip. Eduardo Enrique Murat Hinojosa",
+      "person_id": "eduardo-enrique-murat-hinojosa",
+      "referencia_sil": "9227926",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4702207",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25.html.gz",
+      "consultado": "2026-12-04T00:20:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2023",
+        "FECHA_INIC": "01/11/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e294712f2c9d205dc2789ff6663b08dbf089dd23c9cd138723d1bb4ab5503e25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

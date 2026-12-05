@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4576008",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 2, fracción IX y 59, párrafo I y II de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-07-12",
+    "resultado": "retirado",
+    "texto": "Retirada el 12-JUL-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-06-06",
+  "id": "sil-4576008",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227495",
+      "nombre_fuente": "Dip. Araceli Celestino Rosas",
+      "person_id": "araceli-celestino-rosas",
+      "referencia_sil": "9227495",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4579484",
+  "sources": [
+    {
+      "archivo": "fuentes/76/763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb.html.gz",
+      "consultado": "2026-12-04T00:20:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2023",
+        "FECHA_INIC": "01/06/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "763bd87330d3406e3736e0f98d43d1d6b2aec84d8b8a5e6efe60a83d395435eb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Ejecutivo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

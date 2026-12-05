@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4288002",
+  "comisiones": [],
+  "denominacion": "El que confirma el desechamiento de la minuta con proyecto de decreto por el que se declaraba el 14 de junio de cada año como -Día Nacional de la Seguridad Sanguínea y del Donante de Sangre-.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2021-12-14",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 14-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-14",
+  "id": "sil-4288002",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Primera",
+      "referencias_comision": [
+        "2085283"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Gobernación",
+      "referencias_comision": [
+        "2085279"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "3683407",
+  "sources": [
+    {
+      "archivo": "fuentes/32/320111206edf42091ac57e8cbfb054958b53ddc7914979ff46ca60464f09600f.html.gz",
+      "consultado": "2026-12-04T01:02:32Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "320111206edf42091ac57e8cbfb054958b53ddc7914979ff46ca60464f09600f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

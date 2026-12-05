@@ -1,0 +1,62 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4591804",
+  "comisiones": [
+    {
+      "referencia": "2085463",
+      "texto": "1.-Primera Comisión de Trabajo: Gobernación, Puntos Constitucionales y Justicia (01/05/2023-31/08/2023) .-Para dictamen"
+    }
+  ],
+  "denominacion": "Que convoca a la Cámara de Senadores a un periodo extraordinario de sesiones, a efecto de nombrar a los tres comisionados que deban ocupar las vacantes en el Pleno del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-08-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-AGO-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-08-24",
+  "id": "sil-4591804",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "PAN",
+      "organization_id": "partido-pan",
+      "tipo": "grupo_parlamentario"
+    }
+  ],
+  "seguimiento": "4592731",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Poder Legislativo",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

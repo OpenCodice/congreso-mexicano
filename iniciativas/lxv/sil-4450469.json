@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4450469",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un artículo 7 Bis y se modifica el artículo 9 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y el artículo 343 del Código Penal Federal.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-11-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-24",
+  "id": "sil-4450469",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225013",
+      "nombre_fuente": "Sen. Rocío Adriana Abreu Artiñano",
+      "person_id": "rocio-adriana-abreu-artinano",
+      "referencia_sil": "9225013",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4450952",
+  "sources": [
+    {
+      "archivo": "fuentes/4e/4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a.html.gz",
+      "consultado": "2026-12-04T00:19:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4ef1cacc520830cf43e0fae8c124ea4c06f3cb88afaf86979052827128dc6d6a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

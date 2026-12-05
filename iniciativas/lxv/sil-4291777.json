@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4291777",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-01-16",
+    "resultado": "desechado",
+    "texto": "Desechado el 16-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-15",
+  "id": "sil-4291777",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227413",
+      "nombre_fuente": "Dip. Adriana Campos Huirache",
+      "person_id": "adriana-campos-huirache",
+      "referencia_sil": "9227413",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4293530",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0.html.gz",
+      "consultado": "2026-12-04T00:17:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c6682c69ca2801505b11c50065a19da5cf872ab5d0b6c8a70ca99084ba1458b0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Poder Legislativo",
+    "Reformas constitucionales",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

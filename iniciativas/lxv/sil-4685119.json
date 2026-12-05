@@ -1,0 +1,73 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4685119",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "1.-Diputados -Trabajo y Previsión Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "2.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 477 de la Ley Federal del Trabajo, y 48 y 49 de la Ley del Seguro Social, en materia de protección de la persona trabajadora para evitar riesgos de trabajo y en materia de acceso a la justicia.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-12-13",
+  "id": "sil-4685119",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227742",
+      "nombre_fuente": "Dip. Susana Prieto Terrazas",
+      "person_id": "susana-prieto-terrazas",
+      "referencia_sil": "9227742",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4691263",
+  "sources": [
+    {
+      "archivo": "fuentes/ae/ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c.html.gz",
+      "consultado": "2026-12-04T00:20:48Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2023",
+        "FECHA_INIC": "01/12/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ae4d340fb34de928de63c27f7d969b26bba8ca99a5dc5efe9b71f9ce7ba0054c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Iniciativa"
+}

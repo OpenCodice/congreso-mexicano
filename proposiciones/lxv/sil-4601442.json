@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4601442",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085428",
+      "texto": "1.-Diputados -Relaciones Exteriores.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Salud y a la SRE, a incluir representación del Poder Legislativo, a la Delegación del Estado Mexicano que asistirá a la 10a Conferencia de las partes del Convenio Marco para el Control del Tabaco (COP 10), que se celebrará en noviembre del presente año en Panamá.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-01-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-13",
+  "id": "sil-4601442",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225946",
+      "nombre_fuente": "Dip. Éctor Jaime Ramírez Barba",
+      "person_id": "ector-jaime-ramirez-barba",
+      "referencia_sil": "9225946",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4602283",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Relaciones exteriores",
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

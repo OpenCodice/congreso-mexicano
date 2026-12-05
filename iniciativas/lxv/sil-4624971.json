@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4624971",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "1.-Diputados -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "2.-Diputados -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 329, 330 y 332 del Código Penal Federal.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2024-01-11",
+    "resultado": "retirado",
+    "texto": "Retirada el 11-ENE-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-11",
+  "id": "sil-4624971",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227937",
+      "nombre_fuente": "Dip. Elizabeth Pérez Valdez",
+      "person_id": "elizabeth-perez-valdez",
+      "referencia_sil": "9227937",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4627160",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

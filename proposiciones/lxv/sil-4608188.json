@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4608188",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Pública",
+      "referencia": "2085304",
+      "texto": "1.-Senado -Seguridad Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Seguridad y Protección Ciudadana a investigar y, en su caso, sancionar a los responsables de los actos violentos cometidos por miembros del Servicio de Protección Federal en contra de los trabajadores del Centro Médico Nacional de Occidente del Instituto Mexicano del Seguro Social, con el propósito de garantizar el trato respetuoso a la seguridad de sus trabajadores.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-11-22",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 22-NOV-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-09-26",
+  "id": "sil-4608188",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224933",
+      "nombre_fuente": "Sen. José Clemente Castañeda Hoeflich",
+      "person_id": "jose-clemente-castaneda-hoeflich",
+      "referencia_sil": "9224933",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4662232",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9.html.gz",
+      "consultado": "2026-12-04T01:00:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2023",
+        "FECHA_INIC": "01/09/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94d284a063542f97aab096aaa35f1e24251143e325fd45ecfaaf6e6397f1baa9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

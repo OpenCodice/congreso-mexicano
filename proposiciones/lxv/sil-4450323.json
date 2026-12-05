@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4450323",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al gobierno federal, a través de la Secretaría de Infraestructura, Comunicaciones y Transportes, y al gobernador del estado de Morelos, por conducto de la Secretaría de Obras Públicas, para que, en coadyuvancia con las y los presidentes municipales de la entidad, en el ámbito de sus respectivas atribuciones, contemplen la realización de obra pública carretera que pueda ser desarrollada preferentemente por empresas morelenses como una medida de reactivación económica.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-24",
+  "id": "sil-4450323",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226973",
+      "nombre_fuente": "Sen. Ángel García Yáñez",
+      "person_id": "angel-garcia-yanez",
+      "referencia_sil": "9226973",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4457187",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

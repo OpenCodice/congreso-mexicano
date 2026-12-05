@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4570583",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "2.-Diputados -Atención a Grupos Vulnerables.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma la fracción V del artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-05-17",
+  "id": "sil-4570583",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227343",
+      "nombre_fuente": "Dip. Carlos López Guadarrama",
+      "person_id": "carlos-lopez-guadarrama",
+      "referencia_sil": "9227343",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4573466",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0.html.gz",
+      "consultado": "2026-12-04T00:20:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2023",
+        "FECHA_INIC": "01/05/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "75d40370b17dea42808b82c55e39b0aaf027f46d25f4e62b27030b05df3969d0",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Iniciativa"
+}

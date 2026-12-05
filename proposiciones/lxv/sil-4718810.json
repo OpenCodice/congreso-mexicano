@@ -1,0 +1,68 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4718810",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Ciudadana",
+      "referencia": "2085430",
+      "texto": "1.-Diputados -Seguridad Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Guardia Cibernética, a la Condusef y a la CNBV a promover, fortalecer, coordinar y vigilar los diferentes tipos de fraudes, robo de identidad y extorsiones en contra de los usuarios adultos mayores.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-12",
+  "id": "sil-4718810",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227907",
+      "nombre_fuente": "Dip. Jorge Ángel Sibaja Mendoza",
+      "person_id": "jorge-angel-sibaja-mendoza",
+      "referencia_sil": "9227907",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4721607",
+  "sources": [
+    {
+      "archivo": "fuentes/da/da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec.html.gz",
+      "consultado": "2026-12-04T01:01:03Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "da814c77234c928f24d38313f033a0cbcbbfd5cf8b0757e8a94d8ee80b8cb4ec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Hacienda Pública",
+    "Sistema Financiero",
+    "Seguridad Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

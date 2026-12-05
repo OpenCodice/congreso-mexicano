@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4587785",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Pueblos Indígenas y Afromexicanos",
+      "referencia": "2085423",
+      "texto": "1.-Diputados -Pueblos Indígenas y Afromexicanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción III Bis al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-08-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 01-AGO-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-08-01",
+  "id": "sil-4587785",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227363",
+      "nombre_fuente": "Dip. María del Rocío Corona Nakamura",
+      "person_id": "maria-del-rocio-corona-nakamura",
+      "referencia_sil": "9227363",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4590046",
+  "sources": [
+    {
+      "archivo": "fuentes/29/291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee.html.gz",
+      "consultado": "2026-12-04T00:20:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2023",
+        "FECHA_INIC": "01/08/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "291ada6f297c44420837c45231e6ead7e1ce04484b4fabf46dc2b6da4fbec6ee",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Indígenas"
+  ],
+  "tipo": "Iniciativa"
+}

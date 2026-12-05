@@ -1,0 +1,56 @@
+{
+  "camara_origen": "senado",
+  "clave": "4227954",
+  "comisiones": [],
+  "denominacion": "Con proyecto de decreto por el que se convoca a elecciones extraordinarias de senadores en Nayarit, a celebrarse el 5 de diciembre de 2021.",
+  "estatus": {
+    "estado": "Publicado en DOF",
+    "fecha": "2021-10-06",
+    "resultado": "aprobado",
+    "texto": "Publicado en DOF el 06-OCT-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-05",
+  "id": "sil-4227954",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Órgano de Gobierno: Mesa Directiva Cámara de Senadores LXV Año I (29/08/2021-31/08/2022)",
+      "tipo": "otro"
+    }
+  ],
+  "seguimiento": "4227978",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Iniciativa de carácter administrativo o de gobierno interior",
+  "temas": [
+    "Electoral",
+    "Poder Legislativo"
+  ],
+  "tipo": "Iniciativa"
+}

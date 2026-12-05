@@ -1,0 +1,72 @@
+{
+  "camara_origen": "senado",
+  "clave": "4459311",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que el Senado de la República cita al titular del Instituto de Salud para el Bienestar a que comparezca ante esta Soberanía y explique el motivo de por que no se han liberado los recursos para la conclusión de la construcción del Hospital General y Centro de Salud en Culiacán, Sinaloa; así como el estado que guarda la construcción, equipamiento y operación de los mismos, e informe sobre las condiciones que mantienen los hospitales a su cargo.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-06",
+  "id": "sil-4459311",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "nombre_fuente": "Morena",
+      "organization_id": "partido-morena",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9225069",
+      "nombre_fuente": "Sen. Mario Zamora Gastélum",
+      "person_id": "mario-zamora-gastelum",
+      "referencia_sil": "9225069",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477579",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de comparecencia",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,56 @@
+{
+  "camara_origen": "senado",
+  "clave": "4450271",
+  "comisiones": [],
+  "denominacion": "Por el que queda sin materia una proposición relacionada con la producción de agua para consumo humano de las productoras y distribuidoras de refrescos y cervezas de Nuevo León.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-11-24",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 24-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-24",
+  "id": "sil-4450271",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Economía",
+      "referencias_comision": [
+        "2085280"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4451503",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6f4948c006268982be5add827c1bbe455688aed99b314fa20ed7c548dcb531cf.html.gz",
+      "consultado": "2026-12-04T01:15:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6f4948c006268982be5add827c1bbe455688aed99b314fa20ed7c548dcb531cf",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Proposición con punto de acuerdo",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

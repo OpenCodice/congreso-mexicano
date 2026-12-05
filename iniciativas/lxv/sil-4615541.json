@@ -1,0 +1,80 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4615541",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Juventud",
+      "referencia": "2085417",
+      "texto": "2.-Diputados -Juventud.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Atención a Grupos Vulnerables",
+      "referencia": "2085394",
+      "texto": "3.-Diputados -Atención a Grupos Vulnerables.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, en materia de acceso a financiamiento de Mipymes a personas con discapacidad y jóvenes emprendedores.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-03",
+  "id": "sil-4615541",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227633",
+      "nombre_fuente": "Dip. Krishna Karina Romero Velázquez",
+      "person_id": "krishna-karina-romero-velazquez",
+      "referencia_sil": "9227633",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4616789",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4464532",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Infraestructura, Comunicaciones y Transportes a que rinda un informe detallado a esta Asamblea, en donde se expliquen los motivos, afectaciones, acciones preventivas y correctivas adoptadas y demás cuestiones pertinentes derivadas del hackeo que sufrió dicha dependencia el 24 de octubre y que tuvo como consecuencia la suspensión de todos los trámites ante dicha secretaría, hasta concluir el año 2022.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-07",
+  "id": "sil-4464532",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224895",
+      "nombre_fuente": "Sen. Juan Antonio Martín del Campo Martín del Campo",
+      "person_id": "juan-antonio-martin-del-campo-martin-del-campo",
+      "referencia_sil": "9224895",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477627",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4479029",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Relaciones Exteriores",
+      "referencia": "2085265",
+      "texto": "1.-Senado -Relaciones Exteriores.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 19 de la Ley del Servicio Exterior Mexicano.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-11",
+  "id": "sil-4479029",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224966",
+      "nombre_fuente": "Sen. José Alfredo Botello Montes",
+      "person_id": "jose-alfredo-botello-montes",
+      "referencia_sil": "9224966",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4479651",
+  "sources": [
+    {
+      "archivo": "fuentes/11/116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46.html.gz",
+      "consultado": "2026-12-04T00:19:22Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "116dd39a016b7d688bd3c2239868c897c35b5a544406696c7425dbf324c43f46",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Relaciones exteriores"
+  ],
+  "tipo": "Iniciativa"
+}

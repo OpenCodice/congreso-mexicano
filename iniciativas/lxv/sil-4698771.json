@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4698771",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de adquisición y construcción de vivienda para las personas trabajadoras al servicio del Estado.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-08",
+  "id": "sil-4698771",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227901",
+      "nombre_fuente": "Dip. Angélica Ivonne Cisneros Lujan",
+      "person_id": "angelica-ivonne-cisneros-lujan",
+      "referencia_sil": "9227901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4700224",
+  "sources": [
+    {
+      "archivo": "fuentes/49/49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66.html.gz",
+      "consultado": "2026-12-04T00:21:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Vivienda"
+  ],
+  "tipo": "Iniciativa"
+}

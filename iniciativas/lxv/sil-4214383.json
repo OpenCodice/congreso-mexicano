@@ -1,0 +1,74 @@
+{
+  "camara_origen": "senado",
+  "clave": "4214383",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones a la Ley Federal del Trabajo, a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y a la Ley Federal para Prevenir y Eliminar la Discriminación.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-13",
+  "id": "sil-4214383",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225300",
+      "nombre_fuente": "Sen. Ricardo Monreal Ávila",
+      "person_id": "ricardo-monreal-avila",
+      "referencia_sil": "9225300",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4217678",
+  "sources": [
+    {
+      "archivo": "fuentes/43/433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f.html.gz",
+      "consultado": "2026-12-04T00:17:17Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "433689b818d6e596eb1532362becc858136f2de71e3257c714f8968f680ed90f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Seguridad Pública y Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

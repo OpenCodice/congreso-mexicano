@@ -1,0 +1,82 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4711415",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Marina",
+      "referencia": "2085418",
+      "texto": "1.-Diputados -Marina.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085416",
+      "texto": "2.-Diputados -Justicia.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "3.-Diputados -Gobernación y Población.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Armada de México, de la Ley Orgánica de la Administración Pública Federal, de la Ley Nacional sobre el Uso de la Fuerza, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, del Código Nacional de Procedimientos Penales y del Código Penal Federal.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2024-09-18",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 18-SEP-2024"
+  },
+  "expediente_id": "sil-4743161",
+  "fecha_presentacion": "2024-02-28",
+  "id": "sil-4711415",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228039",
+      "nombre_fuente": "Dip. Jaime Martínez López",
+      "person_id": "jaime-martinez-lopez",
+      "referencia_sil": "9228039",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4743161",
+  "sources": [
+    {
+      "archivo": "fuentes/49/49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66.html.gz",
+      "consultado": "2026-12-04T00:21:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "49663b21ead5d74a82ab95ea61a06f324df23804307281c96edb3cf036e40a66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Energía",
+    "Seguridad Nacional",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

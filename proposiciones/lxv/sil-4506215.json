@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4506215",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se recomienda al Instituto Mexicano del Seguro Social a rehabilitar y mejorar las condiciones del Hospital General de Zona con Medicina Familiar No. 7 en Monclova, Coahuila.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado el 28-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-08",
+  "id": "sil-4506215",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225127",
+      "nombre_fuente": "Sen. Eva Eugenia Galaz Caletti",
+      "person_id": "eva-eugenia-galaz-caletti",
+      "referencia_sil": "9225127",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4518622",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4376562",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Movilidad",
+      "referencia": "2085446",
+      "texto": "1.-Diputados -Movilidad.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial",
+      "referencia": "2085402",
+      "texto": "2.-Diputados -Desarrollo Urbano y Ordenamiento Territorial.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma la fracción XVII del articulo 68 la Ley General de Movilidad y Seguridad Vial, y la fracción II del articulo 71 y 72 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-20",
+  "id": "sil-4376562",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227913",
+      "nombre_fuente": "Dip. Genoveva Huerta Villegas",
+      "person_id": "genoveva-huerta-villegas",
+      "referencia_sil": "9227913",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4378926",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9.html.gz",
+      "consultado": "2026-12-04T00:18:30Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df05f277d4156ee50aae0ef3bbdc652f6d2beb7188a89e3b482a12600e1cbbb9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Ordenamiento territorial"
+  ],
+  "tipo": "Iniciativa"
+}

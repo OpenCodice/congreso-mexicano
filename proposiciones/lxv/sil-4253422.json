@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4253422",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Derechos de la Niñez y Adolescencia",
+      "referencia": "2085400",
+      "texto": "1.-Diputados -Derechos de la Niñez y Adolescencia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Ejecutivo Federal a emitir una disculpa pública por las declaraciones misóginas en contra de las niñas y adolescentes de Guerrero.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2021-12-09",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 09-DIC-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-11-05",
+  "id": "sil-4253422",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227857",
+      "nombre_fuente": "Dip. Olga Luz Espinosa Morales",
+      "person_id": "olga-luz-espinosa-morales",
+      "referencia_sil": "9227857",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4286685",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65.html.gz",
+      "consultado": "2026-12-04T00:56:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2021",
+        "FECHA_INIC": "01/11/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ef2fe8e25a236566b275630b154ddbe5e65e6c7ee63894414d0e132503716f65",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Derechos Humanos",
+    "Poder Ejecutivo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4382584",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085269",
+      "texto": "1.-Senado -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona al artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-08-24",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 24-AGO-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-08-24",
+  "id": "sil-4382584",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227710",
+      "nombre_fuente": "Dip. Yolanda De la Torre Valdez",
+      "person_id": "yolanda-de-la-torre-valdez",
+      "referencia_sil": "9227710",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4383771",
+  "sources": [
+    {
+      "archivo": "fuentes/00/00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9.html.gz",
+      "consultado": "2026-12-04T00:18:36Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/08/2022",
+        "FECHA_INIC": "01/08/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "00eacbf81a88600478b8b015411fe65a8cef5751b3413040d619c347b6b3b7d9",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Derechos Humanos",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

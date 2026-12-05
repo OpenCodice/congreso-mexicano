@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4711775",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Anticorrupción, Transparencia y Participación Ciudadana",
+      "referencia": "2085307",
+      "texto": "1.-Senado -Anticorrupción, Transparencia y Participación Ciudadana.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Auditoría Superior de la Federación de la Fiscalización para que, remita un informe detallado sobre el estado actual que guardan las acciones derivadas de las observaciones de la Auditoría No. 406 del año 2021 realizada al municipio de Aguascalientes bajo la Auditoría de Cumplimiento 2021-D-01001-19-0406-2022.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-02-28",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 28-FEB-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-02-28",
+  "id": "sil-4711775",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224893",
+      "nombre_fuente": "Sen. Martha Cecilia Márquez Alvarado",
+      "person_id": "martha-cecilia-marquez-alvarado",
+      "referencia_sil": "9224893",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4717423",
+  "sources": [
+    {
+      "archivo": "fuentes/67/67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5.html.gz",
+      "consultado": "2026-12-04T01:00:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "29/02/2024",
+        "FECHA_INIC": "01/02/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "67c38e89b13a12a732af27bf3d91a01f4649221f1ff1eea3b449e6d56f9ed4f5",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

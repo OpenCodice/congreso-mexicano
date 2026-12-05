@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4695078",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Transparencia y Anticorrupción",
+      "referencia": "2085433",
+      "texto": "1.-Diputados -Transparencia y Anticorrupción.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Asociaciones Público Privadas.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-01-29",
+  "id": "sil-4695078",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226581",
+      "nombre_fuente": "Dip. Raquel Bonilla Herrera",
+      "person_id": "raquel-bonilla-herrera",
+      "referencia_sil": "9226581",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4696888",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002.html.gz",
+      "consultado": "2026-12-04T00:21:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2024",
+        "FECHA_INIC": "01/01/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "3cfe17b988d62f401c26d9be1f7186c2f92da4afc077cfedc2c98738aac45002",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Hacienda Pública",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

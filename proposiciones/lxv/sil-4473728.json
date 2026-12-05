@@ -1,0 +1,69 @@
+{
+  "camara_origen": "senado",
+  "clave": "4473728",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Defensa Nacional",
+      "referencia": "2085294",
+      "texto": "1.-Senado -Defensa Nacional.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al titular del Poder Ejecutivo Federal, para que, a través de la Secretaría de la Defensa Nacional, la Secretaría de Medio Ambiente y Recursos Naturales, el Fondo Nacional de Fomento al Turismo, la Procuraduría Federal de Protección al Ambiente y el Instituto Nacional de Antropología e Historia, se lleven a cabo diversas acciones, entre las que se encuentran la suspensión de los trabajos de construcción del Tren Maya, en su tramo de Tulum, Quintana Roo, hasta que se autorice la Manifestación de Impacto Ambiental, derivada del proyecto de uso de pilotes para cimentar el suelo sobre el que se construirán las vías férreas.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-12-14",
+  "id": "sil-4473728",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224915",
+      "nombre_fuente": "Sen. Bertha Xóchitl Gálvez Ruiz",
+      "person_id": "bertha-xochitl-galvez-ruiz",
+      "referencia_sil": "9224915",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477553",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2.html.gz",
+      "consultado": "2026-12-04T00:58:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2022",
+        "FECHA_INIC": "01/12/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6ff7e85b8786efd97bc77d7aa3a4da97c0cb117f75802892bcfd3a69c00cc1f2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía",
+    "Poder Ejecutivo",
+    "Seguridad Nacional",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

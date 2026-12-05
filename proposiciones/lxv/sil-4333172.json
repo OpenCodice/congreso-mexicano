@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4333172",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Deporte",
+      "referencia": "2085399",
+      "texto": "1.-Diputados -Deporte.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a las diputadas y diputados federales a donar un día de su salario con el propósito de apoyar en la compra de mobiliario básico para las instalaciones del Centro Paralímpico Mexicano.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-06-01",
+    "resultado": "desechado",
+    "texto": "Desechado el 01-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-03-15",
+  "id": "sil-4333172",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226269",
+      "nombre_fuente": "Dip. Víctor Gabriel Varela López",
+      "person_id": "victor-gabriel-varela-lopez",
+      "referencia_sil": "9226269",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4339487",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb.html.gz",
+      "consultado": "2026-12-04T00:57:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2022",
+        "FECHA_INIC": "01/03/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "98c8cc0b421050a1e659059b925a8582f76b8533343f81a8c68635021aa618bb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

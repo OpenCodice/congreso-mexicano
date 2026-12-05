@@ -1,0 +1,84 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4765220",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que expide la Ley Reglamentaria del párrafo octavo del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos; reforma y adiciona diversas disposiciones de la Ley Orgánica del Poder Judicial de la Federación; de la Ley de la Fiscalía General de la República y del Código Penal Federal, respecto de la legislación secundaria en materia de Cooperación con la Corte Penal Internacional y armonización legislativa con el Estatuto de Roma.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-07-17",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 17-JUL-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-07-17",
+  "id": "sil-4765220",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "nombre_fuente": "PVEM",
+      "organization_id": "partido-pvem",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "nombre_fuente": "PRI",
+      "organization_id": "partido-pri",
+      "tipo": "grupo_parlamentario"
+    },
+    {
+      "mandato_id": "sil-9224913",
+      "nombre_fuente": "Sen. Emilio Álvarez Icaza Longoria",
+      "person_id": "emilio-alvarez-icaza-longoria",
+      "referencia_sil": "9224913",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4766284",
+  "sources": [
+    {
+      "archivo": "fuentes/0d/0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1.html.gz",
+      "consultado": "2026-12-04T00:32:38Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2024",
+        "FECHA_INIC": "01/07/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "0d1fbb294cbeef40ce887b8b5544fd85b8712912f37e566b9d0fd92088dce5d1",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Relaciones exteriores",
+    "Justicia"
+  ],
+  "tipo": "Iniciativa"
+}

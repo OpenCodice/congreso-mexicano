@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4628518",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Secretaría de Salud federal y al Consejo Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad para que, en la revisión anual de la clasificación general del funcionamiento de la discapacidad y la salud de la Organización Mundial de la Salud, se contemple a la insuficiencia renal, como una discapacidad múltiple, que permita que las personas que la padecen, reciban los servicios de salud públicos y sean susceptibles de otorgarles un apoyo económico por discapacidad.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-10-17",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 17-OCT-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-17",
+  "id": "sil-4628518",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224941",
+      "nombre_fuente": "Sen. Antonio García Conejo",
+      "person_id": "antonio-garcia-conejo",
+      "referencia_sil": "9224941",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4640950",
+  "sources": [
+    {
+      "archivo": "fuentes/4b/4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8.html.gz",
+      "consultado": "2026-12-04T01:00:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "4b7dc296081f48b51175f435fc9f992242280f25578ecca49a960a00da4c33b8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

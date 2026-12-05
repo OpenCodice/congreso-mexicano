@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4370600",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a los Congresos de las entidades federativas de Guerrero, Oaxaca, Chiapas, Puebla, Ciudad de México, Jalisco, Tamaulipas, Veracruz de Ignacio de la llave, Michoacán de Ocampo, Querétaro, Yucatán, Colima, Aguascalientes, Nuevo León, Baja California, Baja California Sur, Coahuila, Sonora, Morelos, Chihuahua, Tabasco, Nayarit, Guanajuato, Zacatecas y San Luis Potosí, para que en el ámbito de sus atribuciones, expidan leyes de amnistía.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-06-15",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 15-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-15",
+  "id": "sil-4370600",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227160",
+      "nombre_fuente": "Sen. Nestora Salgado García",
+      "person_id": "nestora-salgado-garcia",
+      "referencia_sil": "9227160",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4372440",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

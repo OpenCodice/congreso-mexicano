@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4746712",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona un último párrafo al artículo 64 Bis y reforma el artículo 65 de la Ley General de Equilibrio Ecológico y la Protección al Ambiente.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-04-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-23",
+  "id": "sil-4746712",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225057",
+      "nombre_fuente": "Sen. Raúl Bolaños Cacho Cué",
+      "person_id": "raul-bolanos-cacho-cue",
+      "referencia_sil": "9225057",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4753969",
+  "sources": [
+    {
+      "archivo": "fuentes/04/043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048.html.gz",
+      "consultado": "2026-12-04T00:32:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "043582c463529005a9f6c550054773a0a08825744401a317704bb17ff315a048",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

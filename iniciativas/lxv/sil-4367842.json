@@ -1,0 +1,73 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4367842",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Turismo",
+      "referencia": "2085255",
+      "texto": "1.-Senado -Turismo.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos",
+      "referencia": "2085284",
+      "texto": "2.-Senado -Estudios Legislativos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona la fracción XIV, recorriéndose las dos últimas vigentes en el artículo 2; y se crea en el Título Quinto, el Capítulo I Bis denominado -Del Registro Nacional de Inversión Turística- con dos artículos 53 Bis y 53 Ter, todos de la Ley General de Turismo.",
+  "estatus": {
+    "estado": "Devuelto a comisión(es) de origen",
+    "fecha": "2024-04-10",
+    "resultado": "devuelto",
+    "texto": "Devuelto a comisión(es) de origen el 10-ABR-2024"
+  },
+  "expediente_id": "sil-4738533",
+  "fecha_presentacion": "2022-05-31",
+  "id": "sil-4367842",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225111",
+      "nombre_fuente": "Sen. Cecilia Margarita Sánchez García",
+      "person_id": "cecilia-margarita-sanchez-garcia",
+      "referencia_sil": "9225111",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4738533",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

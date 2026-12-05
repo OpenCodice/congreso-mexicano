@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4360742",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Medio Ambiente, Recursos Naturales y Cambio Climático",
+      "referencia": "2085271",
+      "texto": "1.-Senado -Medio Ambiente, Recursos Naturales y Cambio Climático.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a diversas autoridades del gobierno federal a que realicen acciones en materia de prevención y combate a los incendios forestales.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-10-18",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 18-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-27",
+  "id": "sil-4360742",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224901",
+      "nombre_fuente": "Sen. María Guadalupe Saldaña Cisneros",
+      "person_id": "maria-guadalupe-saldana-cisneros",
+      "referencia_sil": "9224901",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4417509",
+  "sources": [
+    {
+      "archivo": "fuentes/2b/2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664.html.gz",
+      "consultado": "2026-12-04T00:57:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Protección Civil"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4372702",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Puntos Constitucionales",
+      "referencia": "2085424",
+      "texto": "1.-Diputados -Puntos Constitucionales.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "2.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el párrafo doceavo del artículo 3 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2023-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-29",
+  "id": "sil-4372702",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227509",
+      "nombre_fuente": "Dip. Wilbert Alberto Batun Chulim",
+      "person_id": "wilbert-alberto-batun-chulim",
+      "referencia_sil": "9227509",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4375008",
+  "sources": [
+    {
+      "archivo": "fuentes/61/619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6.html.gz",
+      "consultado": "2026-12-04T00:18:24Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "619b9eba432101fd01fd303d8e3fed116dee1d404334c9764023444d495660d6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Reforma Constitucional",
+  "temas": [
+    "Educación y Cultura",
+    "Reformas constitucionales"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,89 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4233974",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "1.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "2.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "3.-Diputados -Medio Ambiente y Recursos Naturales.-Para opinión",
+      "turno": "Para opinión"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085429",
+      "texto": "4.-Diputados -Salud.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de Caminos, Puentes y Autotransporte Federal, de la Ley General de Salud y de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en materia de contaminación auditiva.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-14",
+  "id": "sil-4233974",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227699",
+      "nombre_fuente": "Dip. Laura Lorena Haro Ramírez",
+      "person_id": "laura-lorena-haro-ramirez",
+      "referencia_sil": "9227699",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4236839",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Salud",
+    "Medio Ambiente"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4279807",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al H. Ayuntamiento de Aguascalientes y al H. Ayuntamiento del estado de Aguascalientes a evitar la contratación de deuda pública y retirar la propuesta de aumento del 50% al Impuesto Sobre Adquisición de Bienes Inmuebles para el ejercicio fiscal 2022. Asimismo, exhorta a llevar a cabo los ajustes necesarios al presupuesto para el ejercicio fiscal 2022, implementando criterios y medidas de austeridad.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-11-04",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 04-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-12-02",
+  "id": "sil-4279807",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225097",
+      "nombre_fuente": "Sen. Daniel Gutiérrez Castorena",
+      "person_id": "daniel-gutierrez-castorena",
+      "referencia_sil": "9225097",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4433387",
+  "sources": [
+    {
+      "archivo": "fuentes/27/270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612.html.gz",
+      "consultado": "2026-12-04T00:56:26Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/12/2021",
+        "FECHA_INIC": "01/12/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "270402fc18fe9e2327f42915f4f109911d1e98dc15de4e269bf4aee5b0869612",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Federalismo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

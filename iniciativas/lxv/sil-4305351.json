@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4305351",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085406",
+      "texto": "2.-Diputados -Economía, Comercio y Competitividad.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley de Aviación Civil y de la Ley Federal de Protección al Consumidor.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2022-07-04",
+    "resultado": "retirado",
+    "texto": "Retirada el 04-JUL-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-15",
+  "id": "sil-4305351",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224847",
+      "nombre_fuente": "Dip. Armando Reyes Ledesma",
+      "person_id": "armando-reyes-ledesma",
+      "referencia_sil": "9224847",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4307675",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7.html.gz",
+      "consultado": "2026-12-04T00:17:46Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Economía"
+  ],
+  "tipo": "Iniciativa"
+}

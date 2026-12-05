@@ -1,0 +1,83 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4246977",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Ciencia, Tecnología e Innovación",
+      "referencia": "2085395",
+      "texto": "1.-Diputados -Ciencia, Tecnología e Innovación.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Gobernación y Población",
+      "referencia": "2085411",
+      "texto": "2.-Diputados -Gobernación y Población.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085408",
+      "texto": "3.-Diputados -Energía.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley de Ciencia y Tecnología, de la Ley Orgánica de la Administración Pública Federal y de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2021-11-17",
+    "resultado": "retirado",
+    "texto": "Retirada el 17-NOV-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-10-28",
+  "id": "sil-4246977",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227720",
+      "nombre_fuente": "Dip. Jorge Álvarez Máynez",
+      "person_id": "jorge-alvarez-maynez",
+      "referencia_sil": "9227720",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4248325",
+  "sources": [
+    {
+      "archivo": "fuentes/e3/e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18.html.gz",
+      "consultado": "2026-12-04T00:17:23Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2021",
+        "FECHA_INIC": "01/10/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e37a7f94b46f8d3b8c23ea5c9d638a08d3fed5aa630a1e2e9be07dcbbceb0b18",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura",
+    "Energía",
+    "Hacienda Pública",
+    "Gobernación"
+  ],
+  "tipo": "Iniciativa"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4363423",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 30 y 63 de la Ley General de Educación.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-03-02",
+    "resultado": "retirado",
+    "texto": "Retirada el 02-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-05-04",
+  "id": "sil-4363423",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228023",
+      "nombre_fuente": "Dip. Ma Teresa Rosaura Ochoa Mejía",
+      "person_id": "ma-teresa-rosaura-ochoa-mejia",
+      "referencia_sil": "9228023",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4364170",
+  "sources": [
+    {
+      "archivo": "fuentes/00/008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423.html.gz",
+      "consultado": "2026-12-04T00:18:18Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/05/2022",
+        "FECHA_INIC": "01/05/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "008d60b4c5255deb603ade2b6a9bbd920273c14ff8dff8fd3a677306c4890423",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social",
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}

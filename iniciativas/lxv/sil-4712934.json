@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4712934",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Seguridad Social",
+      "referencia": "2085299",
+      "texto": "1.-Senado -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 140 Bis de la Ley del Seguro Social y 37 Bis de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-03-05",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 05-MAR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-03-05",
+  "id": "sil-4712934",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228105",
+      "nombre_fuente": "Sen. Omar Holguín Franco",
+      "person_id": "omar-holguin-franco",
+      "referencia_sil": "9228105",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4721636",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21.html.gz",
+      "consultado": "2026-12-04T00:32:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2024",
+        "FECHA_INIC": "01/03/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7c0c538d634d72a97e50ce4e0827423c3e9e8c28719be972c718533498dccc21",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

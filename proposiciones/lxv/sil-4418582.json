@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4418582",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Justicia",
+      "referencia": "2085276",
+      "texto": "1.-Senado -Justicia.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que el Senado de la República condena enérgicamente el ataque y privación de la vida de Gabriela Marín Sánchez, diputada local del Congreso de Morelos, quien el 5 de octubre de 2022 fue atacada a balazos y por el que se exige al Gobernador y a la Fiscalía General de Justicia, ambos del estado de Morelos, a realizar las investigaciones pertinentes, en cumplimiento del debido proceso, para detener y sancionar a los autores intelectuales y materiales de dicho ataque.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-19",
+  "id": "sil-4418582",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226973",
+      "nombre_fuente": "Sen. Ángel García Yáñez",
+      "person_id": "angel-garcia-yanez",
+      "referencia_sil": "9226973",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4426435",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

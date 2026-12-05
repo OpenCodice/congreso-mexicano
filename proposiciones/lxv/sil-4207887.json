@@ -1,0 +1,65 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4207887",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Presupuesto y Cuenta Pública",
+      "referencia": "2085421",
+      "texto": "1.-Diputados -Presupuesto y Cuenta Pública.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para exhortar a la Comisión de Presupuesto y Cuenta Pública de esta soberanía a incluir en el proceso de análisis, discusión y aprobación del proyecto de PEF de 2022 recursos para la conclusión y operación del proyecto del Centro Cultural Universitario de la Universidad de Guadalajara.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2021-09-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 01-SEP-2021"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2021-09-01",
+  "id": "sil-4207887",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "MC",
+  "presentadores": [
+    {
+      "nombre_fuente": "Sen. José Alberto Galarza Villaseñor",
+      "referencia_sil": "9224934",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4207978",
+  "sources": [
+    {
+      "archivo": "fuentes/a3/a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865.html.gz",
+      "consultado": "2026-12-04T00:33:15Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2021",
+        "FECHA_INIC": "01/09/2021",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "a37423a541869ccc1e04af80e397abc4c03a506236b098e6d617d94044a5a865",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Educación y Cultura",
+    "Hacienda Pública"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

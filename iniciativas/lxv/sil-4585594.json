@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4585594",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Marina",
+      "referencia": "2085418",
+      "texto": "1.-Diputados -Marina.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 8 fracción XXII de la Ley de Navegación y Comercio Marítimos.",
+  "estatus": {
+    "estado": "De primera lectura en revisora",
+    "fecha": "2024-04-23",
+    "resultado": "pendiente",
+    "texto": "De primera lectura en revisora el 23-ABR-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-07-18",
+  "id": "sil-4585594",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228039",
+      "nombre_fuente": "Dip. Jaime Martínez López",
+      "person_id": "jaime-martinez-lopez",
+      "referencia_sil": "9228039",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4668572",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552.html.gz",
+      "consultado": "2026-12-04T00:20:16Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2023",
+        "FECHA_INIC": "01/07/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e4818816a083e25c99380bd2e4124daac619364af20d5eb881267a9684582552",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Economía",
+    "Seguridad Nacional"
+  ],
+  "tipo": "Iniciativa"
+}

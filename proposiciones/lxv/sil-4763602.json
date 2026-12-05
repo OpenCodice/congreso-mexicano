@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4763602",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Educación",
+      "referencia": "2085287",
+      "texto": "1.-Senado -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para que abrogue la Ley General del Sistema para la Carrera de las Maestras y los Maestros y expida una nueva norma que cree una institución que garantice el respeto a los derechos laborales de los trabajadores de la educación.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2024-07-03",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 03-JUL-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-07-03",
+  "id": "sil-4763602",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "entidad": "chihuahua",
+      "nombre_fuente": "Congreso de Chihuahua",
+      "organization_id": "congreso-chihuahua",
+      "tipo": "congreso_local"
+    }
+  ],
+  "seguimiento": "4764039",
+  "sources": [
+    {
+      "archivo": "fuentes/2a/2a0aca42bf4d1678fa5334c5ba942101cb55f9811a502a62c2a37d6271b286d2.html.gz",
+      "consultado": "2026-12-04T01:01:33Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2024",
+        "FECHA_INIC": "01/07/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2a0aca42bf4d1678fa5334c5ba942101cb55f9811a502a62c2a37d6271b286d2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Educación y Cultura",
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

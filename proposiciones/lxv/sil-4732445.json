@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4732445",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas dependencias a instrumentar un programa permanente para la promoción de la investigación y estudio de los fenómenos astronómicos a fin de incentivar el desarrollo de esta área entre las niñas, niños y adolescentes de México.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-05-31",
+    "resultado": "desechado",
+    "texto": "Desechado el 31-MAY-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2024-04-03",
+  "id": "sil-4732445",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227528",
+      "nombre_fuente": "Dip. Rodolfo Cardona Pérez",
+      "person_id": "rodolfo-cardona-perez",
+      "referencia_sil": "9227528",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4736196",
+  "sources": [
+    {
+      "archivo": "fuentes/6b/6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05.html.gz",
+      "consultado": "2026-12-04T01:01:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2024",
+        "FECHA_INIC": "01/04/2024",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "6b4a45380ad4b4b6083d97f040937ac534ca3140e1a0c0d6a59c8590194d2f05",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Protección Civil"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

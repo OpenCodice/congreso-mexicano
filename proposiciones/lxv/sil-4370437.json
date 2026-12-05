@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4370437",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Presidente Constitucional de los Estados Unidos Mexicanos, Andrés Manuel López Obrador, para que instruya a la Secretaría de Salud a que agilice la vacunación contra la covid-19 para las niñas y niños de 5 a 11 años, de conformidad con las recomendaciones de la Organización Mundial de la Salud; asimismo, se solicita que en el proceso de vacunación para las y los niños menores de 5 a 11 años se aplique la vacuna de Pfizer Biontech e informe la etapa en que se encuentra la compra de vacunas para este sector de la población, así como el estado que guarda la celebración del contrato para la adquisición de la vacuna de uso pediátrico y la fecha en que serán entregados los biológicos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-06-15",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 15-JUN-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-15",
+  "id": "sil-4370437",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224953",
+      "nombre_fuente": "Sen. Víctor Oswaldo Fuentes Solís",
+      "person_id": "victor-oswaldo-fuentes-solis",
+      "referencia_sil": "9224953",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4372432",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

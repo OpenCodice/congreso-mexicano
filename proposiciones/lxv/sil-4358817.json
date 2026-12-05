@@ -1,0 +1,67 @@
+{
+  "camara_origen": "senado",
+  "clave": "4358817",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Para la Igualdad de Género",
+      "referencia": "2085286",
+      "texto": "1.-Senado -Para la Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que se exhorta al titular del Ejecutivo de Nuevo León, y a sus titulares de la Fiscalía General y de la Secretaría de Seguridad Pública del estado, para que dentro del ámbito de sus competencias implementen las acciones urgentes para investigar, informar y esclarecer los hechos del lamentable caso de Debanhi Escobar, así como procesar y sancionar a los responsables de este feminicidio.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-04-26",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 26-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-26",
+  "id": "sil-4358817",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227143",
+      "nombre_fuente": "Sen. Gabriela López Gómez",
+      "person_id": "gabriela-lopez-gomez",
+      "referencia_sil": "9227143",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4362710",
+  "sources": [
+    {
+      "archivo": "fuentes/2b/2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664.html.gz",
+      "consultado": "2026-12-04T00:57:11Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2b62116ca84f250cc6ff9fd04bb84b9356c21a41c4460d11168d7c195ee2d664",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Seguridad Pública",
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4496434",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085407",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SEP, al INEA y a la STPS a reconocer y respetar los derechos laborales de las figuras solidarias.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-03-02",
+    "resultado": "retirado",
+    "texto": "Retirada el 02-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-02-21",
+  "id": "sil-4496434",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226337",
+      "nombre_fuente": "Dip. María Eugenia Hernández Pérez",
+      "person_id": "maria-eugenia-hernandez-perez",
+      "referencia_sil": "9226337",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4498338",
+  "sources": [
+    {
+      "archivo": "fuentes/06/06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07.html.gz",
+      "consultado": "2026-12-04T00:58:42Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "06e5a6313ac4254981f2235bf55ff3ff91c115e80f8df0bb94fbb9aa1629bb07",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura",
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "4497543",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Derechos Humanos",
+      "referencia": "2085293",
+      "texto": "1.-Senado -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Senado",
+      "comision": "Estudios Legislativos, Segunda",
+      "referencia": "2085282",
+      "texto": "2.-Senado -Estudios Legislativos, Segunda.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 44 de la Ley de la Comisión Nacional de los Derechos Humanos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de revisora",
+    "fecha": "2023-10-30",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de revisora el 30-OCT-2023"
+  },
+  "expediente_id": "sil-4563124",
+  "fecha_presentacion": "2023-02-22",
+  "id": "sil-4497543",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226979",
+      "nombre_fuente": "Sen. Claudia Esther Balderas Espinoza",
+      "person_id": "claudia-esther-balderas-espinoza",
+      "referencia_sil": "9226979",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4563124",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c.html.gz",
+      "consultado": "2026-12-04T00:19:29Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2023",
+        "FECHA_INIC": "01/02/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "ff31d89d272c972fcd4d8a7a41bf80735fb2f0c8086cdc55c22a8e732fa7127c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Derechos Humanos"
+  ],
+  "tipo": "Iniciativa"
+}

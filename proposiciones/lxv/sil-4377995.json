@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4377995",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno federal a agilizar la vacunación por covid-19 de los menores de edad.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2022-07-27",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 27-JUL-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-07-27",
+  "id": "sil-4377995",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225073",
+      "nombre_fuente": "Sen. Sylvana Beltrones Sánchez",
+      "person_id": "sylvana-beltrones-sanchez",
+      "referencia_sil": "9225073",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4380311",
+  "sources": [
+    {
+      "archivo": "fuentes/bb/bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4.html.gz",
+      "consultado": "2026-12-04T00:57:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/07/2022",
+        "FECHA_INIC": "01/07/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bb902cc15110f0bd47060f2e39a16cc713d735d2594c67a77f2f4494d81555d4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

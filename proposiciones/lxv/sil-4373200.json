@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4373200",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085295",
+      "texto": "1.-Senado -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Gobierno Federal a esclarecer los recientes incidentes ocurridos en el Aeropuerto Internacional de la Ciudad de México, a publicar todos los estudios técnicos sobre la operación simultánea del Aeropuerto Internacional Felipe Ángeles y el AICM así como sobre el rediseño del espacio aéreo en el Valle de México y a adoptar medidas para la revisión urgente de ese rediseño garantizando la seguridad de los usuarios y buscando el funcionamiento óptimo de sus instalaciones.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-29",
+  "id": "sil-4373200",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9224915",
+      "nombre_fuente": "Sen. Bertha Xóchitl Gálvez Ruiz",
+      "person_id": "bertha-xochitl-galvez-ruiz",
+      "referencia_sil": "9224915",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4375039",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4625034",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Cultura y Cinematografía",
+      "referencia": "2085397",
+      "texto": "1.-Diputados -Cultura y Cinematografía.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085412",
+      "texto": "2.-Diputados -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley que crea el Instituto Nacional de Bellas Artes y Literatura y de la Ley del Impuesto al Valor Agregado, en materia de tasa cero de impuestos en la venta directa de objetos artísticos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2024-08-30",
+    "resultado": "desechado",
+    "texto": "Desechado el 30-AGO-2024"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-11",
+  "id": "sil-4625034",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRD",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227596",
+      "nombre_fuente": "Dip. Ana Cecilia Luisa Gabriela Fernanda Sodi Miranda",
+      "person_id": "ana-cecilia-luisa-gabriela-fernanda-sodi-miranda",
+      "referencia_sil": "9227596",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4627162",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb.html.gz",
+      "consultado": "2026-12-04T00:20:35Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2fde055f9a5b36e66b0a2f013d55d1a7159d4d79410223cb38a308fdcb4b43cb",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura",
+    "Hacienda Pública"
+  ],
+  "tipo": "Iniciativa"
+}

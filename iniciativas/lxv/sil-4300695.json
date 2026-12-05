@@ -1,0 +1,74 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4300695",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Seguridad Social",
+      "referencia": "2085431",
+      "texto": "1.-Diputados -Seguridad Social.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Trabajo y Previsión Social",
+      "referencia": "2085432",
+      "texto": "2.-Diputados -Trabajo y Previsión Social.-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de homologación en régimen de pensiones.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-04-28",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 28-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-09",
+  "id": "sil-4300695",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227931",
+      "nombre_fuente": "Dip. Blanca María del Socorro Alcalá Ruiz",
+      "person_id": "blanca-maria-del-socorro-alcala-ruiz",
+      "referencia_sil": "9227931",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4363047",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7.html.gz",
+      "consultado": "2026-12-04T00:17:46Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "d48bf3c16828ed3a580f6a51b8297e550462c6a7c65e00a5430bf5aa3280f6e7",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Laboral",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Iniciativa"
+}

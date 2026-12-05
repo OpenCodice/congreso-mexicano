@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4479086",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023)",
+      "referencia": "2213",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Mesa Directiva del Senado de la República a destinar un espacio en sus instalaciones en el que se inscriba una placa con el nombre de las y los senadores integrantes de cada legislatura, como reconocimiento histórico a la promulgación de leyes de México.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2023-01-11",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 11-ENE-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-01-11",
+  "id": "sil-4479086",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225106",
+      "nombre_fuente": "Sen. Ricardo Velázquez Meza",
+      "person_id": "ricardo-velazquez-meza",
+      "referencia_sil": "9225106",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4479827",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b.html.gz",
+      "consultado": "2026-12-04T00:58:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2023",
+        "FECHA_INIC": "01/01/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "df6dd114a48081786a521d6c414404c39f62f24a9edabc4d3d84bc3371eb480b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo",
+    "Trámites Legislativos"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

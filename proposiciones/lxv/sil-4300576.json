@@ -1,0 +1,71 @@
+{
+  "camara_origen": "senado",
+  "clave": "4300576",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Asuntos Indígenas",
+      "referencia": "2085300",
+      "texto": "1.-Senado -Asuntos Indígenas.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta al Instituto Nacional de Pueblos Indígenas para que, a la brevedad posible, informe a esta Soberanía el estado actual de Acervo de Arte Indígena de dicho Instituto.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-04-20",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 20-ABR-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-02-09",
+  "id": "sil-4300576",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Asuntos Indígenas",
+      "tipo": "comision"
+    },
+    {
+      "mandato_id": "sil-9224915",
+      "nombre_fuente": "Sen. Bertha Xóchitl Gálvez Ruiz",
+      "person_id": "bertha-xochitl-galvez-ruiz",
+      "referencia_sil": "9224915",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4356687",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4.html.gz",
+      "consultado": "2026-12-04T00:56:41Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "28/02/2022",
+        "FECHA_INIC": "01/02/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "1eae3ff1a24da84901e9970f64e12be9112bbb5975bd3769ba3ad6752575ced4",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Indígenas",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

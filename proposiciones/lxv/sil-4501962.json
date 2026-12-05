@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4501962",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023)",
+      "referencia": "2213",
+      "texto": "1.-Senado -Mesa Directiva Cámara de Senadores LXV Año II (31/08/2022-31/08/2023).-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que solicita a la Mesa Directiva del Senado de la República a convocar y organizar el Primer Concurso Nacional de Oratoria -Belisario Domínguez-.",
+  "estatus": {
+    "estado": "Pendiente en órgano(s) de gobierno",
+    "fecha": "2023-03-01",
+    "resultado": "pendiente",
+    "texto": "Pendiente en órgano(s) de gobierno el 01-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-03-01",
+  "id": "sil-4501962",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225113",
+      "nombre_fuente": "Sen. Oscar Eduardo Ramírez Aguilar",
+      "person_id": "oscar-eduardo-ramirez-aguilar",
+      "referencia_sil": "9225113",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4511064",
+  "sources": [
+    {
+      "archivo": "fuentes/76/761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947.html.gz",
+      "consultado": "2026-12-04T00:59:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/03/2023",
+        "FECHA_INIC": "01/03/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "761a1c8d9e2797def68305e4d6bd0878cea0eb331d4094796a86eab888881947",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto / solicitud al Poder Legislativo",
+  "temas": [
+    "Poder Legislativo"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

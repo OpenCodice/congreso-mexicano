@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4633345",
+  "comisiones": [],
+  "denominacion": "Por el que confirma el desechamiento de la minuta con proyecto de decreto que reforma diversos incisos de la fracción II del artículo 4 de la Ley de Asistencia Social.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2023-10-18",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 18-OCT-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-10-18",
+  "id": "sil-4633345",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Primera",
+      "referencias_comision": [
+        "2085283"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Para la Igualdad de Género",
+      "referencias_comision": [
+        "2085286"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "2947765",
+  "sources": [
+    {
+      "archivo": "fuentes/c6/c65afded57bd22376d00c6ea0080ae749d515c3d37c93b53653a07cbb90cf6a8.html.gz",
+      "consultado": "2026-12-04T02:08:20Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2023",
+        "FECHA_INIC": "01/10/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "c65afded57bd22376d00c6ea0080ae749d515c3d37c93b53653a07cbb90cf6a8",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

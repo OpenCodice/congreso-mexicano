@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4547474",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Energía",
+      "referencia": "2085285",
+      "texto": "1.-Senado -Energía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que exhorta a la Comisión Federal de Electricidad para que, en el estado de Baja California Sur, sea contemplado dentro del acuerdo por el que las tarifas son más bajas debido a las condiciones de vulnerabilidad en las que viven las y los sudcalifornianos.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2023-04-18",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 18-ABR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2023-04-18",
+  "id": "sil-4547474",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225106",
+      "nombre_fuente": "Sen. Ricardo Velázquez Meza",
+      "person_id": "ricardo-velazquez-meza",
+      "referencia_sil": "9225106",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4569294",
+  "sources": [
+    {
+      "archivo": "fuentes/89/89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c.html.gz",
+      "consultado": "2026-12-04T00:59:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2023",
+        "FECHA_INIC": "01/04/2023",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "89c736b6bbabf09e351d8cbc7d203bedb9eb94999433d90af07ec30562b8872c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

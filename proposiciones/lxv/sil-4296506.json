@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4296506",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Gobernación",
+      "referencia": "2085279",
+      "texto": "1.-Senado -Gobernación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Congreso de Morelos a legislar en materia electoral, a fin de garantizar los principios de certeza e imparcialidad previstos en el artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-01-25",
+  "id": "sil-4296506",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225164",
+      "nombre_fuente": "Sen. Sergio Pérez Flores",
+      "person_id": "sergio-perez-flores",
+      "referencia_sil": "9225164",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4296828",
+  "sources": [
+    {
+      "archivo": "fuentes/29/29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec.html.gz",
+      "consultado": "2026-12-04T00:56:34Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/01/2022",
+        "FECHA_INIC": "01/01/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "29a3c24c68a358f47acc95acaf3d2e178780bdc82184e5f8cec663e1aeff4bec",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Electoral",
+    "Gobernación"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

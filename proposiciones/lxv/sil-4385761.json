@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4385761",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Igualdad de Género",
+      "referencia": "2085413",
+      "texto": "1.-Diputados -Igualdad de Género.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Para exhortar a las legislaturas locales a inscribir en el Muro de Honor de sus recintos el nombre de la primera mujer que ocupó un cargo de elección popular.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-03-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-09-06",
+  "id": "sil-4385761",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227279",
+      "nombre_fuente": "Dip. Adriana Bustamante Castellanos",
+      "person_id": "adriana-bustamante-castellanos",
+      "referencia_sil": "9227279",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4516262",
+  "sources": [
+    {
+      "archivo": "fuentes/02/02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25.html.gz",
+      "consultado": "2026-12-04T00:58:04Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/09/2022",
+        "FECHA_INIC": "01/09/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "02fe593a4aa5970c15f45c269c91a72f8df043fe15de3a789125045a8b340b25",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo",
+    "Desarrollo Democrático"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "4429117",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Derechos Humanos",
+      "referencia": "2085293",
+      "texto": "1.-Senado -Derechos Humanos.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por la que rechaza la actuación política y facciosa por parte de la Comisión Nacional de los Derechos Humanos, con relación a la publicación de la síntesis de la Recomendación General 46/2022 el pasado 28 de octubre en el Diario Oficial de la Federación y el pronunciamiento DGDDH/081/2022 de fecha 30 de octubre de 2022, en los que se busca presionar al Poder Legislativo y atentar en contra del Instituto Nacional Electoral.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-11-03",
+  "id": "sil-4429117",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225255",
+      "nombre_fuente": "Sen. Miguel Ángel Osorio Chong",
+      "person_id": "miguel-angel-osorio-chong",
+      "referencia_sil": "9225255",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4438590",
+  "sources": [
+    {
+      "archivo": "fuentes/cf/cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d.html.gz",
+      "consultado": "2026-12-04T00:58:19Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/11/2022",
+        "FECHA_INIC": "01/11/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "cf29616972021420df6c84ce951bbdb766fae365a327c1e5604d25636829b98d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Derechos Humanos"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

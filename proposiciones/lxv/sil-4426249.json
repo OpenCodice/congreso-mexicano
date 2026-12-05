@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4426249",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Medio Ambiente y Recursos Naturales",
+      "referencia": "2085419",
+      "texto": "1.-Diputados -Medio Ambiente y Recursos Naturales.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al ayuntamiento de Silao, Guanajuato, a resolver los problemas en materia de recolección de basura en el municipio.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2023-03-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-MAR-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-27",
+  "id": "sil-4426249",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9227333",
+      "nombre_fuente": "Dip. José Salvador Tovar Vargas",
+      "person_id": "jose-salvador-tovar-vargas",
+      "referencia_sil": "9227333",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4516391",
+  "sources": [
+    {
+      "archivo": "fuentes/11/11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066.html.gz",
+      "consultado": "2026-12-04T00:58:12Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "11988a08e6ece3d4d4a5bad9fc747c4ac4611195e6f0f3f3e229d75c72676066",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

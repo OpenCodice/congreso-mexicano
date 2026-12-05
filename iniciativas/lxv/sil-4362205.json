@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "4362205",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085396",
+      "texto": "1.-Diputados -Comunicaciones y Transportes.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 190 y 254 de la Ley Federal de Telecomunicaciones y Radiodifusión.",
+  "estatus": {
+    "estado": "Retirada",
+    "fecha": "2023-02-28",
+    "resultado": "retirado",
+    "texto": "Retirada el 28-FEB-2023"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-04-28",
+  "id": "sil-4362205",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9226054",
+      "nombre_fuente": "Dip. Annia Sarahí Gómez Cárdenas",
+      "person_id": "annia-sarahi-gomez-cardenas",
+      "referencia_sil": "9226054",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4364155",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2.html.gz",
+      "consultado": "2026-12-04T00:18:14Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/04/2022",
+        "FECHA_INIC": "01/04/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "2c001aa63d37383203b2bc1fa6a41cc706e84d1d8421d0a834462694cc99bff2",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Gobernación"
+  ],
+  "tipo": "Iniciativa"
+}

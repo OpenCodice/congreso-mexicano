@@ -1,0 +1,63 @@
+{
+  "camara_origen": "senado",
+  "clave": "4412181",
+  "comisiones": [],
+  "denominacion": "Por el que se desecha el proyecto de decreto por el que se reformaban y derogaban diversas disposiciones del Código de Comercio.",
+  "estatus": {
+    "estado": "Desechado en origen",
+    "fecha": "2022-10-12",
+    "resultado": "desechado",
+    "texto": "Desechado en origen el 12-OCT-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-10-12",
+  "id": "sil-4412181",
+  "legislative_period_id": "lxv",
+  "partido_fuente": null,
+  "presentadores": [
+    {
+      "nombre_fuente": "Senado: Estudios Legislativos, Segunda",
+      "referencias_comision": [
+        "2085282"
+      ],
+      "tipo": "comision"
+    },
+    {
+      "nombre_fuente": "Senado: Economía",
+      "referencias_comision": [
+        "2085280"
+      ],
+      "tipo": "comision"
+    }
+  ],
+  "seguimiento": "4413504",
+  "sources": [
+    {
+      "archivo": "fuentes/94/94baa3baa7def27065e83b88c1817eac5109a647870a0f4744cf805a52f927a6.html.gz",
+      "consultado": "2026-12-04T01:15:02Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "31/10/2022",
+        "FECHA_INIC": "01/10/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "74639"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "94baa3baa7def27065e83b88c1817eac5109a647870a0f4744cf805a52f927a6",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [],
+  "tipo": "Dictamen en sentido negativo"
+}

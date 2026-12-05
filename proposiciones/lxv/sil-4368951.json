@@ -1,0 +1,66 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4368951",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita al titular del Poder Ejecutivo Federal para que, a través de la Secretaría de Salud, remita un informe detallado sobre las posibles causas del repunte de contagios de covid-19 en distintas entidades federativas y determine si existe o no una nueva ola de contagios; así como, para exhortar al titular del Poder Ejecutivo de Sinaloa a que, a través de la Secretaría de Salud estatal, implemente y refuerce las acciones sanitarias preventivas y de atención, ante la quinta ola de contagios de COVID-19 en territorio sinaloense.",
+  "estatus": {
+    "estado": "Desechado",
+    "fecha": "2022-11-03",
+    "resultado": "desechado",
+    "texto": "Desechado el 03-NOV-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-08",
+  "id": "sil-4368951",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225069",
+      "nombre_fuente": "Sen. Mario Zamora Gastélum",
+      "person_id": "mario-zamora-gastelum",
+      "referencia_sil": "9225069",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4371081",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

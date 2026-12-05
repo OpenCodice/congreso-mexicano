@@ -1,0 +1,67 @@
+{
+  "camara_origen": "permanente",
+  "clave": "4370590",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Salud",
+      "referencia": "2085257",
+      "texto": "1.-Senado -Salud.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría de Salud para que remita un informe detallado sobre las medidas de prevención y control que se están llevando a cabo en torno al brote de viruela símica que ya se encuentra en el país.",
+  "estatus": {
+    "estado": "Resuelto / Aprobado",
+    "fecha": "2022-12-14",
+    "resultado": "aprobado",
+    "texto": "Resuelto / Aprobado el 14-DIC-2022"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2022-06-15",
+  "id": "sil-4370590",
+  "legislative_period_id": "lxv",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9225120",
+      "nombre_fuente": "Sen. Rafael Espino De la Peña",
+      "person_id": "rafael-espino-de-la-pena",
+      "referencia_sil": "9225120",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "4477235",
+  "sources": [
+    {
+      "archivo": "fuentes/55/557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c.html.gz",
+      "consultado": "2026-12-04T00:57:27Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "30/06/2022",
+        "FECHA_INIC": "01/06/2022",
+        "LEGISLATURA": "65",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "557d41aa1e97e5bb96628c6fc9d9e389694a55270ecc5def11dbdf91a6656d2c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Solicitud de información al Ejecutivo",
+  "temas": [
+    "Salud",
+    "Transparencia y Rendición de Cuentas"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
