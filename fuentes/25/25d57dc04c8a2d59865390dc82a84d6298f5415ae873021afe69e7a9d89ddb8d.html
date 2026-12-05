@@ -1,0 +1,615 @@
+<html>
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BHE22ZZ05R"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'G-BHE22ZZ05R');
+</script>
+<!-- Termina Google tag   -->
+
+<meta http-equiv="Content-Language" content="es-mx">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>
+SIL - Sistema de Información Legislativa-PopUp Historia del proceso legislativo
+</title>
+<link href="/template/skin/style.css" rel="stylesheet" type="text/css">
+</head>
+<script type="text/javascript">
+function AbrirAsunto(CveAsunto){
+	var open = window.open("/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356067&HistoriaLeg=1&Asunto="+CveAsunto,"Seguimiento","top=0, left=0,scrollbars=yes");
+	open.focus();
+	window.location.href = "/Librerias/pp_HProcesoLegislativo.php?SID=&Seguimiento=4356067&Asunto="+CveAsunto;
+}
+</script>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table style="background-color:#14332c; width:100%; height:50px;">
+	<tr>
+		<td align="left" style="padding-top:5px; padding-right:5px; padding-bottom:5px; padding-left:5px;">
+		<a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/segob" target="_blank"><span class="logoSegob" style="background-color:#14332c;"><img height="36px" src="../../../../../mkb.app/portal/views/default/img/logoheader.svg" alt="SEGOB" />
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Tr&aacute;mites" href="https://www.gob.mx/tramites" target="_blank"><span>Tr&aacute;mites</span></a></td>
+		<td style="align:right; width:60px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/gobierno" target="_blank" >G<span>obierno</span></a></td>
+		<td style="align:right; width:20px;"><a style="color:#ffffff;" title="Gobierno" href="https://www.gob.mx/busqueda?utf8=?" target="_blank" ><img height="16px" src="../../../../../mkb.app/portal/views/default/img/lupa.png" alt="Buscar" /></a></td>
+	</tr>
+</table>
+<table style="background-color:#134237; width:100%; height:50px;">
+	<tr>
+		<td>
+			<td style="align:right; width:10px;"><a style="color:#ffffff;" title="Inicio" href="http://silvmqa.gobernacion.gob.mx/portal/" target="_blank"><span>Inicio</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:60px; padding:10px;"><a style="color:#ffffff;" title="Bienvenida. El Sistema de Informaci&oacute;n Legislativa (SIL) surge el 19 de agosto de 2003 como una plataforma digital que pretende apoyar la relaci&oacute;n entre los poderes Ejecutivo y Legislativo; promover en la ciudadan&iacute;a el inter&eacute;s por los asuntos legislativos; y, contribuir a facilitar el compromiso de transparentar la informaci&oacute;n gubernamental.
+            El SIL permite acceder en tiempo real a las sesiones que se desarrollan en los plenos de las C&aacute;maras del H. Congreso de la Uni&oacute;n, a trav&eacute;s del m&oacute;dulo Minuto a Minuto; y, a la informaci&oacute;n generada durante &eacute;stas mediante los reportes que formula.
+            Adicionalmente es posible consultar el acervo de noticias legislativas; y, conocer el perfil curricular de las y los legisladores as&iacute; como el desarrollo de su actividad legislativa, sus votaciones e intervenciones en los asuntos que se discuten." href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/acerca" target="_blank">A<span>cerca de</span></a></td>
+            <td style="align:right; width:10px;"><a style="color:#ffffff;" title="Contacto" href="http://silvmqa.gobernacion.gob.mx/portal/Contacto/contactanos" target="_blank">C<span>ontacto</span></a></td>
+		</td>
+	</tr>
+</table>
+<table style="background-color:#faf8f0; width:100%; background:../../../../../mkb.app/portal/views/default/img/fondo.png;">
+	<tr><td><img width="1000" src="../../../../../mkb.app/portal/views/default/img/encabezado3.png" alt="SEGOB" /></td></tr>
+</table><br>
+<!-- Titulo principal de la pagina  -->
+<table align="center">
+    <tr>
+        <td></td>
+        <td  align="center" class='SubTitle'>Historial del proceso legislativo</td>
+    </tr>
+    <tr><td colspan="5"><hr class="divisorHead" width='980px'><br><br></td></tr>
+</table>
+<br>
+<table align='center' width='600'>
+	<tr>
+		<td class='tdcriterio' align='center'><b>Denominaci&oacute;n</b><br></td>
+	</tr>
+	<tr>
+		<td><hr class="divisor" width='100%'></td>
+	</tr>
+	<tr>
+		<td class='simpletextmayor2'><br> Contemplado en:&nbsp;Con proyecto de decreto que reforma cincuenta ordenamientos (para armonizarlos en materia de pueblos afromexicanos). <br><br></td>
+	</tr>
+</table><br><br>
+<table align='center'>
+	<tr>
+		<td class='tdcriterio' width='5%' align='center'>No</td>
+		<td class='tdcriterio' width='10%' align='center'>Fecha</td>
+		<td class='tdcriterio' width='15%' align='center'>Tipo del Asunto</td>
+		<td class='tdcriterio' width='40%' align='center'>Denominaci&oacute;n del Asunto</td>
+		<td class='tdcriterio' width='20%' align='center'>Estatus</td>
+		<td class='tdcriteriogr' width='5%' align='center'>PDF</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>1</td>
+		<td class='simpletextmayor2' align='center'>03/12/2020</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E1' onclick ='AbrirAsunto("4119495");'>Que reforma la Ley de Migración, el Código Penal Federal, la Ley del Instituto Mexicano de la Juventud, la Ley General de Desarrollo Social, la Ley de Vivienda, la Ley Federal de Telecomunicaciones y Radiodifusión, la Ley General de Cultura y Derechos Culturales y la Ley General de Educación.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2020/12/asun_4119495_20201203_1606484730.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>2</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E2' onclick ='AbrirAsunto("4184800");'>Que reforma diversos artículos de la Ley General de Educación.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4184800_20210429_1620140696.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>3</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E3' onclick ='AbrirAsunto("4184791");'>Que reforma diversos artículos de la Ley General de Desarrollo Forestal Sustentable.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4184791_20210429_1620140683.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>4</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E4' onclick ='AbrirAsunto("4184794");'>Que reforma diversos artículos de la Ley General de Cultura y Derechos Culturales.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4184794_20210429_1620140655.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>5</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E5' onclick ='AbrirAsunto("4184797");'>Que reforma diversos artículos de la Ley General de Contabilidad Gubernamental.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4184797_20210429_1620140629.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>6</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E6' onclick ='AbrirAsunto("4180669");'>Que reforma diversos artículos de la Ley General de Comunicación Social.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180669_20210429_1620137995.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>7</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E7' onclick ='AbrirAsunto("4180666");'>Que reforma diversos artículos de la Ley General de Cambio Climático.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180666_20210429_1620137984.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>8</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E8' onclick ='AbrirAsunto("4180663");'>Que reforma diversos artículos de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180663_20210429_1620137972.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>9</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E9' onclick ='AbrirAsunto("4180660");'>Que reforma diversos artículos de la Ley Federal para Prevenir y Eliminar la Discriminación.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180660_20210429_1620137963.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>10</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E10' onclick ='AbrirAsunto("4180657");'>Que reforma diversos artículos de la Ley Federal de Zonas Económicas Especiales.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180657_20210429_1620153842.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>11</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E11' onclick ='AbrirAsunto("4180654");'>Que reforma diversos artículos de la Ley Federal de Transparencia y Acceso a la Información Pública.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180654_20210429_1620137930.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>12</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E12' onclick ='AbrirAsunto("4180651");'>Que reforma diversos artículos de la Ley Federal de Responsabilidades de los Servidores Públicos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180651_20210429_1620137914.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>13</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E13' onclick ='AbrirAsunto("4180648");'>Que reforma diversos artículos de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180648_20210429_1620137902.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>14</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E14' onclick ='AbrirAsunto("4180645");'>Que reforma diversos artículos de la Ley de la Defensoría Pública.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180645_20210429_1620137891.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>15</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E15' onclick ='AbrirAsunto("4180642");'>Que reforma diversos artículos de la Ley Federal de Declaración Especial de Ausencia para Personas.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180642_20210429_1620137881.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>16</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E16' onclick ='AbrirAsunto("4180639");'>Que reforma diversos artículos de la Ley del Instituto Mexicano de la Juventud.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180639_20210429_1620137864.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>17</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E17' onclick ='AbrirAsunto("4180636");'>Que reforma diversos artículos de la Ley del Impuesto sobre la Renta.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180636_20210429_1620137855.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>18</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E18' onclick ='AbrirAsunto("4180723");'>Que reforma el artículo 6o. de la Ley Orgánica del Banco Nacional de Comercio Exterior.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180723_20210429_1620090279.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>19</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E19' onclick ='AbrirAsunto("4180720");'>Que reforma diversos artículos de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180720_20210429_1620157666.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>20</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E20' onclick ='AbrirAsunto("4180633");'>Que reforma diversos artículos de la Ley de Vivienda.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180633_20210429_1620137843.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>21</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E21' onclick ='AbrirAsunto("4180630");'>Que reforma diversos artículos de la Ley de Premios, Estímulos y Recompensas Civiles.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180630_20210429_1620137834.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>22</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E22' onclick ='AbrirAsunto("4180627");'>Que reforma diversos artículos de la Ley de la Industria Eléctrica.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180627_20210429_1620137825.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>23</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E23' onclick ='AbrirAsunto("4180624");'>Que reforma diversos artículos de la Ley de la Comisión Nacional de los Derechos Humanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180624_20210429_1620137815.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>24</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E24' onclick ='AbrirAsunto("4180717");'>Que reforma diversos artículos de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180717_20210429_1620090163.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>25</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E25' onclick ='AbrirAsunto("4180714");'>Que reforma diversos artículos de la Ley Reglamentaria del Artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en Materia del Derecho de Réplica.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180714_20210429_1620090152.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>26</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E26' onclick ='AbrirAsunto("4180621");'>Que reforma diversos artículos de la Ley de Hidrocarburos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180621_20210429_1620137804.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>27</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E27' onclick ='AbrirAsunto("4180618");'>Que reforma diversos artículos de la Ley de Desarrollo Rural Sustentable.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180618_20210429_1620137788.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>28</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E28' onclick ='AbrirAsunto("4180711");'>Que reforma diversos artículos de la Ley Orgánica de Sociedad Hipotecaria Federal.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180711_20210429_1620090134.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>29</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E29' onclick ='AbrirAsunto("4180708");'>Que reforma diversos artículos de la Ley Orgánica de la Fiscalía General de la República.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180708_20210429_1620090125.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>30</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E30' onclick ='AbrirAsunto("4180615");'>Que reforma diversos artículos de la Ley de Asistencia Social.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180615_20210429_1620137779.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>31</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E31' onclick ='AbrirAsunto("4180705");'>Que reforma diversos artículos de la Ley Orgánica de la Administración Pública Federal.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180705_20210429_1620090104.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>32</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E32' onclick ='AbrirAsunto("4180603");'>Que reforma diversos artículos de la Ley Agraria.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180603_20210429_1620137768.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>33</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E33' onclick ='AbrirAsunto("4180702");'>Que reforma diversos artículos de la Ley Nacional de Mecanismos alternativos de Solución de Controversias en Materia Penal.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180702_20210429_1620089958.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>34</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E34' onclick ='AbrirAsunto("4180699");'>Que reforma diversos artículos de la Ley Nacional de Extinción de Dominio.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180699_20210429_1620089946.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>35</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E35' onclick ='AbrirAsunto("4180612");'>Que reforma diversos artículos del Código Penal Federal.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180612_20210429_1620137757.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>36</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E36' onclick ='AbrirAsunto("4180606");'>Que reforma diversos artículos del Código Federal de Procedimientos Civiles.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180606_20210429_1620137676.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>37</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E37' onclick ='AbrirAsunto("4180696");'>Que reforma diversos artículos de la Ley Nacional de Ejecución Penal.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180696_20210429_1620089934.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>38</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E38' onclick ='AbrirAsunto("4180693");'>Que reforma diversos artículos de la Ley Minera.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180693_20210429_1620089917.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>39</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E39' onclick ='AbrirAsunto("4180690");'>Que reforma diversos artículos de la Ley General para la Inclusión de las Personas con Discapacidad.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180690_20210429_1620089907.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>40</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E40' onclick ='AbrirAsunto("4180609");'>Que reforma diversos artículos del Código Militar de Procedimientos Penales.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180609_20210429_1620137734.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>41</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E41' onclick ='AbrirAsunto("4180687");'>Que reforma diversos artículos de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180687_20210429_1620089803.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>42</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E42' onclick ='AbrirAsunto("4180684");'>Que reforma diversos artículos de la Ley General de Víctimas.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180684_20210429_1620089788.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>43</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E43' onclick ='AbrirAsunto("4180681");'>Que reforma diversos artículos de la Ley General de Salud.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180681_20210429_1620089771.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>44</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E44' onclick ='AbrirAsunto("4180678");'>Que reforma diversos artículos de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180678_20210429_1620089756.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>45</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E45' onclick ='AbrirAsunto("4180675");'>Que reforma diversos artículos de la Ley General de Pesca y Acuacultura Sustentable.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180675_20210429_1620089738.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>46</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E46' onclick ='AbrirAsunto("4180672");'>Que reforma diversos artículos de la Ley General de Instituciones y Procedimientos Electorales.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180672_20210429_1620141051.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>47</td>
+		<td class='simpletextmayor2' align='center'>29/04/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E47' onclick ='AbrirAsunto("4180951");'>Que reforma diversas disposiciones de distintas leyes en materia de inclusión y desarrollo de los pueblos y comunidades afromexicanas.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/04/asun_4180951_20210429_1618322862.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>48</td>
+		<td class='simpletextmayor2' align='center'>30/11/2021</td>
+		<td class='simpletextmayor2' align='center'>Iniciativa</td>
+		<td class='simpletextmayor2' align='left'><a href='#E48' onclick ='AbrirAsunto("4275993");'>Que reforma la Ley del Instituto Nacional de los Pueblos Indígenas.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2021/11/asun_4275993_20211130_1638287048.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>49</td>
+		<td class='simpletextmayor2' align='center'>19/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E49' onclick ='AbrirAsunto("4353722");'>Con proyecto de decreto que reforma cincuenta ordenamientos (para armonizarlos en materia de pueblos afromexicanos).</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4353722_20220419_1650384901.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>50</td>
+		<td class='simpletextmayor2' align='center'>26/04/2022</td>
+		<td class='simpletextmayor2' align='center'>Dictamen a discusión</td>
+		<td class='simpletextmayor2' align='left'><a href='#E50' onclick ='AbrirAsunto("4358052");'>Con proyecto de decreto que reforma cincuenta ordenamientos (para armonizarlos en materia de pueblos afromexicanos).</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/04/asun_4358052_20220426_1650384903.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>51</td>
+		<td class='simpletextmayor2' align='center'>02/09/2022</td>
+		<td class='simpletextmayor2' align='center'>Minuta</td>
+		<td class='simpletextmayor2' align='left'><a href='#E51' onclick ='AbrirAsunto("4384318");'>Que reforma diversos ordenamientos en materia de armonización de pueblos afromexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2022/09/asun_4384318_20220902_1662154625.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>52</td>
+		<td class='simpletextmayor2' align='center'>25/10/2023</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E52' onclick ='AbrirAsunto("4639457");'>Que reforma diversos ordenamientos en materia de armonización de pueblos afromexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2023/10/asun_4639457_20231025_1698260615.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>53</td>
+		<td class='simpletextmayor2' align='center'>30/10/2023</td>
+		<td class='simpletextmayor2' align='center'>Dictamen a discusión</td>
+		<td class='simpletextmayor2' align='left'><a href='#E53' onclick ='AbrirAsunto("4642612");'>Que reforma diversos ordenamientos en materia de armonización de pueblos afromexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2023/10/asun_4642612_20231030_1698260616.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>54</td>
+		<td class='simpletextmayor2' align='center'>08/11/2023</td>
+		<td class='simpletextmayor2' align='center'>Minuta</td>
+		<td class='simpletextmayor2' align='left'><a href='#E54' onclick ='AbrirAsunto("4649556");'>Con proyecto de decreto que reforma diversos ordenamientos en materia de armonización de pueblos indígenas, devuelta para los efectos de la fracción e) del artículo 72 Constitucional.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2023/11/asun_4649556_20231108_1699453885.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>55</td>
+		<td class='simpletextmayor2' align='center'>01/02/2024</td>
+		<td class='simpletextmayor2' align='center'>Dictamen de primera lectura / Declaratoria de publicidad</td>
+		<td class='simpletextmayor2' align='left'><a href='#E55' onclick ='AbrirAsunto("4696185");'>Con proyecto de decreto que reforma 46 leyes en materia de armonización de pueblos y comunidades indígenas y afromexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2024/02/asun_4696185_20240201_1706811365.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+		<tr>
+		<td class='simpletextmayor2' align='center'>56</td>
+		<td class='simpletextmayor2' align='center'>13/02/2024</td>
+		<td class='simpletextmayor2' align='center'>Dictamen a discusión</td>
+		<td class='simpletextmayor2' align='left'><a href='#E56' onclick ='AbrirAsunto("4700566");'>Con proyecto de decreto que reforma 46 leyes en materia de armonización de pueblos y comunidades indígenas y afromexicanos.</a></td>
+		<td class='simpletextmayor2' align='center'>Publicado en DOF<BR><BR>01/04/2024</td>
+		<TD class='simpletextmayor2' align='center'><a href='/Archivos/Documentos/2024/02/asun_4700566_20240212_1706811368.pdf' target='_blank'><img src='/template/skin/pdf.gif' border='0' alt='Ver archivo'></a><br></TD>		</td>
+	</tr>
+	<tr><td colspan="6"><hr class='divisor'></td></tr>
+	</table>
+<HR class="divisorBotones" width="97%"><br><br>
+<div id="Botonera" align="center">
+<TABLE align="center" width="100%">
+<tr>
+	<td align="center">
+		<button alt="Si deseas cerrar la busqueda debes de dar click aqui" class="buttonA button2" OnClick="window.close();">Cerrar</button>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<button alt="Si deseas imprimir esta busqueda debes de dar click aqui." class="buttonA button2" OnClick="Imprimir(); return(false);">Imprimir</button>
+	</td>
+</tr>
+</TABLE>
+</div>
+</body>
+</html>
+<SCRIPT type="text/javascript">
+    function Imprimir()
+    {
+        var Botonera=document.getElementById("Botonera");
+        var htmltemp="";
+        var htmltemp=Botonera.innerHTML;
+        Botonera.innerHTML="<img src='/template/skin/fotter.jpg' alt='Los contenidos del SIL provienen de Documentos emitidos por las C&aacute;maras de Diputados y Senadores (Gaceta Parlamentaria, Diario de los Debates, Versi&oacute;n Estenogr&aacute;fica) adem&aacute;s del Diario Oficial de la Federación.' border='0' align='center'>";
+        window.print();
+        Botonera.innerHTML=htmltemp;
+    }
+</SCRIPT>
