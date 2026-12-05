@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5220929",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Movilidad",
+      "referencia": "2085579",
+      "texto": "1.-Diputados -Movilidad .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita respetuosamente -al Gobierno del estado de Puebla y al gobierno municipal de Puebla de Zaragoza, para que, a través de la Secretaría de Movilidad y Transporte, y la Secretaría de Movilidad e Infraestructura respectivamente, integren un modelo de movilidad inteligente destinado a la interconexión en avenidas y cruceros críticos de la ciudad, a partir de tecnología adaptativa en tiempo real con el uso de sensores de aforo vehicular-.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-02",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 02-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5220929",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228874",
+      "nombre_fuente": "Dip. Juan Carlos Natale López",
+      "person_id": "juan-carlos-natale-lopez",
+      "referencia_sil": "9228874",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5222327",
+  "sources": [
+    {
+      "archivo": "fuentes/58/586ee4500c0ea7610f652a0608a2836ed5aceac1c4b325ccbb6227786e2cc204.html.gz",
+      "consultado": "2026-12-05T00:06:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "05/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "586ee4500c0ea7610f652a0608a2836ed5aceac1c4b325ccbb6227786e2cc204",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Comunicaciones y Transportes"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
