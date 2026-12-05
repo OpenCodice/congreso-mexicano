@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4208605",
+      "denominacion": "Que reforma el artículo 87 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2021-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4208605_20210902_1630601984.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4473315",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473315_20221214_1671034428.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4490717",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4490717_20230214_1671034432.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4495636",
+      "denominacion": "Que reforma el artículo 87 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495636_20230221_1677001249.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración.",
+  "id": "sil-4481177",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4481177",
+  "sources": [
+    {
+      "archivo": "fuentes/e4/e4094252bc39d86f05876399dfce04275fa1af733278c8401f068c52cd137a58.html",
+      "consultado": "2026-12-04T18:52:25Z",
+      "sha256": "e4094252bc39d86f05876399dfce04275fa1af733278c8401f068c52cd137a58",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4481177&Asunto=4490717"
+    },
+    {
+      "archivo": "fuentes/8e/8e0bcf5c1eaae7b6041f10e8a0cad3a03a5069cf1f6c2f75689a7745f1686100.html",
+      "consultado": "2026-12-04T18:52:31Z",
+      "sha256": "8e0bcf5c1eaae7b6041f10e8a0cad3a03a5069cf1f6c2f75689a7745f1686100",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4490717&Seguimiento=4481177"
+    }
+  ],
+  "tramites": {
+    "4490717": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado se dispensa la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 101
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 101 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 21/02/2023",
+  "votaciones": [
+    "sil-4490717-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4490717",
+      "camara": "senado",
+      "fecha": "2023-02-14",
+      "result": "pass",
+      "texto": "Aprobado se dispensa la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3883810",
+      "denominacion": "Que reforma las fracciones XII, XIII y XIV del artículo 4 de la Ley del Instituto Mexicano de la Juventud.",
+      "estatus": "Pendiente en comisión(es) de revisora 07/12/2021",
+      "fecha": "2019-06-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/06/asun_3883810_20190626_1561575140.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4266369",
+      "denominacion": "Con proyecto de decreto por el que reforma las fracciones XII, XIII y XIV del artículo 4 de la Ley del Instituto Mexicano de la Juventud (para favorecer la educación financiera enfocada a jóvenes).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/12/2021",
+      "fecha": "2021-11-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4266369_20211118_1637155946.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4276098",
+      "denominacion": "Con proyecto de decreto que reforma las fracciones XII, XIII y XIV del artículo 4 de la Ley del Instituto Mexicano de la Juventud (para favorecer la educación financiera enfocada a jóvenes).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/12/2021",
+      "fecha": "2021-11-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4276098_20211129_1637155949.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4281803",
+      "denominacion": "Que reforma las fracciones XII, XIII y XIV del artículo 4 de la Ley del Instituto Mexicano de la Juventud (para favorecer la educación financiera enfocada a jóvenes).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/12/2021",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4281803_20211207_1638891943.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-11-30"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-11-30"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-11-30"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-12-07"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-12-07"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma las fracciones XII, XIII y XIV del artículo 4 de la Ley del Instituto Mexicano de la Juventud (para favorecer la educación financiera enfocada a jóvenes).",
+  "id": "sil-4267563",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4267563",
+  "sources": [
+    {
+      "archivo": "fuentes/28/28418d8bcdc9f6069e5eef210c4c4aaa96b7823ad0d63091ab0aa01ad67cb639.html",
+      "consultado": "2026-12-04T09:07:38Z",
+      "sha256": "28418d8bcdc9f6069e5eef210c4c4aaa96b7823ad0d63091ab0aa01ad67cb639",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4267563&Asunto=4276098"
+    },
+    {
+      "archivo": "fuentes/06/06687abb381d015b01dbd7208743cd0d06379906cf425187bbbd94a1b881b86b.html",
+      "consultado": "2026-12-04T09:07:44Z",
+      "sha256": "06687abb381d015b01dbd7208743cd0d06379906cf425187bbbd94a1b881b86b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4276098&Seguimiento=4267563"
+    }
+  ],
+  "tramites": {
+    "4276098": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 94
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 94 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 07/12/2021",
+  "votaciones": [
+    "sil-4276098-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4276098",
+      "camara": "senado",
+      "fecha": "2021-11-30",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

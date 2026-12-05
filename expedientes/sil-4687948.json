@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651612",
+      "denominacion": "Con el que remite nombramiento en favor de Víctor Manuel Treviño Escudero como Cónsul General de México en Montreal, Quebec, Canadá.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651612_20231114_1699977221.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4687746",
+      "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Víctor Manuel Treviño Escudero, como Cónsul General de México en Montreal, Quebec, Canadá.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4687746_20231213_1702490853.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Víctor Manuel Treviño Escudero, como Cónsul General de México en Montreal, Quebec, Canadá.",
+  "id": "sil-4687948",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4687948",
+  "sources": [
+    {
+      "archivo": "fuentes/c4/c4a39d86c3e0970ed76e19789724a078e87aaca77c4ad68f532dbef2d572371a.html",
+      "consultado": "2026-12-04T23:10:13Z",
+      "sha256": "c4a39d86c3e0970ed76e19789724a078e87aaca77c4ad68f532dbef2d572371a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687948&Asunto=4687746"
+    },
+    {
+      "archivo": "fuentes/8d/8d5eac207ad6f4a939bab0b2f2184c8279d432996629686f30d80d271b922cf1.html",
+      "consultado": "2026-12-04T23:10:19Z",
+      "sha256": "8d5eac207ad6f4a939bab0b2f2184c8279d432996629686f30d80d271b922cf1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4687746&Seguimiento=4687948"
+    }
+  ],
+  "tramites": {
+    "4687746": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 109
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 109 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Víctor Manuel Treviño Escudero como Cónsul General de México en Montreal, Quebec, Canadá.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/12/2023",
+  "votaciones": [
+    "sil-4687746-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4687746",
+      "camara": "senado",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

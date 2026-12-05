@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4279527",
+      "denominacion": "Que propone establecer el 20 de septiembre de cada año, como el Día Nacional de la Democracia Sindical.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2021-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4279527_20211201_1638284475.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4319232",
+      "denominacion": "Con proyecto de decreto por el que declara el 20 de septiembre de cada año, como el -Día Nacional de la Democracia Sindical-.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4319232_20220301_1646149994.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4321424",
+      "denominacion": "Con proyecto de decreto por el que declara el 20 de septiembre de cada año, como el -Día Nacional de la Democracia Sindical-.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4321424_20220302_1646149995.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4324476",
+      "denominacion": "Que declara el 20 de septiembre de cada año como el -Día Nacional de la Democracia Sindical-.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/03/2022",
+      "fecha": "2022-03-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4324476_20220303_1646406053.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-12-09"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-03"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el 20 de septiembre de cada año, como el -Día Nacional de la Democracia Sindical-.",
+  "id": "sil-4319906",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4319906",
+  "sources": [
+    {
+      "archivo": "fuentes/b3/b3f4a86dde36cd9ceb0c8d07407b4b453edce448a2bf17254de0f3c0cf9b7bf2.html",
+      "consultado": "2026-12-04T17:01:02Z",
+      "sha256": "b3f4a86dde36cd9ceb0c8d07407b4b453edce448a2bf17254de0f3c0cf9b7bf2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4319906&Asunto=4321424"
+    },
+    {
+      "archivo": "fuentes/35/3558690f38c89cf3b9d032031864a78795539574ca1d955124c5a94f28fba2d4.html",
+      "consultado": "2026-12-04T17:01:09Z",
+      "sha256": "3558690f38c89cf3b9d032031864a78795539574ca1d955124c5a94f28fba2d4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4321424&Seguimiento=4319906"
+    }
+  ],
+  "tramites": {
+    "4321424": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 03/03/2022",
+  "votaciones": [
+    "sil-4321424-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4321424",
+      "camara": "senado",
+      "fecha": "2022-03-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

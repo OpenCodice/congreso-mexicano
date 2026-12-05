@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4685290",
+      "denominacion": "Que reforma el artículo 7o. de la Ley General de Movilidad y Seguridad Vial.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4685290_20231213_1696367208.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4709559",
+      "denominacion": "Que reforma la fracción IV del Apartado A del artículo 7 de la Ley General de Movilidad y Seguridad Vial (en materia del perfil de las designaciones de los integrantes del Sistema Nacional de Movilidad y Seguridad Vial).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709559_20240227_1709071147.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4710717",
+      "denominacion": "Que reforma la fracción IV del Apartado A del artículo 7 de la Ley General de Movilidad y Seguridad Vial (en materia del perfil de las designaciones de los integrantes del Sistema Nacional de Movilidad y Seguridad Vial).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4710717_20240228_1709071148.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4713344",
+      "denominacion": "Con proyecto de decreto que reforma la fracción IV del Apartado A del artículo 7 de la Ley General de Movilidad y Seguridad Vial (en materia del perfil de las designaciones de los integrantes del Sistema Nacional de Movilidad y Seguridad Vial).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713344_20240305_1709650441.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-05"
+    }
+  ],
+  "denominacion": "Que reforma la fracción IV del Apartado A del artículo 7 de la Ley General de Movilidad y Seguridad Vial (en materia del perfil de las designaciones de los integrantes del Sistema Nacional de Movilidad y Seguridad Vial).",
+  "id": "sil-4710616",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4710616",
+  "sources": [
+    {
+      "archivo": "fuentes/8f/8f956e7608cb2d9c0a562426dbd5a72ce37f8e3aaeee0418bc76fa4657f629a0.html",
+      "consultado": "2026-12-03T22:43:32Z",
+      "sha256": "8f956e7608cb2d9c0a562426dbd5a72ce37f8e3aaeee0418bc76fa4657f629a0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4710616&Asunto=4710717"
+    },
+    {
+      "archivo": "fuentes/ad/ad18f1cffec35029a9d8d68793c9abc67bf0ede2172998a160e9cb11761fbc0d.html",
+      "consultado": "2026-12-03T22:43:38Z",
+      "sha256": "ad18f1cffec35029a9d8d68793c9abc67bf0ede2172998a160e9cb11761fbc0d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4710717&Seguimiento=4710616"
+    }
+  ],
+  "tramites": {
+    "4710717": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 450
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 450 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/03/2024",
+  "votaciones": [
+    "sil-4710717-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4710717",
+      "camara": "diputados",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

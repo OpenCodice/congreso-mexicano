@@ -1,0 +1,134 @@
+{
+  "asuntos": [
+    {
+      "clave": "4341055",
+      "denominacion": "Que reforma y adiciona el artículo 310 del Código Penal Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/11/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4341055_20220323_1647554435.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4419180",
+      "denominacion": "Que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/11/2022",
+      "fecha": "2022-10-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4419180_20221020_1666279193.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4421796",
+      "denominacion": "Que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+      "estatus": "Pendiente en comisión(es) de revisora 03/11/2022",
+      "fecha": "2022-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4421796_20221025_1666729422.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4426999",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones del Código Penal Federal (en materia de privación de la vida en infracción de una medida cautelar).",
+      "estatus": "Pendiente en comisión(es) de revisora 03/11/2022",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4426999_20221103_1667489130.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-03"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-03"
+    }
+  ],
+  "denominacion": "Que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+  "id": "sil-4421204",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4421204",
+  "sources": [
+    {
+      "archivo": "fuentes/a9/a95832bd9aaf685d2bad2055d83d0330cdfe694359091bc4ecb4e778cf43ab5c.html",
+      "consultado": "2026-12-04T18:27:02Z",
+      "sha256": "a95832bd9aaf685d2bad2055d83d0330cdfe694359091bc4ecb4e778cf43ab5c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4421204&Asunto=4421796"
+    },
+    {
+      "archivo": "fuentes/20/208ff7f272d9748b7ce263a45f35540ed3fb0f4900928591aa9c029e9e44b079.html",
+      "consultado": "2026-12-04T18:27:08Z",
+      "sha256": "208ff7f272d9748b7ce263a45f35540ed3fb0f4900928591aa9c029e9e44b079",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4421796&Seguimiento=4421204"
+    }
+  ],
+  "tramites": {
+    "4421796": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular el dictamen que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 24,
+          "no": 0,
+          "yes": 450
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 450 En contra: 0 Abstenciones 24",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Se rechazó Para admitir a discusión la propuesta de modificación presentada por la Dip. Mirza Flores Gómez (MC) al dictamen que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 23,
+          "no": 1,
+          "yes": 450
+        },
+        "texto": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 450 En contra: 1 Abstenciones 23",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 03/11/2022",
+  "votaciones": [
+    "sil-4421796-1",
+    "sil-4421796-2"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4421796",
+      "camara": "diputados",
+      "fecha": "2022-10-25",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular el dictamen que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar."
+    },
+    {
+      "asunto": "4421796",
+      "camara": "diputados",
+      "fecha": "2022-10-25",
+      "result": "fail",
+      "texto": "Se rechazó Para admitir a discusión la propuesta de modificación presentada por la Dip. Mirza Flores Gómez (MC) al dictamen que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar."
+    }
+  ]
+}

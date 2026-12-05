@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4217887",
+      "denominacion": "Para inscribir con letras doradas en el muro de honor del Senado de la República, la leyenda -Centenario de la creación de la Secretaría de Educación Pública-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-09-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4217887_20210920_1631624987.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4226556",
+      "denominacion": "Con proyecto de decreto por el que se inscribe con letras doradas en el Muro de Honor del Senado de la República la leyenda -2021, Año del Centenario de la Creación de la Secretaría de Educación Pública-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226556_20211005_1633437228.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4232159",
+      "denominacion": "Con proyecto de decreto por el que se inscribe con letras doradas en el Muro de Honor del Senado de la República la leyenda -2021, Año del Centenario de la Creación de la Secretaría de Educación Pública-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4232159_20211012_1633437229.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-10-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que se inscribe con letras doradas en el Muro de Honor del Senado de la República la leyenda -2021, Año del Centenario de la Creación de la Secretaría de Educación Pública-.",
+  "id": "sil-4228756",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-10-20",
+  "seguimiento": "4228756",
+  "sources": [
+    {
+      "archivo": "fuentes/00/0049958d90cd4dce595dab5faf7a6ab5212a34086d33274d20dd3d4875eafd6e.html",
+      "consultado": "2026-12-04T08:48:08Z",
+      "sha256": "0049958d90cd4dce595dab5faf7a6ab5212a34086d33274d20dd3d4875eafd6e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4228756&Asunto=4232159"
+    },
+    {
+      "archivo": "fuentes/44/444d4d413744391a488d1e2ad857ed3e546910e98526a5b50b96d61e31296c95.html",
+      "consultado": "2026-12-04T08:48:14Z",
+      "sha256": "444d4d413744391a488d1e2ad857ed3e546910e98526a5b50b96d61e31296c95",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4232159&Seguimiento=4228756"
+    }
+  ],
+  "tramites": {
+    "4232159": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 20/10/2021",
+  "votaciones": [
+    "sil-4232159-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4232159",
+      "camara": "senado",
+      "fecha": "2021-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

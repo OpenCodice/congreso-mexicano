@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "3923853",
+      "denominacion": "Que reforma el artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2019-10-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/10/asun_3923853_20191002_1569339390.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4342279",
+      "denominacion": "Que reforma el párrafo quinto del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar la educación inclusiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4342279_20220324_1648136696.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4343958",
+      "denominacion": "Que reforma el párrafo quinto del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar la educación inclusiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4343958_20220329_1648573229.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4347851",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo quinto del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar la educación inclusiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4347851_20220405_1649169700.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-05"
+    }
+  ],
+  "denominacion": "Que reforma el párrafo quinto del artículo 54 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (en materia de garantizar la educación inclusiva).",
+  "id": "sil-4343761",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4343761",
+  "sources": [
+    {
+      "archivo": "fuentes/77/77d2c15e6c2937b36637d359e59a866389589c681862412aeb52fcd67f175a0c.html",
+      "consultado": "2026-12-04T17:31:32Z",
+      "sha256": "77d2c15e6c2937b36637d359e59a866389589c681862412aeb52fcd67f175a0c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4343761&Asunto=4343958"
+    },
+    {
+      "archivo": "fuentes/f3/f3955bb74dd47828806ab44b4f55fa82ca37b2ceb95d6208d8371ea30302dca4.html",
+      "consultado": "2026-12-04T17:31:38Z",
+      "sha256": "f3955bb74dd47828806ab44b4f55fa82ca37b2ceb95d6208d8371ea30302dca4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4343958&Seguimiento=4343761"
+    }
+  ],
+  "tramites": {
+    "4343958": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 480
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 480 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/04/2022",
+  "votaciones": [
+    "sil-4343958-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4343958",
+      "camara": "diputados",
+      "fecha": "2022-03-29",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

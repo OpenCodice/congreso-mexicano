@@ -1,0 +1,41 @@
+{
+  "asunto": "4354667",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 76
+    },
+    {
+      "option": "no",
+      "value": 45
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4353189",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4354667-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley Minera (en materia de regulación del litio).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 1, 5 bis, 9 y 10; y, los transitorios primero, segundo y tercero, en términos del dictamen. A Favor: 76 En contra: 45 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/59/596a4e7c78e64987054d0d9872216e15242949519ab24e6f6b739b3c612d1544.html",
+      "consultado": "2026-12-04T17:55:32Z",
+      "sha256": "596a4e7c78e64987054d0d9872216e15242949519ab24e6f6b739b3c612d1544",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4354667"
+    }
+  ],
+  "start_date": "2022-04-19",
+  "votes": [],
+  "votos_publicados": false
+}

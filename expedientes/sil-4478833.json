@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4477700",
+      "denominacion": "Con el que remite del Ejecutivo Federal, el nombramiento en favor de Carlos Manuel Joaquín González, como embajador extraordinario y plenipotenciario de México en Canadá.",
+      "estatus": "Toma de protesta 05/01/2023",
+      "fecha": "2022-12-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4477700_20221221_1671642072.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4478264",
+      "denominacion": "Por el que la Comisión Permanente ratifica el nombramiento que el Presidente de la República hace a favor de Carlos Manuel Joaquín González como Embajador Extraordinario y Plenipotenciario de México en Canadá.",
+      "estatus": "Toma de protesta 05/01/2023",
+      "fecha": "2023-01-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4478264_20230105_1672938730.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-01-04"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-01-05"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-01-05"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-01-05"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-01-05"
+    }
+  ],
+  "denominacion": "Por el que la Comisión Permanente ratifica el nombramiento que el Presidente de la República hace a favor de Carlos Manuel Joaquín González como Embajador Extraordinario y Plenipotenciario de México en Canadá.",
+  "id": "sil-4478833",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4478833",
+  "sources": [
+    {
+      "archivo": "fuentes/a2/a28af9fedac3190d59158155dd2ca6371bbb8cc7209d274a07eb8b9dfa12a26d.html",
+      "consultado": "2026-12-04T18:47:20Z",
+      "sha256": "a28af9fedac3190d59158155dd2ca6371bbb8cc7209d274a07eb8b9dfa12a26d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4478833&Asunto=4478264"
+    },
+    {
+      "archivo": "fuentes/de/de1993bea9faa05fb7796ed0b7252e89d2775a8e7dd0da7c549105e13298f2f0.html",
+      "consultado": "2026-12-04T18:47:26Z",
+      "sha256": "de1993bea9faa05fb7796ed0b7252e89d2775a8e7dd0da7c549105e13298f2f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4478264&Seguimiento=4478833"
+    }
+  ],
+  "tramites": {
+    "4478264": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 12,
+          "yes": 23
+        },
+        "texto": "Aprobado Comuníquese al Ejecutivo Federal. A Favor: 23 En contra: 12 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Se designa comisión de cortesía para acompañar a Carlos Manuel Joaquín González.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 05/01/2023",
+  "votaciones": [
+    "sil-4478264-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4478264",
+      "camara": "permanente",
+      "fecha": "2023-01-05",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido."
+    }
+  ]
+}

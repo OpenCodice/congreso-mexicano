@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4355387",
+      "denominacion": "Que adiciona una fracción XVI al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355387_20220420_1649266232.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4504923",
+      "denominacion": "Con proyecto de decreto que reforma las fracciones XIV y XV y adiciona una fracción XVI al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-03-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4504923_20230307_1678236306.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598095",
+      "denominacion": "Con proyecto de decreto que reforma las fracciones XIV y XV y adiciona una fracción XVI al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598095_20230912_1678236322.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4603200",
+      "denominacion": "Que adiciona una fracción XVI al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603200_20230919_1695165112.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma las fracciones XIV y XV y adiciona una fracción XVI al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+  "id": "sil-4505685",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4505685",
+  "sources": [
+    {
+      "archivo": "fuentes/d6/d6bf3bdb77bba49ff794ef0602dcd43d197d8a7f77ebd1dac74064f678d88252.html",
+      "consultado": "2026-12-04T19:49:14Z",
+      "sha256": "d6bf3bdb77bba49ff794ef0602dcd43d197d8a7f77ebd1dac74064f678d88252",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4505685&Asunto=4598095"
+    },
+    {
+      "archivo": "fuentes/89/896cffdb6bc772128d1fbdcebef79362455d06168c63962cd33555a2db9f374a.html",
+      "consultado": "2026-12-04T19:49:20Z",
+      "sha256": "896cffdb6bc772128d1fbdcebef79362455d06168c63962cd33555a2db9f374a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598095&Seguimiento=4505685"
+    }
+  ],
+  "tramites": {
+    "4598095": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 19/09/2023",
+  "votaciones": [
+    "sil-4598095-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598095",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

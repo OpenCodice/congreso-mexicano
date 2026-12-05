@@ -1,0 +1,41 @@
+{
+  "asunto": "4421796",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 450
+    },
+    {
+      "option": "no",
+      "value": 1
+    },
+    {
+      "option": "abstain",
+      "value": 23
+    }
+  ],
+  "expediente_id": "sil-4421204",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4421796-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que adiciona diversas disposiciones del Código Penal Federal, en materia de privación de la vida en infracción de una medida cautelar.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 450 En contra: 1 Abstenciones 23"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/83/83ac53c4421ddb36f4c26f0e546b555a40abc8ae5b018765d1ac96eda58dfcdc.html",
+      "consultado": "2026-12-04T18:27:14Z",
+      "sha256": "83ac53c4421ddb36f4c26f0e546b555a40abc8ae5b018765d1ac96eda58dfcdc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4421796"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

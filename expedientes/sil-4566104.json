@@ -1,0 +1,93 @@
+{
+  "asuntos": [
+    {
+      "clave": "4248503",
+      "denominacion": "Que reforma el párrafo quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2021-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4248503_20211103_1635975073.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564909",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos (en materia de energía geotérmica).",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564909_20230427_1682608404.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4700529",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos (en materia de energía geotérmica).",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700529_20240212_1682608568.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Devuelto a comisión(es) de origen",
+      "fecha": "2024-02-13"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el párrafo quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos (en materia de energía geotérmica).",
+  "id": "sil-4566104",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4566104",
+  "sources": [
+    {
+      "archivo": "fuentes/15/15baa9ee2f3eb44db46ff62b2738979c5c82585129fc38ac7a2e271034fbfcd5.html",
+      "consultado": "2026-12-04T21:11:44Z",
+      "sha256": "15baa9ee2f3eb44db46ff62b2738979c5c82585129fc38ac7a2e271034fbfcd5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4566104&Asunto=4700529"
+    },
+    {
+      "archivo": "fuentes/09/09679796b6678248b279f0a3f4265acc1fe54ae2d45afff0cfeacb6c581582f7.html",
+      "consultado": "2026-12-04T21:12:02Z",
+      "sha256": "09679796b6678248b279f0a3f4265acc1fe54ae2d45afff0cfeacb6c581582f7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4700529&Seguimiento=4566104"
+    }
+  ],
+  "tramites": {
+    "4700529": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 23,
+          "no": 13,
+          "yes": 47
+        },
+        "texto": "Regresa a Comisiones al no reunir la mayoría calificada para la aprobación del dictamen. A Favor: 47 En contra: 13 Abstenciones 23",
+        "tipo": "Votación nominal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Devuelto a comisión(es) de origen Pendiente 13/02/2024",
+  "votaciones": [
+    "sil-4700529-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4700529",
+      "camara": "senado",
+      "fecha": "2024-02-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

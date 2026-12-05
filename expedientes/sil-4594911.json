@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4509367",
+      "denominacion": "Que reforma el artículo 13 de la Ley General de Desarrollo Forestal Sustentable.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-03-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4509367_20230309_1676423535.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4593277",
+      "denominacion": "Que adiciona una fracción XXVI al artículo 13 de la Ley General de Desarrollo Forestal Sustentable (en materia de conservación y restauración forestal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593277_20230905_1693936714.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4595300",
+      "denominacion": "Que adiciona una fracción XXVI al artículo 13 de la Ley General de Desarrollo Forestal Sustentable (en materia de conservación y restauración forestal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4595300_20230906_1694030871.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4596496",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXVI al artículo 13 de la Ley General de Desarrollo Forestal Sustentable (en materia de conservación y restauración forestal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4596496_20230912_1694530101.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-12"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción XXVI al artículo 13 de la Ley General de Desarrollo Forestal Sustentable (en materia de conservación y restauración forestal).",
+  "id": "sil-4594911",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4594911",
+  "sources": [
+    {
+      "archivo": "fuentes/42/42da2729ddf71f6e5ea1f24a68b32fc77e55dcdbfb87274840befc20f23493cd.html",
+      "consultado": "2026-12-04T21:38:44Z",
+      "sha256": "42da2729ddf71f6e5ea1f24a68b32fc77e55dcdbfb87274840befc20f23493cd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4594911&Asunto=4595300"
+    },
+    {
+      "archivo": "fuentes/db/dbb51a40d2dcb703eb524ac5c5bcbf6c4d8463a5521806117c9d7b8c1b7b4df6.html",
+      "consultado": "2026-12-04T21:39:02Z",
+      "sha256": "dbb51a40d2dcb703eb524ac5c5bcbf6c4d8463a5521806117c9d7b8c1b7b4df6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4595300&Seguimiento=4594911"
+    }
+  ],
+  "tramites": {
+    "4595300": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 10,
+          "no": 0,
+          "yes": 414
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 414 En contra: 0 Abstenciones 10",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/09/2023",
+  "votaciones": [
+    "sil-4595300-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4595300",
+      "camara": "diputados",
+      "fecha": "2023-09-06",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

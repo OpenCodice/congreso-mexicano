@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4695132",
+      "denominacion": "Que reforma el artículo 89 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-01-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/01/asun_4695132_20240129_1706284744.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4695135",
+      "denominacion": "Que reforma el artículo 96 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-01-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/01/asun_4695135_20240129_1706137522.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4737008",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de inclusión.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4737008_20240409_1712701523.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738625",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de inclusión.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738625_20240410_1712701524.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743314",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de inclusión.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743314_20240417_1713276142.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de inclusión.",
+  "id": "sil-4738550",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738550",
+  "sources": [
+    {
+      "archivo": "fuentes/11/119585bffac82dfac62f56b57b8bd2115fafab9a26f14c7e2d3d7879bd65e51e.html",
+      "consultado": "2026-12-03T23:30:02Z",
+      "sha256": "119585bffac82dfac62f56b57b8bd2115fafab9a26f14c7e2d3d7879bd65e51e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738550&Asunto=4738625"
+    },
+    {
+      "archivo": "fuentes/cc/cce7774e39cbac3be5731a65dd882e118698408d2861bf87cd103f54c523d1cf.html",
+      "consultado": "2026-12-03T23:30:08Z",
+      "sha256": "cce7774e39cbac3be5731a65dd882e118698408d2861bf87cd103f54c523d1cf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738625&Seguimiento=4738550"
+    }
+  ],
+  "tramites": {
+    "4738625": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 436
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 436 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738625-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738625",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

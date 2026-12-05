@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4107186",
+      "denominacion": "Que reforma el artículo 44 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2020-11-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4107186_20201111_1599606121.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4390005",
+      "denominacion": "Con proyecto de decreto por el que adiciona un párrafo segundo al artículo 44 de la Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4390005_20220913_1663081792.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4436902",
+      "denominacion": "Con proyecto de decreto por el que adiciona un párrafo segundo al artículo 44 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4436902_20221109_1663081808.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4446999",
+      "denominacion": "Que adiciona un párrafo segundo al artículo 44 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446999_20221123_1669227843.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que adiciona un párrafo segundo al artículo 44 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4390697",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4390697",
+  "sources": [
+    {
+      "archivo": "fuentes/87/8766e3ecd2d584a0364e955fcfdd06928082a82ea8aa918f7e825e20afc825c8.html",
+      "consultado": "2026-12-04T18:12:44Z",
+      "sha256": "8766e3ecd2d584a0364e955fcfdd06928082a82ea8aa918f7e825e20afc825c8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4390697&Asunto=4436902"
+    },
+    {
+      "archivo": "fuentes/32/3266c932517a665d7e17e27770145229a6ff3d5bc31d879a35ac1340577bd03a.html",
+      "consultado": "2026-12-04T18:13:02Z",
+      "sha256": "3266c932517a665d7e17e27770145229a6ff3d5bc31d879a35ac1340577bd03a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4436902&Seguimiento=4390697"
+    }
+  ],
+  "tramites": {
+    "4436902": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 84
+        },
+        "texto": "Aprobado A Favor: 84 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 23/11/2022",
+  "votaciones": [
+    "sil-4436902-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4436902",
+      "camara": "senado",
+      "fecha": "2022-11-09",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

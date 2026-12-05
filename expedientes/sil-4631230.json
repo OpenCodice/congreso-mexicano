@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4473252",
+      "denominacion": "Que reforma el artículo 366 del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473252_20221214_1675801096.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4481445",
+      "denominacion": "Que reforma y adiciona el artículo 366 del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-01-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4481445_20230124_1673461372.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4628349",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del artículo 366 del Código Nacional de Procedimientos Penales (en materia de no revictimización en el ámbito penal de la impartición de justicia).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628349_20231017_1697550265.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4659063",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del artículo 366 del Código Nacional de Procedimientos Penales (en materia de no revictimización en el ámbito penal de la impartición de justicia).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4659063_20231121_1697550273.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4667455",
+      "denominacion": "Que reforma y adiciona diversas disposiciones del artículo 366 del Código Nacional de Procedimientos Penales, en materia de no revictimización en el ámbito penal de la impartición de justicia.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4667455_20231128_1701193723.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del artículo 366 del Código Nacional de Procedimientos Penales (en materia de no revictimización en el ámbito penal de la impartición de justicia).",
+  "id": "sil-4631230",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4631230",
+  "sources": [
+    {
+      "archivo": "fuentes/23/23d66ef79cc8935a4924c624ccd39b721c8ffd72c49090f0702b2884d4611995.html",
+      "consultado": "2026-12-04T22:28:44Z",
+      "sha256": "23d66ef79cc8935a4924c624ccd39b721c8ffd72c49090f0702b2884d4611995",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4631230&Asunto=4659063"
+    },
+    {
+      "archivo": "fuentes/ca/ca3f31099010b3a81a51277433171f13865d9214a6421d55f0a6ee799b058f27.html",
+      "consultado": "2026-12-04T22:29:02Z",
+      "sha256": "ca3f31099010b3a81a51277433171f13865d9214a6421d55f0a6ee799b058f27",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4659063&Seguimiento=4631230"
+    }
+  ],
+  "tramites": {
+    "4659063": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado omitir la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 77
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 77 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4659063-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4659063",
+      "camara": "senado",
+      "fecha": "2023-11-22",
+      "result": "pass",
+      "texto": "Aprobado omitir la lectura del dictamen."
+    }
+  ]
+}

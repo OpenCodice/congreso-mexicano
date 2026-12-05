@@ -1,0 +1,41 @@
+{
+  "asunto": "4640501",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 65
+    },
+    {
+      "option": "no",
+      "value": 41
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4432904",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4640501-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto adiciona diversas disposiciones a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, en materia del Fondo de Estabilización de Ingresos Presupuestarios.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 21 Bis, 23 y el Transitorio Tercero en términos del dictamen. A Favor: 65 En contra: 41 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/ef/efd5899ccbaf7032a78e67427ed86b28fd75b3dcd3e241be24d1b4b3a89d1b64.html",
+      "consultado": "2026-12-04T18:33:20Z",
+      "sha256": "efd5899ccbaf7032a78e67427ed86b28fd75b3dcd3e241be24d1b4b3a89d1b64",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4640501"
+    }
+  ],
+  "start_date": "2023-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

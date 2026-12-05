@@ -1,0 +1,41 @@
+{
+  "asunto": "4726569",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 245
+    },
+    {
+      "option": "no",
+      "value": 205
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4724006",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4726569-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que expide la Ley General de Protección Civil y Gestión del Riesgo de Desastres.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados En términos del dictamen. A Favor: 245 En contra: 205 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/74/745ad066413f37068820f7adbe64c813bee8d8b17de61f8a9a924c903f492db6.html",
+      "consultado": "2026-12-03T23:16:38Z",
+      "sha256": "745ad066413f37068820f7adbe64c813bee8d8b17de61f8a9a924c903f492db6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4726569"
+    }
+  ],
+  "start_date": "2024-03-22",
+  "votes": [],
+  "votos_publicados": false
+}

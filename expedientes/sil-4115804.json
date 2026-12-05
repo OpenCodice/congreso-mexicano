@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3871300",
+      "denominacion": "Que reforma el artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2019-04-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3871300_20190429_1552416902.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4115424",
+      "denominacion": "Con proyecto de decreto por el que adiciona el artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2020-11-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4115424_20201126_1606404691.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4117830",
+      "denominacion": "Con proyecto de decreto que adiciona un inciso 1) a la fracción segunda de artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2020-11-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4117830_20201127_1606531323.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4353718",
+      "denominacion": "Con proyecto de decreto que adiciona un inciso 1) a la fracción II, del artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353718_20220419_1650384876.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358048",
+      "denominacion": "Con proyecto de decreto que adiciona un inciso l) a la fracción II, del artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Publicado en DOF 18/05/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358048_20220426_1650384878.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-05-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un inciso l) a la fracción II, del artículo 12 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+  "id": "sil-4115804",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-05-18",
+  "seguimiento": "4115804",
+  "sources": [
+    {
+      "archivo": "fuentes/68/683a53f98537bbf8054d9e3e190f466685272377eea8600d9c8c98aa218611af.html",
+      "consultado": "2026-12-04T07:18:31Z",
+      "sha256": "683a53f98537bbf8054d9e3e190f466685272377eea8600d9c8c98aa218611af",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4115804&Asunto=4358048"
+    },
+    {
+      "archivo": "fuentes/a0/a08dca04778157ea57b41d894c8b4832484e79f239aab1d6dd664941161f8fcd.html",
+      "consultado": "2026-12-04T07:18:37Z",
+      "sha256": "a08dca04778157ea57b41d894c8b4832484e79f239aab1d6dd664941161f8fcd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358048&Seguimiento=4115804"
+    }
+  ],
+  "tramites": {
+    "4358048": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "para integrar en el Diario de los Debates la intervención entregada por la Sen. Nancy De la Sierra Arámburo (Sin Partido).",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 105
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 105 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/05/2022",
+  "votaciones": [
+    "sil-4358048-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358048",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

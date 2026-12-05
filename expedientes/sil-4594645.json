@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4464154",
+      "denominacion": "Que adiciona la fracción IX del artículo 25 de la Ley General de Movilidad y Seguridad Vial.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2022-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4464154_20221207_1671665092.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4594073",
+      "denominacion": "Que reforma la fracción VI del artículo 25 de la Ley General de Movilidad y Seguridad Vial.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4594073_20230905_1693924972.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4652032",
+      "denominacion": "Con proyecto de decreto que reforma la fracción VI del artículo 25 de la Ley General de Movilidad y Seguridad Vial (para integrar en la formulación de la Estrategia Nacional de Movilidad y Seguridad Vial el uso de energías limpias para el transporte público y de carga).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4652032_20231113_1693925000.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4659440",
+      "denominacion": "Que reforma la fracción VI del artículo 25 de la Ley General de Movilidad y Seguridad Vial (para integrar en la formulación de la Estrategia Nacional de Movilidad y Seguridad Vial el uso de energías limpias para el transporte público y de carga).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/11/2023",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4659440_20231122_1700668399.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-22"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción VI del artículo 25 de la Ley General de Movilidad y Seguridad Vial (para integrar en la formulación de la Estrategia Nacional de Movilidad y Seguridad Vial el uso de energías limpias para el transporte público y de carga).",
+  "id": "sil-4594645",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4594645",
+  "sources": [
+    {
+      "archivo": "fuentes/a6/a62d3cbeb69000005fffe731b2f6a2859c3b1269f276023fad68e4cda97cf86c.html",
+      "consultado": "2026-12-04T21:34:08Z",
+      "sha256": "a62d3cbeb69000005fffe731b2f6a2859c3b1269f276023fad68e4cda97cf86c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4594645&Asunto=4652032"
+    },
+    {
+      "archivo": "fuentes/d1/d12045b3ce933c9f08e38923dcbca93afdddf4dcc1a0db9be08ce365e7f7f857.html",
+      "consultado": "2026-12-04T21:34:14Z",
+      "sha256": "d12045b3ce933c9f08e38923dcbca93afdddf4dcc1a0db9be08ce365e7f7f857",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4652032&Seguimiento=4594645"
+    }
+  ],
+  "tramites": {
+    "4652032": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 22/11/2023",
+  "votaciones": [
+    "sil-4652032-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4652032",
+      "camara": "senado",
+      "fecha": "2023-11-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

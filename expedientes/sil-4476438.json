@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4476067",
+      "denominacion": "Que declara 2023 Año de Francisco Villa, el revolucionario del pueblo.",
+      "estatus": "Publicado en DOF 04/04/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4476067_20221215_1671132743.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4482906",
+      "denominacion": "Con proyecto de decreto que declara al -2023, Año de Francisco Villa, el revolucionario del pueblo-.",
+      "estatus": "Publicado en DOF 04/04/2023",
+      "fecha": "2023-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4482906_20230201_1675273931.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4495026",
+      "denominacion": "Con proyecto de decreto que declara al -2023, Año de Francisco Villa, el revolucionario del pueblo-.",
+      "estatus": "Publicado en DOF 04/04/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495026_20230221_1676990502.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4511893",
+      "denominacion": "Con proyecto de decreto que declara al -2023, Año de Francisco Villa, el revolucionario del pueblo-.",
+      "estatus": "Publicado en DOF 04/04/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4511893_20230314_1676990508.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-04-04"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara al -2023, Año de Francisco Villa, el revolucionario del pueblo-.",
+  "id": "sil-4476438",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-04-04",
+  "seguimiento": "4476438",
+  "sources": [
+    {
+      "archivo": "fuentes/a2/a26109476de46f620e6a806e0488d858be1defed9c512e6bdb699582f59cecb7.html",
+      "consultado": "2026-12-04T18:44:14Z",
+      "sha256": "a26109476de46f620e6a806e0488d858be1defed9c512e6bdb699582f59cecb7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4476438&Asunto=4511893"
+    },
+    {
+      "archivo": "fuentes/ea/ea8186db342ae51f33f09d9276a2fcecdfd8fd6aed0abf4e5b936879ed81799a.html",
+      "consultado": "2026-12-04T18:44:20Z",
+      "sha256": "ea8186db342ae51f33f09d9276a2fcecdfd8fd6aed0abf4e5b936879ed81799a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4511893&Seguimiento=4476438"
+    }
+  ],
+  "tramites": {
+    "4511893": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 5,
+          "no": 5,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 5 Abstenciones 5",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 04/04/2023",
+  "votaciones": [
+    "sil-4511893-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4511893",
+      "camara": "senado",
+      "fecha": "2023-03-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

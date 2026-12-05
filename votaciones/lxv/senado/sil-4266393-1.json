@@ -1,0 +1,41 @@
+{
+  "asunto": "4266393",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 71
+    },
+    {
+      "option": "no",
+      "value": 16
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4245085",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4266393-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Por el que reforma y adiciona diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos (en materia de plásticos y residuos sólidos urbanos).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 5, 7 y 28 ter; y, los transitorios Cuarto y Séptimo en términos del dictamen. A Favor: 71 En contra: 16 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/e2/e299013d4bfef211eeae58e403bebb28e20bfda8878ec87edcf5c57d00f5a2a0.html",
+      "consultado": "2026-12-03T23:53:26Z",
+      "sha256": "e299013d4bfef211eeae58e403bebb28e20bfda8878ec87edcf5c57d00f5a2a0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4266393"
+    }
+  ],
+  "start_date": "2021-11-18",
+  "votes": [],
+  "votos_publicados": false
+}

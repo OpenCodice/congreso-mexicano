@@ -1,0 +1,93 @@
+{
+  "asuntos": [
+    {
+      "clave": "4527531",
+      "denominacion": "Que reforma el artículo 8o de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2023-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4527531_20230329_1680110314.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564905",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 8 de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564905_20230427_1682608395.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4700525",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 8 de la Constitución Política de los Estados Unidos Mexicanos.",
+      "estatus": "Devuelto a comisión(es) de origen 13/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700525_20240212_1682608567.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Devuelto a comisión(es) de origen",
+      "fecha": "2024-02-13"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 8 de la Constitución Política de los Estados Unidos Mexicanos.",
+  "id": "sil-4566102",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4566102",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d433f74bdb7870f659cc6a9d7d2177e77887491df455f52469b7e7c2e4f08d5e.html",
+      "consultado": "2026-12-04T21:11:14Z",
+      "sha256": "d433f74bdb7870f659cc6a9d7d2177e77887491df455f52469b7e7c2e4f08d5e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4566102&Asunto=4700525"
+    },
+    {
+      "archivo": "fuentes/98/98ca4eb39fe5b5f17d2bd945a6f4a5de56ee3948f1b26e31fb9fa95adf8707db.html",
+      "consultado": "2026-12-04T21:11:20Z",
+      "sha256": "98ca4eb39fe5b5f17d2bd945a6f4a5de56ee3948f1b26e31fb9fa95adf8707db",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4700525&Seguimiento=4566102"
+    }
+  ],
+  "tramites": {
+    "4700525": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 21,
+          "no": 10,
+          "yes": 50
+        },
+        "texto": "Regresa a Comisiones al no reunir la mayoría calificada para la aprobación del dictamen. A Favor: 50 En contra: 10 Abstenciones 21",
+        "tipo": "Votación nominal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Devuelto a comisión(es) de origen Pendiente 13/02/2024",
+  "votaciones": [
+    "sil-4700525-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4700525",
+      "camara": "senado",
+      "fecha": "2024-02-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

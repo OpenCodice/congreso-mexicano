@@ -1,0 +1,97 @@
+{
+  "asuntos": [
+    {
+      "clave": "4123512",
+      "denominacion": "Terna de candidatas y candidatos para la designación del Comisionado Ejecutivo de la Comisión Ejecutiva de Atención a Víctimas.",
+      "estatus": "Toma de protesta 09/12/2021",
+      "fecha": "2020-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/12/asun_4123512_20201209_1607619447.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4286329",
+      "denominacion": "El que contiene puntos de acuerdo relativos a la elegibilidad de las personas aspirantes a la titularidad de la Comisión Ejecutiva de Atención a Víctimas.",
+      "estatus": "Toma de protesta 09/12/2021",
+      "fecha": "2021-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4286329_20211209_1639070252.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-03-19"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-12-09"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-12-09"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2021-12-09"
+    }
+  ],
+  "denominacion": "El que contiene puntos de acuerdo relativos a la elegibilidad de las personas aspirantes a la titularidad de la Comisión Ejecutiva de Atención a Víctimas.",
+  "id": "sil-4287241",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4287241",
+  "sources": [
+    {
+      "archivo": "fuentes/3a/3a2282471309f9dbe740bf45cb27c4a3490d2c18a7471e71d3fede000f918248.html",
+      "consultado": "2026-12-04T17:37:20Z",
+      "sha256": "3a2282471309f9dbe740bf45cb27c4a3490d2c18a7471e71d3fede000f918248",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4287241&Asunto=4286329"
+    },
+    {
+      "archivo": "fuentes/8e/8e09e6e1071ffc6185cd0f0f5e01e01ba489098d2bfa85a151002bc45d495c90.html",
+      "consultado": "2026-12-04T17:37:26Z",
+      "sha256": "8e09e6e1071ffc6185cd0f0f5e01e01ba489098d2bfa85a151002bc45d495c90",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4286329&Seguimiento=4287241"
+    }
+  ],
+  "tramites": {
+    "4286329": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado el acuerdo sobre la elegibilidad de las personas aspirantes a la titularidad de la Comisión Ejecutiva de Atención a Víctimas.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular se emitieron 76 votos a favor de Martha Yuriria Rodríguez Estrada, 20 a favor de Claudia Lilia Cruz Santiago, 1 a favor de Luis Fernando Rosas Ramírez. A Favor: 76 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "Martha Yuriria Rodríguez Estrada como titular de la Comisión Ejecutiva de Atención a Víctimas.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 09/12/2021",
+  "votaciones": [
+    "sil-4286329-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4286329",
+      "camara": "senado",
+      "fecha": "2021-12-09",
+      "result": "pass",
+      "texto": "Aprobado el acuerdo sobre la elegibilidad de las personas aspirantes a la titularidad de la Comisión Ejecutiva de Atención a Víctimas."
+    }
+  ]
+}

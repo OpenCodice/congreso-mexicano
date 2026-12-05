@@ -1,0 +1,41 @@
+{
+  "asunto": "4640497",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 60
+    },
+    {
+      "option": "no",
+      "value": 40
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4631389",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4640497-8",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de Ley de Ingresos de la Federación para el Ejercicio Fiscal 2024.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 1, 2, 4, 10, 11, 13, 16, 21, 22, 23, y Transitorios Séptimo, Décimo Tercero, Décimo Cuarto, Vigésimo Segundo y Vigésimo Sexto, en términos del dictamen. A Favor: 60 En contra: 40 Abstenciones 0"
+  },
+  "orden": 8,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/03/033c880e20495c4569f1e8d96457e2c98b97f78d0095a148a7112d90ea050ab1.html",
+      "consultado": "2026-12-04T22:30:20Z",
+      "sha256": "033c880e20495c4569f1e8d96457e2c98b97f78d0095a148a7112d90ea050ab1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4640497"
+    }
+  ],
+  "start_date": "2023-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

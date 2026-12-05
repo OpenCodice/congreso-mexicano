@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4434161",
+      "denominacion": "Que reforma la Ley de Fomento para la Lectura y el Libro.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2022-11-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4434161_20221108_1667496858.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558510",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 4 y 15, y adiciona una fracción III Bis al artículo 14 de la Ley de Fomento para la Lectura y el Libro.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558510_20230425_1682437843.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4628046",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 4 y 15, y adiciona una fracción III Bis al artículo 14 de la Ley de Fomento para la Lectura y el Libro.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628046_20231016_1682438026.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4637581",
+      "denominacion": "Que reforma los artículos 4 y 15 y se adiciona una fracción III Bis al artículo 14 de la Ley de Fomento para la Lectura y el Libro.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637581_20231025_1698253436.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 4 y 15, y adiciona una fracción III Bis al artículo 14 de la Ley de Fomento para la Lectura y el Libro.",
+  "id": "sil-4563444",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4563444",
+  "sources": [
+    {
+      "archivo": "fuentes/14/14a6522db2825af458aa6062051b96ce9f398bed30acd3684ed681c34cd44c8d.html",
+      "consultado": "2026-12-04T21:08:08Z",
+      "sha256": "14a6522db2825af458aa6062051b96ce9f398bed30acd3684ed681c34cd44c8d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563444&Asunto=4628046"
+    },
+    {
+      "archivo": "fuentes/52/52eb10070caf00e5ffd7737315db6006383c77507ee8f303853d980fe3509eb9.html",
+      "consultado": "2026-12-04T21:08:14Z",
+      "sha256": "52eb10070caf00e5ffd7737315db6006383c77507ee8f303853d980fe3509eb9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4628046&Seguimiento=4563444"
+    }
+  ],
+  "tramites": {
+    "4628046": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 83
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 17 de octubre de 2023. A Favor: 83 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 25/10/2023",
+  "votaciones": [
+    "sil-4628046-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4628046",
+      "camara": "senado",
+      "fecha": "2023-10-17",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4511902",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 86
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4481171",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4511902-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que adiciona la fracción XV Bis al artículo 132 y la fracción I Bis al artículo 133 de la Ley Federal del Trabajo.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea, a la fracción XV Bis del artículo 132, formuladas por el Sen. Miguel Ángel Mancera Espinosa (PRD) para eliminar de la redacción: sin más restricción que su limitación física o mental declarada por autoridad médica o legal correspondiente. A Favor: 86 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/85/8543270dde1e40c68c83669d2e2978e35c002bee99298fb2c01d94761028a4ad.html",
+      "consultado": "2026-12-04T18:50:44Z",
+      "sha256": "8543270dde1e40c68c83669d2e2978e35c002bee99298fb2c01d94761028a4ad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4511902"
+    }
+  ],
+  "start_date": "2023-03-14",
+  "votes": [],
+  "votos_publicados": false
+}

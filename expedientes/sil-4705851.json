@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4561743",
+      "denominacion": "Que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4561743_20230426_1677188033.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4704532",
+      "denominacion": "Que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas (en materia de garantizar a la población indígena el acceso a la educación).",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704532_20240220_1708464724.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4705928",
+      "denominacion": "Que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas (en materia de garantizar a la población indígena el acceso a la educación).",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4705928_20240221_1708464725.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4708039",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas (en materia de garantizar a la población indígena el acceso a la educación).",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708039_20240227_1709045977.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-27"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 11 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas (en materia de garantizar a la población indígena el acceso a la educación).",
+  "id": "sil-4705851",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4705851",
+  "sources": [
+    {
+      "archivo": "fuentes/85/8549153f47a70222656e2f5f03a0095751ffcf2c1326797d1dd090198eef1c03.html",
+      "consultado": "2026-12-03T22:29:26Z",
+      "sha256": "8549153f47a70222656e2f5f03a0095751ffcf2c1326797d1dd090198eef1c03",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4705851&Asunto=4705928"
+    },
+    {
+      "archivo": "fuentes/39/39030b4b2a80f9d8a7ad6414efa0af60831cdf4a8442f3b3df61e7f5fd6c78fd.html",
+      "consultado": "2026-12-03T22:29:32Z",
+      "sha256": "39030b4b2a80f9d8a7ad6414efa0af60831cdf4a8442f3b3df61e7f5fd6c78fd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4705928&Seguimiento=4705851"
+    }
+  ],
+  "tramites": {
+    "4705928": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 467
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 467 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 27/02/2024",
+  "votaciones": [
+    "sil-4705928-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4705928",
+      "camara": "diputados",
+      "fecha": "2024-02-21",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

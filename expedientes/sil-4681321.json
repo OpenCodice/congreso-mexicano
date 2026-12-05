@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4615124",
+      "denominacion": "Que reforma y adiciona los artículos 66, 68 y 132 de la Ley General de Pesca y Acuacultura Sustentables.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4615124_20231003_1693939677.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4680648",
+      "denominacion": "Que reforma el segundo párrafo del artículo 68 y la fracción VII del artículo 132 de la Ley General de Pesca y Acuacultura Sustentables (en materia de prohibir la comercialización de especies destinadas de manera exclusiva a la pesca deportiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4680648_20231212_1704829619.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4684567",
+      "denominacion": "Que reforma el segundo párrafo del artículo 68 y la fracción VII del artículo 132 de la Ley General de Pesca y Acuacultura Sustentables (en materia de prohibir la comercialización de especies destinadas de manera exclusiva a la pesca deportiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684567_20231213_1701881623.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4696076",
+      "denominacion": "Con proyecto de decreto que reforma el segundo párrafo del artículo 68 y la fracción VII del artículo 132 de la Ley General de Pesca y Acuacultura Sustentables (sobre la comercialización de especies destinadas a la pesca deportiva).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696076_20240201_1706806118.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-01"
+    }
+  ],
+  "denominacion": "Que reforma el segundo párrafo del artículo 68 y la fracción VII del artículo 132 de la Ley General de Pesca y Acuacultura Sustentables (en materia de prohibir la comercialización de especies destinadas de manera exclusiva a la pesca deportiva).",
+  "id": "sil-4681321",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4681321",
+  "sources": [
+    {
+      "archivo": "fuentes/fb/fb62b30f673bb49cf910f1a2e0eac2017d3cc902ab0827ce1e53fc991c237a88.html",
+      "consultado": "2026-12-04T23:46:38Z",
+      "sha256": "fb62b30f673bb49cf910f1a2e0eac2017d3cc902ab0827ce1e53fc991c237a88",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4681321&Asunto=4684567"
+    },
+    {
+      "archivo": "fuentes/30/30caa8ef71886cecdea686f912d69cfd924b680532d2b262d8b397d282a639a2.html",
+      "consultado": "2026-12-04T23:46:44Z",
+      "sha256": "30caa8ef71886cecdea686f912d69cfd924b680532d2b262d8b397d282a639a2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4684567&Seguimiento=4681321"
+    }
+  ],
+  "tramites": {
+    "4684567": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 442
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 442 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2024",
+  "votaciones": [
+    "sil-4684567-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4684567",
+      "camara": "diputados",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

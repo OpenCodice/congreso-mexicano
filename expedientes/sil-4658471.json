@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651603",
+      "denominacion": "Por el que el Presidente de la República determina el ascenso de 230 grados militares, para los efectos de la fracción II del artículo 76 de la Constitución.",
+      "estatus": "Turnado al Ejecutivo 15/11/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651603_20231114_1699977106.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4657010",
+      "denominacion": "Por el que ratifican 230 ascensos de diversos grados del Ejército y Fuerza Aérea Mexicanos.",
+      "estatus": "Turnado al Ejecutivo 15/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4657010_20231115_1704492419.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-11-15"
+    }
+  ],
+  "denominacion": "Por el que ratifican 230 ascensos de diversos grados del Ejército y Fuerza Aérea Mexicanos.",
+  "id": "sil-4658471",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658471",
+  "sources": [
+    {
+      "archivo": "fuentes/eb/eb70a98614ee6bcda20185b6f023ddccaf51b617378bb769a17f841e17d98fe4.html",
+      "consultado": "2026-12-04T22:57:14Z",
+      "sha256": "eb70a98614ee6bcda20185b6f023ddccaf51b617378bb769a17f841e17d98fe4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658471&Asunto=4657010"
+    },
+    {
+      "archivo": "fuentes/3c/3cfa3d5ac4beee4cea080a15c83825fb95460103ce7318fdb04fba8ad115c146.html",
+      "consultado": "2026-12-04T22:57:20Z",
+      "sha256": "3cfa3d5ac4beee4cea080a15c83825fb95460103ce7318fdb04fba8ad115c146",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4657010&Seguimiento=4658471"
+    }
+  ],
+  "tramites": {
+    "4657010": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 11,
+          "no": 6,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 6 Abstenciones 11",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 15/11/2023",
+  "votaciones": [
+    "sil-4657010-1"
+  ],
+  "votaciones_economicas": []
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4713153",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 82
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4678901",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4713153-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley Federal del Trabajo, en materia personas deportistas profesionales.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 82 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/71/71c7cf7f5ab4416f0399e63a3d434a9827edea0071193f5242c671e021c2ec08.html",
+      "consultado": "2026-12-04T23:45:38Z",
+      "sha256": "71c7cf7f5ab4416f0399e63a3d434a9827edea0071193f5242c671e021c2ec08",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4713153"
+    }
+  ],
+  "start_date": "2024-03-05",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4236650",
+      "denominacion": "Por el que remite el nombramiento del titular del Poder Ejecutivo Federal que designa a María del Carmen Bonilla Rodríguez como jefa de la Unidad de Crédito Público de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4236650_20211014_1634249941.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4273166",
+      "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expidió a favor de María del Carmen Bonilla Rodríguez como jefa de la Unidad de Crédito Público de la Secretaría de Hacienda y Crédito Público.",
+      "estatus": "Toma de protesta 25/11/2021",
+      "fecha": "2021-11-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4273166_20211125_1637857208.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-25"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2021-11-25"
+    }
+  ],
+  "denominacion": "Por el que la Cámara de Diputados ratifica el nombramiento que el titular del Poder Ejecutivo Federal expidió a favor de María del Carmen Bonilla Rodríguez como jefa de la Unidad de Crédito Público de la Secretaría de Hacienda y Crédito Público.",
+  "id": "sil-4275052",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4275052",
+  "sources": [
+    {
+      "archivo": "fuentes/50/50b67c5660febc58728e9f8df121be594d1ec4d0cda6caccdd5fd17efaa1f03f.html",
+      "consultado": "2026-12-04T09:13:39Z",
+      "sha256": "50b67c5660febc58728e9f8df121be594d1ec4d0cda6caccdd5fd17efaa1f03f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4275052&Asunto=4273166"
+    },
+    {
+      "archivo": "fuentes/6d/6d2f68cec5326278c42fc01d5db4f37a1bfae996000cd4ca56c8be9fb1218e49.html",
+      "consultado": "2026-12-04T09:13:45Z",
+      "sha256": "6d2f68cec5326278c42fc01d5db4f37a1bfae996000cd4ca56c8be9fb1218e49",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4273166&Seguimiento=4275052"
+    }
+  ],
+  "tramites": {
+    "4273166": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 13,
+          "no": 0,
+          "yes": 422
+        },
+        "texto": "Aprobado A Favor: 422 En contra: 0 Abstenciones 13",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      },
+      {
+        "texto": "de María Del Carmen Bonilla Rodríguez como jefa de la Unidad de Crédito Público de la Secretaría de Hacienda y Crédito Público.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 25/11/2021",
+  "votaciones": [
+    "sil-4273166-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4273166",
+      "camara": "diputados",
+      "fecha": "2021-11-25",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido."
+    }
+  ]
+}

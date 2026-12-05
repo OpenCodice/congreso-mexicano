@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4490624",
+      "denominacion": "Para inscribir con letras de oro en el Muro de Honor del Senado de la República la leyenda -Escuadrón 201, Águilas Aztecas-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4490624_20230214_1676393907.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547098",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Escuadrón 201, Águilas Aztecas-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547098_20230418_1681830233.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558689",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Escuadrón 201, Águilas Aztecas-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558689_20230425_1681830234.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Escuadrón 201, Águilas Aztecas-.",
+  "id": "sil-4549524",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-03",
+  "seguimiento": "4549524",
+  "sources": [
+    {
+      "archivo": "fuentes/f4/f4e0739312043822a8335396cf4ac7e74570a5cd8c4668fcc2dd34ce043561ba.html",
+      "consultado": "2026-12-04T21:53:44Z",
+      "sha256": "f4e0739312043822a8335396cf4ac7e74570a5cd8c4668fcc2dd34ce043561ba",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549524&Asunto=4558689"
+    },
+    {
+      "archivo": "fuentes/10/1026b9dfb99828ae61ec7926204ca1c2aa93de9f98b849439fa4d436ba285d4a.html",
+      "consultado": "2026-12-04T21:54:02Z",
+      "sha256": "1026b9dfb99828ae61ec7926204ca1c2aa93de9f98b849439fa4d436ba285d4a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558689&Seguimiento=4549524"
+    }
+  ],
+  "tramites": {
+    "4558689": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 03/05/2023",
+  "votaciones": [
+    "sil-4558689-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558689",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

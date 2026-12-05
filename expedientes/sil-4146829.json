@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3996209",
+      "denominacion": "De decreto por el que se declara el 20 de mayo de cada año como el -Día Nacional del Psicólogo-.",
+      "estatus": "Publicado en DOF 23/11/2022",
+      "fecha": "2020-02-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_3996209_20200211_1581010667.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4144367",
+      "denominacion": "Por el que se declara el día 20 de mayo de cada año como el -Día de la Psicología-.",
+      "estatus": "Publicado en DOF 23/11/2022",
+      "fecha": "2021-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4144367_20210302_1614706305.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4150548",
+      "denominacion": "Con proyecto de decreto que declara el día 20 de mayo de cada año como el -Día de la Psicología-.",
+      "estatus": "Publicado en DOF 23/11/2022",
+      "fecha": "2021-03-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/03/asun_4150548_20210310_1615388900.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4348185",
+      "denominacion": "Con proyecto de decreto que declara el día 20 de mayo de cada año, como el -Día de la Psicología-.",
+      "estatus": "Publicado en DOF 23/11/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4348185_20220405_1649172897.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4411956",
+      "denominacion": "Con proyecto de decreto por el que declara el día 20 de mayo de cada año, como el -Día de la Psicología-.",
+      "estatus": "Publicado en DOF 23/11/2022",
+      "fecha": "2022-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4411956_20221012_1663101421.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el día 20 de mayo de cada año, como el -Día de la Psicología-.",
+  "id": "sil-4146829",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-11-23",
+  "seguimiento": "4146829",
+  "sources": [
+    {
+      "archivo": "fuentes/88/88fee2f03ecf067dbecc7c18818ef468037c4db88d451a03b773f71e89fa9832.html",
+      "consultado": "2026-12-04T07:52:08Z",
+      "sha256": "88fee2f03ecf067dbecc7c18818ef468037c4db88d451a03b773f71e89fa9832",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4146829&Asunto=4411956"
+    },
+    {
+      "archivo": "fuentes/6a/6afe5545c4fa93ff66df4d188ca5221d236766a6056e13494e8099f23068e92a.html",
+      "consultado": "2026-12-04T07:52:14Z",
+      "sha256": "6afe5545c4fa93ff66df4d188ca5221d236766a6056e13494e8099f23068e92a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4411956&Seguimiento=4146829"
+    }
+  ],
+  "tramites": {
+    "4411956": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 69
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 69 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 23/11/2022",
+  "votaciones": [
+    "sil-4411956-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4411956",
+      "camara": "senado",
+      "fecha": "2022-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

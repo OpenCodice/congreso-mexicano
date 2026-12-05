@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4086053",
+      "denominacion": "Que reforma diversas disposiciones del Código Federal de Procedimientos Civiles en virtud de la autonomía de la Fiscalía General de la República.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2020-10-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4086053_20201007_1602023730.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4540217",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones del Código Federal de Procedimientos Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4540217_20230412_1681311054.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598071",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones del Código Federal de Procedimientos Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598071_20230912_1681311061.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4603184",
+      "denominacion": "Que reforma diversas disposiciones del Código Federal de Procedimientos Civiles en materia de actualización de la denominación de Procuraduría General de la República por el de Fiscalía General de la República.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603184_20230919_1695144944.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversas disposiciones del Código Federal de Procedimientos Civiles.",
+  "id": "sil-4541938",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4541938",
+  "sources": [
+    {
+      "archivo": "fuentes/31/31c04851954e7a608087ecb515da3bc7d7ef8ea6b82fe08a1575f2a6b292c204.html",
+      "consultado": "2026-12-04T21:48:14Z",
+      "sha256": "31c04851954e7a608087ecb515da3bc7d7ef8ea6b82fe08a1575f2a6b292c204",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4541938&Asunto=4598071"
+    },
+    {
+      "archivo": "fuentes/c1/c1765f3da656474aa1e0c38e818d14389a031a4fdf64dea60152a93a6ef8f7d8.html",
+      "consultado": "2026-12-04T21:48:20Z",
+      "sha256": "c1765f3da656474aa1e0c38e818d14389a031a4fdf64dea60152a93a6ef8f7d8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598071&Seguimiento=4541938"
+    }
+  ],
+  "tramites": {
+    "4598071": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 19/09/2023",
+  "votaciones": [
+    "sil-4598071-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598071",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

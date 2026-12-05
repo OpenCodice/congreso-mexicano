@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4562204",
+      "denominacion": "Que reforma los artículos 7°, 12 y 17 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4562204_20230426_1679607397.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4698481",
+      "denominacion": "Que reforma los artículos 7o., 12, 17, 18 Bis, 25, 25 Bis y 26 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4698481_20240208_1707410652.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4703614",
+      "denominacion": "Que reforma los artículos 7o., 12, 17, 18 Bis, 25, 25 Bis y 26 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (involucrar a las mujeres en la integración y toma de decisiones de los órganos directivos del Infonavit).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703614_20240214_1708026753.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703848",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 7o., 12, 17, 18 Bis, 25, 25 Bis y 26 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (involucrar a las mujeres en la integración y toma de decisiones de los órganos directivos del Infonavit).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703848_20240220_1708441701.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 7o., 12, 17, 18 Bis, 25, 25 Bis y 26 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores (involucrar a las mujeres en la integración y toma de decisiones de los órganos directivos del Infonavit).",
+  "id": "sil-4700200",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4700200",
+  "sources": [
+    {
+      "archivo": "fuentes/1d/1d2b47b8e9cb79b90c32622cf11937458bd8243161e08e1ad6d1125b4ba46f1c.html",
+      "consultado": "2026-12-03T21:49:02Z",
+      "sha256": "1d2b47b8e9cb79b90c32622cf11937458bd8243161e08e1ad6d1125b4ba46f1c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4700200&Asunto=4703614"
+    },
+    {
+      "archivo": "fuentes/81/81b4061344b21cb155dd0c21b026c1750e24fb228c42a33fe75e878414458205.html",
+      "consultado": "2026-12-03T21:49:08Z",
+      "sha256": "81b4061344b21cb155dd0c21b026c1750e24fb228c42a33fe75e878414458205",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4703614&Seguimiento=4700200"
+    }
+  ],
+  "tramites": {
+    "4703614": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 433
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 433 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4703614-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4703614",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

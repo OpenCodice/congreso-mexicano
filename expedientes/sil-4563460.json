@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4414448",
+      "denominacion": "Que reforma y adiciona diversos artículos de la Ley General de Bibliotecas.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4414448_20221018_1666109041.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558518",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Bibliotecas (en materia de accesibilidad para personas con discapacidad).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558518_20230425_1682437869.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4628054",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Bibliotecas (en materia de accesibilidad para personas con discapacidad).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628054_20231016_1682438028.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4637995",
+      "denominacion": "Que reforma y adiciona la Ley General de Bibliotecas, en materia de accesibilidad para personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637995_20231025_1698253443.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Bibliotecas (en materia de accesibilidad para personas con discapacidad).",
+  "id": "sil-4563460",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4563460",
+  "sources": [
+    {
+      "archivo": "fuentes/07/079448d4a2a7df59c8b0d3044d9097ede0c4d1388de096d5460e153002b4c2b4.html",
+      "consultado": "2026-12-04T21:08:38Z",
+      "sha256": "079448d4a2a7df59c8b0d3044d9097ede0c4d1388de096d5460e153002b4c2b4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563460&Asunto=4628054"
+    },
+    {
+      "archivo": "fuentes/f1/f16358f3c3b807a15d87d48eed3cedae620daad5dd5f4e25bb56afcbd7f3378e.html",
+      "consultado": "2026-12-04T21:08:44Z",
+      "sha256": "f16358f3c3b807a15d87d48eed3cedae620daad5dd5f4e25bb56afcbd7f3378e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4628054&Seguimiento=4563460"
+    }
+  ],
+  "tramites": {
+    "4628054": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 17 de octubre de 2023. A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 25/10/2023",
+  "votaciones": [
+    "sil-4628054-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4628054",
+      "camara": "senado",
+      "fecha": "2023-10-17",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

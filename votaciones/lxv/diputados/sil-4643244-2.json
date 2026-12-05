@@ -1,0 +1,41 @@
+{
+  "asunto": "4643244",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 291
+    },
+    {
+      "option": "no",
+      "value": 106
+    },
+    {
+      "option": "abstain",
+      "value": 13
+    }
+  ],
+  "expediente_id": "sil-4643207",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4643244-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de objeción de conciencia.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 291 En contra: 106 Abstenciones 13"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/48/48e5da9da3f6d4c7cbf553eb0d032ad0524ea0ec6d9e3c1857bb46bde3429d7e.html",
+      "consultado": "2026-12-04T22:39:43Z",
+      "sha256": "48e5da9da3f6d4c7cbf553eb0d032ad0524ea0ec6d9e3c1857bb46bde3429d7e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4643244"
+    }
+  ],
+  "start_date": "2023-10-31",
+  "votes": [],
+  "votos_publicados": false
+}

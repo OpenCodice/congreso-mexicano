@@ -1,0 +1,41 @@
+{
+  "asunto": "4535819",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 438
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4533626",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4535819-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Reforma Constitucional",
+    "denominacion": "Que reforma la fracción II del artículo 55 y el artículo 91 de la Constitución Política de los Estados Unidos Mexicanos en materia de edad mínima para ocupar un cargo público.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados por mayoría calificada. A Favor: 438 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/b5/b50405055a410c480be51aa75b101aec855f92a4c415fa2876f09bde9cf35a2b.html",
+      "consultado": "2026-12-04T01:47:02Z",
+      "sha256": "b50405055a410c480be51aa75b101aec855f92a4c415fa2876f09bde9cf35a2b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4535819"
+    }
+  ],
+  "start_date": "2023-04-11",
+  "votes": [],
+  "votos_publicados": false
+}

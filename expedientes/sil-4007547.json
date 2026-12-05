@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "3871417",
+      "denominacion": "Que declara el día 07 de marzo de cada año como el -Día Nacional del Huipil-.",
+      "estatus": "Publicado en DOF 21/02/2022",
+      "fecha": "2019-04-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3871417_20190429_1553108446.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4005963",
+      "denominacion": "Por el que declara el 07 de marzo de cada año como el -Día Nacional del Huipil-.",
+      "estatus": "Publicado en DOF 21/02/2022",
+      "fecha": "2020-02-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4005963_20200225_1582647916.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4008635",
+      "denominacion": "Con proyecto de decreto por el que el Honorable Congreso de la Unión declara el 7 de marzo de cada año, como el -Día Nacional del Huipil-.",
+      "estatus": "Publicado en DOF 21/02/2022",
+      "fecha": "2020-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/02/asun_4008635_20200227_1582815544.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4282868",
+      "denominacion": "Con proyecto de decreto que declara el 7 de marzo de cada año, como el -Día Nacional del Huipil-.",
+      "estatus": "Publicado en DOF 21/02/2022",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4282868_20211207_1638453487.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4290667",
+      "denominacion": "Con proyecto de decreto que declara el 7 de marzo de cada año, como el -Día Nacional del Huipil-.",
+      "estatus": "Publicado en DOF 21/02/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4290667_20211215_1638453490.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-12-15"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-02-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 7 de marzo de cada año, como el -Día Nacional del Huipil-.",
+  "id": "sil-4007547",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-02-21",
+  "seguimiento": "4007547",
+  "sources": [
+    {
+      "archivo": "fuentes/e5/e5803bc6258181ce0545235234f62d644daf4763d5f18287a09c5833034da348.html",
+      "consultado": "2026-12-04T06:58:26Z",
+      "sha256": "e5803bc6258181ce0545235234f62d644daf4763d5f18287a09c5833034da348",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4007547&Asunto=4290667"
+    },
+    {
+      "archivo": "fuentes/4d/4d2599d1dc95f7211bb7dc37d693c6eca617b479e234d50f33bd1fbb2912f75e.html",
+      "consultado": "2026-12-04T06:58:32Z",
+      "sha256": "4d2599d1dc95f7211bb7dc37d693c6eca617b479e234d50f33bd1fbb2912f75e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4290667&Seguimiento=4007547"
+    }
+  ],
+  "tramites": {
+    "4290667": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 94
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 94 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 21/02/2022",
+  "votaciones": [
+    "sil-4290667-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4290667",
+      "camara": "senado",
+      "fecha": "2021-12-15",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

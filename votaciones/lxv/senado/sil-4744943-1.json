@@ -1,0 +1,41 @@
+{
+  "asunto": "4744943",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 30
+    },
+    {
+      "option": "no",
+      "value": 63
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4746395",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4744943-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que adiciona un artículo 9 a la Ley de Amnistía (otorgamiento de amnistía de manera directa).",
+    "text": "Se rechazó poner a discusión la propuesta de moción suspensiva al dictamen, formulada por el grupo parlamentario del PAN y presentada por el Sen. Julen Rementería Del Puerto (PAN). A Favor: 30 En contra: 63 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/a7/a72e05d587af3d0248f13ca5cb765fb39f074ded94e6d13deea577b5e453c682.html",
+      "consultado": "2026-12-03T23:39:38Z",
+      "sha256": "a72e05d587af3d0248f13ca5cb765fb39f074ded94e6d13deea577b5e453c682",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4744943"
+    }
+  ],
+  "start_date": "2024-04-17",
+  "votes": [],
+  "votos_publicados": false
+}

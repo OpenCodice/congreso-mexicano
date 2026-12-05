@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4051142",
+      "denominacion": "Que reforma el artículo 10 del Reglamento de Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2020-07-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/07/asun_4051142_20200708_1593707792.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558602",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 10 del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558602_20230425_1682438232.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598111",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 10 del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 22/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598111_20230912_1682438236.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-09-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 10 del Reglamento del Senado de la República.",
+  "id": "sil-4563037",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-09-22",
+  "seguimiento": "4563037",
+  "sources": [
+    {
+      "archivo": "fuentes/df/df6b850e4962a9e2a3ee8674e4b7a33927bf2a9ee48e2e441905ca6e4f32145d.html",
+      "consultado": "2026-12-04T20:48:13Z",
+      "sha256": "df6b850e4962a9e2a3ee8674e4b7a33927bf2a9ee48e2e441905ca6e4f32145d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4563037&Asunto=4598111"
+    },
+    {
+      "archivo": "fuentes/a4/a4da3b627412285c9fa395debeec1f2836de3d42b8d209073a81fb348645772d.html",
+      "consultado": "2026-12-04T20:48:19Z",
+      "sha256": "a4da3b627412285c9fa395debeec1f2836de3d42b8d209073a81fb348645772d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598111&Seguimiento=4563037"
+    }
+  ],
+  "tramites": {
+    "4598111": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/09/2023",
+  "votaciones": [
+    "sil-4598111-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598111",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

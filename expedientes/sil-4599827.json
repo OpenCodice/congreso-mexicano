@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4562084",
+      "denominacion": "Que reforma el artículo 45 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4562084_20230426_1679531001.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4597255",
+      "denominacion": "Que reforma la fracción XIV al artículo 45 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de protocolos para la prevención, atención, sanción y erradicación de todas formas de violencia contra las mujeres).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597255_20230912_1694530323.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4622631",
+      "denominacion": "Que reforma la fracción XIV al artículo 45 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de protocolos para la prevención, atención, sanción y erradicación de todas formas de violencia contra las mujeres).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4622631_20231010_1696966394.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4628563",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 45 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia en materia de protocolos para la prevención, atención, sanción y erradicación de todas formas de violencia contra las mujeres.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628563_20231017_1697550847.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Que reforma la fracción XIV al artículo 45 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de protocolos para la prevención, atención, sanción y erradicación de todas formas de violencia contra las mujeres).",
+  "id": "sil-4599827",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4599827",
+  "sources": [
+    {
+      "archivo": "fuentes/09/09aae7fe5b3c28b45bec5771cdc087909b39c76699d64f3cb877e5ea30ba3baf.html",
+      "consultado": "2026-12-04T22:25:32Z",
+      "sha256": "09aae7fe5b3c28b45bec5771cdc087909b39c76699d64f3cb877e5ea30ba3baf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4599827&Asunto=4622631"
+    },
+    {
+      "archivo": "fuentes/66/669dfe0a51147974f0731feaa2e4daae53584db3955f92a70e72490e54cb98d3.html",
+      "consultado": "2026-12-04T22:25:38Z",
+      "sha256": "669dfe0a51147974f0731feaa2e4daae53584db3955f92a70e72490e54cb98d3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4622631&Seguimiento=4599827"
+    }
+  ],
+  "tramites": {
+    "4622631": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 427
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 427 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4622631-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4622631",
+      "camara": "diputados",
+      "fecha": "2023-10-10",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

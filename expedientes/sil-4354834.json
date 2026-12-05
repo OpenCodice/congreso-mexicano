@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4181017",
+      "denominacion": "Que declara conmemorativo el 4 de junio de cada año como -Día de la rebelión de Valladolid, denominada primera chispa de la Revolución Mexicana-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4181017_20210429_1619536600.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353746",
+      "denominacion": "Con proyecto de decreto que declara conmemorativo el 4 de junio de cada año, como -Día de la Rebelión de Valladolid-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353746_20220419_1650385030.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4409099",
+      "denominacion": "Con proyecto de decreto por el que declara conmemorativo el 4 de junio de cada año, como -Día de la Rebelión de Valladolid-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409099_20221011_1663099863.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4415562",
+      "denominacion": "Que declara el 4 de junio de cada año como el -Día de la Rebelión de Valladolid-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415562_20221018_1666142654.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara conmemorativo el 4 de junio de cada año, como -Día de la Rebelión de Valladolid-.",
+  "id": "sil-4354834",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4354834",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d172a906d01116a0b70e2de55b6dad74c5cbffa48f3cfaba2413911b8b5f608.html",
+      "consultado": "2026-12-04T17:58:26Z",
+      "sha256": "3d172a906d01116a0b70e2de55b6dad74c5cbffa48f3cfaba2413911b8b5f608",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354834&Asunto=4409099"
+    },
+    {
+      "archivo": "fuentes/23/237073c31efa38f27df0e808847300f80179f7a8170cf947f4adf75f29aa15e3.html",
+      "consultado": "2026-12-04T17:58:32Z",
+      "sha256": "237073c31efa38f27df0e808847300f80179f7a8170cf947f4adf75f29aa15e3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4409099&Seguimiento=4354834"
+    }
+  ],
+  "tramites": {
+    "4409099": [
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2022",
+  "votaciones": [
+    "sil-4409099-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4409099",
+      "camara": "senado",
+      "fecha": "2022-10-11",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

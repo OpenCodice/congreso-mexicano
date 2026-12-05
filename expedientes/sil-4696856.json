@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4579630",
+      "denominacion": "Que declara a partir del 19 de septiembre de cada año, como -Semana Nacional del Voluntariado Juvenil-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-06-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/06/asun_4579630_20230621_1687364677.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4696193",
+      "denominacion": "Con proyecto de decreto que declara a partir del 19 de septiembre de cada año, como el -Semana Nacional del Voluntariado Juvenil-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696193_20240201_1706811397.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4708262",
+      "denominacion": "Con proyecto de decreto que declara a partir del 19 de septiembre de cada año, como el -Semana Nacional del Voluntariado Juvenil-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708262_20240226_1706811404.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718681",
+      "denominacion": "Que declara a partir del 19 de septiembre de cada año como -Semana Nacional del Voluntariado Juvenil-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718681_20240312_1710264951.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara a partir del 19 de septiembre de cada año, como el -Semana Nacional del Voluntariado Juvenil-.",
+  "id": "sil-4696856",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4696856",
+  "sources": [
+    {
+      "archivo": "fuentes/b2/b2d9be553bbd496f3ad682d7f43a1e8c71e7e9c2ba9842333703a5a326f8b042.html",
+      "consultado": "2026-12-04T23:50:26Z",
+      "sha256": "b2d9be553bbd496f3ad682d7f43a1e8c71e7e9c2ba9842333703a5a326f8b042",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4696856&Asunto=4708262"
+    },
+    {
+      "archivo": "fuentes/58/58fc3885b5f858bc909b416f368c356b3a619101b8c0d403b7cdb5733e44b1df.html",
+      "consultado": "2026-12-04T23:50:32Z",
+      "sha256": "58fc3885b5f858bc909b416f368c356b3a619101b8c0d403b7cdb5733e44b1df",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4708262&Seguimiento=4696856"
+    }
+  ],
+  "tramites": {
+    "4708262": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4708262-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4708262",
+      "camara": "senado",
+      "fecha": "2024-02-27",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

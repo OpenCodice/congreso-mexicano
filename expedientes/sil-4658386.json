@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4500483",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General de Salud, en materia de perspectiva de género en la prevención, tratamiento y rehabilitación de adicciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4500483_20230228_1677619958.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4509736",
+      "denominacion": "Que reforma el artículo 73 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-03-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4509736_20230309_1677181572.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655358",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de incluir la perspectiva de género en la prevención, tratamiento y rehabilitación de las adicciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655358_20231115_1700064087.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4663126",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de perspectiva de género en la prevención, tratamiento y rehabilitación de adicciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4663126_20231123_1700761955.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4665424",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de perspectiva de género en la prevención, tratamiento y rehabilitación de adicciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665424_20231128_1701180742.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de perspectiva de género en la prevención, tratamiento y rehabilitación de adicciones.",
+  "id": "sil-4658386",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658386",
+  "sources": [
+    {
+      "archivo": "fuentes/22/220197edbce42a69ea83c80e4ee57394c04f6c0fb4d8f18be8998d3a616fbf9c.html",
+      "consultado": "2026-12-04T22:54:38Z",
+      "sha256": "220197edbce42a69ea83c80e4ee57394c04f6c0fb4d8f18be8998d3a616fbf9c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658386&Asunto=4663126"
+    },
+    {
+      "archivo": "fuentes/bd/bd97069a68da08caf553188fe96c47222bc65a6437269edb41e30cfe15d62039.html",
+      "consultado": "2026-12-04T22:54:44Z",
+      "sha256": "bd97069a68da08caf553188fe96c47222bc65a6437269edb41e30cfe15d62039",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4663126&Seguimiento=4658386"
+    }
+  ],
+  "tramites": {
+    "4663126": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 435
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 435 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4663126-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4663126",
+      "camara": "diputados",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

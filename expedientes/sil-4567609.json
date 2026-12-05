@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4488343",
+      "denominacion": "Que propone la inscripción en letras doradas de la leyenda -Francisco González Bocanegra, creador de la letra del Himno Nacional- en el Muro de Honor del Salón de Sesiones del Senado de la República.",
+      "estatus": "Publicado en DOF 23/10/2023",
+      "fecha": "2023-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4488343_20230209_1675956654.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4564993",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -Francisco González Bocanegra, autor de la letra del Himno Nacional-.",
+      "estatus": "Publicado en DOF 23/10/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4564993_20230427_1682608954.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4628071",
+      "denominacion": "Con proyecto de decreto por el que inscribe en el Muro de Honor del Senado de la República la leyenda -Francisco González Bocanegra, autor de la letra del Himno Nacional-.",
+      "estatus": "Publicado en DOF 23/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628071_20231016_1682608967.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-10-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que inscribe en el Muro de Honor del Senado de la República la leyenda -Francisco González Bocanegra, autor de la letra del Himno Nacional-.",
+  "id": "sil-4567609",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-10-23",
+  "seguimiento": "4567609",
+  "sources": [
+    {
+      "archivo": "fuentes/9b/9b2f50bef8aacdb6eb32b8c0e7cf30de4b96c725b83067a62117bddc2149e5fa.html",
+      "consultado": "2026-12-04T21:24:43Z",
+      "sha256": "9b2f50bef8aacdb6eb32b8c0e7cf30de4b96c725b83067a62117bddc2149e5fa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567609&Asunto=4628071"
+    },
+    {
+      "archivo": "fuentes/e1/e140970cd574a1fd1f7d0b0b3cba88915401ab8c9591820811cc827083312a74.html",
+      "consultado": "2026-12-04T21:25:02Z",
+      "sha256": "e140970cd574a1fd1f7d0b0b3cba88915401ab8c9591820811cc827083312a74",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4628071&Seguimiento=4567609"
+    }
+  ],
+  "tramites": {
+    "4628071": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 75
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 17 de octubre de 2023. A Favor: 75 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 23/10/2023",
+  "votaciones": [
+    "sil-4628071-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4628071",
+      "camara": "senado",
+      "fecha": "2023-10-17",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura."
+    }
+  ]
+}

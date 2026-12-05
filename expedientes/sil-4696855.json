@@ -1,0 +1,128 @@
+{
+  "asuntos": [
+    {
+      "clave": "4422903",
+      "denominacion": "Declara el -Día Nacional de la Mujer Futbolista-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2022-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4422903_20221025_1666195498.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4696189",
+      "denominacion": "Con proyecto de decreto que declara el día 15 de agosto de cada año, como el -Día Nacional de la Mujer Futbolista-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696189_20240201_1706811381.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4708258",
+      "denominacion": "Con proyecto de decreto que declara el día 15 de agosto de cada año, como el -Día Nacional de la Mujer Futbolista-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4708258_20240226_1706811388.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4717526",
+      "denominacion": "Que declara el 15 de agosto de cada año como -Día Nacional de la Mujer Futbolista-.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4717526_20240312_1710264821.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el día 15 de agosto de cada año, como el -Día Nacional de la Mujer Futbolista-.",
+  "id": "sil-4696855",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4696855",
+  "sources": [
+    {
+      "archivo": "fuentes/0a/0a500b6e059d18b97619fe4e4b1e572acc816885a7d8c137dd23b62730645978.html",
+      "consultado": "2026-12-04T23:49:44Z",
+      "sha256": "0a500b6e059d18b97619fe4e4b1e572acc816885a7d8c137dd23b62730645978",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4696855&Asunto=4708258"
+    },
+    {
+      "archivo": "fuentes/5e/5e084ad2ad3db14a31517922f3a3f4c58d814dc09fb64702e45a3c5d61326ba8.html",
+      "consultado": "2026-12-04T23:50:02Z",
+      "sha256": "5e084ad2ad3db14a31517922f3a3f4c58d814dc09fb64702e45a3c5d61326ba8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4708258&Seguimiento=4696855"
+    }
+  ],
+  "tramites": {
+    "4708258": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado votar de manera conjunta los cuatro dictámenes declaratorios de las comisiones Unidas de Juventud y Deporte; y, de Estudios Legislativos, Primera.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4708258-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4708258",
+      "camara": "senado",
+      "fecha": "2024-02-27",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    },
+    {
+      "asunto": "4708258",
+      "camara": "senado",
+      "fecha": "2024-02-27",
+      "result": "pass",
+      "texto": "Aprobado votar de manera conjunta los cuatro dictámenes declaratorios de las comisiones Unidas de Juventud y Deporte; y, de Estudios Legislativos, Primera."
+    }
+  ]
+}

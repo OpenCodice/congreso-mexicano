@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4660286",
+      "denominacion": "Que reforma el artículo 41 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4660286_20231122_1697606911.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4721781",
+      "denominacion": "Que reforma la fracción VI del artículo 41 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de difusión y promoción de los derechos de las mujeres indígenas, afromexicanas y de otros grupos étnicos diferenciados).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4721781_20240320_1710962194.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4731146",
+      "denominacion": "Que reforma la fracción VI del artículo 41 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de difusión y promoción de los derechos de las mujeres indígenas, afromexicanas y de otros grupos étnicos diferenciados).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-04-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4731146_20240403_1712165903.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4736292",
+      "denominacion": "Con proyecto de decreto que reforma la fracción VI del artículo 41 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de difusión y promoción de los derechos de las mujeres indígenas, afromexicanas y de otros grupos étnicos diferenciados).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4736292_20240409_1712669337.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-03"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-09"
+    }
+  ],
+  "denominacion": "Que reforma la fracción VI del artículo 41 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (en materia de difusión y promoción de los derechos de las mujeres indígenas, afromexicanas y de otros grupos étnicos diferenciados).",
+  "id": "sil-4724008",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4724008",
+  "sources": [
+    {
+      "archivo": "fuentes/0c/0c8f905631006ef053204ac04d18a977760c4b6e37a21751ef6f4989bb068044.html",
+      "consultado": "2026-12-03T23:17:38Z",
+      "sha256": "0c8f905631006ef053204ac04d18a977760c4b6e37a21751ef6f4989bb068044",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4724008&Asunto=4731146"
+    },
+    {
+      "archivo": "fuentes/3a/3ae0357aef7f3ef33caf181138e1bb5bd03c96f8c2ad7c418dc94aacaeb2bf07.html",
+      "consultado": "2026-12-03T23:17:44Z",
+      "sha256": "3ae0357aef7f3ef33caf181138e1bb5bd03c96f8c2ad7c418dc94aacaeb2bf07",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4731146&Seguimiento=4724008"
+    }
+  ],
+  "tramites": {
+    "4731146": [
+      {
+        "texto": "Aprobado para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 451
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 451 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/04/2024",
+  "votaciones": [
+    "sil-4731146-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4731146",
+      "camara": "diputados",
+      "fecha": "2024-04-03",
+      "result": "pass",
+      "texto": "Aprobado para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

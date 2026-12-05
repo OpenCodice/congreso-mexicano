@@ -1,0 +1,41 @@
+{
+  "asunto": "4553463",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 322
+    },
+    {
+      "option": "no",
+      "value": 144
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4550658",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4553463-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de créditos de vivienda.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 322 En contra: 144 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/91/91cfdfb55356d00ef5c1b2fe2cc9f2d7c9b3eeaa39a45362dcdf0f006725eac3.html",
+      "consultado": "2026-12-04T20:46:14Z",
+      "sha256": "91cfdfb55356d00ef5c1b2fe2cc9f2d7c9b3eeaa39a45362dcdf0f006725eac3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4553463"
+    }
+  ],
+  "start_date": "2023-04-24",
+  "votes": [],
+  "votos_publicados": false
+}

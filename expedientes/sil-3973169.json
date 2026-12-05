@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3871751",
+      "denominacion": "Que reforma el artículo 12 de la Ley Federal de las Entidades Paraestatales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2019-04-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3871751_20190429_1554997291.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3971680",
+      "denominacion": "Por el que se adiciona un segundo párrafo al artículo 12 de la Ley Federal de las Entidades Paraestatales (en materia de máxima publicidad de la relación de las entidades paraestatales que forman la APF).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2019-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3971680_20191128_1574953558.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3973716",
+      "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 12 de la Ley Federal de las Entidades Paraestatales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2019-12-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3973716_20191203_1575395347.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4453781",
+      "denominacion": "Con proyecto de decreto por el adiciona un segundo párrafo al artículo 12 de la Ley Federal de las Entidades Paraestatales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4453781_20221129_1669745278.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4459139",
+      "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 12 de la Ley Federal de Entidades Paraestatales.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4459139_20221206_1670349978.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-01-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un segundo párrafo al artículo 12 de la Ley Federal de Entidades Paraestatales.",
+  "id": "sil-3973169",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-01-19",
+  "seguimiento": "3973169",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3ca6e7458168ab8ee38d420810ddb58e7422d504549db1082c2789e1e9bf9f52.html",
+      "consultado": "2026-12-04T06:54:08Z",
+      "sha256": "3ca6e7458168ab8ee38d420810ddb58e7422d504549db1082c2789e1e9bf9f52",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3973169&Asunto=4459139"
+    },
+    {
+      "archivo": "fuentes/c5/c5059fcea31355a842b09fb9b9024b12a08a9f28e8df86e2eaf061208cc76caf.html",
+      "consultado": "2026-12-04T06:54:14Z",
+      "sha256": "c5059fcea31355a842b09fb9b9024b12a08a9f28e8df86e2eaf061208cc76caf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4459139&Seguimiento=3973169"
+    }
+  ],
+  "tramites": {
+    "4459139": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/01/2023",
+  "votaciones": [
+    "sil-4459139-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4459139",
+      "camara": "senado",
+      "fecha": "2022-12-06",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

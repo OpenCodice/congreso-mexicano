@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4363325",
+      "denominacion": "De la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2021 (*).",
+      "estatus": "Publicado en DOF 19/12/2023",
+      "fecha": "2022-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4363325_20220428_1651522899.pdf",
+      "tipo": "Informe"
+    },
+    {
+      "clave": "4680659",
+      "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal, correspondiente al Ejercicio Fiscal 2021.",
+      "estatus": "Publicado en DOF 19/12/2023",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4680659_20231212_1704829761.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4684574",
+      "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal, correspondiente al Ejercicio Fiscal 2021.",
+      "estatus": "Publicado en DOF 19/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684574_20231213_1701881616.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-19"
+    }
+  ],
+  "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal, correspondiente al Ejercicio Fiscal 2021.",
+  "id": "sil-4681323",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-19",
+  "seguimiento": "4681323",
+  "sources": [
+    {
+      "archivo": "fuentes/81/8172ab3f62c209562de799ed4ac1ee3a7f6721aa038dcb7bbe6c0ba7eb964bf6.html",
+      "consultado": "2026-12-04T23:48:02Z",
+      "sha256": "8172ab3f62c209562de799ed4ac1ee3a7f6721aa038dcb7bbe6c0ba7eb964bf6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4681323&Asunto=4684574"
+    },
+    {
+      "archivo": "fuentes/ad/ad7b9650360d58626f5be541c92a123837d30a2fa33f60772624c85a2b4135f5.html",
+      "consultado": "2026-12-04T23:48:08Z",
+      "sha256": "ad7b9650360d58626f5be541c92a123837d30a2fa33f60772624c85a2b4135f5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4684574&Seguimiento=4681323"
+    }
+  ],
+  "tramites": {
+    "4684574": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 197,
+          "yes": 243
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 243 En contra: 197 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      },
+      {
+        "texto": "a la Auditoría Superior de la Federación.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/12/2023",
+  "votaciones": [
+    "sil-4684574-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4684574",
+      "camara": "diputados",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "asunto": null,
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 65
+    },
+    {
+      "option": "no",
+      "value": 6
+    },
+    {
+      "option": "abstain",
+      "value": 2
+    },
+    {
+      "option": "absent",
+      "value": 0
+    }
+  ],
+  "expediente_id": null,
+  "fecha_fuente": "fecha de la sesión en el sitio del Senado",
+  "id": "senado-4707",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "denominacion": "Acuerdo de la Junta de Coordinación Política por el que se designa a las Senadoras y Senadores que integrarán la Comisión Permanente del H. Congreso de la Unión, correspondiente al Segundo Receso del Tercer Año de Ejercicio de la LXV Legislatura.",
+    "text": null
+  },
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/6e/6ef255216bdfedccb462b0e57b7cc2a1707cdcaff17a280774410cfc2593e11d.html",
+      "consultado": "2026-11-28T08:24:04Z",
+      "sha256": "6ef255216bdfedccb462b0e57b7cc2a1707cdcaff17a280774410cfc2593e11d",
+      "url": "https://www.senado.gob.mx/66/votacion/4707"
+    },
+    {
+      "archivo": "fuentes/07/0791ad92ef382cb23cc9e2adaf398de83fffee8ad13755af7e31f4f32027efa3.html",
+      "consultado": "2026-11-28T08:23:26Z",
+      "sha256": "0791ad92ef382cb23cc9e2adaf398de83fffee8ad13755af7e31f4f32027efa3",
+      "url": "https://www.senado.gob.mx/66/app/votaciones/functions/viewTableVot.php?action=ajax&cell=1&order=DESC&votacion=4707&q="
+    }
+  ],
+  "start_date": "2024-04-25",
+  "votes": [
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225013",
+      "option": "yes",
+      "senado_id": "1064",
+      "voter_id": "rocio-adriana-abreu-artinano"
+    },
+    {
+      "group_id": "partido-pes",
+      "grupo_fuente": "PES",
+      "mandato_id": "sil-9225309",
+      "option": "yes",
+      "senado_id": "1285",
+      "voter_id": "katya-elizabeth-avila-vazquez"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9226979",
+      "option": "yes",
+      "senado_id": "1292",
+      "voter_id": "claudia-esther-balderas-espinoza"
+    },
+    {
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9224916",
+      "option": "yes",
+      "senado_id": "1261",
+      "voter_id": "laura-irais-ballesteros-mancilla"
+    },
+    {
+      "group_id": "partido-pvem",
+      "grupo_fuente": "PVEM",
+      "mandato_id": "sil-9226971",
+      "option": "yes",
+      "senado_id": "1093",
+      "voter_id": "gabriela-benavides-cobos"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224931",
+      "option": "yes",
+      "senado_id": "1101",
+      "voter_id": "jose-erandi-bermudez-mendez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225091",
+      "option": "yes",
+      "senado_id": "1215",
+      "voter_id": "veronica-noemi-camino-farjat"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225117",
+      "option": "yes",
+      "senado_id": "1071",
+      "voter_id": "bertha-alicia-caraveo-camarena"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9224933",
+      "option": "yes",
+      "senado_id": "1119",
+      "voter_id": "jose-clemente-castaneda-hoeflich"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9227149",
+      "option": "yes",
+      "senado_id": "1197",
+      "voter_id": "maria-guadalupe-covarrubias-cervantes"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225122",
+      "option": "yes",
+      "senado_id": "1076",
+      "voter_id": "cesar-arnulfo-cravioto-romero"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9225175",
+      "option": "yes",
+      "senado_id": "1157",
+      "voter_id": "nancy-de-la-sierra-aramburo"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9225285",
+      "option": "yes",
+      "senado_id": "1272",
+      "voter_id": "dante-alfonso-delgado-rannauro"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225185",
+      "option": "yes",
+      "senado_id": "1177",
+      "voter_id": "primo-dothe-mata"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225190",
+      "option": "yes",
+      "senado_id": "1180",
+      "voter_id": "raul-de-jesus-elenes-angulo"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9224925",
+      "option": "yes",
+      "senado_id": "1099",
+      "voter_id": "jose-ramon-enriquez-herrera"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225197",
+      "option": "yes",
+      "senado_id": "1191",
+      "voter_id": "monica-fernandez-balboa"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225126",
+      "option": "yes",
+      "senado_id": "1084",
+      "voter_id": "reyes-flores-hurtado"
+    },
+    {
+      "group_id": "partido-pvem",
+      "grupo_fuente": "PVEM",
+      "mandato_id": "sil-9224974",
+      "option": "yes",
+      "senado_id": "1174",
+      "voter_id": "maria-graciela-gaitan-diaz"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9227171",
+      "option": "yes",
+      "senado_id": "1290",
+      "voter_id": "gabriel-garcia-hernandez"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9226973",
+      "option": "yes",
+      "senado_id": "1039",
+      "voter_id": "angel-garcia-yanez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225172",
+      "option": "yes",
+      "senado_id": "1150",
+      "voter_id": "adolfo-gomez-hernandez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9226968",
+      "option": "yes",
+      "senado_id": "1112",
+      "voter_id": "maria-merced-gonzalez-gonzalez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9224986",
+      "option": "yes",
+      "senado_id": "1206",
+      "voter_id": "maura-hernandez-fernandez"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225123",
+      "option": "yes",
+      "senado_id": "1079",
+      "voter_id": "minerva-citlalli-hernandez-mora"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9228105",
+      "option": "yes",
+      "senado_id": "1480",
+      "voter_id": "omar-holguin-franco"
+    },
+    {
+      "group_id": "partido-pvem",
+      "grupo_fuente": "PVEM",
+      "mandato_id": "sil-9225290",
+      "option": "yes",
+      "senado_id": "1267",
+      "voter_id": "alejandra-lagunes-soto-ruiz"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224896",
+      "option": "yes",
+      "senado_id": "1043",
+      "voter_id": "juan-francisco-larios-esparza"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225103",
+      "option": "yes",
+      "senado_id": "1050",
+      "voter_id": "alejandra-del-carmen-leon-gastelum"
+    },
+    {
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9224936",
+      "option": "yes",
+      "senado_id": "1120",
+      "voter_id": "ruth-alejandra-lopez-hernandez"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9225233",
+      "option": "yes",
+      "senado_id": "1246",
+      "voter_id": "kenia-lopez-rabadan"
+    },
+    {
+      "group_id": "partido-pes",
+      "grupo_fuente": "PES",
+      "mandato_id": "sil-9225142",
+      "option": "yes",
+      "senado_id": "1108",
+      "voter_id": "saul-lopez-sollano"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9225025",
+      "option": "yes",
+      "senado_id": "1087",
+      "voter_id": "veronica-martinez-garcia"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224969",
+      "option": "yes",
+      "senado_id": "1171",
+      "voter_id": "mayuli-latifa-martinez-simon"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9226977",
+      "option": "yes",
+      "senado_id": "1287",
+      "voter_id": "casimiro-mendez-ortiz"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9225283",
+      "option": "yes",
+      "senado_id": "1271",
+      "voter_id": "patricia-mercado-castro"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225137",
+      "option": "yes",
+      "senado_id": "1105",
+      "voter_id": "martha-lucia-micher-camarena"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225300",
+      "option": "yes",
+      "senado_id": "1236",
+      "voter_id": "ricardo-monreal-avila"
+    },
+    {
+      "group_id": "partido-pes",
+      "grupo_fuente": "PES",
+      "mandato_id": "sil-9225306",
+      "option": "yes",
+      "senado_id": "1282",
+      "voter_id": "elvia-marcela-mora-arellano"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9225236",
+      "option": "yes",
+      "senado_id": "1247",
+      "voter_id": "roberto-juan-moya-clemente"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225219",
+      "option": "yes",
+      "senado_id": "1223",
+      "voter_id": "jose-narro-cespedes"
+    },
+    {
+      "group_id": "partido-mc",
+      "grupo_fuente": "MC",
+      "mandato_id": "sil-9224949",
+      "option": "yes",
+      "senado_id": "1141",
+      "voter_id": "gloria-elizabeth-nunez-sanchez"
+    },
+    {
+      "group_id": "partido-pt",
+      "grupo_fuente": "PT",
+      "mandato_id": "sil-9225129",
+      "option": "yes",
+      "senado_id": "1089",
+      "voter_id": "joel-padilla-pena"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9225257",
+      "option": "yes",
+      "senado_id": "1258",
+      "voter_id": "beatriz-elena-paredes-rangel"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225162",
+      "option": "yes",
+      "senado_id": "1036",
+      "voter_id": "leticia-pena-ocampo"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225212",
+      "option": "yes",
+      "senado_id": "1208",
+      "voter_id": "ernesto-perez-astorga"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224989",
+      "option": "yes",
+      "senado_id": "1213",
+      "voter_id": "julen-rementeria-del-puerto"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224929",
+      "option": "yes",
+      "senado_id": "1103",
+      "voter_id": "alejandra-noemi-reynoso-sanchez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225205",
+      "option": "yes",
+      "senado_id": "1205",
+      "voter_id": "ana-lilia-rivera-rivera"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224968",
+      "option": "yes",
+      "senado_id": "1162",
+      "voter_id": "estrella-rojas-loreto"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9227187",
+      "option": "yes",
+      "senado_id": "1114",
+      "voter_id": "navor-alberto-rojas-mancera"
+    },
+    {
+      "group_id": "partido-pes",
+      "grupo_fuente": "PES",
+      "mandato_id": "sil-9225311",
+      "option": "yes",
+      "senado_id": "1288",
+      "voter_id": "eunice-renata-romo-molina"
+    },
+    {
+      "group_id": null,
+      "grupo_fuente": "SG",
+      "mandato_id": "sil-9225249",
+      "option": "yes",
+      "senado_id": "1250",
+      "voter_id": "claudia-ruiz-massieu-salinas"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224901",
+      "option": "yes",
+      "senado_id": "1058",
+      "voter_id": "maria-guadalupe-saldana-cisneros"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9227160",
+      "option": "yes",
+      "senado_id": "1107",
+      "voter_id": "nestora-salgado-garcia"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225210",
+      "option": "yes",
+      "senado_id": "1210",
+      "voter_id": "gloria-sanchez-hernandez"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225666",
+      "option": "yes",
+      "senado_id": "1253",
+      "voter_id": "nancy-guadalupe-sanchez-arredondo"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225298",
+      "option": "yes",
+      "senado_id": "1276",
+      "voter_id": "olga-maria-del-carmen-sanchez-cordero-davila"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9225193",
+      "option": "yes",
+      "senado_id": "1187",
+      "voter_id": "maria-lilly-del-carmen-tellez-garcia"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225107",
+      "option": "yes",
+      "senado_id": "1056",
+      "voter_id": "jesus-lucia-trasvina-waldenrath"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225131",
+      "option": "yes",
+      "senado_id": "1091",
+      "voter_id": "gricelda-valencia-de-la-mora"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225296",
+      "option": "yes",
+      "senado_id": "1273",
+      "voter_id": "antares-guadalupe-vazquez-alatorre"
+    },
+    {
+      "enlace": "nombre abreviado",
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9225225",
+      "option": "yes",
+      "senado_id": "1238",
+      "voter_id": "josefina-eugenia-vazquez-mota"
+    },
+    {
+      "group_id": "partido-morena",
+      "grupo_fuente": "MORENA",
+      "mandato_id": "sil-9225321",
+      "option": "yes",
+      "senado_id": "1263",
+      "voter_id": "rogelio-israel-zamora-guzman"
+    },
+    {
+      "group_id": "partido-prd",
+      "grupo_fuente": "PRD",
+      "mandato_id": "sil-9224913",
+      "option": "no",
+      "senado_id": "1081",
+      "voter_id": "emilio-alvarez-icaza-longoria"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224897",
+      "option": "no",
+      "senado_id": "1052",
+      "voter_id": "gina-andrea-cruz-blackledge"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224894",
+      "option": "no",
+      "senado_id": "1041",
+      "voter_id": "adriana-guadalupe-jurado-valadez"
+    },
+    {
+      "group_id": null,
+      "grupo_fuente": "SG",
+      "mandato_id": "sil-9224909",
+      "option": "no",
+      "senado_id": "1075",
+      "voter_id": "gustavo-enrique-madero-munoz"
+    },
+    {
+      "group_id": "partido-pri",
+      "grupo_fuente": "PRI",
+      "mandato_id": "sil-9225069",
+      "option": "no",
+      "senado_id": "1183",
+      "voter_id": "mario-zamora-gastelum"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9225231",
+      "option": "no",
+      "senado_id": "1244",
+      "voter_id": "damian-zepeda-vidales"
+    },
+    {
+      "group_id": "partido-pan",
+      "grupo_fuente": "PAN",
+      "mandato_id": "sil-9224966",
+      "option": "abstain",
+      "senado_id": "1160",
+      "voter_id": "jose-alfredo-botello-montes"
+    },
+    {
+      "group_id": null,
+      "grupo_fuente": "SG",
+      "mandato_id": "sil-9225174",
+      "option": "abstain",
+      "senado_id": "1154",
+      "voter_id": "jesus-encinas-meneses"
+    }
+  ],
+  "votos_faltantes": [
+    {
+      "grupo": "MORENA",
+      "nombres_fuente": [
+        "Pérez Flores, Checo"
+      ],
+      "option": "yes",
+      "value": 1
+    }
+  ],
+  "votos_publicados": true
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3852903",
+      "denominacion": "Que declara el 13 de octubre de cada año, como el -Día Nacional de la Paz-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2019-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3852903_20190409_1554255403.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353750",
+      "denominacion": "Con proyecto de decreto que declara el 13 de octubre de cada año, como el -Día Nacional de la Paz-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353750_20220419_1650385043.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358088",
+      "denominacion": "Con proyecto de decreto que declara el 13 de octubre de cada año, como el -Día Nacional de la Paz-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358088_20220426_1650385045.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4361769",
+      "denominacion": "Que declara el día 13 de Octubre de cada año como el -Día Nacional de la Paz-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361769_20220428_1651161864.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 13 de octubre de cada año, como el -Día Nacional de la Paz-.",
+  "id": "sil-4354835",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4354835",
+  "sources": [
+    {
+      "archivo": "fuentes/f8/f8573b662690b963205e8ce1d204c7a40b8145f5929e3a7957258a68229d6c49.html",
+      "consultado": "2026-12-04T17:59:08Z",
+      "sha256": "f8573b662690b963205e8ce1d204c7a40b8145f5929e3a7957258a68229d6c49",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354835&Asunto=4358088"
+    },
+    {
+      "archivo": "fuentes/79/7905b15321d4ba433b9f0ebdb1e76da94335063127581428b675ab8d3dd9a953.html",
+      "consultado": "2026-12-04T17:59:14Z",
+      "sha256": "7905b15321d4ba433b9f0ebdb1e76da94335063127581428b675ab8d3dd9a953",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358088&Seguimiento=4354835"
+    }
+  ],
+  "tramites": {
+    "4358088": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 111
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 111 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/04/2022",
+  "votaciones": [
+    "sil-4358088-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358088",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

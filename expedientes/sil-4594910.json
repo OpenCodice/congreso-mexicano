@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4371410",
+      "denominacion": "Que reforma el artículo 88 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2022-06-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/06/asun_4371410_20220622_1655913192.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4593275",
+      "denominacion": "Que reforma el artículo 88 de la Ley General de Salud (en materia de programas para los profesionales de la salud, garantizando su protección, seguridad e integridad personal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593275_20230905_1693934072.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4595297",
+      "denominacion": "Que reforma el artículo 88 de la Ley General de Salud (en materia de programas para los profesionales de la salud, garantizando su protección, seguridad e integridad personal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4595297_20230906_1694028205.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4596475",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 88 de la Ley General de Salud (en materia de programas para los profesionales de la salud, garantizando su protección, seguridad e integridad personal).",
+      "estatus": "Pendiente en comisión(es) de revisora 12/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4596475_20230912_1694525380.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-12"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 88 de la Ley General de Salud (en materia de programas para los profesionales de la salud, garantizando su protección, seguridad e integridad personal).",
+  "id": "sil-4594910",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4594910",
+  "sources": [
+    {
+      "archivo": "fuentes/3d/3d407fef979afe432e4f636e5eac21d2d10aef98d3ca0917374fca132cd0788c.html",
+      "consultado": "2026-12-04T21:38:20Z",
+      "sha256": "3d407fef979afe432e4f636e5eac21d2d10aef98d3ca0917374fca132cd0788c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4594910&Asunto=4595297"
+    },
+    {
+      "archivo": "fuentes/03/03408a776020f40a21d975f221c958f5ae5150b393962d11aae33d9579474bdc.html",
+      "consultado": "2026-12-04T21:38:26Z",
+      "sha256": "03408a776020f40a21d975f221c958f5ae5150b393962d11aae33d9579474bdc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4595297&Seguimiento=4594910"
+    }
+  ],
+  "tramites": {
+    "4595297": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 382
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 382 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/09/2023",
+  "votaciones": [
+    "sil-4595297-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4595297",
+      "camara": "diputados",
+      "fecha": "2023-09-06",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

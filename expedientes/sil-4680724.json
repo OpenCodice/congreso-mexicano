@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4622273",
+      "denominacion": "Que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de rezago legislativo.",
+      "estatus": "Publicado en DOF 22/12/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4622273_20231010_1696371138.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4642458",
+      "denominacion": "Que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de asuntos legislativos.",
+      "estatus": "Publicado en DOF 22/12/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4642458_20231030_1698697541.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4673674",
+      "denominacion": "Que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de procedimientos legislativos para emitir dictámenes.",
+      "estatus": "Publicado en DOF 22/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4673674_20231205_1701879742.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4674098",
+      "denominacion": "Con proyecto de decreto por el que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de rezago legislativo y de asuntos que pasan de una Legislatura a otra.",
+      "estatus": "Publicado en DOF 22/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": null,
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4679178",
+      "denominacion": "Con proyecto de decreto por el que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de rezago legislativo y de asuntos que pasan de una Legislatura a otra.",
+      "estatus": "Publicado en DOF 22/12/2023",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4679178_20231212_1702421325.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-12-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma y deroga diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de rezago legislativo y de asuntos que pasan de una Legislatura a otra.",
+  "id": "sil-4680724",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-22",
+  "seguimiento": "4680724",
+  "sources": [
+    {
+      "archivo": "fuentes/64/644a7a17f7d1da525f9408c80472065a51385f9606641825a215bd98b4d58ed8.html",
+      "consultado": "2026-12-04T23:46:08Z",
+      "sha256": "644a7a17f7d1da525f9408c80472065a51385f9606641825a215bd98b4d58ed8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4680724&Asunto=4679178"
+    },
+    {
+      "archivo": "fuentes/7e/7e73afc0071c7a74699c57dffcfeb8532fab1be8e65d25d887b68cf63d4145e7.html",
+      "consultado": "2026-12-04T23:46:14Z",
+      "sha256": "7e73afc0071c7a74699c57dffcfeb8532fab1be8e65d25d887b68cf63d4145e7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4679178&Seguimiento=4680724"
+    }
+  ],
+  "tramites": {
+    "4679178": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 408
+        },
+        "texto": "Aprobado en lo general y en lo particular mayoría calificada. A Favor: 408 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/12/2023",
+  "votaciones": [
+    "sil-4679178-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4679178",
+      "camara": "diputados",
+      "fecha": "2023-12-12",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

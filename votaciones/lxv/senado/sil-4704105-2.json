@@ -1,0 +1,41 @@
+{
+  "asunto": "4704105",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 67
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 10
+    }
+  ],
+  "expediente_id": "sil-4687704",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4704105-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley Federal del Trabajo (en materia de derechos laborales de personas trabajadoras del arte, actores y músicos).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados con las modificaciones aprobadas por la asamblea al artículo 304, para precisar que se trata de las personas que para la realización de su trabajo ejercitan habilidades artísticas, estéticas, creativas e interpretativas. A Favor: 67 En contra: 0 Abstenciones 10"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/36/365850f1e606d9555f88f6ca98198bdd5b9aaf752ac3a3c32811f58e9268800d.html",
+      "consultado": "2026-12-04T23:05:38Z",
+      "sha256": "365850f1e606d9555f88f6ca98198bdd5b9aaf752ac3a3c32811f58e9268800d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4704105"
+    }
+  ],
+  "start_date": "2024-02-20",
+  "votes": [],
+  "votos_publicados": false
+}

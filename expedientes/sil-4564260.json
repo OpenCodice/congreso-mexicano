@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4107411",
+      "denominacion": "Que reforma el artículo 26 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2020-11-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4107411_20201111_1605109721.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4558546",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 26 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558546_20230425_1682437961.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4633111",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 26 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4633111_20231018_1682438042.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641033",
+      "denominacion": "Que reforma y adiciona el artículo 26 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641033_20231030_1698690054.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-18"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 26 de la Ley General de los Derechos de Niñas, Niños y Adolescentes.",
+  "id": "sil-4564260",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4564260",
+  "sources": [
+    {
+      "archivo": "fuentes/92/9249c2ccd07f9b65e6a6ae45b7ebc9669e60d7aa9b97a7e3e70b980b5c99a999.html",
+      "consultado": "2026-12-04T21:09:21Z",
+      "sha256": "9249c2ccd07f9b65e6a6ae45b7ebc9669e60d7aa9b97a7e3e70b980b5c99a999",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4564260&Asunto=4633111"
+    },
+    {
+      "archivo": "fuentes/3d/3dad9aecd0ba524e9cb3d2694024ac7f6a2c2c22c17a7186c5078495df601269.html",
+      "consultado": "2026-12-04T21:09:26Z",
+      "sha256": "3dad9aecd0ba524e9cb3d2694024ac7f6a2c2c22c17a7186c5078495df601269",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4633111&Seguimiento=4564260"
+    }
+  ],
+  "tramites": {
+    "4633111": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 71
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 18 de octubre de 2023. A Favor: 71 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4633111-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4633111",
+      "camara": "senado",
+      "fecha": "2023-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

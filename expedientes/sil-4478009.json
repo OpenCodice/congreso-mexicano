@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4275857",
+      "denominacion": "Que declara el día 14 de noviembre de cada año como el -Día Nacional del Frijol-.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/02/2023",
+      "fecha": "2021-11-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4275857_20211129_1636472340.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4473347",
+      "denominacion": "Con proyecto de decreto que declara el 14 de noviembre de cada año, como el -Día Nacional del Frijol-.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/02/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473347_20221214_1671034542.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4486488",
+      "denominacion": "Con proyecto de decreto que declara el 14 de noviembre de cada año, como el -Día Nacional del Frijol-.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/02/2023",
+      "fecha": "2023-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4486488_20230208_1671034544.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4491298",
+      "denominacion": "Que declara el 14 de noviembre de cada año como el -Día Nacional del Frijol-.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/02/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4491298_20230214_1676400727.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-14"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 14 de noviembre de cada año, como el -Día Nacional del Frijol-.",
+  "id": "sil-4478009",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4478009",
+  "sources": [
+    {
+      "archivo": "fuentes/05/0532f599c410fc63b5b816973a79dc45a642178ffde1cf8505f5183ae33c5516.html",
+      "consultado": "2026-12-04T18:46:08Z",
+      "sha256": "0532f599c410fc63b5b816973a79dc45a642178ffde1cf8505f5183ae33c5516",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4478009&Asunto=4486488"
+    },
+    {
+      "archivo": "fuentes/84/84236b8e2c167ef661ddf324fb632793b7eef6d5f2b3991b752a6cc74a590fcb.html",
+      "consultado": "2026-12-04T18:46:14Z",
+      "sha256": "84236b8e2c167ef661ddf324fb632793b7eef6d5f2b3991b752a6cc74a590fcb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4486488&Seguimiento=4478009"
+    }
+  ],
+  "tramites": {
+    "4486488": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 4,
+          "no": 0,
+          "yes": 95
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 95 En contra: 0 Abstenciones 4",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 14/02/2023",
+  "votaciones": [
+    "sil-4486488-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4486488",
+      "camara": "senado",
+      "fecha": "2023-02-08",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "asuntos": [
+    {
+      "clave": "4458449",
+      "denominacion": "Con el que remite la propuesta de designación de Andrea Marván Saltiel, como comisionada de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+      "estatus": "Toma de protesta 13/12/2022",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4458449_20221206_1670337361.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4470144",
+      "denominacion": "Por el que se ratifica el nombramiento de Andrea Marván Saltiel para ocupar el cargo de comisionada de la Comisión Federal de Competencia Económica.",
+      "estatus": "Toma de protesta 13/12/2022",
+      "fecha": "2022-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4470144_20221213_1671038461.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-12-13"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-12-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-12-13"
+    }
+  ],
+  "denominacion": "Por el que se ratifica el nombramiento de Andrea Marván Saltiel para ocupar el cargo de comisionada de la Comisión Federal de Competencia Económica.",
+  "id": "sil-4473790",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4473790",
+  "sources": [
+    {
+      "archivo": "fuentes/93/93cd4dc8d63592e1f5839e4be155d4de63256a50117dcfe6015c1279c2615361.html",
+      "consultado": "2026-12-04T18:43:32Z",
+      "sha256": "93cd4dc8d63592e1f5839e4be155d4de63256a50117dcfe6015c1279c2615361",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4473790&Asunto=4470144"
+    },
+    {
+      "archivo": "fuentes/c3/c3f0b9e95c3fdfb0e99097995209c66da3930d59805cf5c860651e9a9c3b4fd0.html",
+      "consultado": "2026-12-04T18:43:38Z",
+      "sha256": "c3f0b9e95c3fdfb0e99097995209c66da3930d59805cf5c860651e9a9c3b4fd0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4470144&Seguimiento=4473790"
+    }
+  ],
+  "tramites": {
+    "4470144": [
+      {
+        "texto": "Aprobado asunto no inscrito en el orden del día",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado por unanimidad se aprueba incluir el dictamen en el orden del día",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 97
+        },
+        "texto": "Aprobado A Favor: 97 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Andrea Marván Saltiel como comisionada de la Comisión Federal de Competencia Económica.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/12/2022",
+  "votaciones": [
+    "sil-4470144-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4470144",
+      "camara": "senado",
+      "fecha": "2022-12-13",
+      "result": "pass",
+      "texto": "Aprobado asunto no inscrito en el orden del día"
+    },
+    {
+      "asunto": "4470144",
+      "camara": "senado",
+      "fecha": "2022-12-13",
+      "result": "pass",
+      "texto": "Aprobado por unanimidad se aprueba incluir el dictamen en el orden del día"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4442701",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal de Protección al Consumidor en materia de protección de las personas consumidoras.",
+      "estatus": "Pendiente en comisión(es) de revisora 07/11/2023",
+      "fecha": "2022-11-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4442701_20221116_1664903620.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4639447",
+      "denominacion": "Que adiciona diversas disposiciones a la Ley Federal de Protección al Consumidor (en materia de protección de los derechos de los consumidores de productos vía comercio electrónico o por cualquier otro medio en el extranjero).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/11/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4639447_20231025_1698260530.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4642597",
+      "denominacion": "Que adiciona diversas disposiciones a la Ley Federal de Protección al Consumidor (en materia de protección de los derechos de los consumidores de productos vía comercio electrónico o por cualquier otro medio en el extranjero).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/11/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4642597_20231030_1698260531.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4648465",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones a la Ley Federal de Protección al Consumidor en materia de protección de los derechos de los consumidores de productos vía comercio electrónico o por cualquier otro medio en el extranjero.",
+      "estatus": "Pendiente en comisión(es) de revisora 07/11/2023",
+      "fecha": "2023-11-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4648465_20231107_1699367978.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-07"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-07"
+    }
+  ],
+  "denominacion": "Que adiciona diversas disposiciones a la Ley Federal de Protección al Consumidor (en materia de protección de los derechos de los consumidores de productos vía comercio electrónico o por cualquier otro medio en el extranjero).",
+  "id": "sil-4640721",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4640721",
+  "sources": [
+    {
+      "archivo": "fuentes/3c/3c3f5a4b06e302f28f56e7d9ea727be2e19e1d7ffd8a2ca61950a2408d09aae6.html",
+      "consultado": "2026-12-04T22:36:14Z",
+      "sha256": "3c3f5a4b06e302f28f56e7d9ea727be2e19e1d7ffd8a2ca61950a2408d09aae6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4640721&Asunto=4642597"
+    },
+    {
+      "archivo": "fuentes/7b/7b1c1e6ab3baead6bbb45b5191bdcdc816d633481e52d4201c39d2ad56e400a8.html",
+      "consultado": "2026-12-04T22:36:20Z",
+      "sha256": "7b1c1e6ab3baead6bbb45b5191bdcdc816d633481e52d4201c39d2ad56e400a8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4642597&Seguimiento=4640721"
+    }
+  ],
+  "tramites": {
+    "4642597": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 469
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 469 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 07/11/2023",
+  "votaciones": [
+    "sil-4642597-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4642597",
+      "camara": "diputados",
+      "fecha": "2023-10-30",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4129409",
+      "denominacion": "Que reforma y adiciona el artículo 464 Ter de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-01-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/01/asun_4129409_20210107_1610653243.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4242123",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 464 Ter de la Ley General de Salud (en materia de adulteración, falsificación, contaminación o alteración medicamentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-10-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4242123_20211021_1634821815.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4249860",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 464 Ter de la Ley General de Salud (en materia de adulteración, falsificación, contaminación o alteración medicamentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4249860_20211103_1635987881.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4256437",
+      "denominacion": "Que reforma el artículo 464 Ter de la Ley General de Salud (en materia de adulteración, falsificación, contaminación o alteración medicamentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4256437_20211109_1636746886.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-11-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-11-09"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona el artículo 464 Ter de la Ley General de Salud (en materia de adulteración, falsificación, contaminación o alteración medicamentos).",
+  "id": "sil-4242438",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4242438",
+  "sources": [
+    {
+      "archivo": "fuentes/e8/e8a0fbca5227a2d4dd37143ea7ff329b9933cb995a8e6344e0f2e1794463b19a.html",
+      "consultado": "2026-12-04T09:01:14Z",
+      "sha256": "e8a0fbca5227a2d4dd37143ea7ff329b9933cb995a8e6344e0f2e1794463b19a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4242438&Asunto=4249860"
+    },
+    {
+      "archivo": "fuentes/89/890d0239465955c2186701c4130de3f3532c1b7be86e1991e5f7bb5d4233ce80.html",
+      "consultado": "2026-12-04T09:01:20Z",
+      "sha256": "890d0239465955c2186701c4130de3f3532c1b7be86e1991e5f7bb5d4233ce80",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4249860&Seguimiento=4242438"
+    }
+  ],
+  "tramites": {
+    "4249860": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 14,
+          "yes": 68
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 68 En contra: 14 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/11/2021",
+  "votaciones": [
+    "sil-4249860-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4249860",
+      "camara": "senado",
+      "fecha": "2021-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

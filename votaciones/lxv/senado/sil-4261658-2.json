@@ -1,0 +1,41 @@
+{
+  "asunto": "4261658",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 77
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 3
+    }
+  ],
+  "expediente_id": "sil-4245072",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4261658-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Por el que expide la Ley General de Economía Circular.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados con las modificaciones admitidas por la asamblea a los artículos 2, 4, 9, 10, 20, 22, 23, 31, 36, 46 y 55 del dictamen. A Favor: 77 En contra: 0 Abstenciones 3"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/96/96fca1b6302e57d539a2545fc846331b025dff02264cefcf01c2dc9be0a0abd2.html",
+      "consultado": "2026-12-04T09:48:32Z",
+      "sha256": "96fca1b6302e57d539a2545fc846331b025dff02264cefcf01c2dc9be0a0abd2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4261658"
+    }
+  ],
+  "start_date": "2021-11-17",
+  "votes": [],
+  "votos_publicados": false
+}

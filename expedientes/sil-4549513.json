@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3869121",
+      "denominacion": "Que adiciona el numeral 2 al artículo 139 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2019-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3869121_20190429_1553699630.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547054",
+      "denominacion": "Con proyecto de decreto que adiciona un numeral 2 al artículo 139 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (para garantizar a las personas con discapacidad el acceso a las tecnologías de la información y comunicación en el Congreso de la Unión).",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547054_20230418_1681830104.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598107",
+      "denominacion": "Con proyecto de decreto que adiciona un numeral 2 al artículo 139 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (para garantizar a las personas con discapacidad el acceso a las tecnologías de la información y comunicación en el Congreso de la Unión).",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598107_20230912_1681830109.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4603208",
+      "denominacion": "Que adiciona un numeral 2 al artículo 139 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (para garantizar a las personas con discapacidad el acceso a las tecnologías de la información y comunicación en el Congreso de la Unión).",
+      "estatus": "Pendiente en comisión(es) de revisora 19/09/2023",
+      "fecha": "2023-09-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4603208_20230919_1695166076.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-09-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un numeral 2 al artículo 139 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (para garantizar a las personas con discapacidad el acceso a las tecnologías de la información y comunicación en el Congreso de la Unión).",
+  "id": "sil-4549513",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4549513",
+  "sources": [
+    {
+      "archivo": "fuentes/41/41633af2eb85867503609f74d59705dd3415668c07e0ac055906f0001051efb9.html",
+      "consultado": "2026-12-04T21:50:37Z",
+      "sha256": "41633af2eb85867503609f74d59705dd3415668c07e0ac055906f0001051efb9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549513&Asunto=4598107"
+    },
+    {
+      "archivo": "fuentes/c4/c458fe8f3f2f6a45d06e179c4fe27098566b671b84ae316490c9abf03adaedb9.html",
+      "consultado": "2026-12-04T21:50:43Z",
+      "sha256": "c458fe8f3f2f6a45d06e179c4fe27098566b671b84ae316490c9abf03adaedb9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598107&Seguimiento=4549513"
+    }
+  ],
+  "tramites": {
+    "4598107": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 19/09/2023",
+  "votaciones": [
+    "sil-4598107-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598107",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

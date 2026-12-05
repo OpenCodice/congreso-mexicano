@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4170418",
+      "denominacion": "Que el Senado de la República instituye la Medalla de Honor Armada de México, con motivo del bicentenario de la creación de la Armada de México.",
+      "estatus": "Publicado en DOF 25/10/2021",
+      "fecha": "2021-04-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4170418_20210415_1618494755.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4226560",
+      "denominacion": "Con proyecto de decreto por el que el Senado de la República instituye la Medalla de Honor Armada de México.",
+      "estatus": "Publicado en DOF 25/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226560_20211005_1633437238.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4235265",
+      "denominacion": "Con proyecto de decreto por el que el Senado de la República instituye la Medalla de Honor Armada de México.",
+      "estatus": "Publicado en DOF 25/10/2021",
+      "fecha": "2021-10-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4235265_20211014_1633437240.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-14"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-10-14"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2021-10-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que el Senado de la República instituye la Medalla de Honor Armada de México.",
+  "id": "sil-4228833",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-10-25",
+  "seguimiento": "4228833",
+  "sources": [
+    {
+      "archivo": "fuentes/8d/8d21c0c526d4ead2cf6f77bcbf1c689ab40791de1d0153dce03b8c11d74adb55.html",
+      "consultado": "2026-12-04T08:49:19Z",
+      "sha256": "8d21c0c526d4ead2cf6f77bcbf1c689ab40791de1d0153dce03b8c11d74adb55",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4228833&Asunto=4235265"
+    },
+    {
+      "archivo": "fuentes/2d/2d3d26e180904c20ac367f9f34f0d0b47bec32d9efc21fb38106984d9c503065.html",
+      "consultado": "2026-12-04T08:49:25Z",
+      "sha256": "2d3d26e180904c20ac367f9f34f0d0b47bec32d9efc21fb38106984d9c503065",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4235265&Seguimiento=4228833"
+    }
+  ],
+  "tramites": {
+    "4235265": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 25/10/2021",
+  "votaciones": [
+    "sil-4235265-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4235265",
+      "camara": "senado",
+      "fecha": "2021-10-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

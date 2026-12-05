@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4322202",
+      "denominacion": "Por el que se emite convocatoria pública y se establece el procedimiento para la selección de comisionadas y comisionados del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI).",
+      "estatus": "Resuelto / Aprobado 22/03/2023",
+      "fecha": "2022-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4322202_20220302_1646259579.pdf",
+      "tipo": "Acuerdo parlamentario"
+    },
+    {
+      "clave": "4502152",
+      "denominacion": "Acuerdo por el que se pone a consideración del pleno la designación de comisionadas y comisionados del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+      "estatus": "Resuelto / Aprobado 22/03/2023",
+      "fecha": "2023-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4502152_20230301_1677694936.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4518840",
+      "denominacion": "Con el que remite comunicado a través del cual, el Presidente de la República objeta los nombramientos de Ana Yadira Márquez y Rafael Luna Alviso como comisionados del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, de conformidad con lo dispuesto en los artículos 6, apartado A, fracción VIII, párrafos octavo y noveno de la Constitución Política de los Estados Unidos Mexicanos; y 18, párrafos cuarto y quinto de la Ley Federal de Transparencia y Acceso a la Información Pública.",
+      "estatus": "Resuelto / Aprobado 22/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4518840_20230322_1679497875.pdf",
+      "tipo": "Comunicado"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-03-01"
+    },
+    {
+      "estatus": "Resuelto / Aprobado",
+      "fecha": "2023-03-22"
+    }
+  ],
+  "denominacion": "Acuerdo por el que se pone a consideración del pleno la designación de comisionadas y comisionados del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+  "id": "sil-4502378",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4502378",
+  "sources": [
+    {
+      "archivo": "fuentes/46/46aa0e22aa973f587c2754b8b911e7ad9065b51d56d608e3711517a1fca02de1.html",
+      "consultado": "2026-12-04T19:42:26Z",
+      "sha256": "46aa0e22aa973f587c2754b8b911e7ad9065b51d56d608e3711517a1fca02de1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4502378&Asunto=4502152"
+    },
+    {
+      "archivo": "fuentes/96/966b703138a23172bf4265a99e18b6e7038a79b3917c2c500eb24e36686821a7.html",
+      "consultado": "2026-12-04T19:42:32Z",
+      "sha256": "966b703138a23172bf4265a99e18b6e7038a79b3917c2c500eb24e36686821a7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4502152&Seguimiento=4502378"
+    }
+  ],
+  "tramites": {
+    "4502152": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado los resolutivos 3, 4, 5 y 6 del acuerdo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 27,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular la designación de Ana Yadira Alarcón Márquez (con 78 votos a favor) como comisionada por un periodo de siete años; y, de Rafael Luna Alviso (con 74 votos a favor) como comisionado por un periodo de siete años, del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales. A Favor: 78 En contra: 27 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "al Ejecutivo Federal.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Resuelto / Aprobado Aprobado 22/03/2023",
+  "votaciones": [
+    "sil-4502152-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4502152",
+      "camara": "senado",
+      "fecha": "2023-03-01",
+      "result": "pass",
+      "texto": "Aprobado los resolutivos 3, 4, 5 y 6 del acuerdo."
+    }
+  ]
+}

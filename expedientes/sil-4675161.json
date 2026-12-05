@@ -1,0 +1,124 @@
+{
+  "asuntos": [
+    {
+      "clave": "4532182",
+      "denominacion": "Que adiciona los artículos 5o. y 6o. de la Ley de los Institutos Nacionales de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-03-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4532182_20230330_1678324400.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4673924",
+      "denominacion": "Con proyecto de decreto por el que adiciona la fracción XIV del artículo 6 de la Ley de los Institutos Nacionales de Salud (en materia de protección de la salud de las mujeres en materia oncológica).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4673924_20231205_1701807282.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4675261",
+      "denominacion": "Con proyecto de decreto por el que adiciona la fracción XIV del artículo 6 de la Ley de los Institutos Nacionales de Salud (en materia de protección de la salud de las mujeres en materia oncológica).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4675261_20231206_1701807283.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4681423",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XIV al artículo 6 de la Ley de los Institutos Nacionales de Salud (en materia de protección de la salud de las mujeres en materia oncológica).",
+      "estatus": "Pendiente en comisión(es) de revisora 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4681423_20231213_1702478213.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-12-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que adiciona la fracción XIV del artículo 6 de la Ley de los Institutos Nacionales de Salud (en materia de protección de la salud de las mujeres en materia oncológica).",
+  "id": "sil-4675161",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675161",
+  "sources": [
+    {
+      "archivo": "fuentes/d9/d9eb8e78e0671172c9aea234f3a234aba90203ab9b66444ee281ef21c23bf815.html",
+      "consultado": "2026-12-04T23:35:43Z",
+      "sha256": "d9eb8e78e0671172c9aea234f3a234aba90203ab9b66444ee281ef21c23bf815",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675161&Asunto=4675261"
+    },
+    {
+      "archivo": "fuentes/f3/f3e852d9b6bedfedeefaccd26d454e57c897b8b6268abc4db0206dcbcae494b1.html",
+      "consultado": "2026-12-04T23:36:02Z",
+      "sha256": "f3e852d9b6bedfedeefaccd26d454e57c897b8b6268abc4db0206dcbcae494b1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4675261&Seguimiento=4675161"
+    }
+  ],
+  "tramites": {
+    "4675261": [
+      {
+        "texto": "Se rechazó Para admitir a discusión las propuestas de modificación presentada por la Dip. Margarita García García (PT).",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 0,
+          "yes": 443
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 443 En contra: 0 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/12/2023",
+  "votaciones": [
+    "sil-4675261-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4675261",
+      "camara": "diputados",
+      "fecha": "2023-12-06",
+      "result": "fail",
+      "texto": "Se rechazó Para admitir a discusión las propuestas de modificación presentada por la Dip. Margarita García García (PT)."
+    },
+    {
+      "asunto": "4675261",
+      "camara": "diputados",
+      "fecha": "2023-12-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

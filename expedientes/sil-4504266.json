@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4370067",
+      "denominacion": "Que adiciona la fracción XXXIV del artículo 3 de la Ley de Desarrollo Rural Sustentable.",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2022-06-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/06/asun_4370067_20220615_1655305403.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4502672",
+      "denominacion": "Que adiciona una fracción XIX Ter al artículo 3o. de la Ley de Desarrollo Rural Sustentable (en materia de conceptualización de la Inocuidad de los Alimentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4502672_20230302_1677784008.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4512421",
+      "denominacion": "Que adiciona una fracción XIX Ter al artículo 3o. de la Ley de Desarrollo Rural Sustentable (en materia de conceptualización de la Inocuidad de los Alimentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4512421_20230314_1678819764.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4518885",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XIX Ter al artículo 3o. de la Ley de Desarrollo Rural Sustentable (en materia de conceptualización de la Inocuidad de los Alimentos).",
+      "estatus": "Pendiente en comisión(es) de revisora 22/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4518885_20230322_1679512031.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-03-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-22"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción XIX Ter al artículo 3o. de la Ley de Desarrollo Rural Sustentable (en materia de conceptualización de la Inocuidad de los Alimentos).",
+  "id": "sil-4504266",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4504266",
+  "sources": [
+    {
+      "archivo": "fuentes/c2/c208d1378ccbac33f8f703cf0307da709053e4e2d6929e3b20d31317f88b4ae5.html",
+      "consultado": "2026-12-04T19:46:32Z",
+      "sha256": "c208d1378ccbac33f8f703cf0307da709053e4e2d6929e3b20d31317f88b4ae5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4504266&Asunto=4512421"
+    },
+    {
+      "archivo": "fuentes/77/771de73aae2f89c64081aa37e310835f9d1b18b04190f6ee16aeaba3c0f4529e.html",
+      "consultado": "2026-12-04T19:46:38Z",
+      "sha256": "771de73aae2f89c64081aa37e310835f9d1b18b04190f6ee16aeaba3c0f4529e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4512421&Seguimiento=4504266"
+    }
+  ],
+  "tramites": {
+    "4512421": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 458
+        },
+        "texto": "Aprobado en lo general y en lo particular Los datos de la votación corresponden a lo publicado en la Gaceta Parlamentaria. A Favor: 458 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 22/03/2023",
+  "votaciones": [
+    "sil-4512421-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4512421",
+      "camara": "diputados",
+      "fecha": "2023-03-14",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

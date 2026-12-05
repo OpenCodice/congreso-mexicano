@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4020198",
+      "denominacion": "Que reforma y adiciona los artículos 3º y 13 de la Ley General de Cultura Física y Deporte.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2020-03-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4020198_20200318_1584562704.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4120931",
+      "denominacion": "Con proyecto de decreto por el que adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte (en materia de igualdad y no discriminación por razón de género).",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2020-12-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/12/asun_4120931_20201208_1607450111.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4123504",
+      "denominacion": "Con proyecto de decreto que adiciona la fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte (para incorporar como principio rector del ejercicio del derecho a la cultura física y al deporte el relativo a la igualdad sustantiva y la no discriminación por razón de género).",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2020-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/12/asun_4123504_20201209_1607619263.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4504919",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2023-03-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4504919_20230307_1678236261.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4598087",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte.",
+      "estatus": "Publicado en DOF 18/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4598087_20230912_1678236277.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-09-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción XIV al artículo 3 de la Ley General de Cultura Física y Deporte.",
+  "id": "sil-4121465",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-10-18",
+  "seguimiento": "4121465",
+  "sources": [
+    {
+      "archivo": "fuentes/91/91e1a4ba97af77959f4989a9f67630158943df7cdae1904d21f94a0f7429e385.html",
+      "consultado": "2026-12-04T07:22:19Z",
+      "sha256": "91e1a4ba97af77959f4989a9f67630158943df7cdae1904d21f94a0f7429e385",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4121465&Asunto=4598087"
+    },
+    {
+      "archivo": "fuentes/dc/dc4e2c6c9d0cc841709eb2382e02befcac0f2fd8a983c856bba6861b97e84646.html",
+      "consultado": "2026-12-04T07:22:25Z",
+      "sha256": "dc4e2c6c9d0cc841709eb2382e02befcac0f2fd8a983c856bba6861b97e84646",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4598087&Seguimiento=4121465"
+    }
+  ],
+  "tramites": {
+    "4598087": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 83
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 12 de septiembre de 2023. A Favor: 83 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/10/2023",
+  "votaciones": [
+    "sil-4598087-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4598087",
+      "camara": "senado",
+      "fecha": "2023-09-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

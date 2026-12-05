@@ -1,0 +1,41 @@
+{
+  "asunto": "4523671",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 87
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4524933",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4523671-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "El que contiene puntos de acuerdo por el que se declara la idoneidad de las personas propuestas para ocupar el cargo de Comisionada o Comisionado de la Comisión Nacional de Hidrocarburos.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/03/0314e1b6f35a028ef11ea2cf0db42a9291899a83c4eacb1ec80ab5e4a3e9ef32.html",
+      "consultado": "2026-12-04T20:33:20Z",
+      "sha256": "0314e1b6f35a028ef11ea2cf0db42a9291899a83c4eacb1ec80ab5e4a3e9ef32",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4523671"
+    }
+  ],
+  "start_date": "2023-03-23",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4355438",
+      "denominacion": "Que reforma y adiciona diversas disposiciones del Código Penal Federal y del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4355438_20220420_1646151917.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4671935",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4671935_20231205_1701786009.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4699226",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4699226_20240208_1701786017.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4705005",
+      "denominacion": "Que reforma y adiciona diversas disposiciones del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4705005_20240220_1708456466.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones del Código Nacional de Procedimientos Penales.",
+  "id": "sil-4675062",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4675062",
+  "sources": [
+    {
+      "archivo": "fuentes/e6/e658c946c4679c734d5f1d25dd52ad065a07b2d2ae57eac274bada5a0dc65b17.html",
+      "consultado": "2026-12-04T23:32:20Z",
+      "sha256": "e658c946c4679c734d5f1d25dd52ad065a07b2d2ae57eac274bada5a0dc65b17",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675062&Asunto=4699226"
+    },
+    {
+      "archivo": "fuentes/83/83c280e20bda0f3e0ff62ba0c5e9c7ca3497c0320638b6ee138822d95001447d.html",
+      "consultado": "2026-12-04T23:32:26Z",
+      "sha256": "83c280e20bda0f3e0ff62ba0c5e9c7ca3497c0320638b6ee138822d95001447d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4699226&Seguimiento=4675062"
+    }
+  ],
+  "tramites": {
+    "4699226": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 75
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 75 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4699226-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4699226",
+      "camara": "senado",
+      "fecha": "2024-02-08",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

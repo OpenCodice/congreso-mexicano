@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4597908",
+      "denominacion": "Que reforma el artículo 56 de la Ley de Desarrollo Rural Sustentable.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597908_20230912_1694561569.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701438",
+      "denominacion": "Que reforma la fracción V del artículo 56 de la Ley de Desarrollo Rural Sustentable (en materia de adaptación tecnológica amigable con el ambiente).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701438_20240213_1707866755.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702258",
+      "denominacion": "Que reforma la fracción V del artículo 56 de la Ley de Desarrollo Rural Sustentable (en materia de adaptación tecnológica amigable con el medio ambiente por parte de productores y organizaciones).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702258_20240214_1707866756.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703878",
+      "denominacion": "Con proyecto de decreto que reforma la fracción V del artículo 56 de la Ley de Desarrollo Rural Sustentable (en materia de adaptación tecnológica amigable con el medio ambiente por parte de productores y organizaciones).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703878_20240220_1708441982.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que reforma la fracción V del artículo 56 de la Ley de Desarrollo Rural Sustentable (en materia de adaptación tecnológica amigable con el medio ambiente por parte de productores y organizaciones).",
+  "id": "sil-4702209",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702209",
+  "sources": [
+    {
+      "archivo": "fuentes/4d/4d78788f28d277b0431eec5f01d3b3f72a0859603dd3ef28bc91149e5908d150.html",
+      "consultado": "2026-12-03T22:20:08Z",
+      "sha256": "4d78788f28d277b0431eec5f01d3b3f72a0859603dd3ef28bc91149e5908d150",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702209&Asunto=4702258"
+    },
+    {
+      "archivo": "fuentes/5f/5f73bdfbd69fb58aebaed3adc467ea0ff70cd08aff9af87c3dc310668f4da628.html",
+      "consultado": "2026-12-03T22:20:14Z",
+      "sha256": "5f73bdfbd69fb58aebaed3adc467ea0ff70cd08aff9af87c3dc310668f4da628",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702258&Seguimiento=4702209"
+    }
+  ],
+  "tramites": {
+    "4702258": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 439
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 439 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702258-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702258",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

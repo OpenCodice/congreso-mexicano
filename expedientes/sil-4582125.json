@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4579525",
+      "denominacion": "En favor de Rafael Fernando Marín Mollinedo como Embajador Extraordinario y Plenipotenciario de México para que funja, a partir del 01 de julio de 2023, como Representante Permanente de México ante la Organización Mundial del Comercio, con sede en Ginebra Suiza.",
+      "estatus": "Toma de protesta 28/06/2023",
+      "fecha": "2023-06-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/06/asun_4579525_20230621_1687358118.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4580968",
+      "denominacion": "Por el que ratifica el nombramiento expedido por el titular del Ejecutivo Federal a favor de Rafael Fernando Marín Mollinedo como Embajador Extraordinario y Plenipotenciario de México para que funja como Representante Permanente de México ante la Organización Mundial del Comercio, con sede en Ginebra Suiza.",
+      "estatus": "Toma de protesta 28/06/2023",
+      "fecha": "2023-06-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/06/asun_4580968_20230628_1688049646.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-06-27"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-06-28"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-06-28"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-06-28"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento expedido por el titular del Ejecutivo Federal a favor de Rafael Fernando Marín Mollinedo como Embajador Extraordinario y Plenipotenciario de México para que funja como Representante Permanente de México ante la Organización Mundial del Comercio, con sede en Ginebra Suiza.",
+  "id": "sil-4582125",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4582125",
+  "sources": [
+    {
+      "archivo": "fuentes/12/12f76f43ea5ee32e58987c38ccbe828df635d1e6e3c910360ffa0fd1d8ae3fef.html",
+      "consultado": "2026-12-04T21:31:02Z",
+      "sha256": "12f76f43ea5ee32e58987c38ccbe828df635d1e6e3c910360ffa0fd1d8ae3fef",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4582125&Asunto=4580968"
+    },
+    {
+      "archivo": "fuentes/bb/bb4fef33fea0cbabb608948183781a46d5574870623b3b2ee96e3316a5179111.html",
+      "consultado": "2026-12-04T21:31:08Z",
+      "sha256": "bb4fef33fea0cbabb608948183781a46d5574870623b3b2ee96e3316a5179111",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4580968&Seguimiento=4582125"
+    }
+  ],
+  "tramites": {
+    "4580968": [
+      {
+        "texto": "Al punto resolutivo.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 4,
+          "no": 6,
+          "yes": 21
+        },
+        "texto": "Aprobado A Favor: 21 En contra: 6 Abstenciones 4",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "De Rafael Fernando Marín Mollinedo como Embajador Extraordinario y Plenipotenciario de México para que funja como Representante Permanente de México ante la Organización Mundial del Comercio, con sede en Ginebra Suiza.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 28/06/2023",
+  "votaciones": [
+    "sil-4580968-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4580968",
+      "camara": "permanente",
+      "fecha": "2023-06-28",
+      "result": "pass",
+      "texto": "Aprobado"
+    }
+  ]
+}

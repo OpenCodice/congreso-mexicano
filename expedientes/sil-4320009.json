@@ -1,0 +1,89 @@
+{
+  "asuntos": [
+    {
+      "clave": "4279150",
+      "denominacion": "Con el que remite del Ejecutivo Federal, el nombramiento en favor de Daniel Albero Cámara Ávalos, como Embajador Extraordinario y Plenipotenciario de México en la República de Haití.",
+      "estatus": "Toma de protesta 01/03/2022",
+      "fecha": "2021-12-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4279150_20211202_1638458929.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4319279",
+      "denominacion": "Por el que ratifica el nombramiento de Daniel Alberto Cámara Ávalos como Embajador Extraordinario y Plenipotenciario de México en la República de Haití.",
+      "estatus": "Toma de protesta 01/03/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4319279_20220301_1646153410.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-02-23"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-03-01"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-03-01"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-03-01"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento de Daniel Alberto Cámara Ávalos como Embajador Extraordinario y Plenipotenciario de México en la República de Haití.",
+  "id": "sil-4320009",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4320009",
+  "sources": [
+    {
+      "archivo": "fuentes/1e/1ef25548789e1e80dcc13a0fc1602865bf9edcdcda758c41db980a0439e9e606.html",
+      "consultado": "2026-12-04T17:03:25Z",
+      "sha256": "1ef25548789e1e80dcc13a0fc1602865bf9edcdcda758c41db980a0439e9e606",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4320009&Asunto=4319279"
+    },
+    {
+      "archivo": "fuentes/5c/5c8809befd805d019fdcd9a761ff31e47ccdaaa0d83d774474c8f7f86ac9a197.html",
+      "consultado": "2026-12-04T17:04:02Z",
+      "sha256": "5c8809befd805d019fdcd9a761ff31e47ccdaaa0d83d774474c8f7f86ac9a197",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4319279&Seguimiento=4320009"
+    }
+  ],
+  "tramites": {
+    "4319279": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 103
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 103 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Daniel Alberto Cámara Ávalos como Embajador Extraordinario y Plenipotenciario de México en la República de Haití.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 01/03/2022",
+  "votaciones": [
+    "sil-4319279-1"
+  ],
+  "votaciones_economicas": []
+}

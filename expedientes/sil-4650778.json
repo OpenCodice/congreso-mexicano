@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566657",
+      "denominacion": "Que reforma el artículo 65 Bis 6 de la Ley Federal de Protección al Consumidor.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566657_20230427_1681835001.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4649976",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 65 Bis 6 de la Ley Federal de Protección al Consumidor (para garantizar la restitución de la prenda empeñada).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-11-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4649976_20231108_1699457646.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4697713",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 65 Bis 6 de la Ley Federal de Protección al Consumidor (para garantizar la restitución de la prenda empeñada).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697713_20240207_1699457660.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704953",
+      "denominacion": "Que reforma el artículo 65 Bis 6 de la Ley Federal de Protección al Consumidor (para garantizar la restitución de la prenda empeñada).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704953_20240220_1708454663.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 65 Bis 6 de la Ley Federal de Protección al Consumidor (para garantizar la restitución de la prenda empeñada).",
+  "id": "sil-4650778",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4650778",
+  "sources": [
+    {
+      "archivo": "fuentes/2b/2bfd0c261e5231f46fcb5cdbddba910143d73266af41647cbef2dccd5af88cd6.html",
+      "consultado": "2026-12-04T22:43:44Z",
+      "sha256": "2bfd0c261e5231f46fcb5cdbddba910143d73266af41647cbef2dccd5af88cd6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4650778&Asunto=4697713"
+    },
+    {
+      "archivo": "fuentes/0e/0e7ec09237dea1e2192255ae628fccaa21fa4b4b187f42581e2590b391da16ad.html",
+      "consultado": "2026-12-04T22:44:02Z",
+      "sha256": "0e7ec09237dea1e2192255ae628fccaa21fa4b4b187f42581e2590b391da16ad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4697713&Seguimiento=4650778"
+    }
+  ],
+  "tramites": {
+    "4697713": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4697713-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4697713",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

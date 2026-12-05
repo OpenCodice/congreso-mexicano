@@ -1,0 +1,135 @@
+{
+  "asuntos": [
+    {
+      "clave": "4119510",
+      "denominacion": "Que adiciona diversas disposiciones a la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2020-12-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/12/asun_4119510_20201203_1607002870.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4216326",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 163 y adiciona el artículo 165 Bis de la Ley General de Salud (sobre la prevención y atención de muertes súbitas cardiacas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-09-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4216326_20210914_1631639250.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4218806",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 163 y adiciona el artículo 165 Bis de la Ley General de Salud (sobre la prevención y atención de muertes súbitas cardiacas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-09-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4218806_20210921_1631639251.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4226973",
+      "denominacion": "Que reforma los artículos 57 y 163, y se adiciona el artículo 165 Bis de la Ley General de Salud (sobre la prevención y atención de muertes súbitas cardiacas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226973_20211005_1633444894.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-09-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-09-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-09-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 57 y 163 y adiciona el artículo 165 Bis de la Ley General de Salud (sobre la prevención y atención de muertes súbitas cardiacas).",
+  "id": "sil-4217561",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4217561",
+  "sources": [
+    {
+      "archivo": "fuentes/81/81fc42150b088c0b4b9f346baa67c01ee5424754fe43612bafe322016de12ff5.html",
+      "consultado": "2026-12-04T08:19:32Z",
+      "sha256": "81fc42150b088c0b4b9f346baa67c01ee5424754fe43612bafe322016de12ff5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4217561&Asunto=4218806"
+    },
+    {
+      "archivo": "fuentes/a4/a411ba76999672bf52d27af260de388fb0e0f6c023a3f11115931542e782a3d5.html",
+      "consultado": "2026-12-04T08:19:38Z",
+      "sha256": "a411ba76999672bf52d27af260de388fb0e0f6c023a3f11115931542e782a3d5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4218806&Seguimiento=4217561"
+    }
+  ],
+  "tramites": {
+    "4218806": [
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado a discusión las modificaciones presentadas por el Sen. Miguel Ángel Mancera Espinosa (PRD), al dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado las modificaciones presentadas por el Sen. Miguel Ángel Mancera Espinosa (PRD), al artículo 57, segundo párrafo del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 82
+        },
+        "texto": "Aprobado en lo general y en lo particular con las modificaciones presentadas por el Sen. Miguel Ángel Mancera Espinosa (PRD), al artículo 57, segundo párrafo del dictamen; y, aprobadas por la asamblea. A Favor: 82 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/10/2021",
+  "votaciones": [
+    "sil-4218806-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4218806",
+      "camara": "senado",
+      "fecha": "2021-09-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    },
+    {
+      "asunto": "4218806",
+      "camara": "senado",
+      "fecha": "2021-09-21",
+      "result": "pass",
+      "texto": "Aprobado a discusión las modificaciones presentadas por el Sen. Miguel Ángel Mancera Espinosa (PRD), al dictamen."
+    },
+    {
+      "asunto": "4218806",
+      "camara": "senado",
+      "fecha": "2021-09-21",
+      "result": "pass",
+      "texto": "Aprobado las modificaciones presentadas por el Sen. Miguel Ángel Mancera Espinosa (PRD), al artículo 57, segundo párrafo del dictamen."
+    }
+  ]
+}

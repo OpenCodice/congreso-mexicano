@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4512822",
+      "denominacion": "Que adiciona el artículo 131 de la Ley de Infraestructura de la Calidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4512822_20230314_1676577436.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655344",
+      "denominacion": "Que adiciona un párrafo cuarto al artículo 131 de la Ley de Infraestructura de la Calidad (en materia de actualización del listado de Normas Oficiales Mexicanas).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655344_20231115_1700064014.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4663102",
+      "denominacion": "Que adiciona un párrafo cuarto al artículo 131 de la Ley de Infraestructura de la Calidad (en materia de actualización del listado de Normas Oficiales Mexicanas).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4663102_20231123_1700758480.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4665397",
+      "denominacion": "Con proyecto de decreto que adiciona un párrafo cuarto al artículo 131 de la Ley de Infraestructura de la Calidad (en materia de actualización del listado de Normas Oficiales Mexicanas).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665397_20231128_1701180638.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Que adiciona un párrafo cuarto al artículo 131 de la Ley de Infraestructura de la Calidad (en materia de actualización del listado de Normas Oficiales Mexicanas).",
+  "id": "sil-4658369",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658369",
+  "sources": [
+    {
+      "archivo": "fuentes/5b/5b1ffaee2102b4233fb759887a70bc247c3187f8490c7ff199ff5ac9b4fdb531.html",
+      "consultado": "2026-12-04T23:23:42Z",
+      "sha256": "5b1ffaee2102b4233fb759887a70bc247c3187f8490c7ff199ff5ac9b4fdb531",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658369&Asunto=4663102"
+    },
+    {
+      "archivo": "fuentes/cb/cb0aa7fcb6cbd25ee0b1004792405319d3ad30ae26b70b054d5145fa3ff053ab.html",
+      "consultado": "2026-12-04T23:24:02Z",
+      "sha256": "cb0aa7fcb6cbd25ee0b1004792405319d3ad30ae26b70b054d5145fa3ff053ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4663102&Seguimiento=4658369"
+    }
+  ],
+  "tramites": {
+    "4663102": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 451
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 451 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4663102-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4663102",
+      "camara": "diputados",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general."
+    }
+  ]
+}

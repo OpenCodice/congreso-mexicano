@@ -1,0 +1,129 @@
+{
+  "asuntos": [
+    {
+      "clave": "3661541",
+      "denominacion": "Que reforma el artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2018-02-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/02/asun_3661541_20180206_1517937961.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3700004",
+      "denominacion": "Por el que reforma el artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2018-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/04/asun_3700004_20180418_1524058576.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "3702137",
+      "denominacion": "Que reforma el artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2018-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/04/asun_3702137_20180419_1524058577.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "3703146",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2018-04-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/04/asun_3703146_20180424_1524583730.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4226532",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226532_20211005_1633437166.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4232135",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 77 de la Ley General de Salud.",
+      "estatus": "Publicado en DOF 22/11/2021",
+      "fecha": "2021-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4232135_20211012_1633437167.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-11-22"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el párrafo tercero del artículo 77 de la Ley General de Salud.",
+  "id": "sil-3700250",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-11-22",
+  "seguimiento": "3700250",
+  "sources": [
+    {
+      "archivo": "fuentes/0e/0e4e67b30df27ad2e77780ee6fb1493aa21a3702031882f00657ea330d767008.html",
+      "consultado": "2026-12-04T05:58:07Z",
+      "sha256": "0e4e67b30df27ad2e77780ee6fb1493aa21a3702031882f00657ea330d767008",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=3700250&Asunto=4232135"
+    },
+    {
+      "archivo": "fuentes/76/762e5846af333c053ab980808b71588b87199eaafdfd3498a7ac2ec38fd90f98.html",
+      "consultado": "2026-12-04T05:58:13Z",
+      "sha256": "762e5846af333c053ab980808b71588b87199eaafdfd3498a7ac2ec38fd90f98",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4232135&Seguimiento=3700250"
+    }
+  ],
+  "tramites": {
+    "4232135": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 22/11/2021",
+  "votaciones": [
+    "sil-4232135-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4232135",
+      "camara": "senado",
+      "fecha": "2021-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

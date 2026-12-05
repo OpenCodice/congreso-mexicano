@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4494959",
+      "denominacion": "Con el que remite solicitud de autorización para permitir la salida fuera de los límites del país a elementos de la Armada de México, para participar en el Ejercicio Multinacional UNITAS LXIV 2023 y en los festejos conmemorativos del Bicentenario de la Armada de Colombia, que se llevarán a cabo del 8 al 25 de julio de 2023, en Cartagena de Indias, República de Colombia.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4494959_20230221_1676997228.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4511846",
+      "denominacion": "Con proyecto de decreto que autoriza al Ejecutivo Federal permitir la salida de 130 elementos de la Armada de México, fuera de los límites del país, para que participen en el Ejercicio Multinacional UNITAS LXIV 2023 y en los festejos conmemorativos del bicentenario de la Armada de Colombia, que se llevarán a cabo del 8 al 25 de julio de 2023, en Cartagena de Indias, República de Colombia.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4511846_20230314_1678813869.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4530941",
+      "denominacion": "Con proyecto de decreto que autoriza al Ejecutivo Federal permitir la salida de 130 elementos de la Armada de México, fuera de los límites del país, para que participen en el Ejercicio Multinacional UNITAS LXIV 2023 y en los festejos conmemorativos del bicentenario de la Armada de Colombia, que se llevarán a cabo del 8 al 25 de julio de 2023, en Cartagena de Indias, República de Colombia.",
+      "estatus": "Publicado en DOF 27/04/2023",
+      "fecha": "2023-03-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4530941_20230330_1678813874.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-03-30"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-04-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que autoriza al Ejecutivo Federal permitir la salida de 130 elementos de la Armada de México, fuera de los límites del país, para que participen en el Ejercicio Multinacional UNITAS LXIV 2023 y en los festejos conmemorativos del bicentenario de la Armada de Colombia, que se llevarán a cabo del 8 al 25 de julio de 2023, en Cartagena de Indias, República de Colombia.",
+  "id": "sil-4515153",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-04-27",
+  "seguimiento": "4515153",
+  "sources": [
+    {
+      "archivo": "fuentes/a8/a8389d2aadce3832efb5f18273d5ff9a00e84597edfa02ca50a56c73e6c021f5.html",
+      "consultado": "2026-12-04T20:21:14Z",
+      "sha256": "a8389d2aadce3832efb5f18273d5ff9a00e84597edfa02ca50a56c73e6c021f5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4515153&Asunto=4530941"
+    },
+    {
+      "archivo": "fuentes/74/7402ed7a2bdd0d18386f80b150586e7f92122a7ceb964a2c9b749986c1d25540.html",
+      "consultado": "2026-12-04T20:21:20Z",
+      "sha256": "7402ed7a2bdd0d18386f80b150586e7f92122a7ceb964a2c9b749986c1d25540",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4530941&Seguimiento=4515153"
+    }
+  ],
+  "tramites": {
+    "4530941": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 27/04/2023",
+  "votaciones": [
+    "sil-4530941-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4530941",
+      "camara": "senado",
+      "fecha": "2023-03-30",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

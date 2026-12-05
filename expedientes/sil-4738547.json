@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4714276",
+      "denominacion": "Que adiciona el artículo 90 de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4714276_20240305_1709672510.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4737000",
+      "denominacion": "Que adiciona una fracción V al artículo 90 de la Ley General de Salud (en materia de entornos libres de violencia y explotación laboral en las instituciones del Sistema Nacional de Salud).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4737000_20240409_1712692562.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738612",
+      "denominacion": "Que adiciona una fracción V al artículo 90 de la Ley General de Salud (en materia de entornos libres de violencia y explotación laboral en las instituciones del Sistema Nacional de Salud).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738612_20240410_1712692563.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743305",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción V al artículo 90 de la Ley General de Salud (en materia de entornos libres de violencia y explotación laboral en las instituciones del Sistema Nacional de Salud).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743305_20240417_1713276107.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción V al artículo 90 de la Ley General de Salud (en materia de entornos libres de violencia y explotación laboral en las instituciones del Sistema Nacional de Salud).",
+  "id": "sil-4738547",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738547",
+  "sources": [
+    {
+      "archivo": "fuentes/cc/cc25b9335fa6dbe3fb21d50f2bd5905b2f4097e32305e5f604e87f980b51ca24.html",
+      "consultado": "2026-12-03T23:27:02Z",
+      "sha256": "cc25b9335fa6dbe3fb21d50f2bd5905b2f4097e32305e5f604e87f980b51ca24",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738547&Asunto=4738612"
+    },
+    {
+      "archivo": "fuentes/0f/0f2b1f28d1f281c0878ef09a7fec52605b72c486139474c0d70b252ae5b515a5.html",
+      "consultado": "2026-12-03T23:27:08Z",
+      "sha256": "0f2b1f28d1f281c0878ef09a7fec52605b72c486139474c0d70b252ae5b515a5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738612&Seguimiento=4738547"
+    }
+  ],
+  "tramites": {
+    "4738612": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 434
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 434 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738612-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738612",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

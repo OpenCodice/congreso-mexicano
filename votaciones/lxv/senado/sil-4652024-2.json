@@ -1,0 +1,41 @@
+{
+  "asunto": "4652024",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 71
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4594613",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4652024-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley de Caminos, Puentes y Autotransporte Federal; de la Ley de Cambio Climático y de la Ley de Infraestructura de la Calidad.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea. A Favor: 71 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/84/84abfc706897d55734fcfec4c60d41cbb6b7bcccc8936f98052b5e61bd832627.html",
+      "consultado": "2026-12-04T21:33:38Z",
+      "sha256": "84abfc706897d55734fcfec4c60d41cbb6b7bcccc8936f98052b5e61bd832627",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4652024"
+    }
+  ],
+  "start_date": "2023-11-14",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4340986",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 464
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4339396",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4340986-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona los artículos 7 y 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal (en materia de incorporación del trabajo de los artesanos al mercado formal).",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 464 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/c5/c5904bb82737416e4e9933eaab13f17d34d51630f475b7fcca8e81f9e78f7b78.html",
+      "consultado": "2026-12-04T17:19:38Z",
+      "sha256": "c5904bb82737416e4e9933eaab13f17d34d51630f475b7fcca8e81f9e78f7b78",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4340986"
+    }
+  ],
+  "start_date": "2022-03-23",
+  "votes": [],
+  "votos_publicados": false
+}

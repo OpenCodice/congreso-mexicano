@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4451842",
+      "denominacion": "Que reforma y adiciona los artículos 1º y 9° de la Ley Federal para Prevenir y Eliminar la Discriminación.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4451842_20221129_1662488028.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4703701",
+      "denominacion": "Que reforma y adiciona los artículos 1 y 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (en materia de ampliar el concepto de Discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703701_20240213_1707946615.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4703616",
+      "denominacion": "Que reforma y adiciona los artículos 1 y 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (en materia de ampliar el concepto de Discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703616_20240214_1707944396.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703860",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona los artículos 1 y 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (en materia de ampliar el concepto de Discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703860_20240220_1708441808.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 1 y 9 de la Ley Federal para Prevenir y Eliminar la Discriminación (en materia de ampliar el concepto de Discriminación).",
+  "id": "sil-4703716",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4703716",
+  "sources": [
+    {
+      "archivo": "fuentes/03/03cf465e00e790d1123de553890ec76beae1798961141d81cc91746bd93d1364.html",
+      "consultado": "2026-12-03T22:26:20Z",
+      "sha256": "03cf465e00e790d1123de553890ec76beae1798961141d81cc91746bd93d1364",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4703716&Asunto=4703616"
+    },
+    {
+      "archivo": "fuentes/72/72b0795f080622f3f2703e39e15996a1714939d4b1bf9a41de8803b24e4cf68a.html",
+      "consultado": "2026-12-03T22:26:26Z",
+      "sha256": "72b0795f080622f3f2703e39e15996a1714939d4b1bf9a41de8803b24e4cf68a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4703616&Seguimiento=4703716"
+    }
+  ],
+  "tramites": {
+    "4703616": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 464
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 464 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4703616-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4703616",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

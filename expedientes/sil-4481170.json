@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4295663",
+      "denominacion": "Que reforma y adiciona los artículos 3°, 25 y 512 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-01-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/01/asun_4295663_20220119_1642623669.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4473279",
+      "denominacion": "Con proyecto de decreto que reforma los párrafos segundo y último del artículo 3°, las fracciones VIII, IX y X del artículo 25, y el artículo 512; y se adiciona la fracción XI al artículo 25 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473279_20221214_1671034160.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4490709",
+      "denominacion": "Con proyecto de decreto que reforma los párrafos segundo y último del artículo 3°, las fracciones VIII, IX y X del artículo 25, y el artículo 512; y adiciona la fracción XI al artículo 25 de la Ley Federal del Trabajo (en materia de salud mental).",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4490709_20230214_1671034164.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4495633",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo en materia de promoción y garantía del derecho humano a la salud mental en el trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 21/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495633_20230221_1677001232.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los párrafos segundo y último del artículo 3°, las fracciones VIII, IX y X del artículo 25, y el artículo 512; y adiciona la fracción XI al artículo 25 de la Ley Federal del Trabajo (en materia de salud mental).",
+  "id": "sil-4481170",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4481170",
+  "sources": [
+    {
+      "archivo": "fuentes/ba/ba17ee01ae86997a5ee578659d01abc2b85ac4c3f16c05f20fc42af4442c8dd3.html",
+      "consultado": "2026-12-04T18:50:02Z",
+      "sha256": "ba17ee01ae86997a5ee578659d01abc2b85ac4c3f16c05f20fc42af4442c8dd3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4481170&Asunto=4490709"
+    },
+    {
+      "archivo": "fuentes/a3/a3ca5ff616be83b3b60be7ed07d5e7c82131915486e1a5e959c60362d2c55ba4.html",
+      "consultado": "2026-12-04T18:50:08Z",
+      "sha256": "a3ca5ff616be83b3b60be7ed07d5e7c82131915486e1a5e959c60362d2c55ba4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4490709&Seguimiento=4481170"
+    }
+  ],
+  "tramites": {
+    "4490709": [
+      {
+        "texto": "únicamente al encabezado",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado se aprueba dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 96
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 96 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 21/02/2023",
+  "votaciones": [
+    "sil-4490709-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4490709",
+      "camara": "senado",
+      "fecha": "2023-02-14",
+      "result": "pass",
+      "texto": "Aprobado se aprueba dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

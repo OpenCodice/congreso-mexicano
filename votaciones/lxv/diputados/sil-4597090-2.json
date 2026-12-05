@@ -1,0 +1,41 @@
+{
+  "asunto": "4597090",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 397
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4594909",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4597090-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en materia de protección de humedales.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 397 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/89/893af74f3756f17f2e6b928a85a8683cadbe6a545d702eb53c01da7dabf256f7.html",
+      "consultado": "2026-12-04T21:38:08Z",
+      "sha256": "893af74f3756f17f2e6b928a85a8683cadbe6a545d702eb53c01da7dabf256f7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4597090"
+    }
+  ],
+  "start_date": "2023-09-12",
+  "votes": [],
+  "votos_publicados": false
+}

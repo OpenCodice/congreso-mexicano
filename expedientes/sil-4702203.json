@@ -1,0 +1,129 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566339",
+      "denominacion": "Que adiciona un artículo 17 Bis a la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566339_20230427_1682439452.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4566642",
+      "denominacion": "Que reforma la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566642_20230427_1682439788.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4700482",
+      "denominacion": "Con proyecto de decreto que adiciona un artículo 17 Bis a la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700482_20240213_1707838524.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4712992",
+      "denominacion": "Con proyecto de decreto que adiciona un artículo 17 Bis a la Ley General de Protección Civil.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4712992_20240304_1709053181.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718690",
+      "denominacion": "Que adiciona un artículo 17 Bis a la Ley General de Protección Civil",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718690_20240312_1710265198.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un artículo 17 Bis a la Ley General de Protección Civil.",
+  "id": "sil-4702203",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702203",
+  "sources": [
+    {
+      "archivo": "fuentes/3b/3b60c089dc85475bef2b3f734658d117ba76fecd908b07a407fee8091626ac7e.html",
+      "consultado": "2026-12-04T02:54:02Z",
+      "sha256": "3b60c089dc85475bef2b3f734658d117ba76fecd908b07a407fee8091626ac7e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702203&Asunto=4712992"
+    },
+    {
+      "archivo": "fuentes/dd/ddf9a6a33de6ae7389d19ef832a20743823f4a378ed75a78a523d6dc6c8b12f7.html",
+      "consultado": "2026-12-04T02:54:08Z",
+      "sha256": "ddf9a6a33de6ae7389d19ef832a20743823f4a378ed75a78a523d6dc6c8b12f7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4712992&Seguimiento=4702203"
+    }
+  ],
+  "tramites": {
+    "4712992": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4712992-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4712992",
+      "camara": "senado",
+      "fecha": "2024-03-05",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

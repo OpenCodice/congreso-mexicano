@@ -1,0 +1,136 @@
+{
+  "asuntos": [
+    {
+      "clave": "4180945",
+      "denominacion": "Que reforma el artículo 58 del Código Civil Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/02/2023",
+      "fecha": "2021-04-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4180945_20210429_1618322854.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "3714994",
+      "denominacion": "Que adiciona dos párrafos al artículo 58 del Código Civil Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/02/2023",
+      "fecha": "2018-05-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/05/asun_3714994_20180523_1526484996.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4484213",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 58 del Código Civil Federal (en materia de nombre y apellido).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/02/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484213_20230202_1675356345.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4495371",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 58 del Código Civil Federal (en materia de nombre y apellido).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/02/2023",
+      "fecha": "2023-02-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4495371_20230221_1675356351.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4500373",
+      "denominacion": "Que reforma el artículo 58 del Código Civil Federal (en materia de nombre y apellido).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/02/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4500373_20230228_1677601451.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 58 del Código Civil Federal (en materia de nombre y apellido).",
+  "id": "sil-4484817",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4484817",
+  "sources": [
+    {
+      "archivo": "fuentes/68/683d899e6ddde035f4bf1892318fde20fa352a7fd35bc4fd8c201910ddc28612.html",
+      "consultado": "2026-12-04T18:56:20Z",
+      "sha256": "683d899e6ddde035f4bf1892318fde20fa352a7fd35bc4fd8c201910ddc28612",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4484817&Asunto=4495371"
+    },
+    {
+      "archivo": "fuentes/6b/6bba1ef381dbc5767be257310c80a4d80905f768520ac5dbdfb9acb45678cd7f.html",
+      "consultado": "2026-12-04T18:56:26Z",
+      "sha256": "6bba1ef381dbc5767be257310c80a4d80905f768520ac5dbdfb9acb45678cd7f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4495371&Seguimiento=4484817"
+    }
+  ],
+  "tramites": {
+    "4495371": [
+      {
+        "texto": "se dio lectura únicamente al encabezado",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura y se pone a discusión de inmediato",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Desechado la propuesta de modificación formulada por el Sen. Víctor Oswaldo Fuentes Solís (PAN) para que el orden de los apellidos se determinará por tradición o en el orden que los progenitores convengan.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 17,
+          "no": 0,
+          "yes": 83
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 83 En contra: 0 Abstenciones 17",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/02/2023",
+  "votaciones": [
+    "sil-4495371-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4495371",
+      "camara": "senado",
+      "fecha": "2023-02-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura y se pone a discusión de inmediato"
+    },
+    {
+      "asunto": "4495371",
+      "camara": "senado",
+      "fecha": "2023-02-21",
+      "result": "fail",
+      "texto": "Desechado la propuesta de modificación formulada por el Sen. Víctor Oswaldo Fuentes Solís (PAN) para que el orden de los apellidos se determinará por tradición o en el orden que los progenitores convengan."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "asuntos": [
+    {
+      "clave": "3746509",
+      "denominacion": "Que reforma el artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Publicado en DOF 15/11/2023",
+      "fecha": "2018-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/10/asun_3746509_20181004_1538062539.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4138450",
+      "denominacion": "Con proyecto de decreto por el que se adiciona un tercer párrafo a la fracción VIII del artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal (establecer descuento de 50% en el peaje a estudiantes durante todo el año).",
+      "estatus": "Publicado en DOF 15/11/2023",
+      "fecha": "2021-02-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/02/asun_4138450_20210216_1613492222.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4140523",
+      "denominacion": "Con proyecto de decreto que adiciona un tercer párrafo a la fracción VIII del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Publicado en DOF 15/11/2023",
+      "fecha": "2021-02-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/02/asun_4140523_20210218_1613659444.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4519353",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Publicado en DOF 15/11/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519353_20230322_1679511218.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4617601",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+      "estatus": "Publicado en DOF 15/11/2023",
+      "fecha": "2023-10-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4617601_20231004_1679511239.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-10-04"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-11-15"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona el artículo 5 de la Ley de Caminos, Puentes y Autotransporte Federal.",
+  "id": "sil-4139879",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-11-15",
+  "seguimiento": "4139879",
+  "sources": [
+    {
+      "archivo": "fuentes/f1/f12f70af7da4378373d2883fe210a16ad0a29e7aed702282fbb4a9aa8c848495.html",
+      "consultado": "2026-12-04T07:50:09Z",
+      "sha256": "f12f70af7da4378373d2883fe210a16ad0a29e7aed702282fbb4a9aa8c848495",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4139879&Asunto=4617601"
+    },
+    {
+      "archivo": "fuentes/67/6704b0e8c4ace661d16e51463528430439413b173e5a9b2b73899a4e6ad8a864.html",
+      "consultado": "2026-12-04T07:50:15Z",
+      "sha256": "6704b0e8c4ace661d16e51463528430439413b173e5a9b2b73899a4e6ad8a864",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4617601&Seguimiento=4139879"
+    }
+  ],
+  "tramites": {
+    "4617601": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Se rechazó admitir a discusión la reserva al artículo 5, formulada por el Sen. Antonio García Conejo (PRD).",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 4 de octubre de 2023. A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para efectos del artículo 72 constitucional.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 15/11/2023",
+  "votaciones": [
+    "sil-4617601-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4617601",
+      "camara": "senado",
+      "fecha": "2023-10-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura."
+    },
+    {
+      "asunto": "4617601",
+      "camara": "senado",
+      "fecha": "2023-10-04",
+      "result": "fail",
+      "texto": "Se rechazó admitir a discusión la reserva al artículo 5, formulada por el Sen. Antonio García Conejo (PRD)."
+    }
+  ]
+}

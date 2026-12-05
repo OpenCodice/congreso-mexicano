@@ -1,0 +1,41 @@
+{
+  "asunto": "4421802",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 455
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 24
+    }
+  ],
+  "expediente_id": "sil-4421207",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4421802-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma, adiciona y deroga diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley General del Sistema Nacional de Seguridad Pública, de la Ley General de Víctimas, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de investigación, sanción y reparación integral del delito de feminicidio.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 455 En contra: 0 Abstenciones 24"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/35/35c971613eea455de45554563db0fb56d778596d5ba638ff6c52d54f801176f2.html",
+      "consultado": "2026-12-04T00:03:44Z",
+      "sha256": "35c971613eea455de45554563db0fb56d778596d5ba638ff6c52d54f801176f2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4421802"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

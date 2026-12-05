@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4423693",
+      "denominacion": "Que adiciona un artículo 23 Bis a la Ley de los Derechos de las Personas Adultas Mayores.",
+      "estatus": "Pendiente en comisión(es) de revisora 07/03/2023",
+      "fecha": "2022-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4423693_20221025_1666733429.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4491011",
+      "denominacion": "Que adiciona un artículo 23 Bis a la Ley de los Derechos de las Personas Adultas Mayores (en materia de atribuciones de la CNBV para la protección de los derechos financieros de las Personas Adultas Mayores).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/03/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4491011_20230214_1676404315.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4499541",
+      "denominacion": "Que adiciona un artículo 23 Bis a la Ley de los Derechos de las Personas Adultas Mayores (en materia de atribuciones de la CNBV para la protección de los derechos financieros de las Personas Adultas Mayores).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/03/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4499541_20230228_1677602660.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4504472",
+      "denominacion": "Con proyecto de decreto que adiciona un artículo 23 Bis a la Ley de los Derechos de las Personas Adultas Mayores (en materia de atribuciones de la CNBV para la protección de los derechos financieros de las personas adultas mayores).",
+      "estatus": "Pendiente en comisión(es) de revisora 07/03/2023",
+      "fecha": "2023-03-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4504472_20230307_1678209706.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-07"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-07"
+    }
+  ],
+  "denominacion": "Que adiciona un artículo 23 Bis a la Ley de los Derechos de las Personas Adultas Mayores (en materia de atribuciones de la CNBV para la protección de los derechos financieros de las Personas Adultas Mayores).",
+  "id": "sil-4492075",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4492075",
+  "sources": [
+    {
+      "archivo": "fuentes/71/7119a311048d7d3b469b31b72c9a1d295a11a87d1ab99c9fbb12298e3120f8ee.html",
+      "consultado": "2026-12-04T19:05:14Z",
+      "sha256": "7119a311048d7d3b469b31b72c9a1d295a11a87d1ab99c9fbb12298e3120f8ee",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4492075&Asunto=4499541"
+    },
+    {
+      "archivo": "fuentes/ad/adfe5ecda83af8cbbc43871e56fcbf158e70c34c345adfd0a3b45f0b67bdc3ad.html",
+      "consultado": "2026-12-04T19:05:20Z",
+      "sha256": "adfe5ecda83af8cbbc43871e56fcbf158e70c34c345adfd0a3b45f0b67bdc3ad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4499541&Seguimiento=4492075"
+    }
+  ],
+  "tramites": {
+    "4499541": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 0,
+          "yes": 469
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 469 En contra: 0 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 07/03/2023",
+  "votaciones": [
+    "sil-4499541-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4499541",
+      "camara": "diputados",
+      "fecha": "2023-02-28",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

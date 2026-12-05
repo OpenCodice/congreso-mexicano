@@ -1,0 +1,109 @@
+{
+  "asuntos": [
+    {
+      "clave": "4441079",
+      "denominacion": "Por el que se ratifica a Enrique Rojo Stein como embajador en la República de Finlandia y en forma concurrente ante la República de Estonia.",
+      "estatus": "Toma de protesta 18/01/2023",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4441079_20221115_1668541959.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4477904",
+      "denominacion": "Con el que remite del Ejecutivo Federal, el nombramiento en favor de Enrique Rojo Stein como Embajador Extraordinario y Plenipotenciario de México en la República de Finlandia y, en forma concurrente, sujeto a la recepción del beneplácito correspondiente, ante la República de Estonia.",
+      "estatus": "Toma de protesta 18/01/2023",
+      "fecha": "2022-12-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4477904_20221221_1671642135.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4480295",
+      "denominacion": "De Enrique Rojo Stein, como Embajador Extraordinario y Plenipotenciario de México en la República de Finlandia y, en forma concurrente, sujeto a la recepción del beneplácito correspondiente, ante la República de Estonia.",
+      "estatus": "Toma de protesta 18/01/2023",
+      "fecha": "2023-01-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/01/asun_4480295_20230118_1674058851.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-01-17"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-01-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-01-18"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-01-18"
+    }
+  ],
+  "denominacion": "De Enrique Rojo Stein, como Embajador Extraordinario y Plenipotenciario de México en la República de Finlandia y, en forma concurrente, sujeto a la recepción del beneplácito correspondiente, ante la República de Estonia.",
+  "id": "sil-4481163",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4481163",
+  "sources": [
+    {
+      "archivo": "fuentes/1f/1f765b03a796247a8ba8ca62a70fcd38564c12358de626a4ce197fd6f8d906ad.html",
+      "consultado": "2026-12-04T18:48:44Z",
+      "sha256": "1f765b03a796247a8ba8ca62a70fcd38564c12358de626a4ce197fd6f8d906ad",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4481163&Asunto=4480295"
+    },
+    {
+      "archivo": "fuentes/e9/e9efcb22e8d219769d1344264b605ab60226b6c6a28a29d6099646b7d41816c7.html",
+      "consultado": "2026-12-04T18:49:02Z",
+      "sha256": "e9efcb22e8d219769d1344264b605ab60226b6c6a28a29d6099646b7d41816c7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4480295&Seguimiento=4481163"
+    }
+  ],
+  "tramites": {
+    "4480295": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado considerarse suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 34
+        },
+        "texto": "Aprobado en lo general y en lo particular el nombramiento de Enrique Rojo Stein, como Embajador Extraordinario y Plenipotenciario de México en la República de Finlandia y, en forma concurrente, sujeto a la recepción del beneplácito correspondiente, ante la República de Estonia. A Favor: 34 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      },
+      {
+        "texto": "de Enrique Rojo Stein, como Embajador Extraordinario y Plenipotenciario de México en la República de Finlandia y, en forma concurrente, sujeto a la recepción del beneplácito correspondiente, ante la República de Estonia.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 18/01/2023",
+  "votaciones": [
+    "sil-4480295-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4480295",
+      "camara": "permanente",
+      "fecha": "2023-01-18",
+      "result": "pass",
+      "texto": "Aprobado considerarse suficientemente discutido."
+    }
+  ]
+}

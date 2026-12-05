@@ -1,0 +1,41 @@
+{
+  "asunto": "4543999",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 76
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4515013",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4543999-3",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados las modificaciones propuestas por la Sen. Lilia Margarita Valdez Martínez (Morena) al artículo 6 y 7, y la adición de un artículo 7 bis, y cuarto transitorio, del dictamen. Se agrega a la minuta aprobada. A Favor: 76 En contra: 0 Abstenciones 1"
+  },
+  "orden": 3,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/f7/f7292f3193dccf8134b1ab97abd30b947a0590a35869b8475b8eb1689936b65a.html",
+      "consultado": "2026-12-04T19:53:37Z",
+      "sha256": "f7292f3193dccf8134b1ab97abd30b947a0590a35869b8475b8eb1689936b65a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4543999"
+    }
+  ],
+  "start_date": "2023-04-13",
+  "votes": [],
+  "votos_publicados": false
+}

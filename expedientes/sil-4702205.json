@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4562467",
+      "denominacion": "Que adiciona el artículo 30 de la Ley Orgánica de la Administración Pública Federal.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4562467_20230426_1681255881.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701432",
+      "denominacion": "Que adiciona el inciso e) a la fracción V del artículo 30 de la Ley Orgánica de la Administración Pública Federal en materia de política nacional marítima.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701432_20240213_1707866618.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702249",
+      "denominacion": "Que adiciona el inciso e) a la fracción V del artículo 30 de la Ley Orgánica de la Administración Pública Federal en materia de política nacional marítima.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702249_20240214_1707866619.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704051",
+      "denominacion": "Con proyecto de decreto que adiciona el inciso e) a la fracción V del artículo 30 de la Ley Orgánica de la Administración Pública Federal en materia de política nacional marítima.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704051_20240220_1708442056.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que adiciona el inciso e) a la fracción V del artículo 30 de la Ley Orgánica de la Administración Pública Federal en materia de política nacional marítima.",
+  "id": "sil-4702205",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702205",
+  "sources": [
+    {
+      "archivo": "fuentes/c0/c0071fae078e032d8d665933326aa5268aa0641d97577bc685cdf075cab3e805.html",
+      "consultado": "2026-12-03T21:50:31Z",
+      "sha256": "c0071fae078e032d8d665933326aa5268aa0641d97577bc685cdf075cab3e805",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702205&Asunto=4702249"
+    },
+    {
+      "archivo": "fuentes/02/0209e360b834c85feee427ffd7a9e75b3de43ae11364ef0cc65f90d2a7316723.html",
+      "consultado": "2026-12-03T21:50:37Z",
+      "sha256": "0209e360b834c85feee427ffd7a9e75b3de43ae11364ef0cc65f90d2a7316723",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702249&Seguimiento=4702205"
+    }
+  ],
+  "tramites": {
+    "4702249": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 451
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 451 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702249-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702249",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

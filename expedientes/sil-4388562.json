@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4290521",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Bibliotecas.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4290521_20211215_1638461018.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387843",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley General de Bibliotecas.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387843_20220908_1662665941.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4409091",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley General de Bibliotecas.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409091_20221011_1662665948.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4415556",
+      "denominacion": "Que adiciona diversas disposiciones de la Ley General de Bibliotecas.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415556_20221018_1666142544.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones de la Ley General de Bibliotecas.",
+  "id": "sil-4388562",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4388562",
+  "sources": [
+    {
+      "archivo": "fuentes/b4/b4a6d38f6c582304f127a48f59481716fba2ab1c936bc7591d43b1515cd971b2.html",
+      "consultado": "2026-12-04T18:10:20Z",
+      "sha256": "b4a6d38f6c582304f127a48f59481716fba2ab1c936bc7591d43b1515cd971b2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4388562&Asunto=4409091"
+    },
+    {
+      "archivo": "fuentes/42/42bab0473d23d4310bff78746a5b323a12870340d9dfb65bd17613cdbf6914ab.html",
+      "consultado": "2026-12-04T18:10:26Z",
+      "sha256": "42bab0473d23d4310bff78746a5b323a12870340d9dfb65bd17613cdbf6914ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4409091&Seguimiento=4388562"
+    }
+  ],
+  "tramites": {
+    "4409091": [
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2022",
+  "votaciones": [
+    "sil-4409091-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4409091",
+      "camara": "senado",
+      "fecha": "2022-10-11",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

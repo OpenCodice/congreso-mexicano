@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4036918",
+      "denominacion": "De la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019 (*).",
+      "estatus": "Publicado en DOF 20/12/2021",
+      "fecha": "2020-04-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/04/asun_4036918_20200430_1588344205.pdf",
+      "tipo": "Informe"
+    },
+    {
+      "clave": "4063693",
+      "denominacion": "De la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019 (*).",
+      "estatus": "Publicado en DOF 20/12/2021",
+      "fecha": "2020-09-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/09/asun_4063693_20200901_1599246480.pdf",
+      "tipo": "Informe"
+    },
+    {
+      "clave": "4247049",
+      "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019.",
+      "estatus": "Publicado en DOF 20/12/2021",
+      "fecha": "2021-10-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4247049_20211028_1635424020.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4288338",
+      "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019.",
+      "estatus": "Publicado en DOF 20/12/2021",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4288338_20211214_1639497136.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-12-20"
+    }
+  ],
+  "denominacion": "Relativo a la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019.",
+  "id": "sil-4247744",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-12-20",
+  "seguimiento": "4247744",
+  "sources": [
+    {
+      "archivo": "fuentes/ff/ff6bcb8f36e7164c2a8f91f72575946098bc0fe7784c481115484caf2e2b2ec7.html",
+      "consultado": "2026-12-04T09:50:14Z",
+      "sha256": "ff6bcb8f36e7164c2a8f91f72575946098bc0fe7784c481115484caf2e2b2ec7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4247744&Asunto=4288338"
+    },
+    {
+      "archivo": "fuentes/99/99890f3ecbba64988cb1729d14256ed34a41887fafbf426e3e8a934a424b82ba.html",
+      "consultado": "2026-12-04T09:50:20Z",
+      "sha256": "99890f3ecbba64988cb1729d14256ed34a41887fafbf426e3e8a934a424b82ba",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4288338&Seguimiento=4247744"
+    }
+  ],
+  "tramites": {
+    "4288338": [
+      {
+        "texto": "",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular el dictamen relativo a la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 221,
+          "yes": 268
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 268 En contra: 221 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Comuníquese a la Auditoría Superior de la Federación.",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 20/12/2021",
+  "votaciones": [
+    "sil-4288338-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4288338",
+      "camara": "diputados",
+      "fecha": "2021-12-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular el dictamen relativo a la Cuenta de la Hacienda Pública Federal correspondiente al Ejercicio Fiscal 2019."
+    }
+  ]
+}

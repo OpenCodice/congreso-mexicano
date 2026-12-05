@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4561970",
+      "denominacion": "Que reforma el artículo 4° de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4561970_20230426_1678390793.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4680651",
+      "denominacion": "Que reforma el artículo 4 de la Ley del Instituto Nacional de Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2023-12-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4680651_20231212_1704829694.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4698566",
+      "denominacion": "Que reforma el artículo 4 de la Ley del Instituto Nacional de Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4698566_20240208_1707413480.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4700320",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 4 de la Ley del Instituto Nacional de los Pueblos Indígenas.",
+      "estatus": "Pendiente en comisión(es) de revisora 13/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4700320_20240213_1707835015.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-13"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-13"
+    }
+  ],
+  "denominacion": "Que reforma el artículo 4 de la Ley del Instituto Nacional de Pueblos Indígenas.",
+  "id": "sil-4681322",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4681322",
+  "sources": [
+    {
+      "archivo": "fuentes/71/714183c2e48ea13ac26b1fcf1432905640a1e168929af1aa5e7bd4db2476626c.html",
+      "consultado": "2026-12-04T23:47:20Z",
+      "sha256": "714183c2e48ea13ac26b1fcf1432905640a1e168929af1aa5e7bd4db2476626c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4681322&Asunto=4698566"
+    },
+    {
+      "archivo": "fuentes/4e/4e6ab74a00579dfb36ba3e22b90d905cdbb5308a140ed13c2113ef893587775c.html",
+      "consultado": "2026-12-04T23:47:26Z",
+      "sha256": "4e6ab74a00579dfb36ba3e22b90d905cdbb5308a140ed13c2113ef893587775c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4698566&Seguimiento=4681322"
+    }
+  ],
+  "tramites": {
+    "4698566": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 425
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 425 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 13/02/2024",
+  "votaciones": [
+    "sil-4698566-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4698566",
+      "camara": "diputados",
+      "fecha": "2024-02-08",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

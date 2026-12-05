@@ -1,0 +1,41 @@
+{
+  "asunto": "4631434",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 260
+    },
+    {
+      "option": "no",
+      "value": 183
+    },
+    {
+      "option": "abstain",
+      "value": 1
+    }
+  ],
+  "expediente_id": "sil-4631389",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4631434-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2024.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 260 En contra: 183 Abstenciones 1"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/34/3445e9ce9d432347c32c087c6578f37b18d93de70c008dd243951d197097c37a.html",
+      "consultado": "2026-12-04T02:04:27Z",
+      "sha256": "3445e9ce9d432347c32c087c6578f37b18d93de70c008dd243951d197097c37a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4631434"
+    }
+  ],
+  "start_date": "2023-10-18",
+  "votes": [],
+  "votos_publicados": false
+}

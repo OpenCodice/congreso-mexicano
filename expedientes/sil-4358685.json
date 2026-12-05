@@ -1,0 +1,129 @@
+{
+  "asuntos": [
+    {
+      "clave": "4292996",
+      "denominacion": "Que declara el 19 de enero como -Día nacional de la Seguridad Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4292996_20211215_1639615629.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4298518",
+      "denominacion": "Que declara el Día Nacional de la Seguridad Social.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4298518_20220202_1643818096.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4357345",
+      "denominacion": "Con proyecto de decreto por el que el Honorable Congreso de la Unión declara el -Día Nacional de la Seguridad Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4357345_20220426_1650979215.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4431957",
+      "denominacion": "Con proyecto de decreto que declara el -Día Nacional de la Seguridad Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4431957_20221104_1663101463.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4440823",
+      "denominacion": "Que declara el 6 de septiembre de cada año como el -Día Nacional de la Seguridad Social-.",
+      "estatus": "Pendiente en comisión(es) de revisora 15/11/2022",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440823_20221115_1668538339.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-15"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el -Día Nacional de la Seguridad Social-.",
+  "id": "sil-4358685",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4358685",
+  "sources": [
+    {
+      "archivo": "fuentes/f1/f17960705044c081543e8c58dbb04fa0cf80cda0935ec0c41b7e69fa63e0a1b7.html",
+      "consultado": "2026-12-04T19:23:26Z",
+      "sha256": "f17960705044c081543e8c58dbb04fa0cf80cda0935ec0c41b7e69fa63e0a1b7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4358685&Asunto=4431957"
+    },
+    {
+      "archivo": "fuentes/19/199001dab0c1e184882860a1435187b06eeaa40c04e9eb8abd80be5c02441abd.html",
+      "consultado": "2026-12-04T19:23:32Z",
+      "sha256": "199001dab0c1e184882860a1435187b06eeaa40c04e9eb8abd80be5c02441abd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4431957&Seguimiento=4358685"
+    }
+  ],
+  "tramites": {
+    "4431957": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 15/11/2022",
+  "votaciones": [
+    "sil-4431957-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4431957",
+      "camara": "senado",
+      "fecha": "2022-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

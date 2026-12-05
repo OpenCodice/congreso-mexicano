@@ -1,0 +1,41 @@
+{
+  "asunto": "4244623",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 26
+    },
+    {
+      "option": "no",
+      "value": 60
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4239163",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4244623-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2022.",
+    "text": "Se rechazó admitir a discusión la reserva formulada por el Sen. Marco Antonio Gama Basarte (PAN) al artículo 16 del dictamen que expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2022. Los artículos reservados quedan en términos del dictamen. A Favor: 26 En contra: 60 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/4f/4fc5fae9a5522f102481fce63a13bb2d2552e7d69ab5f406b3eef7b86e43ba6c.html",
+      "consultado": "2026-12-04T08:59:02Z",
+      "sha256": "4fc5fae9a5522f102481fce63a13bb2d2552e7d69ab5f406b3eef7b86e43ba6c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4244623"
+    }
+  ],
+  "start_date": "2021-10-26",
+  "votes": [],
+  "votos_publicados": false
+}

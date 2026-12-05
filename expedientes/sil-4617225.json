@@ -1,0 +1,90 @@
+{
+  "asuntos": [
+    {
+      "clave": "4593305",
+      "denominacion": "Con el que remite la terna de candidatas que el Tribunal Pleno de la Suprema Corte propone para la designación de una magistrada de Sala Regional Especializada del Tribunal Electoral del Poder Judicial de la Federación.",
+      "estatus": "Desechado en pleno origen 03/10/2023",
+      "fecha": "2023-09-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4593305_20230905_1693929816.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4614281",
+      "denominacion": "Por el que se pronuncia sobre la elegibilidad de las personas candidatas para ocupar el cargo de magistrada de la Sala Regional Especializada del Tribunal Electoral del Poder Judicial de la Federación.",
+      "estatus": "Desechado en pleno origen 03/10/2023",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4614281_20231003_1695733674.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-09-19"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-10-03"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2023-10-03"
+    }
+  ],
+  "denominacion": "Por el que se pronuncia sobre la elegibilidad de las personas candidatas para ocupar el cargo de magistrada de la Sala Regional Especializada del Tribunal Electoral del Poder Judicial de la Federación.",
+  "id": "sil-4617225",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4617225",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fabeac01ec0ed2d258f7097b1b25ec185e74863d85559dfa9e1b3f0179f3f4f.html",
+      "consultado": "2026-12-04T22:10:26Z",
+      "sha256": "2fabeac01ec0ed2d258f7097b1b25ec185e74863d85559dfa9e1b3f0179f3f4f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4617225&Asunto=4614281"
+    },
+    {
+      "archivo": "fuentes/a5/a57f392ce5bb1848a22e7d6b5ae8562ddbaaa19fc83c9203885c6ffa2e4e4370.html",
+      "consultado": "2026-12-04T22:10:32Z",
+      "sha256": "a57f392ce5bb1848a22e7d6b5ae8562ddbaaa19fc83c9203885c6ffa2e4e4370",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4614281&Seguimiento=4617225"
+    }
+  ],
+  "tramites": {
+    "4614281": [
+      {
+        "texto": "únicamente a los puntos resolutivos.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 2,
+          "yes": 96
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 3 de octubre de 2023. A Favor: 96 En contra: 2 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 99
+        },
+        "texto": "Se rechazó de los cuales 33 votos fueron a favor de Nancy Correa Alfaro; 8 votos a favor de Araceli Yhalí Cruz Valle; 13 votos a favor de María Cecilia Guevara y Herrera; y, 45 votos nulos. Ninguna de las tres candidatas reúne la mayoría calificada. A Favor: 99 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "Al Poder Judicial de la Federación.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 03/10/2023",
+  "votaciones": [
+    "sil-4614281-1"
+  ],
+  "votaciones_economicas": []
+}

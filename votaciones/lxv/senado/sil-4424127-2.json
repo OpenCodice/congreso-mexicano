@@ -1,0 +1,41 @@
+{
+  "asunto": "4424127",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 62
+    },
+    {
+      "option": "no",
+      "value": 42
+    },
+    {
+      "option": "abstain",
+      "value": 2
+    }
+  ],
+  "expediente_id": "sil-4421202",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4424127-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2023.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados 1, 2, 8, 11, 12, 15, 16; y transitorios decimotercero, decimocuarto, decimonoveno, vigesimoprimero, vigesimosegundo y vigesimotercero, en términos del dictamen. A Favor: 62 En contra: 42 Abstenciones 2"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/c0/c0a5b6c4807e1988f282ba7615f9e7b338e7f36cdf6a32bd300f7a85b899b4d2.html",
+      "consultado": "2026-12-04T18:25:32Z",
+      "sha256": "c0a5b6c4807e1988f282ba7615f9e7b338e7f36cdf6a32bd300f7a85b899b4d2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4424127"
+    }
+  ],
+  "start_date": "2022-10-25",
+  "votes": [],
+  "votos_publicados": false
+}

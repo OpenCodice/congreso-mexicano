@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3958412",
+      "denominacion": "Que reforma y adiciona la fracción V del artículo 107 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2019-11-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3958412_20191105_1572996409.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4282844",
+      "denominacion": "Con proyecto de decreto que adiciona la fracción V al artículo 107 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4282844_20211207_1638897694.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4287869",
+      "denominacion": "Con proyecto de decreto que adiciona la fracción V al artículo 107 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4287869_20211213_1638897696.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4297552",
+      "denominacion": "Que reforma la fracción V del artículo 107 de la Ley de Migración.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297552_20220201_1643760722.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-01"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona la fracción V al artículo 107 de la Ley de Migración.",
+  "id": "sil-4284501",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4284501",
+  "sources": [
+    {
+      "archivo": "fuentes/b9/b9bff66bcd6380436c0b415a0cb6a5e00314a3f8803ad2d5f68fad544cdaaf70.html",
+      "consultado": "2026-12-04T09:57:20Z",
+      "sha256": "b9bff66bcd6380436c0b415a0cb6a5e00314a3f8803ad2d5f68fad544cdaaf70",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4284501&Asunto=4287869"
+    },
+    {
+      "archivo": "fuentes/03/03fb2c7d9d9b6a1fe498d4a4e8384eea9556f41ca9aa2e6b1c2254f23d3b03dd.html",
+      "consultado": "2026-12-04T09:57:26Z",
+      "sha256": "03fb2c7d9d9b6a1fe498d4a4e8384eea9556f41ca9aa2e6b1c2254f23d3b03dd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4287869&Seguimiento=4284501"
+    }
+  ],
+  "tramites": {
+    "4287869": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 92
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 92 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2022",
+  "votaciones": [
+    "sil-4287869-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4287869",
+      "camara": "senado",
+      "fecha": "2021-12-14",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

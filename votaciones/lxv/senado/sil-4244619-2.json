@@ -1,0 +1,41 @@
+{
+  "asunto": "4244619",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 34
+    },
+    {
+      "option": "no",
+      "value": 55
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4239162",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4244619-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley Federal de Derechos.",
+    "text": "Se rechazó admitir a discusión la reserva formulada por la Sen. Claudia Edith Anaya Mota (PRI) al artículo 275 del dictamen que reforma, adiciona y deroga diversas disposiciones de la Ley Federal de Derechos. Los artículos reservados quedan en términos del dictamen. A Favor: 34 En contra: 55 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/f2/f21bbda5ff6543202da26af6ef96fad863791d91474c28d87a56858ca512b13c.html",
+      "consultado": "2026-12-04T08:58:20Z",
+      "sha256": "f21bbda5ff6543202da26af6ef96fad863791d91474c28d87a56858ca512b13c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4244619"
+    }
+  ],
+  "start_date": "2021-10-26",
+  "votes": [],
+  "votos_publicados": false
+}

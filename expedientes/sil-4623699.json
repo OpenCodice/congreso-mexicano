@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566618",
+      "denominacion": "Que declara los días 12 de octubre de cada año, como el Día Nacional de los Sistemas Alimentarios.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566618_20230427_1681835116.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4620795",
+      "denominacion": "Con proyecto de decreto que declara el 16 de octubre como el -Día Nacional del Sistema Alimentario Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4620795_20231010_1696946782.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4637615",
+      "denominacion": "Con proyecto de decreto que declara el 16 de octubre como el -Día Nacional del Sistema Alimentario Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4637615_20231025_1696946787.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4641074",
+      "denominacion": "Que declara el 16 de Octubre de cada año como el -Día Nacional del Sistema Alimentario Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 30/10/2023",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4641074_20231030_1698690696.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-30"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-30"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 16 de octubre como el -Día Nacional del Sistema Alimentario Mexicano-.",
+  "id": "sil-4623699",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4623699",
+  "sources": [
+    {
+      "archivo": "fuentes/11/1186c73f15f87629254387be441ddc29322e9d7955740e06416ceffe0e693524.html",
+      "consultado": "2026-12-04T22:13:32Z",
+      "sha256": "1186c73f15f87629254387be441ddc29322e9d7955740e06416ceffe0e693524",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4623699&Asunto=4637615"
+    },
+    {
+      "archivo": "fuentes/dd/dd7dbff2a1ad0f726d7bbc3000f21d4dc0ea7f276d97021c93b5063683db4c30.html",
+      "consultado": "2026-12-04T22:13:38Z",
+      "sha256": "dd7dbff2a1ad0f726d7bbc3000f21d4dc0ea7f276d97021c93b5063683db4c30",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4637615&Seguimiento=4623699"
+    }
+  ],
+  "tramites": {
+    "4637615": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 92
+        },
+        "texto": "Aprobado en lo general y en lo particular conforme a lo publicado en Gaceta del Senado de la República del 25 de octubre de 2023. A Favor: 92 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 30/10/2023",
+  "votaciones": [
+    "sil-4637615-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4637615",
+      "camara": "senado",
+      "fecha": "2023-10-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4530933",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 92
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4533678",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4530933-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Por el que se acuerda la idoneidad de la terna enviada por el titular del Poder Ejecutivo Federal para ocupar el cargo de Comisionado de la Comisión Reguladora de Energía.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/9d/9d149e1dcce20efc794845d54c46df09029df9495798c0a7dcdef7ce8b409dd1.html",
+      "consultado": "2026-12-04T20:38:20Z",
+      "sha256": "9d149e1dcce20efc794845d54c46df09029df9495798c0a7dcdef7ce8b409dd1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4530933"
+    }
+  ],
+  "start_date": "2023-03-30",
+  "votes": [],
+  "votos_publicados": false
+}

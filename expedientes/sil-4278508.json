@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3981559",
+      "denominacion": "Que reforma los artículos 157 y 160 de la Ley Federal del Derecho de Autor.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/12/2021",
+      "fecha": "2019-12-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3981559_20191211_1576000196.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4276054",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 157 y 160 de la Ley Federal del Derecho de Autor.",
+      "estatus": "Pendiente en comisión(es) de revisora 14/12/2021",
+      "fecha": "2021-11-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4276054_20211130_1638282169.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4282884",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 157 y 160 de la Ley Federal del Derecho de Autor (para fortalecer el derecho de autoría a los artistas culturales tradicionales).",
+      "estatus": "Pendiente en comisión(es) de revisora 14/12/2021",
+      "fecha": "2021-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4282884_20211207_1638282171.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4288320",
+      "denominacion": "Que reforma los artículos 157 y 160 de la Ley Federal del Derecho de Autor (para fortalecer el derecho de autoría a los artistas culturales tradicionales).",
+      "estatus": "Pendiente en comisión(es) de revisora 14/12/2021",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4288320_20211214_1639500211.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-12-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-12-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-12-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-12-14"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-12-14"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 157 y 160 de la Ley Federal del Derecho de Autor (para fortalecer el derecho de autoría a los artistas culturales tradicionales).",
+  "id": "sil-4278508",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4278508",
+  "sources": [
+    {
+      "archivo": "fuentes/5c/5ccf07836533916937e325787cc6560b824db7b200239dcdec5fc1a206dffd77.html",
+      "consultado": "2026-12-04T09:15:37Z",
+      "sha256": "5ccf07836533916937e325787cc6560b824db7b200239dcdec5fc1a206dffd77",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4278508&Asunto=4282884"
+    },
+    {
+      "archivo": "fuentes/59/59de387525a6c4e6da1ea1c1f03de4c45e1fcfd16808b4802a7f2752a549e2da.html",
+      "consultado": "2026-12-04T09:15:43Z",
+      "sha256": "59de387525a6c4e6da1ea1c1f03de4c45e1fcfd16808b4802a7f2752a549e2da",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4282884&Seguimiento=4278508"
+    }
+  ],
+  "tramites": {
+    "4282884": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "para que la intervención del grupo parlamentario del PVEM se integre al Diario de los Debates.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 79
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 79 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 14/12/2021",
+  "votaciones": [
+    "sil-4282884-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4282884",
+      "camara": "senado",
+      "fecha": "2021-12-07",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4468602",
+      "denominacion": "Que reforma el artículo 33 de la Ley General de Responsabilidades Administrativas.",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2022-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4468602_20221213_1670957981.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4538685",
+      "denominacion": "Que reforma los párrafos cuarto y quinto del artículo 33 de la Ley General de Responsabilidades Administrativas (en materia de derecho de audiencia y defensa de los servidores públicos).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4538685_20230412_1681326180.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4547852",
+      "denominacion": "Que reforma los párrafos cuarto y quinto del artículo 33 de la Ley General de Responsabilidades Administrativas (en materia de derecho de audiencia y defensa de los servidores públicos).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547852_20230418_1681841224.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4556247",
+      "denominacion": "Con proyecto de decreto que reforma los párrafos cuarto y quinto del artículo 33 de la Ley General de Responsabilidades Administrativas (en materia de derecho de audiencia y defensa de los servidores públicos).",
+      "estatus": "Pendiente en comisión(es) de revisora 25/04/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4556247_20230425_1682432588.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-04-25"
+    }
+  ],
+  "denominacion": "Que reforma los párrafos cuarto y quinto del artículo 33 de la Ley General de Responsabilidades Administrativas (en materia de derecho de audiencia y defensa de los servidores públicos).",
+  "id": "sil-4541851",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4541851",
+  "sources": [
+    {
+      "archivo": "fuentes/b4/b41858d41fe0996a1708a37cbe2cedb86128ed64d9876b75b74567933a4a43eb.html",
+      "consultado": "2026-12-04T20:43:14Z",
+      "sha256": "b41858d41fe0996a1708a37cbe2cedb86128ed64d9876b75b74567933a4a43eb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4541851&Asunto=4547852"
+    },
+    {
+      "archivo": "fuentes/06/063342b58be2cdc55c7f342b5e27f35ff79f4204918cc365574e21ae70873fbe.html",
+      "consultado": "2026-12-04T20:43:20Z",
+      "sha256": "063342b58be2cdc55c7f342b5e27f35ff79f4204918cc365574e21ae70873fbe",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4547852&Seguimiento=4541851"
+    }
+  ],
+  "tramites": {
+    "4547852": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 479
+        },
+        "texto": "Aprobado en lo general y en lo particular La votación fue registrada conforme a lo publicado en Gaceta Parlamentaria. A Favor: 479 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 25/04/2023",
+  "votaciones": [
+    "sil-4547852-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4547852",
+      "camara": "diputados",
+      "fecha": "2023-04-18",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

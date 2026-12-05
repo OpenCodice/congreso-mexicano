@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3966462",
+      "denominacion": "Que adiciona el artículo 31 bis a la Ley General de Salud y reforma el artículo 73 párrafo tercero de la Ley General de Educación.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/04/2023",
+      "fecha": "2019-11-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3966462_20191121_1570548883.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4511827",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 31 bis a la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/04/2023",
+      "fecha": "2023-03-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4511827_20230314_1678299883.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4543995",
+      "denominacion": "Con proyecto de decreto que adiciona el artículo 31 bis a la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/04/2023",
+      "fecha": "2023-04-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4543995_20230413_1678299891.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4546464",
+      "denominacion": "Que adiciona el artículo 31 Bis a la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/04/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4546464_20230418_1681859328.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-13"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-04-13"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-04-13"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-04-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-04-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona el artículo 31 bis a la Ley General de Salud.",
+  "id": "sil-4515025",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4515025",
+  "sources": [
+    {
+      "archivo": "fuentes/bf/bfedbe6bc40280240548cbce9cd43a3a7fac23533ee7b26adb70c1d7869f99ff.html",
+      "consultado": "2026-12-04T20:20:26Z",
+      "sha256": "bfedbe6bc40280240548cbce9cd43a3a7fac23533ee7b26adb70c1d7869f99ff",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4515025&Asunto=4543995"
+    },
+    {
+      "archivo": "fuentes/9f/9f26bc1a4d8e7cdefaed887fb15947f04328ed372563b43a888e897f06ad7fea.html",
+      "consultado": "2026-12-04T20:20:32Z",
+      "sha256": "9f26bc1a4d8e7cdefaed887fb15947f04328ed372563b43a888e897f06ad7fea",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4543995&Seguimiento=4515025"
+    }
+  ],
+  "tramites": {
+    "4543995": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 94
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 94 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/04/2023",
+  "votaciones": [
+    "sil-4543995-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4543995",
+      "camara": "senado",
+      "fecha": "2023-04-13",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen."
+    }
+  ]
+}

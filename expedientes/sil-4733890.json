@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4026094",
+      "denominacion": "Que reforma la Ley de Cámaras Empresariales y sus Confederaciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 16/04/2024",
+      "fecha": "2020-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4026094_20200324_1584649960.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4732482",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 16/04/2024",
+      "fecha": "2024-04-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4732482_20240403_1712161834.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4739635",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 16/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4739635_20240410_1712161837.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4742364",
+      "denominacion": "Que reforma la fracción XIV del artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 16/04/2024",
+      "fecha": "2024-04-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4742364_20240416_1713285650.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-16"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-16"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción XIV del artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.",
+  "id": "sil-4733890",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4733890",
+  "sources": [
+    {
+      "archivo": "fuentes/76/76ee712ce6fbb5b3a23d8c4574f4518536d1bc558fc6ef7f69700fef20bd9975.html",
+      "consultado": "2026-12-03T23:22:38Z",
+      "sha256": "76ee712ce6fbb5b3a23d8c4574f4518536d1bc558fc6ef7f69700fef20bd9975",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4733890&Asunto=4739635"
+    },
+    {
+      "archivo": "fuentes/39/399723c806a59aa2d37369b1dc4f07576c12fbe00f10f289fc3b71a1ec5d7170.html",
+      "consultado": "2026-12-03T23:22:44Z",
+      "sha256": "399723c806a59aa2d37369b1dc4f07576c12fbe00f10f289fc3b71a1ec5d7170",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4739635&Seguimiento=4733890"
+    }
+  ],
+  "tramites": {
+    "4739635": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 93
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 93 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 16/04/2024",
+  "votaciones": [
+    "sil-4739635-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4739635",
+      "camara": "senado",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

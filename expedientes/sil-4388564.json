@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4319751",
+      "denominacion": "Para inscribir en el muro de honor del Senado de la República la leyenda: -Benito Juárez, Benemérito de las Américas-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4319751_20220301_1646272618.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387851",
+      "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Benito Juárez, Benemérito de las Américas-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387851_20220908_1662665992.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4415007",
+      "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Benito Juárez, Benemérito de las Américas-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415007_20221018_1662666002.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto para inscribir con letras doradas en el Muro de Honor del Senado de la República, la leyenda: -Benito Juárez, Benemérito de las Américas-.",
+  "id": "sil-4388564",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-10-25",
+  "seguimiento": "4388564",
+  "sources": [
+    {
+      "archivo": "fuentes/e6/e680ac1fc5aa5d542cf474e473e0ac0ef1d1a212535fd930f721296923eb3cd5.html",
+      "consultado": "2026-12-04T18:11:32Z",
+      "sha256": "e680ac1fc5aa5d542cf474e473e0ac0ef1d1a212535fd930f721296923eb3cd5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4388564&Asunto=4415007"
+    },
+    {
+      "archivo": "fuentes/88/884cd756a23f542ee60f916a32fdefb26c54645d59d7b5bad513c8a4c89a1516.html",
+      "consultado": "2026-12-04T18:11:38Z",
+      "sha256": "884cd756a23f542ee60f916a32fdefb26c54645d59d7b5bad513c8a4c89a1516",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4415007&Seguimiento=4388564"
+    }
+  ],
+  "tramites": {
+    "4415007": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 25/10/2022",
+  "votaciones": [
+    "sil-4415007-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4415007",
+      "camara": "senado",
+      "fecha": "2022-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

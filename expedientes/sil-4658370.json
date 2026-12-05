@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4569676",
+      "denominacion": "Que reforma la fracción II del artículo 135 de la Ley General de Pesca y Acuacultura Sustentables.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-05-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/05/asun_4569676_20230509_1683644670.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4655346",
+      "denominacion": "Que reforma la fracción II del artículo 135 de la Ley General de Pesca y Acuacultura Sustentables (en materia de sanciones para quien cometa infracciones en materia de pesca y acuacultura).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4655346_20231115_1700064023.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4663105",
+      "denominacion": "Que reforma la fracción II del artículo 135 de la Ley General de Pesca y Acuacultura Sustentables (en materia de sanciones para quien cometa infracciones en materia de pesca y acuacultura).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4663105_20231123_1700758571.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4665400",
+      "denominacion": "Con proyecto de decreto que reforma la fracción II del artículo 135 de la Ley General de Pesca y Acuacultura Sustentables (en materia de sanciones para quien cometa infracciones en materia de pesca y acuacultura).",
+      "estatus": "Pendiente en comisión(es) de revisora 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665400_20231128_1701180650.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Que reforma la fracción II del artículo 135 de la Ley General de Pesca y Acuacultura Sustentables (en materia de sanciones para quien cometa infracciones en materia de pesca y acuacultura).",
+  "id": "sil-4658370",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658370",
+  "sources": [
+    {
+      "archivo": "fuentes/b3/b3a8ce5d2a187ee077aad11c6ce4c65e869e1893192621d79a1912d7d2a2e20e.html",
+      "consultado": "2026-12-04T23:24:26Z",
+      "sha256": "b3a8ce5d2a187ee077aad11c6ce4c65e869e1893192621d79a1912d7d2a2e20e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658370&Asunto=4663105"
+    },
+    {
+      "archivo": "fuentes/90/9025edb96d81b5986291b22c212b4100121994d1ff74f3d9729b50a3b5da0c1a.html",
+      "consultado": "2026-12-04T23:24:32Z",
+      "sha256": "9025edb96d81b5986291b22c212b4100121994d1ff74f3d9729b50a3b5da0c1a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4663105&Seguimiento=4658370"
+    }
+  ],
+  "tramites": {
+    "4663105": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 439
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 439 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/11/2023",
+  "votaciones": [
+    "sil-4663105-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4663105",
+      "camara": "diputados",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general."
+    }
+  ]
+}

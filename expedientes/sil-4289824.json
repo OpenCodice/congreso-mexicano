@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4034201",
+      "denominacion": "Que adiciona una fracción XX Bis al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2020-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/04/asun_4034201_20200420_1587489557.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4287833",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXI al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2021-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4287833_20211214_1639464928.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4298608",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XXI al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2022-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4298608_20220202_1639464931.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4300656",
+      "denominacion": "Que adiciona la fracción XXI al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/02/2022",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300656_20220209_1644432747.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-02-02"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-02-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-02-09"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción XXI al artículo 3 de la Ley de Aguas Nacionales.",
+  "id": "sil-4289824",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4289824",
+  "sources": [
+    {
+      "archivo": "fuentes/2f/2fc356d914c1a2556d3e0525125c02b8b79a4a1d285cd51bab41266e219bd54d.html",
+      "consultado": "2026-12-04T17:46:02Z",
+      "sha256": "2fc356d914c1a2556d3e0525125c02b8b79a4a1d285cd51bab41266e219bd54d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4289824&Asunto=4298608"
+    },
+    {
+      "archivo": "fuentes/40/407278486a1421ccdac6f8f84df236dd7b9c1cfeef738f1f2357dacbf62942e3.html",
+      "consultado": "2026-12-04T17:46:08Z",
+      "sha256": "407278486a1421ccdac6f8f84df236dd7b9c1cfeef738f1f2357dacbf62942e3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4298608&Seguimiento=4289824"
+    }
+  ],
+  "tramites": {
+    "4298608": [
+      {
+        "texto": "únicamente al encabezado del dictamen.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/02/2022",
+  "votaciones": [
+    "sil-4298608-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4298608",
+      "camara": "senado",
+      "fecha": "2022-02-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

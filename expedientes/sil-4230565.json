@@ -1,0 +1,93 @@
+{
+  "asuntos": [
+    {
+      "clave": "4217455",
+      "denominacion": "Por el que emite la convocatoria Medalla de Honor -Belisario Domínguez- del Senado de la República correspondiente al año 2021.",
+      "estatus": "Resuelto / Aprobado 05/10/2021",
+      "fecha": "2021-09-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4217455_20210914_1631726195.pdf",
+      "tipo": "Acuerdo parlamentario"
+    },
+    {
+      "clave": "4226572",
+      "denominacion": "Por el que se otorga la Medalla de Honor -Belisario Domínguez-, correspondiente al año 2021.",
+      "estatus": "Resuelto / Aprobado 05/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226572_20211005_1633451594.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-09-30"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Resuelto / Aprobado",
+      "fecha": "2021-10-05"
+    }
+  ],
+  "denominacion": "Por el que se otorga la Medalla de Honor -Belisario Domínguez-, correspondiente al año 2021.",
+  "id": "sil-4230565",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4230565",
+  "sources": [
+    {
+      "archivo": "fuentes/fa/fa00e1487b104f98f8e825f2f2d3c69d7d0165e381438dd91d1dc2aeb5f51765.html",
+      "consultado": "2026-12-04T08:50:02Z",
+      "sha256": "fa00e1487b104f98f8e825f2f2d3c69d7d0165e381438dd91d1dc2aeb5f51765",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4230565&Asunto=4226572"
+    },
+    {
+      "archivo": "fuentes/50/50ed8eff4d26fd85a44b146e5b469dd0e8b582dacb23545927ea5a4b6e79e85f.html",
+      "consultado": "2026-12-04T08:50:08Z",
+      "sha256": "50ed8eff4d26fd85a44b146e5b469dd0e8b582dacb23545927ea5a4b6e79e85f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4226572&Seguimiento=4230565"
+    }
+  ],
+  "tramites": {
+    "4226572": [
+      {
+        "texto": "Aprobado dispensar su lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 98
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 98 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Resuelto / Aprobado Aprobado 05/10/2021",
+  "votaciones": [
+    "sil-4226572-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4226572",
+      "camara": "senado",
+      "fecha": "2021-10-05",
+      "result": "pass",
+      "texto": "Aprobado dispensar su lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

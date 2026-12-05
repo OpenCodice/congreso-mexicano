@@ -1,0 +1,136 @@
+{
+  "asuntos": [
+    {
+      "clave": "4333672",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4333672_20220315_1646758194.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4387000",
+      "denominacion": "Que reforma diversos artículos de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-08-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/08/asun_4387000_20220824_1662569588.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4429120",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley General de Salud (en materia de servicios de salubridad para los pueblos y comunidades afromexicanas).",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4429120_20221103_1667492822.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4436922",
+      "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4436922_20221109_1667492825.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4446948",
+      "denominacion": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 23/11/2022",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446948_20221123_1669228344.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-09"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-11-23"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-11-23"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma diversas disposiciones de la Ley General de Salud.",
+  "id": "sil-4429659",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4429659",
+  "sources": [
+    {
+      "archivo": "fuentes/d2/d20db4930fbe421bfd1385347a9e5dc1e246b1b0a809c2ef2332f2eb0aafdad5.html",
+      "consultado": "2026-12-04T18:31:14Z",
+      "sha256": "d20db4930fbe421bfd1385347a9e5dc1e246b1b0a809c2ef2332f2eb0aafdad5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4429659&Asunto=4436922"
+    },
+    {
+      "archivo": "fuentes/61/612f5e9e79c914b52d8d2e6c7726254e2131e3b3bab441c05e47abeeb616a45b.html",
+      "consultado": "2026-12-04T18:31:20Z",
+      "sha256": "612f5e9e79c914b52d8d2e6c7726254e2131e3b3bab441c05e47abeeb616a45b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4436922&Seguimiento=4429659"
+    }
+  ],
+  "tramites": {
+    "4436922": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado considerar el asunto suficientemente discutido.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 23/11/2022",
+  "votaciones": [
+    "sil-4436922-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4436922",
+      "camara": "senado",
+      "fecha": "2022-11-09",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura y ponerse a discusión de inmediato."
+    },
+    {
+      "asunto": "4436922",
+      "camara": "senado",
+      "fecha": "2022-11-09",
+      "result": "pass",
+      "texto": "Aprobado considerar el asunto suficientemente discutido."
+    }
+  ]
+}

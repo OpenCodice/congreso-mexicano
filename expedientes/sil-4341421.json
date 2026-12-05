@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "3749397",
+      "denominacion": "Por el que remite el Acuerdo entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de los Estados Unidos de América para la Cooperación en los Usos Pacíficos de la Energía Nuclear, hecho en Washington, D.C., el siete de mayo de dos mil dieciocho.",
+      "estatus": "Publicado en DOF 21/04/2022",
+      "fecha": "2018-10-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/10/asun_3749397_20181009_1539087350.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4340357",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de los Estados Unidos de América para la Cooperación en los usos pacíficos de la Energía Nuclear, hecho en Washington, D.C., el siete de mayo de dos mil dieciocho.",
+      "estatus": "Publicado en DOF 21/04/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340357_20220323_1648052442.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4342840",
+      "denominacion": "Con proyecto de decreto que aprueba el Acuerdo entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de los Estados Unidos de América para la Cooperación en los usos pacíficos de la Energía Nuclear, hecho en Washington, D.C., el siete de mayo de dos mil dieciocho.",
+      "estatus": "Publicado en DOF 21/04/2022",
+      "fecha": "2022-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4342840_20220324_1648052443.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-04-21"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el Acuerdo entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de los Estados Unidos de América para la Cooperación en los usos pacíficos de la Energía Nuclear, hecho en Washington, D.C., el siete de mayo de dos mil dieciocho.",
+  "id": "sil-4341421",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-04-21",
+  "seguimiento": "4341421",
+  "sources": [
+    {
+      "archivo": "fuentes/7d/7d0393656e97e8a96e2f490b561e781a83279da24ef9a7143b176a046160d5d5.html",
+      "consultado": "2026-12-04T17:22:16Z",
+      "sha256": "7d0393656e97e8a96e2f490b561e781a83279da24ef9a7143b176a046160d5d5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4341421&Asunto=4342840"
+    },
+    {
+      "archivo": "fuentes/a1/a1fadfa213e7ac2a6f5e55ac1fc1fb079b227d0e184ce66c73f81a6ee6eeb7f3.html",
+      "consultado": "2026-12-04T17:22:20Z",
+      "sha256": "a1fadfa213e7ac2a6f5e55ac1fc1fb079b227d0e184ce66c73f81a6ee6eeb7f3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4342840&Seguimiento=4341421"
+    }
+  ],
+  "tramites": {
+    "4342840": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 100
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 100 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 21/04/2022",
+  "votaciones": [
+    "sil-4342840-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4342840",
+      "camara": "senado",
+      "fecha": "2022-03-24",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

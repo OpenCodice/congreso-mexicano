@@ -1,0 +1,41 @@
+{
+  "asunto": "4502152",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 78
+    },
+    {
+      "option": "no",
+      "value": 27
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4502378",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4502152-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Designación de servidores públicos",
+    "denominacion": "Acuerdo por el que se pone a consideración del pleno la designación de comisionadas y comisionados del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "senado",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/43/438bd964966f5b2b450fc7b39937a7e018b14348f26ee43277542126d3e1d595.html",
+      "consultado": "2026-12-04T19:42:38Z",
+      "sha256": "438bd964966f5b2b450fc7b39937a7e018b14348f26ee43277542126d3e1d595",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4502152"
+    }
+  ],
+  "start_date": "2023-03-01",
+  "votes": [],
+  "votos_publicados": false
+}

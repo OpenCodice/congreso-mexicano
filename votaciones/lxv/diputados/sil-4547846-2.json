@@ -1,0 +1,41 @@
+{
+  "asunto": "4547846",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 477
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-3438452",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4547846-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia en materia de Centros de Justicia para las Mujeres.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 477 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/ab/ab0256fc43b8fbdf1bd2f7a0c599b3e15549fbaa0a1dd21f3fd64b8ae307487e.html",
+      "consultado": "2026-12-04T00:45:32Z",
+      "sha256": "ab0256fc43b8fbdf1bd2f7a0c599b3e15549fbaa0a1dd21f3fd64b8ae307487e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4547846"
+    }
+  ],
+  "start_date": "2023-04-18",
+  "votes": [],
+  "votos_publicados": false
+}

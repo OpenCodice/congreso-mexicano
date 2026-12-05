@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4474700",
+      "denominacion": "De decreto por el que se declara el mes de marzo de cada año como el -Mes de las Mujeres-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/03/2024",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4474700_20221215_1662488001.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4717536",
+      "denominacion": "Que declara el mes de marzo de cada año como -Mes de las Mujeres-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4717536_20240312_1710274547.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4720463",
+      "denominacion": "Que declara el mes de marzo de cada año como -Mes de las Mujeres-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/03/2024",
+      "fecha": "2024-03-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4720463_20240313_1710274548.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4721820",
+      "denominacion": "Con proyecto de decreto que declara el mes de marzo de cada año, como -Mes de las Mujeres-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/03/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4721820_20240320_1710945281.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-13"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-13"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-13"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-20"
+    }
+  ],
+  "denominacion": "Que declara el mes de marzo de cada año como -Mes de las Mujeres-.",
+  "id": "sil-4719438",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4719438",
+  "sources": [
+    {
+      "archivo": "fuentes/ba/ba9d2feddfeee24f2627c20d620c91a51c25b2be092dfdcac62da8aa00387be3.html",
+      "consultado": "2026-12-03T23:07:14Z",
+      "sha256": "ba9d2feddfeee24f2627c20d620c91a51c25b2be092dfdcac62da8aa00387be3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4719438&Asunto=4720463"
+    },
+    {
+      "archivo": "fuentes/47/47a2dbd1ea00b45c1faf1c0de561afa34e93142b6aacbe081a3f6ebd8a19aaa9.html",
+      "consultado": "2026-12-03T23:07:20Z",
+      "sha256": "47a2dbd1ea00b45c1faf1c0de561afa34e93142b6aacbe081a3f6ebd8a19aaa9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4720463&Seguimiento=4719438"
+    }
+  ],
+  "tramites": {
+    "4720463": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 443
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 443 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/03/2024",
+  "votaciones": [
+    "sil-4720463-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4720463",
+      "camara": "diputados",
+      "fecha": "2024-03-13",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

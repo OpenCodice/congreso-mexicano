@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4165913",
+      "denominacion": "Que declara el 7 de octubre de cada año como el -Día del dibujante, la caricatura y la historieta-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2021-04-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4165913_20210408_1616082226.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353742",
+      "denominacion": "Con proyecto de decreto que declara el 7 de octubre de cada año, como el -Día del dibujante, la caricatura y la historieta-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353742_20220419_1650385007.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4409095",
+      "denominacion": "Con proyecto de decreto por el que declara el 7 de octubre de cada año, como el -Día del dibujante, la caricatura y la historieta-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409095_20221011_1663099850.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4415559",
+      "denominacion": "Que declara el 7 de octubre de cada año como el -Día de las y los Dibujantes, la Caricatura y la Historieta-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4415559_20221018_1666142604.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que declara el 7 de octubre de cada año, como el -Día del dibujante, la caricatura y la historieta-.",
+  "id": "sil-4354833",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4354833",
+  "sources": [
+    {
+      "archivo": "fuentes/20/20a1796a5ca30ae19bc828389f96fae27d7600187d124a1589fab8d50dfbdbe0.html",
+      "consultado": "2026-12-04T17:57:44Z",
+      "sha256": "20a1796a5ca30ae19bc828389f96fae27d7600187d124a1589fab8d50dfbdbe0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354833&Asunto=4409095"
+    },
+    {
+      "archivo": "fuentes/7b/7baf08e261f903cdcad3a8dc4404d8c6dd4236f0fead1caf5a68e21ad974812c.html",
+      "consultado": "2026-12-04T17:58:02Z",
+      "sha256": "7baf08e261f903cdcad3a8dc4404d8c6dd4236f0fead1caf5a68e21ad974812c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4409095&Seguimiento=4354833"
+    }
+  ],
+  "tramites": {
+    "4409095": [
+      {
+        "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 87
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 87 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2022",
+  "votaciones": [
+    "sil-4409095-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4409095",
+      "camara": "senado",
+      "fecha": "2022-10-11",
+      "result": "pass",
+      "texto": "Aprobado omitir la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

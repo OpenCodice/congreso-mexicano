@@ -1,0 +1,81 @@
+{
+  "asuntos": [
+    {
+      "clave": "4616405",
+      "denominacion": "Con el que remite ratificación en favor de Antonio Echeverría García y Tito Rubín Cruz, como consejeros independientes del Consejo de Administración de la Comisión Federal de Electricidad. Asimismo, remite la actualización de la documentación para la ratificación de Héctor Sánchez López, como consejero independiente de la CFE.",
+      "estatus": "Desechado en pleno origen 10/10/2023",
+      "fecha": "2023-10-03",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4616405_20231003_1696359619.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4620813",
+      "denominacion": "Por el que se acuerda la idoneidad de Antonio Echevarría García para ocupar el cargo de Consejero Independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+      "estatus": "Desechado en pleno origen 10/10/2023",
+      "fecha": "2023-10-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4620813_20231010_1696948331.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-10-05"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-10-10"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2023-10-10"
+    }
+  ],
+  "denominacion": "Por el que se acuerda la idoneidad de Antonio Echevarría García para ocupar el cargo de Consejero Independiente del Consejo de Administración de la Comisión Federal de Electricidad.",
+  "id": "sil-4623690",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4623690",
+  "sources": [
+    {
+      "archivo": "fuentes/0a/0ad7ecc4550fcaa00c906b1daee5e647a5d068724fb7f9e3cd7ad55f29c16b8c.html",
+      "consultado": "2026-12-04T22:12:19Z",
+      "sha256": "0ad7ecc4550fcaa00c906b1daee5e647a5d068724fb7f9e3cd7ad55f29c16b8c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4623690&Asunto=4620813"
+    },
+    {
+      "archivo": "fuentes/13/132669a12842aba6154158953b622d9ad8e77b557fecaf8648e058e9fe2aea63.html",
+      "consultado": "2026-12-04T22:12:25Z",
+      "sha256": "132669a12842aba6154158953b622d9ad8e77b557fecaf8648e058e9fe2aea63",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4620813&Seguimiento=4623690"
+    }
+  ],
+  "tramites": {
+    "4620813": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 9,
+          "no": 21,
+          "yes": 56
+        },
+        "texto": "Se rechazó conforme a lo publicado en Gaceta del Senado de la República del 10 de octubre de 2023. A Favor: 56 En contra: 21 Abstenciones 9",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 10/10/2023",
+  "votaciones": [
+    "sil-4620813-1"
+  ],
+  "votaciones_economicas": []
+}

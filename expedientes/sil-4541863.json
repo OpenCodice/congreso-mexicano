@@ -1,0 +1,125 @@
+{
+  "asuntos": [
+    {
+      "clave": "4387588",
+      "denominacion": "Que declara el 17 de noviembre de cada año, como: -Día Nacional de las Cocineras tradicionales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/04/2023",
+      "fecha": "2022-09-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/09/asun_4387588_20220908_1662652215.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4484074",
+      "denominacion": "Que declara el 29 de noviembre como el -Día Nacional de las Cocineras y Cocineros Tradicionales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/04/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484074_20230202_1675267067.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4540202",
+      "denominacion": "Con proyecto de decreto que declara el 16 de noviembre de cada año como -Día Nacional de las Cocineras y los Cocineros Tradicionales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/04/2023",
+      "fecha": "2023-04-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4540202_20230412_1681311001.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558775",
+      "denominacion": "Con proyecto de decreto que declara el 16 de noviembre de cada año como -Día Nacional de las Cocineras y los Cocineros Tradicionales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/04/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558775_20230425_1681311004.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4563388",
+      "denominacion": "Con proyecto de decreto que declara el 16 de noviembre de cada año como -Día Nacional de las Cocineras y los Cocineros Tradicionales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 26/04/2023",
+      "fecha": "2023-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4563388_20230426_1682715954.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-04-26"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-04-26"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 16 de noviembre de cada año como -Día Nacional de las Cocineras y los Cocineros Tradicionales-.",
+  "id": "sil-4541863",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4541863",
+  "sources": [
+    {
+      "archivo": "fuentes/d1/d108a44bc9e5e9125a9f2aa192a7d19115486662895df06d278432128241aa56.html",
+      "consultado": "2026-12-04T20:45:08Z",
+      "sha256": "d108a44bc9e5e9125a9f2aa192a7d19115486662895df06d278432128241aa56",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4541863&Asunto=4558775"
+    },
+    {
+      "archivo": "fuentes/8a/8a233ac5bb64680e155d2ab0755d961b11b346b474dafcbb675195005e88ef20.html",
+      "consultado": "2026-12-04T20:45:14Z",
+      "sha256": "8a233ac5bb64680e155d2ab0755d961b11b346b474dafcbb675195005e88ef20",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558775&Seguimiento=4541863"
+    }
+  ],
+  "tramites": {
+    "4558775": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 26/04/2023",
+  "votaciones": [
+    "sil-4558775-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558775",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

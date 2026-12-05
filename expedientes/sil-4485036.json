@@ -1,0 +1,112 @@
+{
+  "asuntos": [
+    {
+      "clave": "4482389",
+      "denominacion": "Con el que remite nombramiento en favor de Rodrigo Alcázar Silva como Comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+      "estatus": "Toma de protesta 02/02/2023",
+      "fecha": "2023-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4482389_20230201_1675275709.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4484973",
+      "denominacion": "De Rodrigo Alcázar Silva como comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+      "estatus": "Toma de protesta 02/02/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4484973_20230202_1675440458.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-02-02"
+    }
+  ],
+  "denominacion": "De Rodrigo Alcázar Silva como comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años.",
+  "id": "sil-4485036",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4485036",
+  "sources": [
+    {
+      "archivo": "fuentes/8a/8aae7074ec250943280aa33a684cbd1bd799d3b227fd02ca9dc195c983fde2e1.html",
+      "consultado": "2026-12-04T18:57:02Z",
+      "sha256": "8aae7074ec250943280aa33a684cbd1bd799d3b227fd02ca9dc195c983fde2e1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4485036&Asunto=4484973"
+    },
+    {
+      "archivo": "fuentes/60/603f21ee55344ca4b0d1dfd2be051547e22698b550756c8d4e1d5c16baf46d7c.html",
+      "consultado": "2026-12-04T18:57:08Z",
+      "sha256": "603f21ee55344ca4b0d1dfd2be051547e22698b550756c8d4e1d5c16baf46d7c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4484973&Seguimiento=4485036"
+    }
+  ],
+  "tramites": {
+    "4484973": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado incorporarlo en el orden del día de la sesión.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado la idoneidad de Rodrigo Alcázar Silva como Comisionado de la Comisión Federal de Competencia Económica.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 1,
+          "yes": 93
+        },
+        "texto": "Aprobado en lo general y en lo particular la ratificación del nombramiento de Rodrigo Alcázar Silva, como Comisionado de la Comisión Federal de Competencia Económica, por un periodo de nueve años. A Favor: 93 En contra: 1 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Rodrigo Alcázar Silva, como Comisionado de la Comisión Federal de Competencia Económica.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 02/02/2023",
+  "votaciones": [
+    "sil-4484973-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4484973",
+      "camara": "senado",
+      "fecha": "2023-02-02",
+      "result": "pass",
+      "texto": "Aprobado incorporarlo en el orden del día de la sesión."
+    },
+    {
+      "asunto": "4484973",
+      "camara": "senado",
+      "fecha": "2023-02-02",
+      "result": "pass",
+      "texto": "Aprobado la idoneidad de Rodrigo Alcázar Silva como Comisionado de la Comisión Federal de Competencia Económica."
+    }
+  ]
+}

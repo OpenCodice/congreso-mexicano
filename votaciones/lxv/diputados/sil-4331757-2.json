@@ -1,0 +1,41 @@
+{
+  "asunto": "4331757",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 467
+    },
+    {
+      "option": "no",
+      "value": 1
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4331635",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4331757-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma los artículos 2°, 3° y 4° de la Ley Orgánica del Seminario de Cultura Mexicana.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados A Favor: 467 En contra: 1 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/40/40a30307f61d638e2972f09ca6575fab1e4c96a086355320f4be50ca9bda5e65.html",
+      "consultado": "2026-12-04T17:14:02Z",
+      "sha256": "40a30307f61d638e2972f09ca6575fab1e4c96a086355320f4be50ca9bda5e65",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4331757"
+    }
+  ],
+  "start_date": "2022-03-15",
+  "votes": [],
+  "votos_publicados": false
+}

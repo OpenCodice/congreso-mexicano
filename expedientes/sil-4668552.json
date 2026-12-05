@@ -1,0 +1,97 @@
+{
+  "asuntos": [
+    {
+      "clave": "4490458",
+      "denominacion": "Propuesta de nombramientos para ocupar dos vacantes de magistrados numerarios del Tribunal Superior Agrario y una vacante de magistrado numerario del Tribunal Unitario Agrario.",
+      "estatus": "Toma de protesta 28/11/2023",
+      "fecha": "2023-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4490458_20230214_1676393592.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4665766",
+      "denominacion": "Por el que se remite el listado de las personas que cumplen con los requisitos y reúnen las condiciones de elegibilidad para ocupar dos vacantes para el cargo de Magistrada o Magistrado Numerarios del Tribunal Superior Agrario, así como una vacante para ocupar el cargo de Magistrado Numerario del Tribunal Unitario Agrario.",
+      "estatus": "Toma de protesta 28/11/2023",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665766_20231128_1701180770.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-04-19"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-11-28"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-11-28"
+    }
+  ],
+  "denominacion": "Por el que se remite el listado de las personas que cumplen con los requisitos y reúnen las condiciones de elegibilidad para ocupar dos vacantes para el cargo de Magistrada o Magistrado Numerarios del Tribunal Superior Agrario, así como una vacante para ocupar el cargo de Magistrado Numerario del Tribunal Unitario Agrario.",
+  "id": "sil-4668552",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4668552",
+  "sources": [
+    {
+      "archivo": "fuentes/f1/f125d42040f07ed2eabad109016619d9774703d7aeeea6a75e57b284c49f6a13.html",
+      "consultado": "2026-12-04T23:01:08Z",
+      "sha256": "f125d42040f07ed2eabad109016619d9774703d7aeeea6a75e57b284c49f6a13",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4668552&Asunto=4665766"
+    },
+    {
+      "archivo": "fuentes/1c/1cd9f89da259b413e9bf9c58f0e338fdecd9400bff185bc730cf0faa6abab5b2.html",
+      "consultado": "2026-12-04T23:01:14Z",
+      "sha256": "1cd9f89da259b413e9bf9c58f0e338fdecd9400bff185bc730cf0faa6abab5b2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4665766&Seguimiento=4668552"
+    }
+  ],
+  "tramites": {
+    "4665766": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado el dictamen de idoneidad para ocupar dos vacantes para el cargo de magistrada o magistrado Numerarios del Tribunal Superior Agrario, y de una vacante para ocupar el cargo de magistrado Numerario del Tribunal Unitario Agrario.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 11,
+          "yes": 84
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 84 En contra: 11 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "De Guadalupe Espinoza Sauceda y Larisa Ortiz Quintero como magistrados numerarios del Tribunal Superior Agrario y, Leonardo Rodarte Dávila como magistrado numerario del Tribunal Unitario Agrario.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 28/11/2023",
+  "votaciones": [
+    "sil-4665766-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4665766",
+      "camara": "senado",
+      "fecha": "2023-11-28",
+      "result": "pass",
+      "texto": "Aprobado el dictamen de idoneidad para ocupar dos vacantes para el cargo de magistrada o magistrado Numerarios del Tribunal Superior Agrario, y de una vacante para ocupar el cargo de magistrado Numerario del Tribunal Unitario Agrario."
+    }
+  ]
+}

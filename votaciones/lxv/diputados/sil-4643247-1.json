@@ -1,0 +1,41 @@
+{
+  "asunto": "4643247",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 254
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4645281",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4643247-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Designación de servidores públicos",
+    "denominacion": "Por el que se propone al Pleno de la Cámara de Diputados la terna de personas aspirantes idóneas para ocupar el cargo de titular de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior de la Federación para el periodo del 1 noviembre de 2023 al 31 octubre de 2027.",
+    "text": null
+  },
+  "orden": 1,
+  "organization_id": "camara-de-diputados",
+  "result": null,
+  "sources": [
+    {
+      "archivo": "fuentes/b0/b059f9e546049a94ad22af6c7029bbdae84fbbcc32c9a5fbcffeffc030e8c680.html",
+      "consultado": "2026-12-04T22:40:26Z",
+      "sha256": "b059f9e546049a94ad22af6c7029bbdae84fbbcc32c9a5fbcffeffc030e8c680",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4643247"
+    }
+  ],
+  "start_date": "2023-10-31",
+  "votes": [],
+  "votos_publicados": false
+}

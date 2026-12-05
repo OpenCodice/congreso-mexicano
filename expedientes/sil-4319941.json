@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4300179",
+      "denominacion": "Con la que remite nombramiento en favor de Lorenzo Mauricio Meyer Falcón como Consejero Independiente del Consejo de Administración de Petróleos Mexicanos.",
+      "estatus": "Toma de protesta 01/03/2022",
+      "fecha": "2022-02-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4300179_20220209_1644423638.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4319276",
+      "denominacion": "Por el que se acuerda la idoneidad de Lorenzo Mauricio Meyer Falcón para ocupar el cargo de Consejero Independiente del Consejo de Administración de Petróleos Mexicanos.",
+      "estatus": "Toma de protesta 01/03/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4319276_20220301_1646153115.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-02-28"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-03-01"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-03-01"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-03-01"
+    }
+  ],
+  "denominacion": "Por el que se acuerda la idoneidad de Lorenzo Mauricio Meyer Falcón para ocupar el cargo de Consejero Independiente del Consejo de Administración de Petróleos Mexicanos.",
+  "id": "sil-4319941",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4319941",
+  "sources": [
+    {
+      "archivo": "fuentes/85/85fa0756154e1966e3e1fb54d553bcfe5cc65051d25048ce62df991278a73098.html",
+      "consultado": "2026-12-04T17:02:32Z",
+      "sha256": "85fa0756154e1966e3e1fb54d553bcfe5cc65051d25048ce62df991278a73098",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4319941&Asunto=4319276"
+    },
+    {
+      "archivo": "fuentes/67/671c74d5f37af89b782ff7c8e80b6497f89001f488dd447ca67ac7423b273f8b.html",
+      "consultado": "2026-12-04T17:02:39Z",
+      "sha256": "671c74d5f37af89b782ff7c8e80b6497f89001f488dd447ca67ac7423b273f8b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4319276&Seguimiento=4319941"
+    }
+  ],
+  "tramites": {
+    "4319276": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado la idoneidad de Lorenzo Mauricio Meyer Falcón para ocupar el cargo de Consejero Independiente del Consejo de Administración de Petróleos Mexicanos.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 0,
+          "yes": 103
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 103 En contra: 0 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Lorenzo Mauricio Meyer Falcón para ocupar el cargo de Consejero Independiente del Consejo de Administración de Petróleos Mexicanos.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 01/03/2022",
+  "votaciones": [
+    "sil-4319276-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4319276",
+      "camara": "senado",
+      "fecha": "2022-03-01",
+      "result": "pass",
+      "texto": "Aprobado la idoneidad de Lorenzo Mauricio Meyer Falcón para ocupar el cargo de Consejero Independiente del Consejo de Administración de Petróleos Mexicanos."
+    }
+  ]
+}

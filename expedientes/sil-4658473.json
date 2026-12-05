@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651606",
+      "denominacion": "Por el Presidente de la República determina el ascenso de 182 ciudadanos al grado inmediato de vicealmirantes, contralmirantes, capitanes de navío y capitanes de fragata, para los efectos de la fracción II del artículo 76 de la Constitución.",
+      "estatus": "Turnado al Ejecutivo 15/11/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651606_20231114_1699977149.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4657014",
+      "denominacion": "Por el que ratifica al personal naval propuesto para los grados de Capitán de Navío, Contralmirante, Vicealmirante y Almirante.",
+      "estatus": "Turnado al Ejecutivo 15/11/2023",
+      "fecha": "2023-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4657014_20231115_1704492470.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-11-15"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-11-15"
+    }
+  ],
+  "denominacion": "Por el que ratifica al personal naval propuesto para los grados de Capitán de Navío, Contralmirante, Vicealmirante y Almirante.",
+  "id": "sil-4658473",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4658473",
+  "sources": [
+    {
+      "archivo": "fuentes/57/577f5af7d959becf120faef09ebe9b1cb9b64410fa232df5937c5434eaf2d06c.html",
+      "consultado": "2026-12-04T22:58:26Z",
+      "sha256": "577f5af7d959becf120faef09ebe9b1cb9b64410fa232df5937c5434eaf2d06c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4658473&Asunto=4657014"
+    },
+    {
+      "archivo": "fuentes/32/329c711e1e946f19b56972e51a2b61682524228e6c00dba2deca35f0dc4f4992.html",
+      "consultado": "2026-12-04T22:58:32Z",
+      "sha256": "329c711e1e946f19b56972e51a2b61682524228e6c00dba2deca35f0dc4f4992",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4657014&Seguimiento=4658473"
+    }
+  ],
+  "tramites": {
+    "4657014": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 12,
+          "no": 2,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 2 Abstenciones 12",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 15/11/2023",
+  "votaciones": [
+    "sil-4657014-1"
+  ],
+  "votaciones_economicas": []
+}

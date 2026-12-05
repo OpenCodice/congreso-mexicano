@@ -1,0 +1,73 @@
+{
+  "asuntos": [
+    {
+      "clave": "4515175",
+      "denominacion": "Con el que propone el nombramiento de la presidencia del Órgano de Gobierno de la Comisión Federal de Competencia Económica.",
+      "estatus": "Toma de protesta 15/03/2023",
+      "fecha": "2023-03-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4515175_20230315_1678897231.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Presentado en origen",
+      "fecha": "2023-03-15"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-03-15"
+    }
+  ],
+  "denominacion": "Con el que propone el nombramiento de la presidencia del Órgano de Gobierno de la Comisión Federal de Competencia Económica.",
+  "id": "sil-4515946",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4515946",
+  "sources": [
+    {
+      "archivo": "fuentes/19/190b5c9601a253d183abffef59a3bf782b401d03532d1e6ca9de08e42ab96ea3.html",
+      "consultado": "2026-12-04T20:23:07Z",
+      "sha256": "190b5c9601a253d183abffef59a3bf782b401d03532d1e6ca9de08e42ab96ea3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4515946&Asunto=4515175"
+    },
+    {
+      "archivo": "fuentes/40/40d3965b6d285b5b171cc3123994d37e41fc1af3923762b881e33c72bd554dff.html",
+      "consultado": "2026-12-04T20:23:14Z",
+      "sha256": "40d3965b6d285b5b171cc3123994d37e41fc1af3923762b881e33c72bd554dff",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4515175&Seguimiento=4515946"
+    }
+  ],
+  "tramites": {
+    "4515175": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 15/03/2023",
+  "votaciones": [
+    "sil-4515175-1"
+  ],
+  "votaciones_economicas": []
+}

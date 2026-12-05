@@ -1,0 +1,101 @@
+{
+  "asuntos": [
+    {
+      "clave": "4203949",
+      "denominacion": "Con el que remite solicitud de autorización del Ejecutivo Federal para permitir la salida de los límites del país, para el 16 de agosto de 2021, de elementos de la Armada de México en el Buque Escuela ARM Cuauhtémoc (BE 01), para participar en los eventos -Expo 2020 Dubái- y -Velas Latinoamericana 2022-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-08-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/08/asun_4203949_20210818_1629293765.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4210056",
+      "denominacion": "Para permitir la salida fuera de los límites del país de elementos de la Armada de México en el Buque Escuela ARM -Cuauhtémoc- (BE 01), a fin de que participen en los eventos -Expo 2020 Dubai- y -Velas Latinoamericana 2022-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-09-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4210056_20210907_1630625351.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4212028",
+      "denominacion": "Para permitir la salida fuera de los límites del país de elementos de la Armada de México en el Buque Escuela ARM -Cuauhtémoc- (BE 01), a fin de que participen en los eventos -Expo 2020 Dubai- y -Velas Latinoamericana 2022-.",
+      "estatus": "Publicado en DOF 20/10/2021",
+      "fecha": "2021-09-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4212028_20210908_1630625352.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-09-09"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-09-09"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-09-09"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-10-20"
+    }
+  ],
+  "denominacion": "Para permitir la salida fuera de los límites del país de elementos de la Armada de México en el Buque Escuela ARM -Cuauhtémoc- (BE 01), a fin de que participen en los eventos -Expo 2020 Dubai- y -Velas Latinoamericana 2022-.",
+  "id": "sil-4211255",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-10-20",
+  "seguimiento": "4211255",
+  "sources": [
+    {
+      "archivo": "fuentes/75/75b3b5ffed541db3527d88423e6865ae802a7ef46bb2d6e23cbb72a06dea20e1.html",
+      "consultado": "2026-12-04T08:14:02Z",
+      "sha256": "75b3b5ffed541db3527d88423e6865ae802a7ef46bb2d6e23cbb72a06dea20e1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4211255&Asunto=4212028"
+    },
+    {
+      "archivo": "fuentes/f1/f1a6e3b05987f1a01e3a082f15858ab0fe22ef9e070f134fe11a0d5447fe26f5.html",
+      "consultado": "2026-12-04T08:14:08Z",
+      "sha256": "f1a6e3b05987f1a01e3a082f15858ab0fe22ef9e070f134fe11a0d5447fe26f5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4212028&Seguimiento=4211255"
+    }
+  ],
+  "tramites": {
+    "4212028": [
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 20/10/2021",
+  "votaciones": [
+    "sil-4212028-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4212028",
+      "camara": "senado",
+      "fecha": "2021-09-09",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

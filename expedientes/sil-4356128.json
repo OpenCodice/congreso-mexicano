@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4318823",
+      "denominacion": "Por el que remite nombramiento en favor de Laura Beatriz Esquivel Valdés como Embajadora Extraordinaria y Plenipotenciaria de México en la República Federativa del Brasil.",
+      "estatus": "Toma de protesta 20/04/2022",
+      "fecha": "2022-03-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4318823_20220301_1646149953.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4356068",
+      "denominacion": "Que ratifica el nombramiento que el Presidente de la República hace a favor de Laura Beatriz Esquivel Valdés como embajadora extraordinaria y plenipotenciaria de México en la República Federativa de Brasil.",
+      "estatus": "Toma de protesta 20/04/2022",
+      "fecha": "2022-04-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4356068_20220420_1650472852.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-04-19"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-20"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-04-20"
+    }
+  ],
+  "denominacion": "Que ratifica el nombramiento que el Presidente de la República hace a favor de Laura Beatriz Esquivel Valdés como embajadora extraordinaria y plenipotenciaria de México en la República Federativa de Brasil.",
+  "id": "sil-4356128",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4356128",
+  "sources": [
+    {
+      "archivo": "fuentes/c7/c701d9592a39a3695dd4632d30dbc9d21d98b61dfa809b1327163be22a13969d.html",
+      "consultado": "2026-12-04T19:21:32Z",
+      "sha256": "c701d9592a39a3695dd4632d30dbc9d21d98b61dfa809b1327163be22a13969d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4356128&Asunto=4356068"
+    },
+    {
+      "archivo": "fuentes/f3/f3f76cfe1b8b348e24e8b25a3a3967a2c30f71f2b6dc1704e1dd2e55dcf2d8ee.html",
+      "consultado": "2026-12-04T19:21:38Z",
+      "sha256": "f3f76cfe1b8b348e24e8b25a3a3967a2c30f71f2b6dc1704e1dd2e55dcf2d8ee",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4356068&Seguimiento=4356128"
+    }
+  ],
+  "tramites": {
+    "4356068": [
+      {
+        "texto": "únicamente a los puntos resolutivos.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 109
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 109 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Laura Beatriz Esquivel Valdés como embajadora extraordinaria y plenipotenciaria de México en la República Federativa de Brasil.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 20/04/2022",
+  "votaciones": [
+    "sil-4356068-1"
+  ],
+  "votaciones_economicas": []
+}

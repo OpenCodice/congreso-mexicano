@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3976616",
+      "denominacion": "Que reforma y adiciona la fracción XII del artículo 4 de la Ley del Instituto Mexicano de la Juventud y la fracción VI del artículo 537 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2019-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/12/asun_3976616_20191205_1575425912.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4170475",
+      "denominacion": "Con proyecto de decreto por el que reforma y adiciona la fracción XII del artículo 4 de la Ley del Instituto Mexicano de la Juventud y la fracción VI del artículo 537 de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-04-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4170475_20210415_1618493964.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4210093",
+      "denominacion": "Con proyecto de decreto por el que reforma y adiciona la fracción XII del artículo 4 de la Ley del Instituto Mexicano de la Juventud y la fracción VI del artículo 537 de la Ley Federal del Trabajo (sobre las atribuciones del IMJUVE).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-09-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4210093_20210907_1618493971.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4226946",
+      "denominacion": "Que reforma la fracción XII del artículo 4 de la Ley del Instituto Mexicano de la Juventud y la fracción VI del artículo 537 de la Ley Federal del Trabajo (sobre las atribuciones del IMJUVE).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226946_20211005_1633443784.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-09-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-09-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-09-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma y adiciona la fracción XII del artículo 4 de la Ley del Instituto Mexicano de la Juventud y la fracción VI del artículo 537 de la Ley Federal del Trabajo (sobre las atribuciones del IMJUVE).",
+  "id": "sil-4170963",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4170963",
+  "sources": [
+    {
+      "archivo": "fuentes/95/95b8726b390477f1d4b54f87706933bcc71c153a166385728fd5f5ac1a9908b7.html",
+      "consultado": "2026-12-04T08:07:26Z",
+      "sha256": "95b8726b390477f1d4b54f87706933bcc71c153a166385728fd5f5ac1a9908b7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4170963&Asunto=4210093"
+    },
+    {
+      "archivo": "fuentes/1a/1ab2688fe895c617a154d9f30d9b70e8bbf83474244bc6cd3d9d36acee5c68df.html",
+      "consultado": "2026-12-04T08:07:32Z",
+      "sha256": "1ab2688fe895c617a154d9f30d9b70e8bbf83474244bc6cd3d9d36acee5c68df",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4210093&Seguimiento=4170963"
+    }
+  ],
+  "tramites": {
+    "4210093": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensa la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 99
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 99 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/10/2021",
+  "votaciones": [
+    "sil-4210093-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4210093",
+      "camara": "senado",
+      "fecha": "2021-09-07",
+      "result": "pass",
+      "texto": "Aprobado dispensa la segunda lectura del dictamen."
+    }
+  ]
+}

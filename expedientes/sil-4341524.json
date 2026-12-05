@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4040441",
+      "denominacion": "Que adiciona una fracción II Bis al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 31/03/2022",
+      "fecha": "2020-05-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/05/asun_4040441_20200520_1590015460.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4340353",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción II bis al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 31/03/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340353_20220323_1648052524.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4342850",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción II bis al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 31/03/2022",
+      "fecha": "2022-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4342850_20220324_1648052525.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4346966",
+      "denominacion": "Que adiciona la fracción II Bis al artículo 3 de la Ley de Aguas Nacionales.",
+      "estatus": "Pendiente en comisión(es) de revisora 31/03/2022",
+      "fecha": "2022-03-31",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4346966_20220331_1648741002.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-24"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-31"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-31"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona una fracción II bis al artículo 3 de la Ley de Aguas Nacionales.",
+  "id": "sil-4341524",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4341524",
+  "sources": [
+    {
+      "archivo": "fuentes/e0/e05fd1b7dab15a7685ec7dea51242dc0a24a13ea91a9eb66cf851f5a7cef63f0.html",
+      "consultado": "2026-12-04T17:23:26Z",
+      "sha256": "e05fd1b7dab15a7685ec7dea51242dc0a24a13ea91a9eb66cf851f5a7cef63f0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4341524&Asunto=4342850"
+    },
+    {
+      "archivo": "fuentes/14/149cfe721a3eef1f37d14df3b87c6c6eefa79a6e346aabecaab499603c332211.html",
+      "consultado": "2026-12-04T17:23:32Z",
+      "sha256": "149cfe721a3eef1f37d14df3b87c6c6eefa79a6e346aabecaab499603c332211",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4342850&Seguimiento=4341524"
+    }
+  ],
+  "tramites": {
+    "4342850": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 108
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 108 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 31/03/2022",
+  "votaciones": [
+    "sil-4342850-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4342850",
+      "camara": "senado",
+      "fecha": "2022-03-24",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

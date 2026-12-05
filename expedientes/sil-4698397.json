@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4566243",
+      "denominacion": "Que adiciona un párrafo tercero al artículo 10 del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2023-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4566243_20230427_1678288081.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4697233",
+      "denominacion": "Con proyecto de decreto que adiciona un párrafo tercero al artículo 10 del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697233_20240207_1707319189.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4711536",
+      "denominacion": "Con proyecto de decreto que adiciona un párrafo tercero al artículo 10 del Código Nacional de Procedimientos Penales.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4711536_20240228_1707319196.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4713615",
+      "denominacion": "Que adiciona un párrafo tercero al artículo 10 del Código Nacional de Procedimientos Penales, en materia de perspectiva de género.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713615_20240305_1709656907.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que adiciona un párrafo tercero al artículo 10 del Código Nacional de Procedimientos Penales.",
+  "id": "sil-4698397",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4698397",
+  "sources": [
+    {
+      "archivo": "fuentes/f5/f51fb44e0692566777a5d3827b654005978cacd697af9844bee27feb5d4766bf.html",
+      "consultado": "2026-12-03T22:17:20Z",
+      "sha256": "f51fb44e0692566777a5d3827b654005978cacd697af9844bee27feb5d4766bf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4698397&Asunto=4711536"
+    },
+    {
+      "archivo": "fuentes/36/364bc69f54e1b13cae273a43920faace59c71fbb69c8754240fb03f0a0757037.html",
+      "consultado": "2026-12-03T22:17:26Z",
+      "sha256": "364bc69f54e1b13cae273a43920faace59c71fbb69c8754240fb03f0a0757037",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4711536&Seguimiento=4698397"
+    }
+  ],
+  "tramites": {
+    "4711536": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 3,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 3",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/03/2024",
+  "votaciones": [
+    "sil-4711536-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4711536",
+      "camara": "senado",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

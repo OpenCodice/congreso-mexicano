@@ -1,0 +1,41 @@
+{
+  "asunto": "4768805",
+  "camara": "permanente",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 34
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4768933",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4768805-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ratificación de nombramientos",
+    "denominacion": "Ratificación del nombramiento hecho por el Ejecutivo Federal a favor de Amelia Guadalupe de León Ortega como Administradora General de Auditoría Fiscal Federal del Servicio de Administración Tributaria de la Secretaría de Hacienda y Crédito Público.",
+    "text": "Aprobado A Favor: 34 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "comision-permanente",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/ed/ed862627e9f55f6eab413e7d315de664cfbf5c77c69a3275d132295c3e43fd4d.html",
+      "consultado": "2026-12-04T00:17:02Z",
+      "sha256": "ed862627e9f55f6eab413e7d315de664cfbf5c77c69a3275d132295c3e43fd4d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4768805"
+    }
+  ],
+  "start_date": "2024-08-14",
+  "votes": [],
+  "votos_publicados": false
+}

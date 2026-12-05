@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3855872",
+      "denominacion": "Que reforma el artículo 90, numeral 1, fracción III de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2019-04-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3855872_20190411_1554823986.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4353726",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XXII del artículo 90 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, recorriéndose en su orden el resto de las actuales fracciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353726_20220419_1650384926.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4358056",
+      "denominacion": "Con proyecto de decreto que reforma la fracción XXII del artículo 90 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, recorriéndose en su orden el resto de las actuales fracciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4358056_20220426_1650384928.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4361766",
+      "denominacion": "Que reforma la fracción III del artículo 90 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, recorriéndose en su orden el resto de las actuales fracciones.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/04/2022",
+      "fecha": "2022-04-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361766_20220428_1651161791.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-04-26"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción XXII del artículo 90 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, recorriéndose en su orden el resto de las actuales fracciones.",
+  "id": "sil-4355034",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4355034",
+  "sources": [
+    {
+      "archivo": "fuentes/52/52fbf8ed13592f0be4aac80ce294d8a57339a1883bee13bdb6ec47c920a83259.html",
+      "consultado": "2026-12-04T18:01:31Z",
+      "sha256": "52fbf8ed13592f0be4aac80ce294d8a57339a1883bee13bdb6ec47c920a83259",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4355034&Asunto=4358056"
+    },
+    {
+      "archivo": "fuentes/55/556852bc5d7154943bf35b64ba6e6a4052771d08cd64ec2eeedfc18f7f1c8e5c.html",
+      "consultado": "2026-12-04T18:01:37Z",
+      "sha256": "556852bc5d7154943bf35b64ba6e6a4052771d08cd64ec2eeedfc18f7f1c8e5c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358056&Seguimiento=4355034"
+    }
+  ],
+  "tramites": {
+    "4358056": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 107
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 107 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/04/2022",
+  "votaciones": [
+    "sil-4358056-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4358056",
+      "camara": "senado",
+      "fecha": "2022-04-26",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen."
+    }
+  ]
+}

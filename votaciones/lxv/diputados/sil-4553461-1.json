@@ -1,0 +1,41 @@
+{
+  "asunto": "4553461",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 481
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4541939",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4553461-1",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que expide el Código Nacional de Procedimientos Civiles y Familiares.",
+    "text": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 481 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/5e/5e46c840924b4ac6b49bdc758758b9717c659adaf1111dd348af3e954931ed4a.html",
+      "consultado": "2026-12-04T01:48:30Z",
+      "sha256": "5e46c840924b4ac6b49bdc758758b9717c659adaf1111dd348af3e954931ed4a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4553461"
+    }
+  ],
+  "start_date": "2023-04-24",
+  "votes": [],
+  "votos_publicados": false
+}

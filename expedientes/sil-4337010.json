@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3988638",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad en materia de lenguaje incluyente.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2020-01-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/01/asun_3988638_20200122_1579795717.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4336238",
+      "denominacion": "Con proyecto de decreto que reforma diversos artículos de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de lenguaje incluyente).",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4336238_20220316_1647443921.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4340407",
+      "denominacion": "Con proyecto de decreto que reforma diversos artículos de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de lenguaje incluyente).",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4340407_20220323_1647443923.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4343910",
+      "denominacion": "Que reforma diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad, en materia de lenguaje incluyente.",
+      "estatus": "Pendiente en comisión(es) de revisora 29/03/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4343910_20220329_1648570634.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-23"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-03-29"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversos artículos de la Ley General para la Inclusión de las Personas con Discapacidad (en materia de lenguaje incluyente).",
+  "id": "sil-4337010",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4337010",
+  "sources": [
+    {
+      "archivo": "fuentes/2c/2cd507380b493e045c3cc9b2252c513ef0aa540e49e14fffcb98a723d7927c2a.html",
+      "consultado": "2026-12-04T17:17:25Z",
+      "sha256": "2cd507380b493e045c3cc9b2252c513ef0aa540e49e14fffcb98a723d7927c2a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4337010&Asunto=4340407"
+    },
+    {
+      "archivo": "fuentes/c5/c594b6073a0ac7cb845e26b5d7e56db9a1f54fc5b93b2fbe4bde84aa261109c7.html",
+      "consultado": "2026-12-04T17:17:31Z",
+      "sha256": "c594b6073a0ac7cb845e26b5d7e56db9a1f54fc5b93b2fbe4bde84aa261109c7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4340407&Seguimiento=4337010"
+    }
+  ],
+  "tramites": {
+    "4340407": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 94
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 94 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 29/03/2022",
+  "votaciones": [
+    "sil-4340407-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4340407",
+      "camara": "senado",
+      "fecha": "2022-03-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

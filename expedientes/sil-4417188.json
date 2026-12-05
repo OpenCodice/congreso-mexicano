@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4084091",
+      "denominacion": "Que reforma los artículos 1, 3 y 5 de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos y el artículo 2 de la Ley de Disciplina para el Personal de la Armada de México.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/02/2023",
+      "fecha": "2020-10-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4084091_20201006_1602024382.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4414650",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 1, 3 y 5 de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; y el artículo 2 de la Ley de Disciplina para el Personal de la Armada de México.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/02/2023",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4414650_20221018_1666094558.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4440528",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 1, 3 y 5 de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; y el artículo 2 de la Ley de Disciplina para el Personal de la Armada de México.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/02/2023",
+      "fecha": "2022-11-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4440528_20221115_1666094564.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4483590",
+      "denominacion": "Que reforma y adiciona los artículos 1o., 3o. y 5o. de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos y el artículo 2 de la Ley de Disciplina para el Personal de la Armada de México.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/02/2023",
+      "fecha": "2023-02-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4483590_20230202_1675356081.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-11-15"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-02-02"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-02-02"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 1, 3 y 5 de la Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos; y el artículo 2 de la Ley de Disciplina para el Personal de la Armada de México.",
+  "id": "sil-4417188",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4417188",
+  "sources": [
+    {
+      "archivo": "fuentes/44/440c66aabd12339a2a53570ec747c03826c7b53f3d8f419b90d07eb138f462da.html",
+      "consultado": "2026-12-04T18:22:14Z",
+      "sha256": "440c66aabd12339a2a53570ec747c03826c7b53f3d8f419b90d07eb138f462da",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4417188&Asunto=4440528"
+    },
+    {
+      "archivo": "fuentes/fe/fe1911ac4c7cbf006d560864525ec6fd801214cf139e996f521cb1fca0ca0d84.html",
+      "consultado": "2026-12-04T18:22:20Z",
+      "sha256": "fe1911ac4c7cbf006d560864525ec6fd801214cf139e996f521cb1fca0ca0d84",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4440528&Seguimiento=4417188"
+    }
+  ],
+  "tramites": {
+    "4440528": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 02/02/2023",
+  "votaciones": [
+    "sil-4440528-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4440528",
+      "camara": "senado",
+      "fecha": "2022-11-15",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

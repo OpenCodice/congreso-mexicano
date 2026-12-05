@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4313049",
+      "denominacion": "Que reforma el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/03/2023",
+      "fecha": "2022-02-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4313049_20220223_1647553998.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4499980",
+      "denominacion": "Con proyecto de decreto por el que reforma y adiciona el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/03/2023",
+      "fecha": "2023-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/02/asun_4499980_20230228_1677597630.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4519401",
+      "denominacion": "Con proyecto de decreto por el que reforma y adiciona el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/03/2023",
+      "fecha": "2023-03-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4519401_20230322_1677597636.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4525204",
+      "denominacion": "Que reforma y adiciona el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/03/2023",
+      "fecha": "2023-03-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4525204_20230328_1680022250.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-03-22"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-03-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-03-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que reforma y adiciona el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.",
+  "id": "sil-4501506",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4501506",
+  "sources": [
+    {
+      "archivo": "fuentes/d5/d5ed83332dda54c1beeb7e73030a73ad92cb32df8bc9f71d4eafcd5d4501f9a4.html",
+      "consultado": "2026-12-04T19:40:02Z",
+      "sha256": "d5ed83332dda54c1beeb7e73030a73ad92cb32df8bc9f71d4eafcd5d4501f9a4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4501506&Asunto=4519401"
+    },
+    {
+      "archivo": "fuentes/00/00fb55c9072c0c38f1069d571af3d61913333027e536b9f8a4e4ed82f81cd053.html",
+      "consultado": "2026-12-04T19:40:08Z",
+      "sha256": "00fb55c9072c0c38f1069d571af3d61913333027e536b9f8a4e4ed82f81cd053",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4519401&Seguimiento=4501506"
+    }
+  ],
+  "tramites": {
+    "4519401": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 0 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/03/2023",
+  "votaciones": [
+    "sil-4519401-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4519401",
+      "camara": "senado",
+      "fecha": "2023-03-22",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

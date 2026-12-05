@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4458660",
+      "denominacion": "Que inscribe con letras doradas, en el muro de honor del Senado de la República, la Leyenda: -A los Tres Juanes de la Sierra Norte, Beneméritos ilustres en grado heroico del Estado de Puebla-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4458660_20221206_1669827334.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4547082",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -A los tres Juanes de la Sierra Norte, Beneméritos ilustres en grado heroico del estado de Puebla-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4547082_20230418_1681830280.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4558677",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -A los tres Juanes de la Sierra Norte, Beneméritos ilustres en grado heroico del estado de Puebla-.",
+      "estatus": "Publicado en DOF 03/05/2023",
+      "fecha": "2023-04-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/04/asun_4558677_20230425_1681830281.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-04-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-05-03"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda -A los tres Juanes de la Sierra Norte, Beneméritos ilustres en grado heroico del estado de Puebla-.",
+  "id": "sil-4549523",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-05-03",
+  "seguimiento": "4549523",
+  "sources": [
+    {
+      "archivo": "fuentes/99/99270d7e3c561871c136b97d176625682cad3049b215d7a17ebfb57b4c478bee.html",
+      "consultado": "2026-12-04T21:53:14Z",
+      "sha256": "99270d7e3c561871c136b97d176625682cad3049b215d7a17ebfb57b4c478bee",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4549523&Asunto=4558677"
+    },
+    {
+      "archivo": "fuentes/4e/4e823fb5313803909ee0fee030cbd72f45f612ba919038bab6d6ac54a007d0ff.html",
+      "consultado": "2026-12-04T21:53:20Z",
+      "sha256": "4e823fb5313803909ee0fee030cbd72f45f612ba919038bab6d6ac54a007d0ff",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4558677&Seguimiento=4549523"
+    }
+  ],
+  "tramites": {
+    "4558677": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 7,
+          "no": 6,
+          "yes": 72
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 72 En contra: 6 Abstenciones 7",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 03/05/2023",
+  "votaciones": [
+    "sil-4558677-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4558677",
+      "camara": "senado",
+      "fecha": "2023-04-25",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

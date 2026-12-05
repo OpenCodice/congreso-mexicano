@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4474715",
+      "denominacion": "Que reforma los artículos 26, 26-A y 27-A de la Ley de Coordinación Fiscal.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2022-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4474715_20221215_1662576869.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4597269",
+      "denominacion": "Que reforma diversas disposiciones de la Ley de Coordinación Fiscal (en materia de armonización y actualización del marco jurídico nacional).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-09-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4597269_20230912_1694530462.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4624460",
+      "denominacion": "Que reforma diversas disposiciones de la Ley de Coordinación Fiscal (en materia de armonización y actualización del marco jurídico nacional).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4624460_20231011_1694530466.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4628551",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley de Coordinación Fiscal en materia de armonización y actualización del marco jurídico nacional.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/10/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628551_20231017_1697551098.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-10-11"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2023-10-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2023-10-17"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley de Coordinación Fiscal (en materia de armonización y actualización del marco jurídico nacional).",
+  "id": "sil-4599834",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4599834",
+  "sources": [
+    {
+      "archivo": "fuentes/0d/0d391f7c65e935c410f5e5a7940a07eec47bed5db19dcdd0d24b8e1471c4df32.html",
+      "consultado": "2026-12-04T22:02:20Z",
+      "sha256": "0d391f7c65e935c410f5e5a7940a07eec47bed5db19dcdd0d24b8e1471c4df32",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4599834&Asunto=4624460"
+    },
+    {
+      "archivo": "fuentes/ca/caa5b6056baaa172e9cffe882a5d9b596a110721ae06dc62ba1d03949f36eea5.html",
+      "consultado": "2026-12-04T22:02:26Z",
+      "sha256": "caa5b6056baaa172e9cffe882a5d9b596a110721ae06dc62ba1d03949f36eea5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4624460&Seguimiento=4599834"
+    }
+  ],
+  "tramites": {
+    "4624460": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 390
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 390 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/10/2023",
+  "votaciones": [
+    "sil-4624460-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4624460",
+      "camara": "diputados",
+      "fecha": "2023-10-11",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

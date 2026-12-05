@@ -1,0 +1,116 @@
+{
+  "asuntos": [
+    {
+      "clave": "4665750",
+      "denominacion": "Que propone la inscripción en letras doradas -Hermanos Revueltas, Orgullo de nuestra tierra- en el muro de honor del salón de sesiones del Senado de la República.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2023-11-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4665750_20231128_1701194082.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4722088",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Hermanos Revueltas, Orgullo de México-",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4722088_20240320_1710942940.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4747096",
+      "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Hermanos Revueltas, Orgullo de México-.",
+      "estatus": "Publicado en DOF 02/05/2024",
+      "fecha": "2024-04-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4747096_20240422_1710942951.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2024-04-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2024-05-02"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que inscribe en el Muro de Honor del Senado de la República la leyenda: -Hermanos Revueltas, Orgullo de México-.",
+  "id": "sil-4723999",
+  "legislatura": "LXV",
+  "publicado_dof": "2024-05-02",
+  "seguimiento": "4723999",
+  "sources": [
+    {
+      "archivo": "fuentes/9c/9c4ad311050cc25d8ef6371718aca7430c7088b2e0bd3cb7b49b91f9a9d0ef4f.html",
+      "consultado": "2026-12-03T23:11:32Z",
+      "sha256": "9c4ad311050cc25d8ef6371718aca7430c7088b2e0bd3cb7b49b91f9a9d0ef4f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4723999&Asunto=4747096"
+    },
+    {
+      "archivo": "fuentes/0a/0a621f18b115bf4fa1e81a387d408a3f51dfd352f66dd6a75748920c7503fd1b.html",
+      "consultado": "2026-12-03T23:11:38Z",
+      "sha256": "0a621f18b115bf4fa1e81a387d408a3f51dfd352f66dd6a75748920c7503fd1b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4747096&Seguimiento=4723999"
+    }
+  ],
+  "tramites": {
+    "4747096": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 101
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 101 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 02/05/2024",
+  "votaciones": [
+    "sil-4747096-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4747096",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado poner a discusión y votación de manera conjunta el dictamen."
+    },
+    {
+      "asunto": "4747096",
+      "camara": "senado",
+      "fecha": "2024-04-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

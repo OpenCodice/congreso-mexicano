@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3752119",
+      "denominacion": "Que reforma diversos artículos del Código Penal Federal y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.",
+      "estatus": "Pendiente en comisión(es) de revisora 08/12/2022",
+      "fecha": "2018-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2018/10/asun_3752119_20181011_1538485295.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4453793",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el Código Penal Federal y la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de legítima defensa.",
+      "estatus": "Pendiente en comisión(es) de revisora 08/12/2022",
+      "fecha": "2022-11-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4453793_20221129_1669745356.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4459143",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona el Código Penal Federal y la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de legítima defensa.",
+      "estatus": "Pendiente en comisión(es) de revisora 08/12/2022",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4459143_20221206_1670350021.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4467163",
+      "denominacion": "Que reforma y adiciona diversas disposiciones del Código Penal Federal y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de legítima defensa.",
+      "estatus": "Pendiente en comisión(es) de revisora 08/12/2022",
+      "fecha": "2022-12-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4467163_20221208_1670557515.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-12-08"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-12-08"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona el Código Penal Federal y la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en materia de legítima defensa.",
+  "id": "sil-4458215",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4458215",
+  "sources": [
+    {
+      "archivo": "fuentes/be/becad085e4b6bc229e748fe2406e1b98b933c2e720eb01ec5bdaf4d921efa7c2.html",
+      "consultado": "2026-12-04T20:04:38Z",
+      "sha256": "becad085e4b6bc229e748fe2406e1b98b933c2e720eb01ec5bdaf4d921efa7c2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4458215&Asunto=4459143"
+    },
+    {
+      "archivo": "fuentes/b0/b02733f8f160f40831f8bd1fa71517b9174e760cad06c1a095c4016c90e9e719.html",
+      "consultado": "2026-12-04T20:04:44Z",
+      "sha256": "b02733f8f160f40831f8bd1fa71517b9174e760cad06c1a095c4016c90e9e719",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4459143&Seguimiento=4458215"
+    }
+  ],
+  "tramites": {
+    "4459143": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 91
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 08/12/2022",
+  "votaciones": [
+    "sil-4459143-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4459143",
+      "camara": "senado",
+      "fecha": "2022-12-06",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

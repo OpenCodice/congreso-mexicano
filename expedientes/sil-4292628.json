@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4292624",
+      "denominacion": "Por el que se declara al 2022 como -Año de Ricardo Flores Magón-.",
+      "estatus": "Publicado en DOF 18/03/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4292624_20211215_1639604476.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4297085",
+      "denominacion": "Con proyecto de decreto que declara el 2022 como -Año de Ricardo Flores Magón-.",
+      "estatus": "Publicado en DOF 18/03/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297085_20220201_1643741436.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4311588",
+      "denominacion": "Con proyecto de decreto que declara al 2022 como -Año de Ricardo Flores Magón-.",
+      "estatus": "Publicado en DOF 18/03/2022",
+      "fecha": "2022-02-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4311588_20220222_1645545447.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4321400",
+      "denominacion": "Con proyecto de decreto que declara al 2022 como -Año de Ricardo Flores Magón-.",
+      "estatus": "Publicado en DOF 18/03/2022",
+      "fecha": "2022-03-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4321400_20220302_1645545450.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-03-02"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-03-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara al 2022 como -Año de Ricardo Flores Magón-.",
+  "id": "sil-4292628",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-03-18",
+  "seguimiento": "4292628",
+  "sources": [
+    {
+      "archivo": "fuentes/d4/d4511e54d6e449b77dce0c75e3c99c8059b73d017f9accd46e777698b5ddf037.html",
+      "consultado": "2026-12-04T17:49:08Z",
+      "sha256": "d4511e54d6e449b77dce0c75e3c99c8059b73d017f9accd46e777698b5ddf037",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4292628&Asunto=4321400"
+    },
+    {
+      "archivo": "fuentes/b2/b2bf872b0f458cfae2807901e70eca825fdf36e53144236fe57d1acc98da0489.html",
+      "consultado": "2026-12-04T17:49:14Z",
+      "sha256": "b2bf872b0f458cfae2807901e70eca825fdf36e53144236fe57d1acc98da0489",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4321400&Seguimiento=4292628"
+    }
+  ],
+  "tramites": {
+    "4321400": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 103
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 103 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 18/03/2022",
+  "votaciones": [
+    "sil-4321400-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4321400",
+      "camara": "senado",
+      "fecha": "2022-03-02",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

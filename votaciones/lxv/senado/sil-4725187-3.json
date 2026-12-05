@@ -1,0 +1,41 @@
+{
+  "asunto": "4725187",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 51
+    },
+    {
+      "option": "no",
+      "value": 27
+    },
+    {
+      "option": "abstain",
+      "value": 3
+    }
+  ],
+  "expediente_id": "sil-4702204",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4725187-3",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto por el que reforma la denominación del Capítulo I del Título Tercero; y reforma y adiciona diversos artículos de la Ley General del Sistema Nacional de Seguridad Pública.",
+    "text": "Aprobado en lo general y en lo particular de los artículos reservados las fracciones VII y VIII del artículo 39 Bis en términos del dictamen. A Favor: 51 En contra: 27 Abstenciones 3"
+  },
+  "orden": 3,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/10/1014c53a79e96a696981f6eae748cf6fae4e3ead25c83d757b39218657fd1b67.html",
+      "consultado": "2026-12-04T02:54:44Z",
+      "sha256": "1014c53a79e96a696981f6eae748cf6fae4e3ead25c83d757b39218657fd1b67",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4725187"
+    }
+  ],
+  "start_date": "2024-03-21",
+  "votes": [],
+  "votos_publicados": false
+}

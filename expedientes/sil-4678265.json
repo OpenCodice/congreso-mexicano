@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4600349",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2023-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4600349_20230913_1694014659.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4677341",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley Federal del Trabajo (en materia del derecho al descanso durante la jornada laboral).",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2023-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4677341_20231206_1701877033.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4704121",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley Federal del Trabajo (en materia del derecho al descanso durante la jornada laboral).",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704121_20240219_1701877041.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4709414",
+      "denominacion": "Que reforma y adiciona diversos artículos de Ley Federal del Trabajo, en materia del derecho al descanso durante la jornada laboral.",
+      "estatus": "Pendiente en comisión(es) de revisora 27/02/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709414_20240227_1709052907.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-27"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-27"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma y adiciona diversos artículos de la Ley Federal del Trabajo (en materia del derecho al descanso durante la jornada laboral).",
+  "id": "sil-4678265",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4678265",
+  "sources": [
+    {
+      "archivo": "fuentes/70/703f53b40d695b42b0abf2f42982efe3064e5106aa84722b17b42018ca45d277.html",
+      "consultado": "2026-12-04T23:44:02Z",
+      "sha256": "703f53b40d695b42b0abf2f42982efe3064e5106aa84722b17b42018ca45d277",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4678265&Asunto=4704121"
+    },
+    {
+      "archivo": "fuentes/cd/cd8f9a8bc5f0604ff2177b370ae0b12e2aacf9a84e3801519bb2f16bf8fc640c.html",
+      "consultado": "2026-12-04T23:44:08Z",
+      "sha256": "cd8f9a8bc5f0604ff2177b370ae0b12e2aacf9a84e3801519bb2f16bf8fc640c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4704121&Seguimiento=4678265"
+    }
+  ],
+  "tramites": {
+    "4704121": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 88
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 88 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 27/02/2024",
+  "votaciones": [
+    "sil-4704121-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4704121",
+      "camara": "senado",
+      "fecha": "2024-02-20",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

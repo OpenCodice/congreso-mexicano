@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4116760",
+      "denominacion": "Que reforma diversas disposiciones de la Ley del Servicio Exterior Mexicano.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2020-11-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4116760_20201127_1606402234.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4243078",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Servicio Exterior Mexicano (en materia de igualdad de género y no discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-10-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4243078_20211026_1635256124.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4249855",
+      "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Servicio Exterior Mexicano (en materia de igualdad de género y no discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-11-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4249855_20211103_1635987867.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4256433",
+      "denominacion": "Que reforma diversas disposiciones de la Ley del Servicio Exterior Mexicano (en materia de igualdad de género y no discriminación).",
+      "estatus": "Pendiente en comisión(es) de revisora 09/11/2021",
+      "fecha": "2021-11-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4256433_20211109_1636747011.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-11-04"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-11-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-11-09"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma diversas disposiciones de la Ley del Servicio Exterior Mexicano (en materia de igualdad de género y no discriminación).",
+  "id": "sil-4245119",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4245119",
+  "sources": [
+    {
+      "archivo": "fuentes/cc/cc06646a07d04aa35b8932f3cc1e67f35457341a7a358e086f8eef5573033ff5.html",
+      "consultado": "2026-12-04T09:49:32Z",
+      "sha256": "cc06646a07d04aa35b8932f3cc1e67f35457341a7a358e086f8eef5573033ff5",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4245119&Asunto=4249855"
+    },
+    {
+      "archivo": "fuentes/4d/4d8a235dac228c250a8a0491e99e2c0f84fd256aaa29cc86b54c8ef302fa0894.html",
+      "consultado": "2026-12-04T09:49:38Z",
+      "sha256": "4d8a235dac228c250a8a0491e99e2c0f84fd256aaa29cc86b54c8ef302fa0894",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4249855&Seguimiento=4245119"
+    }
+  ],
+  "tramites": {
+    "4249855": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 2,
+          "no": 0,
+          "yes": 86
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 86 En contra: 0 Abstenciones 2",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/11/2021",
+  "votaciones": [
+    "sil-4249855-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4249855",
+      "camara": "senado",
+      "fecha": "2021-11-04",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

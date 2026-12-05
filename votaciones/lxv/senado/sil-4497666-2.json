@@ -1,0 +1,41 @@
+{
+  "asunto": "4497666",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 70
+    },
+    {
+      "option": "no",
+      "value": 50
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4463257",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4497666-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General de Partidos Políticos, de la Ley Orgánica del Poder Judicial de la Federación y se expide la Ley General de los Medios de Impugnación en Materia Electoral, para los efectos de la fracción e) del artículo 72 de la Constitución Política de los Estados Unidos Mexicanos.",
+    "text": "Aprobado en lo general y en lo particular A Favor: 70 En contra: 50 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/c0/c01af71695b31151f59ef0adcf2775188b6c35a910ac16674a39ce06f33075bb.html",
+      "consultado": "2026-12-04T00:07:27Z",
+      "sha256": "c01af71695b31151f59ef0adcf2775188b6c35a910ac16674a39ce06f33075bb",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4497666"
+    }
+  ],
+  "start_date": "2023-02-22",
+  "votes": [],
+  "votos_publicados": false
+}

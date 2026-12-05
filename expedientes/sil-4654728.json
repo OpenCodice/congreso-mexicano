@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "4473159",
+      "denominacion": "Que reforma el párrafo quinto del artículo 18 y adiciona una fracción V al artículo 85 de la Ley Federal de Competencia Económica.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-12-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4473159_20221214_1665590042.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4651992",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo sexto del artículo 18 y se adiciona la fracción XII al artículo 3 de la Ley Federal de Competencia Económica (para introducir la figura de lenguaje ciudadano).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651992_20231114_1699970236.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4697721",
+      "denominacion": "Con proyecto de decreto que reforma el párrafo sexto del artículo 18 y se adiciona la fracción XII al artículo 3 de la Ley Federal de Competencia Económica (para introducir la figura de lenguaje ciudadano).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697721_20240207_1699970251.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704981",
+      "denominacion": "Que reforma el párrafo sexto del artículo 18 y se adiciona la fracción XII, recorriéndose las actuales fracciones en su orden, al artículo 3 de la Ley Federal de Competencia Económica (para introducir la figura de lenguaje ciudadano).",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704981_20240220_1708455945.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el párrafo sexto del artículo 18 y se adiciona la fracción XII al artículo 3 de la Ley Federal de Competencia Económica (para introducir la figura de lenguaje ciudadano).",
+  "id": "sil-4654728",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4654728",
+  "sources": [
+    {
+      "archivo": "fuentes/90/90015a9abe05d996bf48f78185bbd5d67f5fc25498f050da9d7ef33fde6cdd81.html",
+      "consultado": "2026-12-04T23:20:20Z",
+      "sha256": "90015a9abe05d996bf48f78185bbd5d67f5fc25498f050da9d7ef33fde6cdd81",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4654728&Asunto=4697721"
+    },
+    {
+      "archivo": "fuentes/53/53ebac62685341b042dbd8b9d6db0dce9da1f595022d304aeedb39972915e377.html",
+      "consultado": "2026-12-04T23:20:26Z",
+      "sha256": "53ebac62685341b042dbd8b9d6db0dce9da1f595022d304aeedb39972915e377",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4697721&Seguimiento=4654728"
+    }
+  ],
+  "tramites": {
+    "4697721": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4697721-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4697721",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4639496",
+      "denominacion": "Con el que remite solicitud de autorización para permitir la salida fuera de los límites del país, de los elementos de la Armada de México que integran la delegación mexicana a bordo del Buque ARM Cuauhtémoc BE-01, para que participen en el crucero de instrucción -Oriente 2024-, a realizarse del 6 de mayo al 14 de diciembre de 2024.",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2023-10-25",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4639496_20231025_1698341455.pdf",
+      "tipo": "Permiso al Ejecutivo"
+    },
+    {
+      "clave": "4658990",
+      "denominacion": "Con proyecto de decreto que autoriza al Presidente de los Estados Unidos Mexicanos para permitir la salida de 251 elementos de la Armada de México, a bordo del Buque Escuela ARM. Cuauhtémoc BE 01, a fin de llevar a cabo el crucero de instrucción denominado Oriente 2024, que se realizará del 6 de mayo al 14 de diciembre de 2024.",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4658990_20231122_1700663678.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4662677",
+      "denominacion": "Con proyecto de decreto que autoriza al Presidente de los Estados Unidos Mexicanos para permitir la salida de 251 elementos de la Armada de México, a bordo del Buque Escuela ARM. Cuauhtémoc BE 01, a fin de llevar a cabo el crucero de instrucción denominado Oriente 2024, que se realizará del 6 de mayo al 14 de diciembre de 2024.",
+      "estatus": "Publicado en DOF 29/12/2023",
+      "fecha": "2023-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4662677_20231122_1700663679.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2023-11-23"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-29"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que autoriza al Presidente de los Estados Unidos Mexicanos para permitir la salida de 251 elementos de la Armada de México, a bordo del Buque Escuela ARM. Cuauhtémoc BE 01, a fin de llevar a cabo el crucero de instrucción denominado Oriente 2024, que se realizará del 6 de mayo al 14 de diciembre de 2024.",
+  "id": "sil-4662217",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-29",
+  "seguimiento": "4662217",
+  "sources": [
+    {
+      "archivo": "fuentes/6e/6ead1b360ee1c4665d624a54db0cc3e717eb5d84c8b6af376e46e87f5d8a3ed7.html",
+      "consultado": "2026-12-04T00:09:14Z",
+      "sha256": "6ead1b360ee1c4665d624a54db0cc3e717eb5d84c8b6af376e46e87f5d8a3ed7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4662217&Asunto=4662677"
+    },
+    {
+      "archivo": "fuentes/ad/ad2c9a6b6b383262d9b746b1484dc1c016b3a6bce31f0cddc5e7d81c16689fcf.html",
+      "consultado": "2026-12-04T00:09:20Z",
+      "sha256": "ad2c9a6b6b383262d9b746b1484dc1c016b3a6bce31f0cddc5e7d81c16689fcf",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4662677&Seguimiento=4662217"
+    }
+  ],
+  "tramites": {
+    "4662677": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 70
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 70 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 29/12/2023",
+  "votaciones": [
+    "sil-4662677-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4662677",
+      "camara": "senado",
+      "fecha": "2023-11-23",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

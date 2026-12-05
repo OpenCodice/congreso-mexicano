@@ -1,0 +1,92 @@
+{
+  "asuntos": [
+    {
+      "clave": "4643247",
+      "denominacion": "Por el que se propone al Pleno de la Cámara de Diputados la terna de personas aspirantes idóneas para ocupar el cargo de titular de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior de la Federación para el periodo del 1 noviembre de 2023 al 31 octubre de 2027.",
+      "estatus": "Toma de protesta 31/10/2023",
+      "fecha": "2023-10-31",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4643247_20231031_1698770935.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-10-31"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-10-31"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-10-31"
+    }
+  ],
+  "denominacion": "Por el que se propone al Pleno de la Cámara de Diputados la terna de personas aspirantes idóneas para ocupar el cargo de titular de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior de la Federación para el periodo del 1 noviembre de 2023 al 31 octubre de 2027.",
+  "id": "sil-4645281",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4645281",
+  "sources": [
+    {
+      "archivo": "fuentes/87/872c04de4ca2d820629b5bf0500d9c3d857e62cbd554752038868177230cbc50.html",
+      "consultado": "2026-12-04T22:40:14Z",
+      "sha256": "872c04de4ca2d820629b5bf0500d9c3d857e62cbd554752038868177230cbc50",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4645281&Asunto=4643247"
+    },
+    {
+      "archivo": "fuentes/7a/7aee09c20e35e8c60f3c93a8a1b0babbd10e0e5600e4c2ab3856b83cab2dfb7c.html",
+      "consultado": "2026-12-04T22:40:20Z",
+      "sha256": "7aee09c20e35e8c60f3c93a8a1b0babbd10e0e5600e4c2ab3856b83cab2dfb7c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4643247&Seguimiento=4645281"
+    }
+  ],
+  "tramites": {
+    "4643247": [
+      {
+        "texto": "Aprobado Para que la discusión se realice considerando la adenda presentada por el Dip. Pablo Guillermo Angulo Briceño (PRI).",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 254
+        },
+        "texto": "Aprobado Ricardo Palma Rojas con 254 votos a favor, como titular de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior de la Federación para el periodo del 1 noviembre de 2023 al 31 octubre de 2027. A Favor: 254 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "De Ricardo Palma Rojas como titular de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior de la Federación para el periodo del 1 noviembre de 2023 al 31 octubre de 2027.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 31/10/2023",
+  "votaciones": [
+    "sil-4643247-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4643247",
+      "camara": "diputados",
+      "fecha": "2023-10-31",
+      "result": "pass",
+      "texto": "Aprobado Para que la discusión se realice considerando la adenda presentada por el Dip. Pablo Guillermo Angulo Briceño (PRI)."
+    },
+    {
+      "asunto": "4643247",
+      "camara": "diputados",
+      "fecha": "2023-10-31",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4297109",
+      "denominacion": "Que adiciona la fracción XII al artículo 5 y la fracción XIII al artículo 6 de la Ley General para la Inclusión de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4297109_20220201_1643733168.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4659002",
+      "denominacion": "Con proyecto de decreto que reforma las fracciones XI y XII del artículo 5 y se adiciona un artículo 31 Bis a la Ley General para la Inclusión de Personas con Discapacidad, en materia de una vida libre de violencia de las personas con discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-11-22",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4659002_20231122_1700663728.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4697733",
+      "denominacion": "Con proyecto de decreto que reforma las fracciones XI y XII del artículo 5 y se adiciona un artículo 31 Bis a la Ley General para la Inclusión de Personas con Discapacidad, en materia de una vida libre de violencia de las personas con discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4697733_20240207_1700663761.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4704990",
+      "denominacion": "Que adiciona la fracción XII recorriéndose la subsecuente al artículo 5 y un artículo 31 Bis a la Ley General para la Inclusión de las Personas con Discapacidad en materia de una vida libre de violencia de las personas con discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4704990_20240220_1708456062.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-07"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma las fracciones XI y XII del artículo 5 y se adiciona un artículo 31 Bis a la Ley General para la Inclusión de Personas con Discapacidad, en materia de una vida libre de violencia de las personas con discapacidad.",
+  "id": "sil-4662221",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4662221",
+  "sources": [
+    {
+      "archivo": "fuentes/6e/6e5f5386701f0d3110a1e08438aa7d13edbde2dd8e3705740410c17445f7c30c.html",
+      "consultado": "2026-12-04T00:11:38Z",
+      "sha256": "6e5f5386701f0d3110a1e08438aa7d13edbde2dd8e3705740410c17445f7c30c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4662221&Asunto=4697733"
+    },
+    {
+      "archivo": "fuentes/95/95a5ec34f57ab8396f592caa72f002cc3c073128a33ba8ae262ca0d516e8edb7.html",
+      "consultado": "2026-12-04T00:11:44Z",
+      "sha256": "95a5ec34f57ab8396f592caa72f002cc3c073128a33ba8ae262ca0d516e8edb7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4697733&Seguimiento=4662221"
+    }
+  ],
+  "tramites": {
+    "4697733": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 82
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 82 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4697733-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4697733",
+      "camara": "senado",
+      "fecha": "2024-02-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

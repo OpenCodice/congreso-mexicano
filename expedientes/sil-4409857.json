@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4239803",
+      "denominacion": "Con el que remite la lista actualizada de reservas y notificaciones a la Convención Multilateral para Implementar las Medidas relacionadas con los Tratados Fiscales Destinadas a Prevenir la Erosión de las Bases Imponibles y el Traslado de Beneficios.",
+      "estatus": "Publicado en DOF 19/06/2023",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239803_20211019_1634666031.pdf",
+      "tipo": "Instrumento internacional"
+    },
+    {
+      "clave": "4409016",
+      "denominacion": "Con proyecto de decreto que aprueba el estatus de la lista actualizada de reservas y notificaciones a la Convención Multilateral para implementar las medidas relacionadas con los tratados fiscales destinadas a prevenir la erosión de las bases imponibles y el traslado de beneficios.",
+      "estatus": "Publicado en DOF 19/06/2023",
+      "fecha": "2022-10-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4409016_20221011_1665504843.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4411921",
+      "denominacion": "Con proyecto de decreto que aprueba el estatus de la lista actualizada de reservas y notificaciones a la Convención Multilateral para implementar las medidas relacionadas con los tratados fiscales destinadas a prevenir la erosión de las bases imponibles y el traslado de beneficios.",
+      "estatus": "Publicado en DOF 19/06/2023",
+      "fecha": "2022-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4411921_20221012_1665504844.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-10-12"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-11-22"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-06-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que aprueba el estatus de la lista actualizada de reservas y notificaciones a la Convención Multilateral para implementar las medidas relacionadas con los tratados fiscales destinadas a prevenir la erosión de las bases imponibles y el traslado de beneficios.",
+  "id": "sil-4409857",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-06-19",
+  "seguimiento": "4409857",
+  "sources": [
+    {
+      "archivo": "fuentes/3f/3ff500c84bf037dbc555b8407775e10ce597eb0c404717c818ebd1b6a0257ab4.html",
+      "consultado": "2026-12-04T18:21:02Z",
+      "sha256": "3ff500c84bf037dbc555b8407775e10ce597eb0c404717c818ebd1b6a0257ab4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4409857&Asunto=4411921"
+    },
+    {
+      "archivo": "fuentes/67/6796d4f0c9ca40d1c834c09e72b1839d57a25d7a86fc6331f9bd3675400c2b84.html",
+      "consultado": "2026-12-04T18:21:08Z",
+      "sha256": "6796d4f0c9ca40d1c834c09e72b1839d57a25d7a86fc6331f9bd3675400c2b84",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4411921&Seguimiento=4409857"
+    }
+  ],
+  "tramites": {
+    "4411921": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "texto": "",
+        "tipo": "No hubo registro de oradores"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 81
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 81 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/06/2023",
+  "votaciones": [
+    "sil-4411921-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4411921",
+      "camara": "senado",
+      "fecha": "2022-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

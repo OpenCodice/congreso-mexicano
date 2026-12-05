@@ -1,0 +1,41 @@
+{
+  "asunto": "4497863",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 63
+    },
+    {
+      "option": "no",
+      "value": 43
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4485467",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4497863-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que expide la Ley de Protección del Espacio Aéreo Mexicano.",
+    "text": "Aprobado en lo general y en lo particular con los artículos 3, 4, 5, 6, 10, 12, 14, 15, 16, 18, 19, 20 y 26 y el Tercero Transitorio particular en términos del dictamen con proyecto de decreto que expide la Ley de Protección del Espacio Aéreo Mexicano. A Favor: 63 En contra: 43 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/7c/7c0567b36dc00b89f0752ef92a9d93a3f293d7fe577011f4140cd5c182def96b.html",
+      "consultado": "2026-12-04T18:58:26Z",
+      "sha256": "7c0567b36dc00b89f0752ef92a9d93a3f293d7fe577011f4140cd5c182def96b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4497863"
+    }
+  ],
+  "start_date": "2023-02-22",
+  "votes": [],
+  "votos_publicados": false
+}

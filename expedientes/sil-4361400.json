@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4284533",
+      "denominacion": "Con el que remite nombramiento en favor de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+      "estatus": "Toma de protesta 27/04/2022",
+      "fecha": "2021-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4284533_20211209_1639064684.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4361356",
+      "denominacion": "Por el que se expresa la idoneidad de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+      "estatus": "Toma de protesta 27/04/2022",
+      "fecha": "2022-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361356_20220427_1651174813.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-04-27"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-04-27"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-04-27"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2022-04-27"
+    }
+  ],
+  "denominacion": "Por el que se expresa la idoneidad de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+  "id": "sil-4361400",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4361400",
+  "sources": [
+    {
+      "archivo": "fuentes/6f/6f4e4d10d5e177905254586bc47e927e0b9e76748170fee2a18ff2c112c66b39.html",
+      "consultado": "2026-12-04T19:27:44Z",
+      "sha256": "6f4e4d10d5e177905254586bc47e927e0b9e76748170fee2a18ff2c112c66b39",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4361400&Asunto=4361356"
+    },
+    {
+      "archivo": "fuentes/34/34a7b519a75d378dc1e63a19148615baf6a78bb4a3587fa4f43879ddb86667c9.html",
+      "consultado": "2026-12-04T19:28:02Z",
+      "sha256": "34a7b519a75d378dc1e63a19148615baf6a78bb4a3587fa4f43879ddb86667c9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4361356&Seguimiento=4361400"
+    }
+  ],
+  "tramites": {
+    "4361356": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "únicamente a los resolutivos del dictamen con punto de acuerdo.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado el punto de acuerdo en lo relativo a la idoneidad de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 18,
+          "no": 2,
+          "yes": 93
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 93 En contra: 2 Abstenciones 18",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 27/04/2022",
+  "votaciones": [
+    "sil-4361356-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4361356",
+      "camara": "senado",
+      "fecha": "2022-04-27",
+      "result": "pass",
+      "texto": "Aprobado el punto de acuerdo en lo relativo a la idoneidad de Rogelio Gasca Neri como miembro independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo."
+    }
+  ]
+}

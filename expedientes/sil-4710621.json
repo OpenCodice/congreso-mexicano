@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4517485",
+      "denominacion": "Que reforma los artículos 65, 66 y 67 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2023-03-16",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/03/asun_4517485_20230316_1678329334.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4709549",
+      "denominacion": "Que reforma los artículos 65, 66 y 67 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas (en materia de armonización legislativa referente a utilizar la UMA como medida para imponer multas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4709549_20240227_1709071095.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4710704",
+      "denominacion": "Que reforma los artículos 65, 66 y 67 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas (en materia de armonización legislativa referente a utilizar la UMA como medida para imponer multas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-02-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4710704_20240228_1709071096.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4713353",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 65, 66 y 67 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas (en materia de armonización legislativa referente a utilizar la UMA como medida para imponer multas).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713353_20240305_1709650485.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-28"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-05"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 65, 66 y 67 de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas (en materia de armonización legislativa referente a utilizar la UMA como medida para imponer multas).",
+  "id": "sil-4710621",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4710621",
+  "sources": [
+    {
+      "archivo": "fuentes/65/65ff50b933835b0352879b064721a32d6bf3beec1028c537d111e2056e2d8c87.html",
+      "consultado": "2026-12-04T00:54:32Z",
+      "sha256": "65ff50b933835b0352879b064721a32d6bf3beec1028c537d111e2056e2d8c87",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4710621&Asunto=4710704"
+    },
+    {
+      "archivo": "fuentes/a1/a1dff341bb1734db7d636c250577949e2ad064b73fa99df7428e88fad8417a9e.html",
+      "consultado": "2026-12-04T00:54:39Z",
+      "sha256": "a1dff341bb1734db7d636c250577949e2ad064b73fa99df7428e88fad8417a9e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4710704&Seguimiento=4710621"
+    }
+  ],
+  "tramites": {
+    "4710704": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 447
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 447 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/03/2024",
+  "votaciones": [
+    "sil-4710704-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4710704",
+      "camara": "diputados",
+      "fecha": "2024-02-28",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

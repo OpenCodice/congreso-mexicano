@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4628770",
+      "denominacion": "Que reforma los artículos 2, 147, 150, 183 y 190 del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 05/12/2023",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4628770_20231017_1698098665.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4671929",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 05/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4671929_20231205_1701785982.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4674352",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República.",
+      "estatus": "Publicado en DOF 05/12/2023",
+      "fecha": "2023-12-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4674352_20231205_1701785983.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-12-05"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 2, numeral 1; 147, numeral 2; 150, numerales 2 y 3; 183, numeral 2; y 190, numeral 1, fracción X, del Reglamento del Senado de la República.",
+  "id": "sil-4675057",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-12-05",
+  "seguimiento": "4675057",
+  "sources": [
+    {
+      "archivo": "fuentes/d3/d3295eb39120f2b952070be07634a09beb212547195f167a85155870bc6f1874.html",
+      "consultado": "2026-12-04T23:31:38Z",
+      "sha256": "d3295eb39120f2b952070be07634a09beb212547195f167a85155870bc6f1874",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4675057&Asunto=4674352"
+    },
+    {
+      "archivo": "fuentes/6d/6d453d89f40c056a7edf27fccc9d0de2f3525533c54a88ddd1be6d3fa355e248.html",
+      "consultado": "2026-12-04T23:31:44Z",
+      "sha256": "6d453d89f40c056a7edf27fccc9d0de2f3525533c54a88ddd1be6d3fa355e248",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4674352&Seguimiento=4675057"
+    }
+  ],
+  "tramites": {
+    "4674352": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 78
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 78 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 05/12/2023",
+  "votaciones": [
+    "sil-4674352-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4674352",
+      "camara": "senado",
+      "fecha": "2023-12-05",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

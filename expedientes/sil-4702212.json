@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4601261",
+      "denominacion": "De decreto por el que se declara el día 25 de agosto de cada año como el -Día Nacional del Bolero-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2023-09-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/09/asun_4601261_20230913_1694636355.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4701442",
+      "denominacion": "Que declara el 25 de agosto de cada año como el -Día del Bolero Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4701442_20240213_1707869146.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4702264",
+      "denominacion": "Que declara el 25 de agosto de cada año como el -Día del Bolero Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4702264_20240214_1707869147.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4703863",
+      "denominacion": "Con proyecto de decreto que declara el 25 de agosto de cada año, como el -Día del Bolero Mexicano-.",
+      "estatus": "Pendiente en comisión(es) de revisora 20/02/2024",
+      "fecha": "2024-02-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4703863_20240220_1708441827.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    }
+  ],
+  "denominacion": "Que declara el 25 de agosto de cada año como el -Día del Bolero Mexicano-.",
+  "id": "sil-4702212",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4702212",
+  "sources": [
+    {
+      "archivo": "fuentes/96/967164bf86b35024af26a4901f51f941680e6f569f457ff84b303bcb0ab8479c.html",
+      "consultado": "2026-12-03T22:22:02Z",
+      "sha256": "967164bf86b35024af26a4901f51f941680e6f569f457ff84b303bcb0ab8479c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702212&Asunto=4702264"
+    },
+    {
+      "archivo": "fuentes/53/53d32c7431cc1e86cc611e85cba96aa4af94dbdd178f80037c8c4bcb1c979740.html",
+      "consultado": "2026-12-03T22:22:08Z",
+      "sha256": "53d32c7431cc1e86cc611e85cba96aa4af94dbdd178f80037c8c4bcb1c979740",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702264&Seguimiento=4702212"
+    }
+  ],
+  "tramites": {
+    "4702264": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 457
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 457 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 20/02/2024",
+  "votaciones": [
+    "sil-4702264-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4702264",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

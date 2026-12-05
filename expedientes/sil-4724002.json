@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4585233",
+      "denominacion": "Que adiciona la Ley de la Comisión Nacional de los Derechos Humanos.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2023-07-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/07/asun_4585233_20230718_1689699728.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4721775",
+      "denominacion": "Que adiciona una fracción XI Ter al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos en relación con el mecanismo independiente de monitoreo nacional de la convención sobre los derechos de las personas con discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-03-20",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4721775_20240320_1710962070.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4724079",
+      "denominacion": "Que adiciona una fracción XI Ter al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos en relación con el Mecanismo Independiente de Monitoreo Nacional de la Convención sobre los Derechos de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-03-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4724079_20240321_1710962071.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4728831",
+      "denominacion": "Con proyecto de decreto que adiciona una fracción XI Ter al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos, en relación con el Mecanismo Independiente de Monitoreo Nacional de la Convención sobre los Derechos de las Personas con Discapacidad.",
+      "estatus": "Pendiente en comisión(es) de revisora 02/04/2024",
+      "fecha": "2024-04-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4728831_20240402_1712072030.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-02"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-02"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción XI Ter al artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos en relación con el Mecanismo Independiente de Monitoreo Nacional de la Convención sobre los Derechos de las Personas con Discapacidad.",
+  "id": "sil-4724002",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4724002",
+  "sources": [
+    {
+      "archivo": "fuentes/f6/f676538066f9f41730c21cb15d1116a255ec3b554e1d80867fe9b3e812ecd901.html",
+      "consultado": "2026-12-03T23:13:32Z",
+      "sha256": "f676538066f9f41730c21cb15d1116a255ec3b554e1d80867fe9b3e812ecd901",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4724002&Asunto=4724079"
+    },
+    {
+      "archivo": "fuentes/55/55ba261719fe4b4294020d739220aa9bac4874e57e123b0783b287a7576ada88.html",
+      "consultado": "2026-12-03T23:13:38Z",
+      "sha256": "55ba261719fe4b4294020d739220aa9bac4874e57e123b0783b287a7576ada88",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4724079&Seguimiento=4724002"
+    }
+  ],
+  "tramites": {
+    "4724079": [
+      {
+        "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 442
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 442 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 02/04/2024",
+  "votaciones": [
+    "sil-4724079-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4724079",
+      "camara": "diputados",
+      "fecha": "2024-03-21",
+      "result": "pass",
+      "texto": "Aprobado Para considerarlo suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4642476",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en materia de representación efectiva y paridad.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2023-10-30",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4642476_20231030_1698697749.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4713664",
+      "denominacion": "Que reforma y adiciona los artículos 117 y 118 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en materia de paridad para la conformación de la Comisión Permanente del H. Congreso de la Unión.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4713664_20240305_1709682682.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4715434",
+      "denominacion": "Que reforma y adiciona los artículos 117 y 118 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en materia de paridad, para la conformación de la Comisión Permanente del H. Congreso de la Unión.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4715434_20240306_1709682683.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4718159",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona los artículos 117 y 118 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en materia de paridad, para la conformación de la Comisión Permanente del H. Congreso de la Unión.",
+      "estatus": "Pendiente en comisión(es) de revisora 12/03/2024",
+      "fecha": "2024-03-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/03/asun_4718159_20240312_1710257251.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-03-06"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-03-12"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-03-12"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona los artículos 117 y 118 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en materia de paridad, para la conformación de la Comisión Permanente del H. Congreso de la Unión.",
+  "id": "sil-4715351",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4715351",
+  "sources": [
+    {
+      "archivo": "fuentes/30/300da1ac21fab80d2d03e9d9883e5138f4399f89e873a48e0722037e9d046fa1.html",
+      "consultado": "2026-12-03T23:02:20Z",
+      "sha256": "300da1ac21fab80d2d03e9d9883e5138f4399f89e873a48e0722037e9d046fa1",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4715351&Asunto=4715434"
+    },
+    {
+      "archivo": "fuentes/01/01fa9088b109d9df1a4e9739167e0eeac8c81fd9760ea28af66328de998d658e.html",
+      "consultado": "2026-12-03T23:02:26Z",
+      "sha256": "01fa9088b109d9df1a4e9739167e0eeac8c81fd9760ea28af66328de998d658e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4715434&Seguimiento=4715351"
+    }
+  ],
+  "tramites": {
+    "4715434": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 439
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 439 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 12/03/2024",
+  "votaciones": [
+    "sil-4715434-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4715434",
+      "camara": "diputados",
+      "fecha": "2024-03-06",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

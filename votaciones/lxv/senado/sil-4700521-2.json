@@ -1,0 +1,41 @@
+{
+  "asunto": "4700521",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 84
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 5
+    }
+  ],
+  "expediente_id": "sil-4594918",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4700521-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma los artículos 170 y 210 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en materia de integración de órganos directivos relacionados con la vivienda bajo el principio de paridad de género.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 84 En contra: 0 Abstenciones 5"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/81/81fb6e7a726f7b8b3cef5076888b2a4dca8e52c4788e5ecfa4ffa5af5d1d516c.html",
+      "consultado": "2026-12-03T22:52:38Z",
+      "sha256": "81fb6e7a726f7b8b3cef5076888b2a4dca8e52c4788e5ecfa4ffa5af5d1d516c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4700521"
+    }
+  ],
+  "start_date": "2024-02-13",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4097155",
+      "denominacion": "Que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2020-10-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/10/asun_4097155_20201027_1603812932.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4349942",
+      "denominacion": "Que se reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentable (en materia de armonización legal en referencia a la UMA).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-04-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4349942_20220406_1649258019.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4353384",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables (en materia de armonización legal en referencia a la UMA).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-04-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4353384_20220419_1650383654.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4458636",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables (en materia de armonización legal en referencia a la UMA).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4458636_20221206_1670337757.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4464249",
+      "denominacion": "Con proyecto de decreto que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables (en materia de armonización legal en referencia a la UMA).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4464249_20221207_1670337758.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-12-07"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-12-07"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-12-07"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-01-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma el artículo 138 de la Ley General de Pesca y Acuacultura Sustentables (en materia de armonización legal en referencia a la UMA).",
+  "id": "sil-4351312",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-01-19",
+  "seguimiento": "4351312",
+  "sources": [
+    {
+      "archivo": "fuentes/9b/9b4fd1bca7eee20f948ad7bc34cc810cc43c6d86642f204e5180e3a36a267553.html",
+      "consultado": "2026-12-04T17:52:26Z",
+      "sha256": "9b4fd1bca7eee20f948ad7bc34cc810cc43c6d86642f204e5180e3a36a267553",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4351312&Asunto=4464249"
+    },
+    {
+      "archivo": "fuentes/a2/a24e89d4d55d0efe0b33d80ad93ceb4edf8bd962599df485a7565ccaf5eee75c.html",
+      "consultado": "2026-12-04T17:52:32Z",
+      "sha256": "a24e89d4d55d0efe0b33d80ad93ceb4edf8bd962599df485a7565ccaf5eee75c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4464249&Seguimiento=4351312"
+    }
+  ],
+  "tramites": {
+    "4464249": [
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 85
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 85 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/01/2023",
+  "votaciones": [
+    "sil-4464249-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4464249",
+      "camara": "senado",
+      "fecha": "2022-12-07",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen y ponerlo a discusión de inmediato."
+    }
+  ]
+}

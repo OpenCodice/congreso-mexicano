@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4629705",
+      "denominacion": "Que reforma los artículos 2°, 3° y 6° de la Ley General de Salud.",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2023-10-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/10/asun_4629705_20231017_1695767851.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4737784",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de fomento del autocuidado).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4737784_20240409_1712702112.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4738634",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de fomento del autocuidado).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4738634_20240410_1712702113.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4743325",
+      "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de fomento del autocuidado).",
+      "estatus": "Pendiente en comisión(es) de revisora 17/04/2024",
+      "fecha": "2024-04-17",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4743325_20240417_1713276178.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-04-10"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-04-17"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-04-17"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud (en materia de fomento del autocuidado).",
+  "id": "sil-4738553",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4738553",
+  "sources": [
+    {
+      "archivo": "fuentes/ec/ecca4be99e2d6c264373ac70fbe99b59c77db94e140ba62c6084dc09c3279e35.html",
+      "consultado": "2026-12-03T23:32:02Z",
+      "sha256": "ecca4be99e2d6c264373ac70fbe99b59c77db94e140ba62c6084dc09c3279e35",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4738553&Asunto=4738634"
+    },
+    {
+      "archivo": "fuentes/0e/0e0b92aefef8e5938fae7fe875252b69f89d53a10119658b084a5afcd9b6593a.html",
+      "consultado": "2026-12-03T23:32:08Z",
+      "sha256": "0e0b92aefef8e5938fae7fe875252b69f89d53a10119658b084a5afcd9b6593a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4738634&Seguimiento=4738553"
+    }
+  ],
+  "tramites": {
+    "4738634": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 423
+        },
+        "texto": "Aprobado en lo general y en lo particular La votación corresponde a los datos publicados en la Gaceta Parlamentaria. A Favor: 423 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 17/04/2024",
+  "votaciones": [
+    "sil-4738634-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4738634",
+      "camara": "diputados",
+      "fecha": "2024-04-10",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

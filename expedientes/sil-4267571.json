@@ -1,0 +1,85 @@
+{
+  "asuntos": [
+    {
+      "clave": "4259914",
+      "denominacion": "Por el que remite expedientes con hojas de servicio del personal militar al que el Presidente de la República, Andrés Manuel López Obrador determina el ascenso al grado inmediato.",
+      "estatus": "Turnado al Ejecutivo 18/11/2021",
+      "fecha": "2021-11-11",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4259914_20211111_1636678968.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4266433",
+      "denominacion": "Por el que se ratifican 235 ascensos de diversos grados del Ejército y Fuerza Área Mexicanos.",
+      "estatus": "Turnado al Ejecutivo 18/11/2021",
+      "fecha": "2021-11-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/11/asun_4266433_20211118_1724167315.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2021-11-18"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2021-11-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2021-11-18"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-11-18"
+    }
+  ],
+  "denominacion": "Por el que se ratifican 235 ascensos de diversos grados del Ejército y Fuerza Área Mexicanos.",
+  "id": "sil-4267571",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4267571",
+  "sources": [
+    {
+      "archivo": "fuentes/20/20f65d63620dbb160c31f88371ff03c8736ede059422192f391ace543f89079b.html",
+      "consultado": "2026-12-04T09:10:14Z",
+      "sha256": "20f65d63620dbb160c31f88371ff03c8736ede059422192f391ace543f89079b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4267571&Asunto=4266433"
+    },
+    {
+      "archivo": "fuentes/58/5807033790c3a216829f096be00603ec60c5fd6b29e04fea7ffc94b7d39b4bfa.html",
+      "consultado": "2026-12-04T09:10:20Z",
+      "sha256": "5807033790c3a216829f096be00603ec60c5fd6b29e04fea7ffc94b7d39b4bfa",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4266433&Seguimiento=4267571"
+    }
+  ],
+  "tramites": {
+    "4266433": [
+      {
+        "texto": "únicamente a la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "conteos": {
+          "abstain": 12,
+          "no": 0,
+          "yes": 80
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 80 En contra: 0 Abstenciones 12",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "al Ejecutivo Federal.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 18/11/2021",
+  "votaciones": [
+    "sil-4266433-1"
+  ],
+  "votaciones_economicas": []
+}

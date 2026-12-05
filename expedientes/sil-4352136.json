@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4291900",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Agraria.",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2021-12-15",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/12/asun_4291900_20211215_1639509591.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4342264",
+      "denominacion": "Que reforma los artículos 16, 48, 56 y 74 de la Ley Agraria (en materia de digitalización de los certificados de derechos agrarios).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4342264_20220324_1648136655.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4343943",
+      "denominacion": "Que reforma los artículos 16, 48, 56 y 74 de la Ley Agraria (en materia de digitalización de los certificados de derechos agrarios).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-03-29",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/03/asun_4343943_20220329_1648573141.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4347836",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 16, 48, 56 y 74 de la Ley Agraria (en materia de digitalización de los certificados de derechos agrarios).",
+      "estatus": "Pendiente en comisión(es) de revisora 05/04/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4347836_20220405_1649169633.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2022-03-29"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2022-04-05"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2022-04-05"
+    }
+  ],
+  "denominacion": "Que reforma los artículos 16, 48, 56 y 74 de la Ley Agraria (en materia de digitalización de los certificados de derechos agrarios).",
+  "id": "sil-4352136",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4352136",
+  "sources": [
+    {
+      "archivo": "fuentes/ca/cadb43830ba426deb251a6cd4f977d00d6b3caceae86d3b171a97d36817ea029.html",
+      "consultado": "2026-12-04T17:53:26Z",
+      "sha256": "cadb43830ba426deb251a6cd4f977d00d6b3caceae86d3b171a97d36817ea029",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4352136&Asunto=4343943"
+    },
+    {
+      "archivo": "fuentes/2c/2c7a93590768751e3aac419c69710eaa7d7c7e66d7b0a8307f69eeb2635f2202.html",
+      "consultado": "2026-12-04T17:53:32Z",
+      "sha256": "2c7a93590768751e3aac419c69710eaa7d7c7e66d7b0a8307f69eeb2635f2202",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4343943&Seguimiento=4352136"
+    }
+  ],
+  "tramites": {
+    "4343943": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 481
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 481 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 05/04/2022",
+  "votaciones": [
+    "sil-4343943-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4343943",
+      "camara": "diputados",
+      "fecha": "2022-03-29",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

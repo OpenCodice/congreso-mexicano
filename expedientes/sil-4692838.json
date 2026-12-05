@@ -1,0 +1,113 @@
+{
+  "asuntos": [
+    {
+      "clave": "4380438",
+      "denominacion": "Que adiciona diversas disposiciones de la Ley Aduanera.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2022-08-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/08/asun_4380438_20220810_1660144395.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4683999",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Aduanera.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4683999_20231213_1705347568.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4684557",
+      "denominacion": "Que reforma diversas disposiciones de la Ley Aduanera.",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4684557_20231213_1705355680.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4696070",
+      "denominacion": "Con proyecto de decreto que adiciona diversas disposiciones a la Ley Aduanera (en materia de agentes aduanales).",
+      "estatus": "Pendiente en comisión(es) de revisora 01/02/2024",
+      "fecha": "2024-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/02/asun_4696070_20240201_1706806057.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-01"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-01"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley Aduanera.",
+  "id": "sil-4692838",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4692838",
+  "sources": [
+    {
+      "archivo": "fuentes/d8/d8a799e01ea90eba35af335140cc8db84649faa868b7bde3d7aa48c04a7e7382.html",
+      "consultado": "2026-12-04T23:16:14Z",
+      "sha256": "d8a799e01ea90eba35af335140cc8db84649faa868b7bde3d7aa48c04a7e7382",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4692838&Asunto=4684557"
+    },
+    {
+      "archivo": "fuentes/35/353ff6b700bffc35264773964f3ad1402e57a4c31e5578e2bbb3ee58568b6f80.html",
+      "consultado": "2026-12-04T23:16:20Z",
+      "sha256": "353ff6b700bffc35264773964f3ad1402e57a4c31e5578e2bbb3ee58568b6f80",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4684557&Seguimiento=4692838"
+    }
+  ],
+  "tramites": {
+    "4684557": [
+      {
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 444
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 444 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 01/02/2024",
+  "votaciones": [
+    "sil-4684557-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4684557",
+      "camara": "diputados",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}

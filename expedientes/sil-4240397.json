@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4221706",
+      "denominacion": "Que declara el 28 de junio -Día Nacional de los Tamices Neonatales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/10/2021",
+      "fecha": "2021-09-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/09/asun_4221706_20210928_1632836228.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4239214",
+      "denominacion": "Con proyecto de decreto que declara el 28 de junio como el -Día Nacional de los Tamices Neonatales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/10/2021",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239214_20211019_1634646658.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4241516",
+      "denominacion": "Con proyecto de decreto que declara el 28 de junio como el -Día Nacional de los Tamices Neonatales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/10/2021",
+      "fecha": "2021-10-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4241516_20211020_1634646659.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4247043",
+      "denominacion": "Que declara el 28 de junio de cada año como el -Día Nacional de los Tamices Neonatales-.",
+      "estatus": "Pendiente en comisión(es) de revisora 28/10/2021",
+      "fecha": "2021-10-28",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4247043_20211028_1635423085.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-28"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara el 28 de junio como el -Día Nacional de los Tamices Neonatales-.",
+  "id": "sil-4240397",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4240397",
+  "sources": [
+    {
+      "archivo": "fuentes/af/af691117534c833c2d440c4f60cc83d31c9af44439b7b19cb5f5f90b907237e8.html",
+      "consultado": "2026-12-04T09:00:32Z",
+      "sha256": "af691117534c833c2d440c4f60cc83d31c9af44439b7b19cb5f5f90b907237e8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4240397&Asunto=4241516"
+    },
+    {
+      "archivo": "fuentes/35/3530acc09d6355468c6bead72318c839bb049b307a7e55ed02b0e69717495519.html",
+      "consultado": "2026-12-04T09:00:38Z",
+      "sha256": "3530acc09d6355468c6bead72318c839bb049b307a7e55ed02b0e69717495519",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4241516&Seguimiento=4240397"
+    }
+  ],
+  "tramites": {
+    "4241516": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 76
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 76 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/10/2021",
+  "votaciones": [
+    "sil-4241516-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4241516",
+      "camara": "senado",
+      "fecha": "2021-10-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

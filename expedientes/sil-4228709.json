@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "3852809",
+      "denominacion": "Que adiciona un párrafo al artículo 26, y un párrafo al artículo 27 de la Ley General para el Control del Tabaco.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2019-04-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3852809_20190409_1553790742.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4226528",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 27 de la Ley General para el Control del Tabaco.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226528_20211005_1633437156.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4232131",
+      "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 27 de la Ley General para el Control del Tabaco.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4232131_20211012_1633437157.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4237020",
+      "denominacion": "Que reforma los artículos 26 y 27 de la Ley General para el Control del Tabaco (para considerar espacios 100% libres de humo las instalaciones del Congreso de la Unión).",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4237020_20211018_1634590555.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma los artículos 26 y 27 de la Ley General para el Control del Tabaco.",
+  "id": "sil-4228709",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4228709",
+  "sources": [
+    {
+      "archivo": "fuentes/98/98a16f6f8db361a32259e0c6d379ffafbe781ce3a4df9912a0df07de987c3573.html",
+      "consultado": "2026-12-04T08:24:02Z",
+      "sha256": "98a16f6f8db361a32259e0c6d379ffafbe781ce3a4df9912a0df07de987c3573",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4228709&Asunto=4232131"
+    },
+    {
+      "archivo": "fuentes/c0/c0c2be22858518b96681edb19a7a53d62f201c48006bf261222528a0e95d7370.html",
+      "consultado": "2026-12-04T08:24:07Z",
+      "sha256": "c0c2be22858518b96681edb19a7a53d62f201c48006bf261222528a0e95d7370",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4232131&Seguimiento=4228709"
+    }
+  ],
+  "tramites": {
+    "4232131": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 97
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 97 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2021",
+  "votaciones": [
+    "sil-4232131-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4232131",
+      "camara": "senado",
+      "fecha": "2021-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4579522",
+      "denominacion": "Con el que remite, del Ejecutivo Federal, la terna para cubrir la vacante de Procurador de la Defensa del Contribuyente.",
+      "estatus": "Toma de protesta 18/07/2023",
+      "fecha": "2023-06-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/06/asun_4579522_20230621_1687358016.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4585956",
+      "denominacion": "De idoneidad en relación con la terna enviada por el Presidente de la República con motivo de la designación de la persona titular de la Procuraduría de la Defensa del Contribuyente.",
+      "estatus": "Toma de protesta 18/07/2023",
+      "fecha": "2023-07-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/07/asun_4585956_20230718_1689703564.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Comisión Permanente",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-07-12"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-07-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-07-18"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-07-18"
+    }
+  ],
+  "denominacion": "De idoneidad en relación con la terna enviada por el Presidente de la República con motivo de la designación de la persona titular de la Procuraduría de la Defensa del Contribuyente.",
+  "id": "sil-4586097",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4586097",
+  "sources": [
+    {
+      "archivo": "fuentes/a0/a0ad12df8374dd4e8f034de17854d7ea9252628a49154d7868dfd2f459b18b69.html",
+      "consultado": "2026-12-04T21:32:25Z",
+      "sha256": "a0ad12df8374dd4e8f034de17854d7ea9252628a49154d7868dfd2f459b18b69",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4586097&Asunto=4585956"
+    },
+    {
+      "archivo": "fuentes/c8/c8bb08fad7778b44367c41c97954b313f4739c096b4e7b61e4f3bdac16a6ecb3.html",
+      "consultado": "2026-12-04T21:32:31Z",
+      "sha256": "c8bb08fad7778b44367c41c97954b313f4739c096b4e7b61e4f3bdac16a6ecb3",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4585956&Seguimiento=4586097"
+    }
+  ],
+  "tramites": {
+    "4585956": [
+      {
+        "texto": "A la parte resolutiva.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 20
+        },
+        "texto": "Aprobado Se emitieron 13 votos a favor de Rosa Alejandra Bustosoria, 20 votos a favor de Armando Ocampo Zambrano y 1 voto nulo, de un total de 34 votos. A Favor: 20 En contra: 0 Abstenciones 0",
+        "tipo": "Votación por cédula"
+      },
+      {
+        "texto": "",
+        "tipo": "Comuníquese"
+      },
+      {
+        "texto": "Se designa comisión de cortesía para acompañar a Armando Ocampo Zambrano a tomar protesta.",
+        "tipo": "Instrucciones de la Mesa Directiva"
+      },
+      {
+        "texto": "Armando Ocampo Zambrano como titular de la Procuraduría de la Defensa del Contribuyente.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 18/07/2023",
+  "votaciones": [
+    "sil-4585956-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4585956",
+      "camara": "permanente",
+      "fecha": "2023-07-18",
+      "result": "pass",
+      "texto": "Aprobado"
+    }
+  ]
+}

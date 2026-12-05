@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3969174",
+      "denominacion": "Que reforma el artículo 15 de la Ley del Servicio Postal Mexicano.",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2019-11-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/11/asun_3969174_20191126_1574873039.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4164595",
+      "denominacion": "Que reforma la fracción II y se adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano (prohibir el envío de sustancias ilegales por correo).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2021-04-07",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4164595_20210407_1617807903.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4168072",
+      "denominacion": "Con proyecto de decreto que reforma la fracción II y adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano (prohibir el envío de sustancias ilegales por correo).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2021-04-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/04/asun_4168072_20210413_1618323848.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4446584",
+      "denominacion": "Con proyecto de decreto que reforma la fracción II y adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano (prohibir el envío de sustancias ilegales por correo).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-11-23",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/11/asun_4446584_20221123_1669226763.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4459149",
+      "denominacion": "Con proyecto de decreto que reforma la fracción II y adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano (prohibir el envío de sustancias ilegales por correo).",
+      "estatus": "Publicado en DOF 19/01/2023",
+      "fecha": "2022-12-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/12/asun_4459149_20221206_1670350060.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2022-12-06"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2023-01-19"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que reforma la fracción II y adiciona una fracción VIII al artículo 15 de la Ley del Servicio Postal Mexicano (prohibir el envío de sustancias ilegales por correo).",
+  "id": "sil-4165277",
+  "legislatura": "LXV",
+  "publicado_dof": "2023-01-19",
+  "seguimiento": "4165277",
+  "sources": [
+    {
+      "archivo": "fuentes/64/64d22cb076404431b6f353f534f666ab25a1ab369b1c2402d47f24df5007b0a8.html",
+      "consultado": "2026-12-04T08:05:26Z",
+      "sha256": "64d22cb076404431b6f353f534f666ab25a1ab369b1c2402d47f24df5007b0a8",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4165277&Asunto=4459149"
+    },
+    {
+      "archivo": "fuentes/d1/d1c7482e8a0b6ef4446d8958d6a81eb26c175d49111102ed8d097d0d8c140208.html",
+      "consultado": "2026-12-04T08:05:32Z",
+      "sha256": "d1c7482e8a0b6ef4446d8958d6a81eb26c175d49111102ed8d097d0d8c140208",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4459149&Seguimiento=4165277"
+    }
+  ],
+  "tramites": {
+    "4459149": [
+      {
+        "texto": "únicamente a la parte resolutiva",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 14,
+          "no": 20,
+          "yes": 53
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 53 En contra: 20 Abstenciones 14",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/01/2023",
+  "votaciones": [
+    "sil-4459149-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4459149",
+      "camara": "senado",
+      "fecha": "2022-12-06",
+      "result": "pass",
+      "texto": "Aprobado"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "asunto": "4614285",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 88
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4563387",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4614285-2",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito y de la Ley General de Organizaciones y Actividades Auxiliares de Crédito, en materia de desarrollo del sector agrícola.",
+    "text": "Aprobado en lo general y en lo particular con las modificaciones propuestas y admitidas por la asamblea a los artículos 5 y Cuarto Transitorio y en términos dictamen los artículos 229 y 231. A Favor: 88 En contra: 0 Abstenciones 0"
+  },
+  "orden": 2,
+  "organization_id": "senado",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/14/14b17d42461e6b8444bace0ce6b9bd4d5687827e72e7b7f29725ec6195f2e9b0.html",
+      "consultado": "2026-12-04T21:07:38Z",
+      "sha256": "14b17d42461e6b8444bace0ce6b9bd4d5687827e72e7b7f29725ec6195f2e9b0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4614285"
+    }
+  ],
+  "start_date": "2023-10-03",
+  "votes": [],
+  "votos_publicados": false
+}

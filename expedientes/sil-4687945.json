@@ -1,0 +1,97 @@
+{
+  "asuntos": [
+    {
+      "clave": "4651609",
+      "denominacion": "Con el que remite nombramiento en favor de Alicia Guadalupe Kerber Palma como Cónsul General de México en San Diego, California, Estados Unidos de América.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-11-14",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/11/asun_4651609_20231114_1699977186.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4687734",
+      "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Alicia Guadalupe Kerber Palma, como Cónsul General de México en San Diego, California, Estados Unidos de América.",
+      "estatus": "Toma de protesta 13/12/2023",
+      "fecha": "2023-12-13",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2023/12/asun_4687734_20231213_1702490727.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2023-12-05"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2023-12-13"
+    },
+    {
+      "estatus": "Toma de protesta",
+      "fecha": "2023-12-13"
+    }
+  ],
+  "denominacion": "Por el que ratifica el nombramiento que el titular del Ejecutivo Federal realizó en favor de Alicia Guadalupe Kerber Palma, como Cónsul General de México en San Diego, California, Estados Unidos de América.",
+  "id": "sil-4687945",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4687945",
+  "sources": [
+    {
+      "archivo": "fuentes/bb/bbba05d8fa5c189a05a7197781b2104ce99f8acad188ccbc0d894baa7d909adc.html",
+      "consultado": "2026-12-04T23:08:38Z",
+      "sha256": "bbba05d8fa5c189a05a7197781b2104ce99f8acad188ccbc0d894baa7d909adc",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4687945&Asunto=4687734"
+    },
+    {
+      "archivo": "fuentes/4d/4d62cdf17f62ee1a9c1d69802f927731dd6575d479467552c77078c16c4a1525.html",
+      "consultado": "2026-12-04T23:08:44Z",
+      "sha256": "4d62cdf17f62ee1a9c1d69802f927731dd6575d479467552c77078c16c4a1525",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4687734&Seguimiento=4687945"
+    }
+  ],
+  "tramites": {
+    "4687734": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la lectura del dictamen.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 110
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 110 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "de Alicia Guadalupe Kerber Palma como Cónsul General de México en San Diego, California, Estados Unidos de América.",
+        "tipo": "Toma de protesta"
+      }
+    ]
+  },
+  "ultimo_estatus": "Toma de protesta Aprobado 13/12/2023",
+  "votaciones": [
+    "sil-4687734-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4687734",
+      "camara": "senado",
+      "fecha": "2023-12-13",
+      "result": "pass",
+      "texto": "Aprobado dispensar la lectura del dictamen."
+    }
+  ]
+}

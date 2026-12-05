@@ -1,0 +1,41 @@
+{
+  "asunto": "4244615",
+  "camara": "senado",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 33
+    },
+    {
+      "option": "no",
+      "value": 59
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-4239164",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-4244615-4",
+  "legislative_period_id": "lxv",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley del Impuesto Sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial Sobre Producción y Servicios, de la Ley Federal del Impuesto Sobre Automóviles Nuevos, del Código Fiscal de la Federación y otros ordenamientos.",
+    "text": "Se rechazó admitir a discusión la reserva formulada por la Sen. Audelia Esthela Villarreal Zavala (PAN) para presentar sus reservas a los artículos 74, 74-A y 113-E de la Ley del Impuesto Sobre la Renta del dictamen con proyecto de decreto de la miscelánea fiscal 2022. Los artículos reservados quedan en términos del dictamen. A Favor: 33 En contra: 59 Abstenciones 0"
+  },
+  "orden": 4,
+  "organization_id": "senado",
+  "result": "fail",
+  "sources": [
+    {
+      "archivo": "fuentes/68/6863a710b2ec1e55c3b0c05447245f676324507040a60a1f9757ad4c80dbc49a.html",
+      "consultado": "2026-12-04T08:59:32Z",
+      "sha256": "6863a710b2ec1e55c3b0c05447245f676324507040a60a1f9757ad4c80dbc49a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=4244615"
+    }
+  ],
+  "start_date": "2021-10-26",
+  "votes": [],
+  "votos_publicados": false
+}

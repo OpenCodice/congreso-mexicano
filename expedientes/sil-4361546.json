@@ -1,0 +1,97 @@
+{
+  "asuntos": [
+    {
+      "clave": "4296978",
+      "denominacion": "Con el que remite del Ejecutivo Federal nombramiento en favor de Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+      "estatus": "Desechado en pleno origen 27/04/2022",
+      "fecha": "2022-02-01",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/02/asun_4296978_20220201_1643738540.pdf",
+      "tipo": "Ratificación de nombramientos"
+    },
+    {
+      "clave": "4361360",
+      "denominacion": "Por el que se expresa la idoneidad de Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+      "estatus": "Desechado en pleno origen 27/04/2022",
+      "fecha": "2022-04-27",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4361360_20220427_1651175102.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": null,
+  "cronologia": [
+    {
+      "estatus": "Aprobado en comisión(es) origen",
+      "fecha": "2022-04-27"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de origen",
+      "fecha": "2022-04-27"
+    },
+    {
+      "estatus": "Desechado en pleno origen",
+      "fecha": "2022-04-27"
+    }
+  ],
+  "denominacion": "Por el que se expresa la idoneidad de Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+  "id": "sil-4361546",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4361546",
+  "sources": [
+    {
+      "archivo": "fuentes/62/62c127198296a910f7c6a3d45e3f03f4eb583105bfc606cc451dc6b03d42c6ab.html",
+      "consultado": "2026-12-04T19:28:26Z",
+      "sha256": "62c127198296a910f7c6a3d45e3f03f4eb583105bfc606cc451dc6b03d42c6ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4361546&Asunto=4361360"
+    },
+    {
+      "archivo": "fuentes/1f/1f81e721685094c9d4b34a84d9bd5480a1f6fede13ff1bb3437f220993fb3b6d.html",
+      "consultado": "2026-12-04T19:28:32Z",
+      "sha256": "1f81e721685094c9d4b34a84d9bd5480a1f6fede13ff1bb3437f220993fb3b6d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4361360&Seguimiento=4361546"
+    }
+  ],
+  "tramites": {
+    "4361360": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "únicamente a los resolutivos del dictamen con punto de acuerdo.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado el punto de acuerdo en lo relativo a la idoneidad de Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 47,
+          "yes": 66
+        },
+        "texto": "Desechado no se ratifica a Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo A Favor: 66 En contra: 47 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "al Ejecutivo Federal.",
+        "tipo": "Comuníquese"
+      }
+    ]
+  },
+  "ultimo_estatus": "Desechado en pleno origen Desechado 27/04/2022",
+  "votaciones": [
+    "sil-4361360-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4361360",
+      "camara": "senado",
+      "fecha": "2022-04-27",
+      "result": "pass",
+      "texto": "Aprobado el punto de acuerdo en lo relativo a la idoneidad de Sergio Benito Osorio Romero como Miembro Independiente del Comité Técnico del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo."
+    }
+  ]
+}

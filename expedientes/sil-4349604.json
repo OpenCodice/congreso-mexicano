@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "4025947",
+      "denominacion": "Para inscribir en letras doradas en el Muro de Honor del Salón de Sesiones del Senado de la República el nombre de -Rudesindo Cantarell Jiménez-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2020-03-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/03/asun_4025947_20200324_1582653839.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4348189",
+      "denominacion": "Con proyecto de decreto que solicita inscribir con letras doradas en el Salón de Sesiones del Senado de la República, la siguiente leyenda: -A Rudesindo Cantarell Jiménez-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2022-04-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/04/asun_4348189_20220405_1649172909.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4414995",
+      "denominacion": "Con proyecto de decreto por el que solicita inscribir con letras doradas en el Salón de Sesiones del Senado de la República, la siguiente leyenda: -A Rudesindo Cantarell Jiménez-.",
+      "estatus": "Publicado en DOF 25/10/2022",
+      "fecha": "2022-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2022/10/asun_4414995_20221018_1663099763.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Enviado para publicación en DOF",
+      "fecha": "2022-10-18"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2022-10-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que solicita inscribir con letras doradas en el Salón de Sesiones del Senado de la República, la siguiente leyenda: -A Rudesindo Cantarell Jiménez-.",
+  "id": "sil-4349604",
+  "legislatura": "LXV",
+  "publicado_dof": "2022-10-25",
+  "seguimiento": "4349604",
+  "sources": [
+    {
+      "archivo": "fuentes/5c/5c325fc2106bc0131b50779d70b290fefea2ed0c55525849707714669d60925c.html",
+      "consultado": "2026-12-04T17:35:02Z",
+      "sha256": "5c325fc2106bc0131b50779d70b290fefea2ed0c55525849707714669d60925c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4349604&Asunto=4414995"
+    },
+    {
+      "archivo": "fuentes/f6/f698a90591878be0f1415f7efc6f0a4e497467e018a5346d7f04b2a03fb82cb2.html",
+      "consultado": "2026-12-04T17:35:08Z",
+      "sha256": "f698a90591878be0f1415f7efc6f0a4e497467e018a5346d7f04b2a03fb82cb2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4414995&Seguimiento=4349604"
+    }
+  ],
+  "tramites": {
+    "4414995": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 82
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 82 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Publíquese en el Diario Oficial de la Federación"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 25/10/2022",
+  "votaciones": [
+    "sil-4414995-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4414995",
+      "camara": "senado",
+      "fecha": "2022-10-18",
+      "result": "pass",
+      "texto": "Aprobado dispensar la segunda lectura del dictamen para someterlo a discusión de inmediato."
+    }
+  ]
+}

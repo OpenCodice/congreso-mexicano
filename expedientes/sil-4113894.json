@@ -1,0 +1,121 @@
+{
+  "asuntos": [
+    {
+      "clave": "3847979",
+      "denominacion": "Que declara la primera semana de junio de cada año como la -Semana Nacional de la Bicicleta-.",
+      "estatus": "Publicado en DOF 26/11/2021",
+      "fecha": "2019-04-04",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2019/04/asun_3847979_20190405_1552419901.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4113499",
+      "denominacion": "Con proyecto de decreto por el que el Honorable Congreso de la Unión declara la primera semana de junio de cada año como la -Semana Nacional de la Bicicleta-.",
+      "estatus": "Publicado en DOF 26/11/2021",
+      "fecha": "2020-11-24",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4113499_20201124_1606242138.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4114755",
+      "denominacion": "Con proyecto de decreto por el que el Honorable Congreso de la Unión declara la primera semana de junio de cada año como la -Semana Nacional de la Bicicleta-.",
+      "estatus": "Publicado en DOF 26/11/2021",
+      "fecha": "2020-11-26",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/11/asun_4114755_20201126_1606402133.pdf",
+      "tipo": "Minuta"
+    },
+    {
+      "clave": "4239218",
+      "denominacion": "Con proyecto de decreto que declara la primera semana de junio de cada año, como la -Semana Nacional de la Bicicleta-.",
+      "estatus": "Publicado en DOF 26/11/2021",
+      "fecha": "2021-10-19",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4239218_20211019_1634646668.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4241520",
+      "denominacion": "Con proyecto de decreto que declara la primera semana de junio de cada año, como la -Semana Nacional de la Bicicleta-.",
+      "estatus": "Publicado en DOF 26/11/2021",
+      "fecha": "2021-10-21",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4241520_20211020_1634646669.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2021-10-21"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2021-11-26"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que declara la primera semana de junio de cada año, como la -Semana Nacional de la Bicicleta-.",
+  "id": "sil-4113894",
+  "legislatura": "LXV",
+  "publicado_dof": "2021-11-26",
+  "seguimiento": "4113894",
+  "sources": [
+    {
+      "archivo": "fuentes/03/03c0d5059c1edcbf88162641f230a2efd47e7ed96d2203e14a7bb08ab1aed903.html",
+      "consultado": "2026-12-04T07:14:13Z",
+      "sha256": "03c0d5059c1edcbf88162641f230a2efd47e7ed96d2203e14a7bb08ab1aed903",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4113894&Asunto=4241520"
+    },
+    {
+      "archivo": "fuentes/25/250e130f45b4c0f5499f952265bd1a50f13a00ef53564e73bfef867489cee7c2.html",
+      "consultado": "2026-12-04T07:14:19Z",
+      "sha256": "250e130f45b4c0f5499f952265bd1a50f13a00ef53564e73bfef867489cee7c2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4241520&Seguimiento=4113894"
+    }
+  ],
+  "tramites": {
+    "4241520": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 73
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 73 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "Para sus efectos constitucionales.",
+        "tipo": "Túrnese al Ejecutivo Federal"
+      }
+    ]
+  },
+  "ultimo_estatus": "Publicado en DOF Aprobado 26/11/2021",
+  "votaciones": [
+    "sil-4241520-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4241520",
+      "camara": "senado",
+      "fecha": "2021-10-21",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}

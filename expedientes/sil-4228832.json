@@ -1,0 +1,117 @@
+{
+  "asuntos": [
+    {
+      "clave": "4064805",
+      "denominacion": "Que declara el 5 de marzo de cada año como el -Día Nacional de las Personas Defensoras Públicas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2020-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2020/09/asun_4064805_20200902_1598984711.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "4226552",
+      "denominacion": "Con proyecto de decreto por el que se declara el 5 de marzo de cada año, como el -Día Nacional de las Personas Defensoras Públicas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-05",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4226552_20211005_1633437218.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "4232155",
+      "denominacion": "Con proyecto de decreto por el que se declara el 5 de marzo de cada año, como el -Día Nacional de las Personas Defensoras Públicas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-12",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4232155_20211012_1633437219.pdf",
+      "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "4237026",
+      "denominacion": "Que declara el 5 de marzo de cada año como el -Día Nacional de las Personas Defensoras Públicas-.",
+      "estatus": "Pendiente en comisión(es) de revisora 18/10/2021",
+      "fecha": "2021-10-18",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2021/10/asun_4237026_20211018_1634590630.pdf",
+      "tipo": "Minuta"
+    }
+  ],
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2021-10-12"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2021-10-18"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2021-10-18"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que se declara el 5 de marzo de cada año, como el -Día Nacional de las Personas Defensoras Públicas-.",
+  "id": "sil-4228832",
+  "legislatura": "LXV",
+  "publicado_dof": null,
+  "seguimiento": "4228832",
+  "sources": [
+    {
+      "archivo": "fuentes/a0/a0c0134329f2a2d3d94012ad7752527ed885bb69a2d0adc541b13246eaba8e15.html",
+      "consultado": "2026-12-04T08:48:38Z",
+      "sha256": "a0c0134329f2a2d3d94012ad7752527ed885bb69a2d0adc541b13246eaba8e15",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4228832&Asunto=4232155"
+    },
+    {
+      "archivo": "fuentes/f9/f936d3e42b677004a38cbc3a557524ab8b81aa323006290fe89a3831515fd163.html",
+      "consultado": "2026-12-04T08:48:44Z",
+      "sha256": "f936d3e42b677004a38cbc3a557524ab8b81aa323006290fe89a3831515fd163",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4232155&Seguimiento=4228832"
+    }
+  ],
+  "tramites": {
+    "4232155": [
+      {
+        "texto": "únicamente al encabezado.",
+        "tipo": "Se dio lectura al asunto"
+      },
+      {
+        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 0,
+          "no": 0,
+          "yes": 89
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 89 En contra: 0 Abstenciones 0",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 18/10/2021",
+  "votaciones": [
+    "sil-4232155-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "4232155",
+      "camara": "senado",
+      "fecha": "2021-10-12",
+      "result": "pass",
+      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+    }
+  ]
+}
