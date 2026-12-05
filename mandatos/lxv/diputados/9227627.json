@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Ciudad Adolfo López Mateos",
+    "distrito": 15,
+    "entidad": "edomex"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Ciencia, Tecnología e Innovación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227627",
+  "identifiers": [
+    {
+      "identifier": "9227627",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "octavio-arellano-orozco",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:35:38Z",
+      "sha256": "b40b1427e5b49e1bdee9def4e5cf6d7a8dc6664f776ae228c30f50ddbda5a0ed",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227627"
+    },
+    {
+      "archivo": "fuentes/28/280ab376e1ed061030afe0c74e0866715625244946d2cf871cf5e6c276018696.jpg",
+      "consultado": "2026-11-27T09:50:44Z",
+      "sha256": "280ab376e1ed061030afe0c74e0866715625244946d2cf871cf5e6c276018696",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227627.jpg"
+    }
+  ],
+  "start_date": "2024-04-24"
+}

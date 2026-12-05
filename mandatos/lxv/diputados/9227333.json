@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Irapuato",
+    "distrito": 9,
+    "entidad": "guanajuato"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Juventud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Deporte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227333",
+  "identifiers": [
+    {
+      "identifier": "9227333",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "jose-salvador-tovar-vargas",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:45:20Z",
+      "sha256": "263c6df51d0970d8f43624d666cfbd3377c1d8db512adffedb95782261503fd2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227333"
+    },
+    {
+      "archivo": "fuentes/00/009041b4c31fdc2ba6c94e379d872a33cde2ca0b6776365452cff63d26a5cd2e.jpg",
+      "consultado": "2026-11-27T11:07:38Z",
+      "sha256": "009041b4c31fdc2ba6c94e379d872a33cde2ca0b6776365452cff63d26a5cd2e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227333.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

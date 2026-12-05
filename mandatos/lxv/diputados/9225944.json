@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Guanajuato",
+    "distrito": 4,
+    "entidad": "guanajuato"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Ciencia, Tecnología e Innovación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-23",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-09-30",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Daniel Antonio Ordaz Martínez",
+  "formula_referencia": "9227326",
+  "id": "sil-9225944",
+  "identifiers": [
+    {
+      "identifier": "9225944",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "juan-carlos-romero-hicks",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:36:08Z",
+      "sha256": "cb2974ad0f9324ca1df48302e78b68722446a935a10c93b8eca308b780d20ef7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225944"
+    },
+    {
+      "archivo": "fuentes/ed/edd1d62f90a3205d859038535782460ced5fb4aeb7fd187b69f2df5b000b3722.jpg",
+      "consultado": "2026-11-27T10:59:14Z",
+      "sha256": "edd1d62f90a3205d859038535782460ced5fb4aeb7fd187b69f2df5b000b3722",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225944.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

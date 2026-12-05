@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Mazatlán",
+    "distrito": 1,
+    "entidad": "sinaloa"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Juventud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227528",
+  "identifiers": [
+    {
+      "identifier": "9227528",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "rodolfo-cardona-perez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:38:20Z",
+      "sha256": "cfe9e52751507ac8e9ddd9d0c6f584a860c5f5c1202bbe926577de7b2458913f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227528"
+    },
+    {
+      "archivo": "fuentes/e3/e36a7e4a906c47e26862ac49002b83e45e0cc51f626bc41265695f5ebc8f629b.jpg",
+      "consultado": "2026-11-27T09:59:38Z",
+      "sha256": "e36a7e4a906c47e26862ac49002b83e45e0cc51f626bc41265695f5ebc8f629b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227528.jpg"
+    }
+  ],
+  "start_date": "2024-03-05"
+}

@@ -1,0 +1,45 @@
+{
+  "area": {
+    "cabecera": "Valle de Santiago",
+    "distrito": 13,
+    "entidad": "guanajuato"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9228056",
+  "identifiers": [
+    {
+      "identifier": "9228056",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "arnulfo-gonzalez-granados",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:58:38Z",
+      "sha256": "ae66fac8fe97efb3a85577c2c37c057bddd29119263590a6fbdb27bd2e93371b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228056"
+    },
+    {
+      "archivo": "fuentes/33/3392e6f9ba0f715436fb0b466c160fb5dff6af27db9ea84d830f563b4ccf2a92.jpg",
+      "consultado": "2026-11-27T10:20:20Z",
+      "sha256": "3392e6f9ba0f715436fb0b466c160fb5dff6af27db9ea84d830f563b4ccf2a92",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228056.jpg"
+    }
+  ],
+  "start_date": "2022-09-13"
+}

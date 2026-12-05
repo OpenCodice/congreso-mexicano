@@ -1,0 +1,67 @@
+{
+  "area": {
+    "entidad": null
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Medalla Belisario Domínguez (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2023-06-13",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Eduardo Enrique Murat Hinojosa",
+  "formula_referencia": "9226994",
+  "id": "sil-9226993",
+  "identifiers": [
+    {
+      "identifier": "9226993",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2023-06-13",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-05",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "senado",
+  "partido_fuente": "PVEM",
+  "person_id": "manuel-velasco-coello",
+  "principio": "representacion-proporcional",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:37:20Z",
+      "sha256": "55ab5f9f889adb54d2162cd442a2a155b64f30076c613c1cda8437da62a6f405",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226993"
+    },
+    {
+      "archivo": "fuentes/6c/6c8f923db7bd1b06134ddeb723ae9c19b95f2a6f90bb24cadeaa5d1ad92c7124.jpg",
+      "consultado": "2026-11-27T11:38:44Z",
+      "sha256": "6c8f923db7bd1b06134ddeb723ae9c19b95f2a6f90bb24cadeaa5d1ad92c7124",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226993.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

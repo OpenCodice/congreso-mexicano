@@ -1,0 +1,61 @@
+{
+  "area": {
+    "cabecera": "Hermosillo",
+    "distrito": 3,
+    "entidad": "sonora"
+  },
+  "calidad": "propietario",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": "Rosangela Amairany Peña Escalante",
+  "formula_id": "sil-9227539",
+  "id": "sil-9226529",
+  "identifiers": [
+    {
+      "identifier": "9226529",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2021-09-12",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "lorenia-iveth-valles-sampedro",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:48:02Z",
+      "sha256": "833016f998aa85b59665cd6e5d834259a71b42ce31fad7b6543262e388471b61",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226529"
+    },
+    {
+      "archivo": "fuentes/d7/d73a5f16b0687174b5d4595cae90a0426a22280645c492e077edb7bff91956e2.jpg",
+      "consultado": "2026-11-27T11:09:20Z",
+      "sha256": "d73a5f16b0687174b5d4595cae90a0426a22280645c492e077edb7bff91956e2",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226529.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

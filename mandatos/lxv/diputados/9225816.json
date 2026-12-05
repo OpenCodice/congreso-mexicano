@@ -1,0 +1,81 @@
+{
+  "area": {
+    "entidad": "edomex"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-08-10",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-08-10",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-08-10",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja por deceso(a)",
+  "formula": "Susana Estrada Rojas",
+  "formula_referencia": "9228053",
+  "id": "sil-9225816",
+  "identifiers": [
+    {
+      "identifier": "9225816",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "-",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "-",
+      "estatus": "Baja por deceso",
+      "fin": null,
+      "inicio": "2024-08-10",
+      "tipo": "Baja por deceso"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "susana-cano-gonzalez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:37:26Z",
+      "sha256": "801dd2f27e52481f86b06758dcf2f89d9942222a0149e6f0f6abcd2198e0c317",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225816"
+    },
+    {
+      "archivo": "fuentes/e2/e22f9ba19bf93220d0622531048040f2f72832ff7a70fcc102c8d4dd33ca6536.jpg",
+      "consultado": "2026-11-27T09:58:44Z",
+      "sha256": "e22f9ba19bf93220d0622531048040f2f72832ff7a70fcc102c8d4dd33ca6536",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225816.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

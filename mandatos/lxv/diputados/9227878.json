@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "tabasco"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-09",
+      "inicio": "2024-04-15",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-09",
+      "inicio": "2024-04-15",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-09",
+      "inicio": "2024-04-15",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227878",
+  "identifiers": [
+    {
+      "identifier": "9227878",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2023-04-01",
+      "inicio": "2023-03-30",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-09",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "arnaldo-jose-francisco-cuesta-castro",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:44:37Z",
+      "sha256": "d7a2ec403ebaf5d58c0b6a162fb9bd0b06d8c7069aa3bef1d485489fb01ae45a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227878"
+    },
+    {
+      "archivo": "fuentes/64/640cd6418e2343e44bb88a1d407d047a4d81f56b897a24fd1a26ff9b195127fb.jpg",
+      "consultado": "2026-11-27T10:06:20Z",
+      "sha256": "640cd6418e2343e44bb88a1d407d047a4d81f56b897a24fd1a26ff9b195127fb",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227878.jpg"
+    }
+  ],
+  "start_date": "2024-04-09"
+}

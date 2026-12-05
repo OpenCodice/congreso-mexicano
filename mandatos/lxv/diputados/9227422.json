@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Pátzcuaro",
+    "distrito": 11,
+    "entidad": "michoacan"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-31",
+      "inicio": "2024-03-20",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-31",
+      "inicio": "2024-03-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-31",
+      "inicio": "2024-03-14",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227422",
+  "identifiers": [
+    {
+      "identifier": "9227422",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-prd",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRD",
+  "person_id": "maria-teresa-madrigal-alaniz",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:11:14Z",
+      "sha256": "47818fd7ef4845e2075b236c39d91b6d2b1ea29ea461bbf8b78321d86831139d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227422"
+    },
+    {
+      "archivo": "fuentes/ae/aef795c83aa36e157c088061fa4448ae3591003bf741250bb6727b25bc978714.jpg",
+      "consultado": "2026-11-27T10:35:32Z",
+      "sha256": "aef795c83aa36e157c088061fa4448ae3591003bf741250bb6727b25bc978714",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227422.jpg"
+    }
+  ],
+  "start_date": "2024-03-12"
+}

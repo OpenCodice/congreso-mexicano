@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "Acapulco",
+    "distrito": 9,
+    "entidad": "guerrero"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-10-11",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Any Sánchez Pineda",
+  "formula_referencia": "9227259",
+  "id": "sil-9227258",
+  "identifiers": [
+    {
+      "identifier": "9227258",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "maria-del-rosario-merlin-garcia",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:16:08Z",
+      "sha256": "245e54fa7f8dd83c1ec9ef34ed51757a6eaedcb63c7915176743e0489d20ac38",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227258"
+    },
+    {
+      "archivo": "fuentes/c8/c82ce73d52e9ca76db138f0982f0f0448303c565beed3686de5a925ffd207ef3.jpg",
+      "consultado": "2026-11-27T10:40:26Z",
+      "sha256": "c82ce73d52e9ca76db138f0982f0f0448303c565beed3686de5a925ffd207ef3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227258.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

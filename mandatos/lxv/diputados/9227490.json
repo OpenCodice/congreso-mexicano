@@ -1,0 +1,104 @@
+{
+  "area": {
+    "cabecera": "Heroica Puebla de Zaragoza",
+    "distrito": 12,
+    "entidad": "puebla"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-10",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Juan Manuel Colín García",
+  "formula_id": "sil-9227491",
+  "id": "sil-9227490",
+  "identifiers": [
+    {
+      "identifier": "9227490",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-29",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-01-04",
+      "inicio": "2023-12-24",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-04",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-01-04",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "mario-gerardo-riestra-pina",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:31:37Z",
+      "sha256": "c47725819c59353f81d2e1ec8d36cdb1c06b6cdf4dcfc38d9d4789da935c83a2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227490"
+    },
+    {
+      "archivo": "fuentes/28/28be46a7682290100b5de362b7e4040a4948099c85c512ef5866110b4d4bcc6a.jpg",
+      "consultado": "2026-11-27T10:54:44Z",
+      "sha256": "28be46a7682290100b5de362b7e4040a4948099c85c512ef5866110b4d4bcc6a",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227490.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

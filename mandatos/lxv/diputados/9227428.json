@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Santiago Ixcuintla",
+    "distrito": 1,
+    "entidad": "nayarit"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-03-11",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227428",
+  "identifiers": [
+    {
+      "identifier": "9227428",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2023-11-09",
+      "inicio": "2021-09-01",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-01",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "felix-duran-ruiz",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:47:32Z",
+      "sha256": "57ea27f441b9a39504d69cedc1e0334de06bc447653c28fb3dfca8aca076fdf4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227428"
+    },
+    {
+      "archivo": "fuentes/17/1760c078ef2f741e351a97bfde39b95cb7895890d354e283cd47c311bb76b8ad.jpg",
+      "consultado": "2026-11-27T10:09:14Z",
+      "sha256": "1760c078ef2f741e351a97bfde39b95cb7895890d354e283cd47c311bb76b8ad",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227428.jpg"
+    }
+  ],
+  "start_date": "2021-09-01"
+}

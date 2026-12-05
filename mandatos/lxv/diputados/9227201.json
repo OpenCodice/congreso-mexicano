@@ -1,0 +1,45 @@
+{
+  "area": {
+    "cabecera": "Tijuana",
+    "distrito": 4,
+    "entidad": "baja-california"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227201",
+  "identifiers": [
+    {
+      "identifier": "9227201",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "maria-teresa-saavedra-talavera",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:37:14Z",
+      "sha256": "62eddbd0834e01fa65ae7ed0e8c7836ea7778907817c0409f997bdac58d4ea2c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227201"
+    },
+    {
+      "archivo": "fuentes/b3/b353ba06586a1ae50643f7d509bbc475a28b40aa32d811348acf09fbe8a64d43.jpg",
+      "consultado": "2026-11-27T11:00:21Z",
+      "sha256": "b353ba06586a1ae50643f7d509bbc475a28b40aa32d811348acf09fbe8a64d43",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227201.jpg"
+    }
+  ],
+  "start_date": "2024-06-12"
+}

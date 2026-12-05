@@ -1,0 +1,60 @@
+{
+  "area": {
+    "cabecera": "San Luis de la Paz",
+    "distrito": 1,
+    "entidad": "guanajuato"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-20",
+      "inicio": "2024-04-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Pueblos Indígenas y Afromexicanos (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-20",
+      "inicio": "2024-04-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227323",
+  "identifiers": [
+    {
+      "identifier": "9227323",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "leticia-garcia-marmolejo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:54:38Z",
+      "sha256": "75badaafbb668df828d24d339f376ab82f966dbe5af1204c85041641f8851f45",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227323"
+    },
+    {
+      "archivo": "fuentes/4c/4c32d6156face250a607031007bda926ddac89ccd049a3d86a14a034369246bd.jpg",
+      "consultado": "2026-11-27T10:16:20Z",
+      "sha256": "4c32d6156face250a607031007bda926ddac89ccd049a3d86a14a034369246bd",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227323.jpg"
+    }
+  ],
+  "start_date": "2024-04-23"
+}

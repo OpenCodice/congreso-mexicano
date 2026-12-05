@@ -1,0 +1,104 @@
+{
+  "area": {
+    "cabecera": "Jocotepec",
+    "distrito": 17,
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-27",
+      "inicio": "2022-09-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Deporte (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-27",
+      "inicio": "2022-06-13",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Tercera Comisión de Trabajo: Hacienda y Crédito Público; Agricultura y Fomento; Comunicaciones; y, Obras Públicas (01/05/2022-31/08/2022) (Com. Perm.)",
+      "estatus": "Baja",
+      "fin": "2023-04-26",
+      "inicio": "2022-05-18",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-06-13",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Ciencia, Tecnología e Innovación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-27",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-09-14",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "José Guadalupe Buenrostro Martínez",
+  "formula_id": "sil-9227379",
+  "id": "sil-9227378",
+  "identifiers": [
+    {
+      "identifier": "9227378",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2023-04-26",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "antonio-de-jesus-ramirez-ramos",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:30:14Z",
+      "sha256": "7df1309a3674a6d0a113b7801600d6ed8c2318616c5f96850a3055abdc397977",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227378"
+    },
+    {
+      "archivo": "fuentes/83/83cdae2790a0606f11310837bf72976ed923efb536796d503c60e67107e31561.jpg",
+      "consultado": "2026-11-27T10:53:20Z",
+      "sha256": "83cdae2790a0606f11310837bf72976ed923efb536796d503c60e67107e31561",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227378.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

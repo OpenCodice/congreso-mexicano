@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "michoacan"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-10-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-05",
+      "inicio": "2023-10-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Juventud (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-21",
+      "inicio": "2023-09-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura y Cinematografía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Julio César Tapia Fernández",
+  "formula_referencia": "9228037",
+  "id": "sil-9225814",
+  "identifiers": [
+    {
+      "identifier": "9225814",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "hirepan-maya-martinez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:14:25Z",
+      "sha256": "e44f1c264209e6d404b0848c47191a0370407cd66099fa5561210d9de4fac795",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225814"
+    },
+    {
+      "archivo": "fuentes/28/28e0b1ede9ddfcc91091d53fbd1ba828d93cef4c370b25fcd653f4f8a459111d.jpg",
+      "consultado": "2026-11-27T10:38:44Z",
+      "sha256": "28e0b1ede9ddfcc91091d53fbd1ba828d93cef4c370b25fcd653f4f8a459111d",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225814.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

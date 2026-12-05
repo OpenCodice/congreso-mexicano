@@ -1,0 +1,102 @@
+{
+  "area": {
+    "entidad": "tamaulipas"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Salud (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-01-02",
+      "inicio": "2021-08-29",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Radio, Televisión y Cinematografía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Relaciones Exteriores, América del Norte (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-01-02",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-01-02",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "Faustino López Vargas",
+  "formula_id": "sil-9225202",
+  "id": "sil-9225201",
+  "identifiers": [
+    {
+      "identifier": "9225201",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "-",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-09-28",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "-",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2022-09-26",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "-",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-01-02",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "americo-villarreal-anaya",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:37:32Z",
+      "sha256": "56b6a4a7ee72ce8f0ef5fa605e02f51df92168bf585248565ebda8133df8a87e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225201"
+    },
+    {
+      "archivo": "fuentes/7f/7f9a558c70742725ea4b0493d8a8fbd1cb8b4d8064c282917df84a9ff6452e1f.jpg",
+      "consultado": "2026-11-27T11:39:08Z",
+      "sha256": "7f9a558c70742725ea4b0493d8a8fbd1cb8b4d8064c282917df84a9ff6452e1f",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225201.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

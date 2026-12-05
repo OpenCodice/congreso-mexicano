@@ -1,0 +1,45 @@
+{
+  "area": {
+    "cabecera": "Nuevo Laredo",
+    "distrito": 1,
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227558",
+  "identifiers": [
+    {
+      "identifier": "9227558",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "miriam-mendoza-moreno",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:16:02Z",
+      "sha256": "70c6cc5bc35300b4889acc44bc9145bbb858ebfc9fafd881fe27fbda0295f3cd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227558"
+    },
+    {
+      "archivo": "fuentes/23/2340bd79d4815d6f8ddec275a49ccf8b61fa3c4b547b21c5296c79ba9540a059.jpg",
+      "consultado": "2026-11-27T10:40:20Z",
+      "sha256": "2340bd79d4815d6f8ddec275a49ccf8b61fa3c4b547b21c5296c79ba9540a059",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227558.jpg"
+    }
+  ],
+  "start_date": "2024-02-28"
+}

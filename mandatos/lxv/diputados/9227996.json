@@ -1,0 +1,101 @@
+{
+  "area": {
+    "entidad": "hidalgo"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-07-25",
+      "inicio": "2022-05-04",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-05-04",
+      "inicio": "2022-03-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-07-25",
+      "inicio": "2022-03-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-03-29",
+      "inicio": "2022-03-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-03-29",
+      "inicio": "2022-03-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-15",
+      "inicio": "2022-03-15",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227996",
+  "identifiers": [
+    {
+      "identifier": "9227996",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-10",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2022-07-15",
+      "inicio": "2022-03-08",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "victoria-eugenia-mendez-marquez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:15:20Z",
+      "sha256": "ce9416a97e8b714d2d7b7111a7962322d6cd37d05a5aa35612487e1059bbce63",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227996"
+    },
+    {
+      "archivo": "fuentes/de/de218069c70122ecfbab18ba5ee78087e476910f601efee931219468457a4794.jpg",
+      "consultado": "2026-11-27T10:39:38Z",
+      "sha256": "de218069c70122ecfbab18ba5ee78087e476910f601efee931219468457a4794",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227996.jpg"
+    }
+  ],
+  "start_date": "2024-03-10"
+}

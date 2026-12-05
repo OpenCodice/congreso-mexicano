@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-11-23",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-23",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Miguel Ángel López Mendoza",
+  "formula_referencia": "9227972",
+  "id": "sil-9227971",
+  "identifiers": [
+    {
+      "identifier": "9227971",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "fernando-marin-diaz",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:12:14Z",
+      "sha256": "a0fd51f7c48f9dbc06d4ac91ffc78bfc90a6dc2923f92069b7b1104144943805",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227971"
+    },
+    {
+      "archivo": "fuentes/68/6810c7a5c16c8a72ed54edccd4dc6b9c4da1fcdb8695c3271074ee87b82c5e6e.jpg",
+      "consultado": "2026-11-27T10:36:32Z",
+      "sha256": "6810c7a5c16c8a72ed54edccd4dc6b9c4da1fcdb8695c3271074ee87b82c5e6e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227971.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

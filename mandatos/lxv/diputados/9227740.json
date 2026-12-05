@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Jaime Orellana Sánchez",
+  "formula_referencia": "9227741",
+  "id": "sil-9227740",
+  "identifiers": [
+    {
+      "identifier": "9227740",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "marco-antonio-perez-garibay",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:26:14Z",
+      "sha256": "7c980f04cd8aab9b5de2feb6dc9e7fb0aa6553567d2e6c60de71e602039336d0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227740"
+    },
+    {
+      "archivo": "fuentes/ba/baf62927385cebd5e035d1d268faf1afd127930a1004d485a831986a743b5cb3.jpg",
+      "consultado": "2026-11-27T10:49:26Z",
+      "sha256": "baf62927385cebd5e035d1d268faf1afd127930a1004d485a831986a743b5cb3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227740.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

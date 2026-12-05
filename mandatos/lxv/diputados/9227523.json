@@ -1,0 +1,104 @@
+{
+  "area": {
+    "cabecera": "San Luis Potosí",
+    "distrito": 6,
+    "entidad": "san-luis-potosi"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-02",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Daniel Guillen Sánchez",
+  "formula_id": "sil-9227524",
+  "id": "sil-9227523",
+  "identifiers": [
+    {
+      "identifier": "9227523",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-02-28",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2022-10-13",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-10-12",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "gilberto-hernandez-villafuerte",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:05:44Z",
+      "sha256": "78c96753545da3bf28bde4ba574593dbc7dfaa0c6a00b363359c93ab0f37183a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227523"
+    },
+    {
+      "archivo": "fuentes/c6/c6dd63984a44d770fd51d4e6659c0e41cc9277df426b0db5abf8d82cb19e11f0.jpg",
+      "consultado": "2026-11-27T10:26:20Z",
+      "sha256": "c6dd63984a44d770fd51d4e6659c0e41cc9277df426b0db5abf8d82cb19e11f0",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227523.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

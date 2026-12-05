@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "veracruz"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-10-25",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-09-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-25",
+      "inicio": "2022-02-22",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Derechos Humanos (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-10",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-10-10",
+      "inicio": "2021-10-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Iván Zardain Morales",
+  "formula_referencia": "9227864",
+  "id": "sil-9227863",
+  "identifiers": [
+    {
+      "identifier": "9227863",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "juan-carlos-natale-lopez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:20:02Z",
+      "sha256": "a3ab4ad62dfe479fafb78444fc6c2d95058602f7d87562ad0fe15d00819e0f0b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227863"
+    },
+    {
+      "archivo": "fuentes/36/36b724f259e5c02aedb87ec1d9abd33d34e0846210efa9b9b5f6297349366737.jpg",
+      "consultado": "2026-11-27T10:44:14Z",
+      "sha256": "36b724f259e5c02aedb87ec1d9abd33d34e0846210efa9b9b5f6297349366737",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227863.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

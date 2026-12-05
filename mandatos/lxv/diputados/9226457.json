@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Miahuatlán de Porfirio Díaz",
+    "distrito": 10,
+    "entidad": "oaxaca"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-13",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-13",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Justino Díaz López",
+  "formula_referencia": "9227465",
+  "id": "sil-9226457",
+  "identifiers": [
+    {
+      "identifier": "9226457",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "daniel-gutierrez-gutierrez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T09:01:37Z",
+      "sha256": "3a3f4d6286cb4f6aba0079b184d095019f400e5861001f21cb34443761ecb065",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226457"
+    },
+    {
+      "archivo": "fuentes/53/53c677d86d7dcc9c8e8a7e2357d07c65996d9f1ed4d186459da2c4b374d95296.jpg",
+      "consultado": "2026-11-27T10:23:20Z",
+      "sha256": "53c677d86d7dcc9c8e8a7e2357d07c65996d9f1ed4d186459da2c4b374d95296",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226457.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

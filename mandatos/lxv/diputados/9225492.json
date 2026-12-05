@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "campeche"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-02-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-02-14",
+      "inicio": "2022-10-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Radio y Televisión (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-25",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-09-30",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Gilberto Gamboa Medina",
+  "formula_referencia": "9227844",
+  "id": "sil-9225492",
+  "identifiers": [
+    {
+      "identifier": "9225492",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "pablo-guillermo-angulo-briceno",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:35:14Z",
+      "sha256": "4f9bac7ca53d8fd162405894faf664475a65b2bc3338e6b0a379be4b242436b0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225492"
+    },
+    {
+      "archivo": "fuentes/b0/b0f56419470fee5581863d2fbdd07534986ef21516396c06a6fca7e072b2dc69.jpg",
+      "consultado": "2026-11-27T09:50:20Z",
+      "sha256": "b0f56419470fee5581863d2fbdd07534986ef21516396c06a6fca7e072b2dc69",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225492.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

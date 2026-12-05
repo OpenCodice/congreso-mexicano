@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "San Luis Río Colorado",
+    "distrito": 1,
+    "entidad": "sonora"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-05",
+      "inicio": "2024-04-24",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-05",
+      "inicio": "2024-04-23",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-05",
+      "inicio": "2024-04-16",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227536",
+  "identifiers": [
+    {
+      "identifier": "9227536",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "julio-rocha-avila",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:33:20Z",
+      "sha256": "2448509536f877420e4949a9e60237a7174ccd46af8d37af104516729fd8412a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227536"
+    },
+    {
+      "archivo": "fuentes/69/6922b70adaa5549953db9d3aa3b8e02a8e9a6872b3a4d5d9a5b715cc10541793.jpg",
+      "consultado": "2026-11-27T10:56:26Z",
+      "sha256": "6922b70adaa5549953db9d3aa3b8e02a8e9a6872b3a4d5d9a5b715cc10541793",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227536.jpg"
+    }
+  ],
+  "start_date": "2024-04-09"
+}

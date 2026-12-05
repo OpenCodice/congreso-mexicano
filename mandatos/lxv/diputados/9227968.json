@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-17",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-17",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-17",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227968",
+  "identifiers": [
+    {
+      "identifier": "9227968",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "elena-edith-segura-trejo",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:41:32Z",
+      "sha256": "361ac2cd40aa6031521d00f790c9b4f992dc297022c0240456d58bbfd5be9ba4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227968"
+    },
+    {
+      "archivo": "fuentes/c4/c4c7861e0bf77112574edba87ab2168840227320c3d4c6424ecec12cdb96963b.jpg",
+      "consultado": "2026-11-27T11:03:38Z",
+      "sha256": "c4c7861e0bf77112574edba87ab2168840227320c3d4c6424ecec12cdb96963b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227968.jpg"
+    }
+  ],
+  "start_date": "2022-03-15"
+}

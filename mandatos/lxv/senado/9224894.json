@@ -1,0 +1,87 @@
+{
+  "area": {
+    "entidad": "aguascalientes"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Justicia (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-06-06",
+      "inicio": "2024-03-06",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos de la Niñez y de la Adolescencia (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-06-06",
+      "inicio": "2024-03-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Educación (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-06-06",
+      "inicio": "2024-03-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Radio, Televisión y Cinematografía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-06-08",
+      "inicio": "2022-03-23",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9224894",
+  "identifiers": [
+    {
+      "identifier": "9224894",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-08",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-04",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "senado",
+  "partido_fuente": "PAN",
+  "person_id": "adriana-guadalupe-jurado-valadez",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:03:14Z",
+      "sha256": "6bf7de045a0934b19374a3359df3fdeb0377753956962a2c72d6e835bbff32db",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9224894"
+    },
+    {
+      "archivo": "fuentes/33/3361a4efa97de77a646ee8800f1e2cf2668832846eee71e8f299ef8971e69399.jpg",
+      "consultado": "2026-11-27T11:24:20Z",
+      "sha256": "3361a4efa97de77a646ee8800f1e2cf2668832846eee71e8f299ef8971e69399",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9224894.jpg"
+    }
+  ],
+  "start_date": "2022-03-08"
+}

@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "chihuahua"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-25",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-25",
+      "inicio": "2022-10-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-25",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Luis Donaldo Coronado Rey",
+  "formula_referencia": "9227705",
+  "id": "sil-9227704",
+  "identifiers": [
+    {
+      "identifier": "9227704",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "hiram-hernandez-zetina",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:06:14Z",
+      "sha256": "6f84e3410eba964787076f8ce576c192acd0ea320ecc3b076643122c1be76045",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227704"
+    },
+    {
+      "archivo": "fuentes/31/313d6c2d72074bd8f086882b2ab57a6678787f5c4a54063e68dfcfce9e3a8ee1.jpg",
+      "consultado": "2026-11-27T10:26:38Z",
+      "sha256": "313d6c2d72074bd8f086882b2ab57a6678787f5c4a54063e68dfcfce9e3a8ee1",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227704.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

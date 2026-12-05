@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "baja-california"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-06",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Bicamaral del Canal de Televisión del Congreso General de los Estados Unidos Mexicanos (H. Congreso de la Unión)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-12",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Claudia Ramos Hernández",
+  "formula_referencia": "9227696",
+  "id": "sil-9225334",
+  "identifiers": [
+    {
+      "identifier": "9225334",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "lizbeth-mata-lozano",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:14:14Z",
+      "sha256": "ae2fbff4111ea21758451846677e0e87207571d7b461e67979c89c09e4e63c15",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225334"
+    },
+    {
+      "archivo": "fuentes/af/afc8a32207a41842ec037ec39cb7f2295955f2ad8270ef99b3fd6114de12d84c.jpg",
+      "consultado": "2026-11-27T10:38:32Z",
+      "sha256": "afc8a32207a41842ec037ec39cb7f2295955f2ad8270ef99b3fd6114de12d84c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225334.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

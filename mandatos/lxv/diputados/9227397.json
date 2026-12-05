@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Los Reyes Acaquilpan",
+    "distrito": 39,
+    "entidad": "edomex"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-25",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Deporte (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-25",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Protección Civil y Prevención de Desastres (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-25",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227397",
+  "identifiers": [
+    {
+      "identifier": "9227397",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-23",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-04-01",
+      "inicio": "2024-03-12",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "oscar-ernesto-salazar-lucas",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:37:26Z",
+      "sha256": "6ee70eb278fe8a4a313094d92e8560d519e4bd811f19c3bfb476ce1a19390734",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227397"
+    },
+    {
+      "archivo": "fuentes/d4/d4ad475985e2346b1ca8875b64937cddc518a38b290e2ce86d333019d42d0463.jpg",
+      "consultado": "2026-11-27T11:00:32Z",
+      "sha256": "d4ad475985e2346b1ca8875b64937cddc518a38b290e2ce86d333019d42d0463",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227397.jpg"
+    }
+  ],
+  "start_date": "2024-03-12"
+}

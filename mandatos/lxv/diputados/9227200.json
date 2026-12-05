@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Ensenada",
+    "distrito": 3,
+    "entidad": "baja-california"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-21",
+      "inicio": "2024-04-16",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-04-30",
+      "inicio": "2024-03-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-04-29",
+      "inicio": "2024-03-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227200",
+  "identifiers": [
+    {
+      "identifier": "9227200",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "miguel-angel-pina-aguilar",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:27:20Z",
+      "sha256": "7f45b1f849b8be36026a95f16d204786f71953cb618be06c109ad225eb3cbf7e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227200"
+    },
+    {
+      "archivo": "fuentes/0d/0dbed64d963d5c3cfe057fea4dca7c74ababedb49f1e80d79d04cab2f55bba15.jpg",
+      "consultado": "2026-11-27T10:50:32Z",
+      "sha256": "0dbed64d963d5c3cfe057fea4dca7c74ababedb49f1e80d79d04cab2f55bba15",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227200.jpg"
+    }
+  ],
+  "start_date": "2024-02-28"
+}

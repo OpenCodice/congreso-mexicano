@@ -1,0 +1,125 @@
+{
+  "area": {
+    "cabecera": "Salamanca",
+    "distrito": 8,
+    "entidad": "guanajuato"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-10-30",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-10-30",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-10-30",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura y Cinematografía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-01-31",
+      "inicio": "2022-05-04",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-01-31",
+      "inicio": "2022-05-04",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Régimen, Reglamentos y Prácticas Parlamentarias (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-01-31",
+      "inicio": "2022-05-04",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Herminio Torres Ajuria",
+  "formula_id": "sil-9227331",
+  "id": "sil-9225952",
+  "identifiers": [
+    {
+      "identifier": "9225952",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2022-04-28",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2023-10-21",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2023-10-20",
+      "inicio": "2023-10-17",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-03-14",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "justino-eugenio-arriaga-rojas",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:36:26Z",
+      "sha256": "96b9c36e7e723ccd10049d5306918f5b66123d1477e9245dd9be390ce3dc3b6d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225952"
+    },
+    {
+      "archivo": "fuentes/98/98b0d36946ec3bad1777afe6cfc39df4183a3884af9aba9ba090f1b9e60f3560.jpg",
+      "consultado": "2026-11-27T09:51:32Z",
+      "sha256": "98b0d36946ec3bad1777afe6cfc39df4183a3884af9aba9ba090f1b9e60f3560",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225952.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

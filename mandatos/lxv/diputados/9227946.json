@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Régimen, Reglamentos y Prácticas Parlamentarias (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-06",
+      "inicio": "2022-04-28",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-28",
+      "inicio": "2021-10-05",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Gerardo David Rodríguez López",
+  "formula_referencia": "9227947",
+  "id": "sil-9227946",
+  "identifiers": [
+    {
+      "identifier": "9227946",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "pedro-vazquez-gonzalez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:49:14Z",
+      "sha256": "2ae1ea49738ad2b2b9938101315de771828bd5c4811e443ce195e54ea7c2630a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227946"
+    },
+    {
+      "archivo": "fuentes/12/12f5548967915ace4dde5cc339ac31a95b86cd4fc25e275a97ec19821cf45a46.jpg",
+      "consultado": "2026-11-27T11:10:32Z",
+      "sha256": "12f5548967915ace4dde5cc339ac31a95b86cd4fc25e275a97ec19821cf45a46",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227946.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

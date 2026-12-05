@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-11",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227834",
+  "identifiers": [
+    {
+      "identifier": "9227834",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "eva-reyna-esmeralda-diaz-garcia",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:46:20Z",
+      "sha256": "97e2289672e56e36d3f20ba4722408cfc4c63fbd50e83361ea98b96bc713cb0a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227834"
+    },
+    {
+      "archivo": "fuentes/ac/ac38e507a137ccc2a9752d6a7a2963a8becdf107d8d888ecb5b20e9691b8a3f4.jpg",
+      "consultado": "2026-11-27T10:08:02Z",
+      "sha256": "ac38e507a137ccc2a9752d6a7a2963a8becdf107d8d888ecb5b20e9691b8a3f4",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227834.jpg"
+    }
+  ],
+  "start_date": "2024-03-05"
+}

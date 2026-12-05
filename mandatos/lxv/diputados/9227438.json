@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "San Nicolás de los Garza",
+    "distrito": 4,
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-13",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-13",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Economía Social y Fomento del Cooperativismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-13",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-13",
+      "inicio": "2021-10-05",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Juan Ramon Mastretta López",
+  "formula_referencia": "9227439",
+  "id": "sil-9227438",
+  "identifiers": [
+    {
+      "identifier": "9227438",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "pedro-salgado-almaguer",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:37:32Z",
+      "sha256": "bb28219fef5aef1c75d7c6f5251dd9a3fe9886ef5502eca6bd488a513e5e5a7f",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227438"
+    },
+    {
+      "archivo": "fuentes/11/111062a1e48d0527126204a06311c6aa3ab30d00fd66dac02088532491cfda87.jpg",
+      "consultado": "2026-11-27T11:00:38Z",
+      "sha256": "111062a1e48d0527126204a06311c6aa3ab30d00fd66dac02088532491cfda87",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227438.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

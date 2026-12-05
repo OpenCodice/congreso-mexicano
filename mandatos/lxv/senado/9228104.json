@@ -1,0 +1,79 @@
+{
+  "area": {
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Administración (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Defensa de los Consumidores (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-21",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Defensa Nacional (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-02-21",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9228104",
+  "identifiers": [
+    {
+      "identifier": "9228104",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "indira-paola-lopez-carreto",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:04:02Z",
+      "sha256": "93b007f8ac3e7a83b6da47edc0ec61fd46d0920e12b97e0ddfdf52c0768c7557",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228104"
+    },
+    {
+      "archivo": "fuentes/06/06c7363f5f05aa0f78cd0764e8ca2c28cac7be127bd819e385b6ebbc6b1b548b.jpg",
+      "consultado": "2026-11-27T11:25:08Z",
+      "sha256": "06c7363f5f05aa0f78cd0764e8ca2c28cac7be127bd819e385b6ebbc6b1b548b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228104.jpg"
+    }
+  ],
+  "start_date": "2024-02-20"
+}

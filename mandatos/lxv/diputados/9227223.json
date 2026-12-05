@@ -1,0 +1,74 @@
+{
+  "area": {
+    "cabecera": "Iguala",
+    "distrito": 2,
+    "entidad": "guerrero"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Pesca (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-05-02",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-05-02",
+      "inicio": "2024-04-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-03-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Pueblos Indígenas y Afromexicanos (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-03-14",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227223",
+  "identifiers": [
+    {
+      "identifier": "9227223",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "marisol-rendon-ramirez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:30:44Z",
+      "sha256": "a900785647c8996f0758cc0174ef779aabed2549280dee5adc3908030682e19d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227223"
+    },
+    {
+      "archivo": "fuentes/96/96a42d99ba32bf6607f3e5ca69b5f52c238368e22d379b9b668cd65a83f1ed3e.jpg",
+      "consultado": "2026-11-27T10:54:02Z",
+      "sha256": "96a42d99ba32bf6607f3e5ca69b5f52c238368e22d379b9b668cd65a83f1ed3e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227223.jpg"
+    }
+  ],
+  "start_date": "2024-03-13"
+}

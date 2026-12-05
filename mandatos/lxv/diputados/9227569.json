@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Cuautitlán Izcalli",
+    "distrito": 7,
+    "entidad": "edomex"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-10",
+      "inicio": "2024-04-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227569",
+  "identifiers": [
+    {
+      "identifier": "9227569",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-24",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2022-10-13",
+      "inicio": "2022-10-12",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "georgina-gomez-madrigal",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:57:32Z",
+      "sha256": "6017f685695e5f0c8e3fc7c1eb1b625b103fcbf0dce41c32771214557a69156d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227569"
+    },
+    {
+      "archivo": "fuentes/7e/7e66dc14bc30c7ffab3e9dcd4cc63c58c7801011e22362d779f092abc3342ebd.jpg",
+      "consultado": "2026-11-27T10:19:14Z",
+      "sha256": "7e66dc14bc30c7ffab3e9dcd4cc63c58c7801011e22362d779f092abc3342ebd",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227569.jpg"
+    }
+  ],
+  "start_date": "2024-04-24"
+}

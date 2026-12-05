@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Aguascalientes",
+    "distrito": 2,
+    "entidad": "aguascalientes"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-02-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-02-20",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-18",
+      "inicio": "2024-02-20",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227193",
+  "identifiers": [
+    {
+      "identifier": "9227193",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "laura-patricia-ahedo-barcenas",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T06:34:44Z",
+      "sha256": "49fc59298898c5588f7890ac806f5a9d5a14fd7e71a9fe57d96074cc24dcc12e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227193"
+    },
+    {
+      "archivo": "fuentes/b9/b9f2ff73b5737f9e9a0a922d830d0c15c895b0b2e64f289799a558073825ef32.jpg",
+      "consultado": "2026-11-27T09:47:26Z",
+      "sha256": "b9f2ff73b5737f9e9a0a922d830d0c15c895b0b2e64f289799a558073825ef32",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227193.jpg"
+    }
+  ],
+  "start_date": "2024-02-20"
+}

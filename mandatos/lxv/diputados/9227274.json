@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Tuxtla Gutiérrez",
+    "distrito": 6,
+    "entidad": "chiapas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-04",
+      "inicio": "2022-03-17",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-04",
+      "inicio": "2022-03-17",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Seguridad Ciudadana (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-04",
+      "inicio": "2022-03-17",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227274",
+  "identifiers": [
+    {
+      "identifier": "9227274",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-03-15",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-08-01",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "roger-celerino-nanguyasmu-vicente",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:19:20Z",
+      "sha256": "1d2a04087919f13bc782585cd72b087baa860ac641a3bb3afdde2fd8796aaead",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227274"
+    },
+    {
+      "archivo": "fuentes/6f/6f9bcfccc318ad22cfde6bbb49363ee1ca3b957f0245c8939f9b6254e23df758.jpg",
+      "consultado": "2026-11-27T10:43:32Z",
+      "sha256": "6f9bcfccc318ad22cfde6bbb49363ee1ca3b957f0245c8939f9b6254e23df758",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227274.jpg"
+    }
+  ],
+  "start_date": "2022-03-15"
+}

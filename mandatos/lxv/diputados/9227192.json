@@ -1,0 +1,83 @@
+{
+  "area": {
+    "cabecera": "Aguascalientes",
+    "distrito": 2,
+    "entidad": "aguascalientes"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-18",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-18",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Laura Patricia Ahedo Bárcenas",
+  "formula_id": "sil-9227193",
+  "id": "sil-9227192",
+  "identifiers": [
+    {
+      "identifier": "9227192",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-02-20",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-12",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "monica-becerra-moreno",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:40:38Z",
+      "sha256": "23f567c5f164060879ad468e249863331f656a7dc1b88d4966019db839c09a58",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227192"
+    },
+    {
+      "archivo": "fuentes/a8/a8b7e76472dae5bc7c1244090a0248a5df6724b4ad7a43a365024ca40dc55d6f.jpg",
+      "consultado": "2026-11-27T09:55:44Z",
+      "sha256": "a8b7e76472dae5bc7c1244090a0248a5df6724b4ad7a43a365024ca40dc55d6f",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227192.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

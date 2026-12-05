@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Yautepec",
+    "distrito": 5,
+    "entidad": "morelos"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-11-03",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura y Cinematografía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-11-03",
+      "inicio": "2022-11-03",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-11-09",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Agustín Abarca Diaz",
+  "formula_referencia": "9227427",
+  "id": "sil-9226431",
+  "identifiers": [
+    {
+      "identifier": "9226431",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "jose-guadalupe-ambrocio-gachuz",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:34:38Z",
+      "sha256": "a09d4e3539f29cd4e8041f113167ba37b6b513150672ca155d400d3f003cfb78",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226431"
+    },
+    {
+      "archivo": "fuentes/f6/f686934198bc7ea512468f57c5e2c79ed0d606755257de67729dd9f925dde273.jpg",
+      "consultado": "2026-11-27T09:49:44Z",
+      "sha256": "f686934198bc7ea512468f57c5e2c79ed0d606755257de67729dd9f925dde273",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226431.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,74 @@
+{
+  "area": {
+    "cabecera": "Tlaquepaque",
+    "distrito": 16,
+    "entidad": "jalisco"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-03",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-03",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Bicamaral en materia de disciplina financiera de las entidades federativas y de los municipios (H. Congreso de la Unión)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-03",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-26",
+      "inicio": "2024-04-03",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227377",
+  "identifiers": [
+    {
+      "identifier": "9227377",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "maria-del-carmen-curiel-aldaz",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:44:43Z",
+      "sha256": "55b3a8079161b51b32f50bd5b08000638dc8bd3cca6e2d483ae363dab6de5f7d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227377"
+    },
+    {
+      "archivo": "fuentes/7a/7a30aa9fd48011275855a12ab7a5bafb37e414f94117ed15003499c612fc79fc.jpg",
+      "consultado": "2026-11-27T10:06:26Z",
+      "sha256": "7a30aa9fd48011275855a12ab7a5bafb37e414f94117ed15003499c612fc79fc",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227377.jpg"
+    }
+  ],
+  "start_date": "2024-04-02"
+}

@@ -1,0 +1,81 @@
+{
+  "area": {
+    "entidad": "aguascalientes"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-02-22",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-03-23",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vigilancia de la Auditoría Superior de la Federación (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-02-10",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "María Elena Pérez Jaen Zermeño",
+  "formula_id": "sil-9227763",
+  "id": "sil-9227762",
+  "identifiers": [
+    {
+      "identifier": "9227762",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2022-02-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "maria-teresa-jimenez-esquivel",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:34:02Z",
+      "sha256": "835147d2da5d1d0aecca7222829048809a349962dda13e8bef7200a013c84452",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227762"
+    },
+    {
+      "archivo": "fuentes/f9/f95535e0e69f5d5893ec21db00b02597853ec29ff4e0980ca2b24e4486083f9c.jpg",
+      "consultado": "2026-11-27T10:31:32Z",
+      "sha256": "f95535e0e69f5d5893ec21db00b02597853ec29ff4e0980ca2b24e4486083f9c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227762.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

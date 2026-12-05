@@ -1,0 +1,72 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Radio y Televisión (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-03",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Segunda Comisión de Trabajo: Relaciones Exteriores, Defensa Nacional y Educación Pública (21/12/2022-31/01/2023) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2023-01-31",
+      "inicio": "2023-01-06",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227910",
+  "identifiers": [
+    {
+      "identifier": "9227910",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "mariana-gomez-del-campo-gurza",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:57:44Z",
+      "sha256": "4b7410907dae11e0a6fb74bccb0049dce80c0b2f5685dc0dadea594d80506773",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227910"
+    },
+    {
+      "archivo": "fuentes/32/322b77b6e2b3176fe4b99de920a6c85c47ddfbfd6943f17b79f2f361f5c1f76c.jpg",
+      "consultado": "2026-11-27T10:19:26Z",
+      "sha256": "322b77b6e2b3176fe4b99de920a6c85c47ddfbfd6943f17b79f2f361f5c1f76c",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227910.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

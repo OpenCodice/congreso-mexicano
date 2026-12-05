@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "jalisco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Pesca (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-11-17",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-17",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Laura Eliezer Alcantar Díaz",
+  "formula_referencia": "9227723",
+  "id": "sil-9227722",
+  "identifiers": [
+    {
+      "identifier": "9227722",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-mc",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "MC",
+  "person_id": "maria-elena-limon-garcia",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:07:26Z",
+      "sha256": "7e429ec0ab9f53c4c8dcfd5d7f625dca3abfdcac764f0d3de0026d4daf3c208a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227722"
+    },
+    {
+      "archivo": "fuentes/f5/f5cf0acdd9f71de46f747f3515c301d2f9329574f37e78790fbba1637a819d69.jpg",
+      "consultado": "2026-11-27T10:33:02Z",
+      "sha256": "f5cf0acdd9f71de46f747f3515c301d2f9329574f37e78790fbba1637a819d69",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227722.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

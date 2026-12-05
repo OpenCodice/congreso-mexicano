@@ -1,0 +1,111 @@
+{
+  "area": {
+    "cabecera": "Cancún",
+    "distrito": 3,
+    "entidad": "quintana-roo"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bicamaral para la evaluación y seguimiento de la Fuerza Armada permanente en tareas de seguridad pública. (H. Congreso de la Unión)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-20",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-20",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Transparencia y Anticorrupción (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-20",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-11",
+      "inicio": "2022-12-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-04-18",
+      "inicio": "2022-03-31",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Hugo Alday Nieto",
+  "formula_referencia": "9227510",
+  "id": "sil-9227509",
+  "identifiers": [
+    {
+      "identifier": "9227509",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-03-02",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "wilbert-alberto-batun-chulim",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T07:40:02Z",
+      "sha256": "fd8e06f82425e341d495002a3cc511edf27aef86ca046d957e2d3269ba483113",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227509"
+    },
+    {
+      "archivo": "fuentes/5b/5bef161d57c89a88f8ebdfa6c54d8306b7b1545f0d8f94b81aeffebb6dfbeed6.jpg",
+      "consultado": "2026-11-27T09:55:08Z",
+      "sha256": "5bef161d57c89a88f8ebdfa6c54d8306b7b1545f0d8f94b81aeffebb6dfbeed6",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227509.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

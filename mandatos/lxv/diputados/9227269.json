@@ -1,0 +1,146 @@
+{
+  "area": {
+    "cabecera": "Pichucalco",
+    "distrito": 4,
+    "entidad": "chiapas"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-22",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-22",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cambio Climático y Sostenibilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-02-16",
+      "inicio": "2024-02-09",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Segunda Comisión de Trabajo: Relaciones Exteriores, Defensa Nacional y Educación Pública (13/12/2023-31/01/2024) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2024-01-31",
+      "inicio": "2024-01-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Tercera Comisión de Trabajo: Hacienda y Crédito Público; Agricultura y Fomento; Comunicaciones; y, Obras Públicas (13/12/2023-31/01/2024) (Com. Perm.)",
+      "estatus": "Activo",
+      "fin": "2024-01-31",
+      "inicio": "2024-01-10",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Seguridad Social (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-11",
+      "inicio": "2023-03-09",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-12-15",
+      "inicio": "2022-12-15",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-08-22",
+      "inicio": "2022-08-12",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura y Cinematografía (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-08-02",
+      "inicio": "2022-07-27",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-10-18",
+      "inicio": "2021-10-18",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Norma Edith Gutiérrez Sánchez",
+  "formula_referencia": "9227270",
+  "id": "sil-9227269",
+  "identifiers": [
+    {
+      "identifier": "9227269",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-16",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-04-09",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "joaquin-zebadua-alva",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:52:44Z",
+      "sha256": "014caeea8343aaaa0386dd76f08f1030b822e684c0afe68b15988a465e8d3e58",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227269"
+    },
+    {
+      "archivo": "fuentes/37/378806153aa19861cbd256bb7486d215cf40d248585992668f054a9a6ea28aed.jpg",
+      "consultado": "2026-11-27T11:14:14Z",
+      "sha256": "378806153aa19861cbd256bb7486d215cf40d248585992668f054a9a6ea28aed",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227269.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

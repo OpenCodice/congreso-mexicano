@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "San Francisco del Rincón",
+    "distrito": 7,
+    "entidad": "guanajuato"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Turismo (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-09-04",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-09-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2022-09-14",
+      "inicio": "2022-09-13",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Gabriela García González",
+  "formula_referencia": "9227330",
+  "id": "sil-9225950",
+  "identifiers": [
+    {
+      "identifier": "9225950",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "karen-michel-gonzalez-marquez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:59:08Z",
+      "sha256": "de3fb5c41c81b87db3edbe44ff7549871e925d27331f0ca62e7b5969510a60cd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225950"
+    },
+    {
+      "archivo": "fuentes/f2/f2f4d278ea6f918d4c851994558db44253dd9486e80246d2b848db80594b1b1e.jpg",
+      "consultado": "2026-11-27T10:20:38Z",
+      "sha256": "f2f4d278ea6f918d4c851994558db44253dd9486e80246d2b848db80594b1b1e",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225950.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

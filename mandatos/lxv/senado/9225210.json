@@ -1,0 +1,100 @@
+{
+  "area": {
+    "entidad": "veracruz"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Gobernación (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-11-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Cultura (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-09-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Administración (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-08-31",
+      "inicio": "2022-09-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Recursos Hidráulicos (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos Humanos (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Energía (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores, América Latina y el Caribe (C. Senadores)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9225210",
+  "identifiers": [
+    {
+      "identifier": "9225210",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "gloria-sanchez-hernandez",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:35:44Z",
+      "sha256": "8214378c846aee67a384ec0927bcc392a57b4f7747888250f9abd6c96450b429",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225210"
+    },
+    {
+      "archivo": "fuentes/bf/bfd06191d9e2028ccaec2fc90fafa9039c3e062ba192b0f504666a7d690dbdd2.jpg",
+      "consultado": "2026-11-27T11:37:20Z",
+      "sha256": "bfd06191d9e2028ccaec2fc90fafa9039c3e062ba192b0f504666a7d690dbdd2",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225210.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

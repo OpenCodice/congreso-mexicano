@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Villaflores",
+    "distrito": 10,
+    "entidad": "chiapas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Desarrollo Urbano y Ordenamiento Territorial (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-09",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-09",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Deporte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-09",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227282",
+  "identifiers": [
+    {
+      "identifier": "9227282",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-01-05",
+      "inicio": "2023-12-06",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-02",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pvem",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PVEM",
+  "person_id": "maria-del-carmen-fernandez-benavente",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:50:26Z",
+      "sha256": "707f3100e4059866b6944a9ba893ee0874f9ee0bf05cca21121d2e9dbec63b7c",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227282"
+    },
+    {
+      "archivo": "fuentes/8b/8bc3423913afb12d82d22f2acaca48a61c7d2c0ad3bf550a1031bd02040463d8.jpg",
+      "consultado": "2026-11-27T10:12:08Z",
+      "sha256": "8bc3423913afb12d82d22f2acaca48a61c7d2c0ad3bf550a1031bd02040463d8",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227282.jpg"
+    }
+  ],
+  "start_date": "2023-12-06"
+}

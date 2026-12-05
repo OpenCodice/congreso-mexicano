@@ -1,0 +1,74 @@
+{
+  "area": {
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-13",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-03-13",
+      "inicio": "2021-09-30",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": "Martín Alejandro Flores Vázquez",
+  "formula_id": "sil-9227776",
+  "id": "sil-9225350",
+  "identifiers": [
+    {
+      "identifier": "9225350",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-03-12",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "victor-manuel-perez-diaz",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:26:08Z",
+      "sha256": "b38875c983101d14c8e9a578687fbaa1d5849f4f22a189b36cd540b10e269ad2",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225350"
+    },
+    {
+      "archivo": "fuentes/d3/d3d7bbaed278c37bf17202aacaf0c95e12e44ffa82716b0d33a70fad4fe150b2.jpg",
+      "consultado": "2026-11-27T10:49:20Z",
+      "sha256": "d3d7bbaed278c37bf17202aacaf0c95e12e44ffa82716b0d33a70fad4fe150b2",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225350.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

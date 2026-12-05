@@ -1,0 +1,73 @@
+{
+  "area": {
+    "entidad": "edomex"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Marina (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2023-02-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Defensa Nacional (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Reforma Política-Electoral (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2022-10-25",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Alfredo López Valdovinos",
+  "formula_referencia": "9228008",
+  "id": "sil-9228007",
+  "identifiers": [
+    {
+      "identifier": "9228007",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "javier-casique-zarate",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:39:20Z",
+      "sha256": "2b5aeba8fe1c0971b2c32a94aedbf1fbf09296ad69b4aab3473af4a1c3860972",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228007"
+    },
+    {
+      "archivo": "fuentes/ed/ed1e34f1919a5251f41786c6fcfdbd05acfa88b8e5855140681c3eb8df052da5.jpg",
+      "consultado": "2026-11-27T10:00:38Z",
+      "sha256": "ed1e34f1919a5251f41786c6fcfdbd05acfa88b8e5855140681c3eb8df052da5",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228007.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

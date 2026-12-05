@@ -1,0 +1,109 @@
+{
+  "area": {
+    "entidad": "tabasco"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Defensa de los Consumidores (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2023-03-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Defensa Nacional (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Juventud y Deporte (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Para dar seguimiento a los casos de feminicidio de niñas y adolescentes (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2024-01-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Christian Gregorio Díaz Carrasco",
+  "formula_id": "sil-9226976",
+  "id": "sil-9226975",
+  "identifiers": [
+    {
+      "identifier": "9226975",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-06-06",
+      "inicio": "2024-01-31",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-prd",
+  "organization_id": "senado",
+  "partido_fuente": "PRD",
+  "person_id": "juan-manuel-focil-perez",
+  "principio": "primera-minoria",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:59:32Z",
+      "sha256": "dd78e2914e8455ab91a857fd1fd6cee3b0374cd16266aefdc1df6c276f7afea4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226975"
+    },
+    {
+      "archivo": "fuentes/f8/f832e79f3df936099bbab8a7ccfc0915651f902e28d085ac837f186d20a7cba7.jpg",
+      "consultado": "2026-11-27T11:20:38Z",
+      "sha256": "f832e79f3df936099bbab8a7ccfc0915651f902e28d085ac837f186d20a7cba7",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226975.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

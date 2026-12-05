@@ -1,0 +1,80 @@
+{
+  "area": {
+    "entidad": "zacatecas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Federalismo y Desarrollo Municipal (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-05-16",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Presupuesto y Cuenta Pública (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-05-16",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-02",
+      "inicio": "2024-05-16",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227801",
+  "identifiers": [
+    {
+      "identifier": "9227801",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-24",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-16",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-prd",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRD",
+  "person_id": "francisco-antonio-valencia-garcia",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:47:08Z",
+      "sha256": "672f16b42d9f20245c4bd992af193fbd52eb7b529b1ad53bfa7826a0ca345fe4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227801"
+    },
+    {
+      "archivo": "fuentes/4d/4d95cd0c8c9be0a302367a5baf476bea7d4f476bd1e9d98461fa33f3d2e841d3.jpg",
+      "consultado": "2026-11-27T11:08:26Z",
+      "sha256": "4d95cd0c8c9be0a302367a5baf476bea7d4f476bd1e9d98461fa33f3d2e841d3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227801.jpg"
+    }
+  ],
+  "start_date": "2024-04-16"
+}

@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Tláhuac",
+    "distrito": 9,
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Puntos Constitucionales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-07-24",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Relaciones Exteriores (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-07-24",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Araceli De Paz Guerra",
+  "formula_referencia": "9227602",
+  "id": "sil-9227601",
+  "identifiers": [
+    {
+      "identifier": "9227601",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "maria-guadalupe-chavira-de-la-rosa",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:42:08Z",
+      "sha256": "a09a5b59cce028bc279512098686c0d6e71cfe64e0e342049f12e60bd66c249d",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227601"
+    },
+    {
+      "archivo": "fuentes/58/58ef8b946897b3294d72afe78bfbd8585a944b2e97910d600db32e2c27b2ab5f.jpg",
+      "consultado": "2026-11-27T10:03:26Z",
+      "sha256": "58ef8b946897b3294d72afe78bfbd8585a944b2e97910d600db32e2c27b2ab5f",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227601.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

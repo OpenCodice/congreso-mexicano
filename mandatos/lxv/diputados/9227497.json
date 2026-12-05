@@ -1,0 +1,68 @@
+{
+  "area": {
+    "cabecera": "San Juan del Río",
+    "distrito": 2,
+    "entidad": "queretaro"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Economía, Comercio y Competitividad (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Vivienda (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Maricruz Pacheco Martínez",
+  "formula_referencia": "9227498",
+  "id": "sil-9227497",
+  "identifiers": [
+    {
+      "identifier": "9227497",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "marcia-solorzano-gallego",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:42:38Z",
+      "sha256": "653cad44562954d5adf9ecc9ea02570bcf4cac5f5615cb918dc423c715f77c47",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227497"
+    },
+    {
+      "archivo": "fuentes/24/24805e9733a4c60fe76fc1c53fa01a8700ac6af14aab82015d9280d13815496d.jpg",
+      "consultado": "2026-11-27T11:05:08Z",
+      "sha256": "24805e9733a4c60fe76fc1c53fa01a8700ac6af14aab82015d9280d13815496d",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227497.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

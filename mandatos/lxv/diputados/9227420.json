@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Morelia",
+    "distrito": 10,
+    "entidad": "michoacan"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Energía (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Justicia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Hacienda y Crédito Público (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-05",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227420",
+  "identifiers": [
+    {
+      "identifier": "9227420",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-03-05",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2023-07-26",
+      "inicio": "2023-06-01",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "omar-francisco-gudino-magana",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T09:00:19Z",
+      "sha256": "1fef7417d07461e5025533e31beb9ec5f0319fd12ebf805c5d503a07abaa1238",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227420"
+    },
+    {
+      "archivo": "fuentes/2d/2db2cdb3d6762a2d1940ef89edbd6bab9e8905447cd57ea32b8bc7ed63801806.jpg",
+      "consultado": "2026-11-27T10:22:01Z",
+      "sha256": "2db2cdb3d6762a2d1940ef89edbd6bab9e8905447cd57ea32b8bc7ed63801806",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227420.jpg"
+    }
+  ],
+  "start_date": "2023-06-01"
+}

@@ -1,0 +1,67 @@
+{
+  "area": {
+    "cabecera": "Santa Catarina",
+    "distrito": 1,
+    "entidad": "nuevo-leon"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Medio Ambiente y Recursos Naturales (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Infraestructura (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227434",
+  "identifiers": [
+    {
+      "identifier": "9227434",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "carlos-fernando-garcia-astorga",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:54:08Z",
+      "sha256": "dcb32c3ed243e76bc8cb9a37838f6846e29926826d6c0722ff325b3e5f183e1e",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227434"
+    },
+    {
+      "archivo": "fuentes/35/35c0cc4043bb82bbcb0cd473255d159cf7ef1411655867aaa6dd396b4cfb3cd4.jpg",
+      "consultado": "2026-11-27T10:15:37Z",
+      "sha256": "35c0cc4043bb82bbcb0cd473255d159cf7ef1411655867aaa6dd396b4cfb3cd4",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227434.jpg"
+    }
+  ],
+  "start_date": "2024-03-06"
+}

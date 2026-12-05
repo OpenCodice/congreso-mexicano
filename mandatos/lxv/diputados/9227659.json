@@ -1,0 +1,82 @@
+{
+  "area": {
+    "cabecera": "Xalapa",
+    "distrito": 8,
+    "entidad": "veracruz"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Pesca (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-16",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Desarrollo y Conservación Rural, Agrícola y Autosuficiencia Alimentaria (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-03-12",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Ganadería (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-06-03",
+      "inicio": "2024-03-12",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227659",
+  "identifiers": [
+    {
+      "identifier": "9227659",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-02-27",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2023-10-28",
+      "inicio": "2023-10-18",
+      "tipo": "Toma de protesta"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "natalia-garcia-molina",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:55:02Z",
+      "sha256": "654eceeb36999ba5a136173f27f23e8daa6aba066dcf29c2be69cf2864bfc192",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227659"
+    },
+    {
+      "archivo": "fuentes/a0/a071d4c745ed344af0bc640014d9195818b0032eb3671afd37f9c4a0556c40ff.jpg",
+      "consultado": "2026-11-27T10:16:32Z",
+      "sha256": "a071d4c745ed344af0bc640014d9195818b0032eb3671afd37f9c4a0556c40ff",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227659.jpg"
+    }
+  ],
+  "start_date": "2023-10-18"
+}

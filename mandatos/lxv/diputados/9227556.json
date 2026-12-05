@@ -1,0 +1,45 @@
+{
+  "area": {
+    "cabecera": "Villahermosa",
+    "distrito": 6,
+    "entidad": "tabasco"
+  },
+  "calidad": "suplente",
+  "comisiones": [],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227556",
+  "identifiers": [
+    {
+      "identifier": "9227556",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "rodrigo-sanchez-martinez",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:39:26Z",
+      "sha256": "633d4f74a039f50ad7f114685d98e6fe33e43eb14f38f93c477e46de563b66e9",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227556"
+    },
+    {
+      "archivo": "fuentes/e4/e422300fbad7a826b2676069753c0b7b918ba4eecc07293b9d3782ce4cc3d2b2.jpg",
+      "consultado": "2026-11-27T11:01:32Z",
+      "sha256": "e422300fbad7a826b2676069753c0b7b918ba4eecc07293b9d3782ce4cc3d2b2",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227556.jpg"
+    }
+  ],
+  "start_date": "2023-04-11"
+}

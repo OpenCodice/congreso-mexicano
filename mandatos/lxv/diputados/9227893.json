@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "veracruz"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-03",
+      "inicio": "2021-10-18",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-03",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-03",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja(a)",
+  "formula": null,
+  "id": "sil-9227893",
+  "identifiers": [
+    {
+      "identifier": "9227893",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "jesus-estrada",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:49:44Z",
+      "sha256": "7fc14b1e238bea4489717d90ebed0d7c694c83cd62c18e7c894b67628546f4ab",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227893"
+    },
+    {
+      "archivo": "fuentes/1d/1dc0924d33c84001159e3fbd235bdca26986acb82c6491c49331384fa38bdd0a.jpg",
+      "consultado": "2026-11-27T10:11:26Z",
+      "sha256": "1dc0924d33c84001159e3fbd235bdca26986acb82c6491c49331384fa38bdd0a",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227893.jpg"
+    }
+  ],
+  "start_date": "2021-09-01"
+}

@@ -1,0 +1,125 @@
+{
+  "area": {
+    "cabecera": "Iguala",
+    "distrito": 2,
+    "entidad": "guerrero"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Trabajo y Previsión Social (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-26",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Pesca (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-26",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Pueblos Indígenas y Afromexicanos (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-26",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Federalismo y Desarrollo Municipal (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-14",
+      "inicio": "2023-09-08",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Juventud (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-09-21",
+      "inicio": "2023-09-06",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Radio y Televisión (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-05-09",
+      "inicio": "2023-05-03",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Movilidad (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2023-04-11",
+      "inicio": "2023-03-28",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-04",
+      "inicio": "2021-11-04",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Marisol Rendón Ramírez",
+  "formula_id": "sil-9227223",
+  "id": "sil-9226287",
+  "identifiers": [
+    {
+      "identifier": "9226287",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-18",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-03-01",
+      "tipo": "Licencia por tiempo indefinido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "araceli-ocampo-manzanares",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:21:14Z",
+      "sha256": "a193e4e7cdf366baeb59eec68100310138e85c4a36b49305af78b7fa60e596ea",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226287"
+    },
+    {
+      "archivo": "fuentes/b7/b7d3802337b6c61fe1e290721f7013e44a1dd6c379eacca834f89f1bf8299f9b.jpg",
+      "consultado": "2026-11-27T10:45:26Z",
+      "sha256": "b7d3802337b6c61fe1e290721f7013e44a1dd6c379eacca834f89f1bf8299f9b",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226287.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

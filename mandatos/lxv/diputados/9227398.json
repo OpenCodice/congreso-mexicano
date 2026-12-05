@@ -1,0 +1,90 @@
+{
+  "area": {
+    "cabecera": "San Miguel Zinacantepec",
+    "distrito": 40,
+    "entidad": "edomex"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-21",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-21",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Comunicaciones y Transportes (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-06-21",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Víctor Manuel Hernández Gómez",
+  "formula_id": "sil-9227399",
+  "id": "sil-9227398",
+  "identifiers": [
+    {
+      "identifier": "9227398",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": null,
+      "inicio": "2024-04-24",
+      "tipo": "Licencia por tiempo indefinido"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-06-03",
+      "tipo": "Reincorporación"
+    }
+  ],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "javier-gonzalez-zepeda",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T09:00:02Z",
+      "sha256": "b2f8ea4d33bc7aa3469fbbb4329d05c878b2212a7e40dc3e6cbe32eb20dff8d7",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227398"
+    },
+    {
+      "archivo": "fuentes/b4/b4aca90fa7e5544fe303f4cd0199b590c2de373edb5b489bd17e2100d1432b36.jpg",
+      "consultado": "2026-11-27T10:21:32Z",
+      "sha256": "b4aca90fa7e5544fe303f4cd0199b590c2de373edb5b489bd17e2100d1432b36",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227398.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

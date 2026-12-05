@@ -1,0 +1,75 @@
+{
+  "area": {
+    "cabecera": "Metepec",
+    "distrito": 27,
+    "entidad": "edomex"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Gobernación y Población (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-03-14",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-08-14",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-09-30",
+      "puesto": "Presidente"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Lucía González Ordóñez",
+  "formula_referencia": "9227386",
+  "id": "sil-9225528",
+  "identifiers": [
+    {
+      "identifier": "9225528",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pri",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PRI",
+  "person_id": "ana-lilia-herrera-anzaldo",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:06:20Z",
+      "sha256": "e580edd9b85076de5cae658fabd4c9b1a4e0b9726ec0bc52b0ec1af0416b47a6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225528"
+    },
+    {
+      "archivo": "fuentes/ab/ab422402456219e69eaa9fffdaa243fd3291816d22e9c9b39295e2e189fd1175.jpg",
+      "consultado": "2026-11-27T10:26:44Z",
+      "sha256": "ab422402456219e69eaa9fffdaa243fd3291816d22e9c9b39295e2e189fd1175",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225528.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

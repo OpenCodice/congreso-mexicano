@@ -1,0 +1,94 @@
+{
+  "area": {
+    "entidad": "tamaulipas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Estudios Legislativos, Segunda (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-10-08",
+      "inicio": "2022-09-29",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Energía (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-10-08",
+      "inicio": "2022-09-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Marina (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-10-08",
+      "inicio": "2022-09-29",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Senadores)",
+      "estatus": "Baja",
+      "fin": "2022-10-08",
+      "inicio": "2022-09-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Baja por deceso(a)",
+  "formula": null,
+  "id": "sil-9225202",
+  "identifiers": [
+    {
+      "identifier": "9225202",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "-",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2022-09-29",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "-",
+      "estatus": "Activo",
+      "fin": "2022-09-27",
+      "inicio": "2022-01-10",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "-",
+      "estatus": "Baja por deceso",
+      "fin": null,
+      "inicio": "2022-10-08",
+      "tipo": "Baja por deceso"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "senado",
+  "partido_fuente": "Morena",
+  "person_id": "faustino-lopez-vargas",
+  "principio": "mayoria-relativa",
+  "role": "senador",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:25Z",
+      "sha256": "a58945b2e3f090e7b8086a4bddba7e44ceca5db8562942bdd209aa38245d779f",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=2&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T11:04:32Z",
+      "sha256": "48dea3e698fbff6d83e6d83cd7e8e566766bdd0e4fbec4a8e6fa9094aae3bec0",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9225202"
+    },
+    {
+      "archivo": "fuentes/23/23e28ce5fb5125a6b84175fd6f20f19d9af2a4010104955f10c368bd602f6432.jpg",
+      "consultado": "2026-11-27T11:25:38Z",
+      "sha256": "23e28ce5fb5125a6b84175fd6f20f19d9af2a4010104955f10c368bd602f6432",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9225202.jpg"
+    }
+  ],
+  "start_date": "2022-01-10"
+}

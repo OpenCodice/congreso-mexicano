@@ -1,0 +1,97 @@
+{
+  "area": {
+    "cabecera": "Mazatlán",
+    "distrito": 6,
+    "entidad": "sinaloa"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Bienestar (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-04-18",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Educación (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-11-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Zonas Metropolitanas (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2021-11-05",
+      "inicio": "2021-10-28",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Virginia Lizárraga Martínez",
+  "formula_referencia": "9227534",
+  "id": "sil-9226521",
+  "identifiers": [
+    {
+      "identifier": "9226521",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2024-04-16",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
+      "estatus": "Baja",
+      "fin": "2024-05-09",
+      "inicio": "2024-04-09",
+      "tipo": "Licencia por tiempo definido"
+    }
+  ],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "olegaria-carrazco-macias",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T08:38:38Z",
+      "sha256": "012aab96e88c228676718895f92a745e485c14033332780988c693c9d69124f6",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9226521"
+    },
+    {
+      "archivo": "fuentes/1b/1b7ab0e49874b944efed66e6399fdbfdf2d8e824937904714533b615b8c144e0.jpg",
+      "consultado": "2026-11-27T10:00:08Z",
+      "sha256": "1b7ab0e49874b944efed66e6399fdbfdf2d8e824937904714533b615b8c144e0",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9226521.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

@@ -1,0 +1,66 @@
+{
+  "area": {
+    "entidad": "cdmx"
+  },
+  "calidad": "propietario",
+  "comisiones": [
+    {
+      "comision": "Asuntos Migratorios (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-08-14",
+      "puesto": "Presidente"
+    },
+    {
+      "comision": "Igualdad de Género (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-10-07",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Asuntos Frontera Norte (C. Diputados)",
+      "estatus": "Baja",
+      "fin": "2024-08-14",
+      "inicio": "2021-10-07",
+      "puesto": "Secretario"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": "Mariana Beatriz Sabanero Zarzuela",
+  "formula_referencia": "9228079",
+  "id": "sil-9228078",
+  "identifiers": [
+    {
+      "identifier": "9228078",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pan",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PAN",
+  "person_id": "ana-laura-valenzuela-sanchez",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:47:32Z",
+      "sha256": "4686a38c0eeed843808c2d19adfe0e53b74d33807c09bec5251eb8ad55829917",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228078"
+    },
+    {
+      "archivo": "fuentes/09/09fe52d339be89515bad5e142e8990f10391b02efc35118563ec21f3552b53ef.jpg",
+      "consultado": "2026-11-27T11:09:02Z",
+      "sha256": "09fe52d339be89515bad5e142e8990f10391b02efc35118563ec21f3552b53ef",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9228078.jpg"
+    }
+  ],
+  "start_date": "2021-08-29"
+}

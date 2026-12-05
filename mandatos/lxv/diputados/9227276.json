@@ -1,0 +1,60 @@
+{
+  "area": {
+    "cabecera": "Tonalá",
+    "distrito": 7,
+    "entidad": "chiapas"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Pesca (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-01-10",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2024-01-10",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227276",
+  "identifiers": [
+    {
+      "identifier": "9227276",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-morena",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "Morena",
+  "person_id": "jose-juan-trinidad-balboa",
+  "principio": "mayoria-relativa",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:45:38Z",
+      "sha256": "8509754792deccf56dabbe05fba66f75305e6ca676917734845894b70a441085",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227276"
+    },
+    {
+      "archivo": "fuentes/0e/0e28f317dde25b8bf20ea5a9bfaa46ef326f8f5a7ee719c6da0a0b370ab1f2d5.jpg",
+      "consultado": "2026-11-27T11:08:08Z",
+      "sha256": "0e28f317dde25b8bf20ea5a9bfaa46ef326f8f5a7ee719c6da0a0b370ab1f2d5",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227276.jpg"
+    }
+  ],
+  "start_date": "2024-01-10"
+}

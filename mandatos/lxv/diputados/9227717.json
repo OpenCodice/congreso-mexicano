@@ -1,0 +1,65 @@
+{
+  "area": {
+    "entidad": "durango"
+  },
+  "calidad": "suplente",
+  "comisiones": [
+    {
+      "comision": "Atención a Grupos Vulnerables (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-04-05",
+      "puesto": "Secretario"
+    },
+    {
+      "comision": "Derechos de la Niñez y Adolescencia (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2022-04-05",
+      "puesto": "Integrante"
+    },
+    {
+      "comision": "Salud (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2024-08-31",
+      "inicio": "2021-08-29",
+      "puesto": "Integrante"
+    }
+  ],
+  "estatus": "Activo(a)",
+  "formula": null,
+  "id": "sil-9227717",
+  "identifiers": [
+    {
+      "identifier": "9227717",
+      "scheme": "sil-referencia"
+    }
+  ],
+  "legislative_period_id": "lxv",
+  "licencias": [],
+  "on_behalf_of_id": "partido-pt",
+  "organization_id": "camara-de-diputados",
+  "partido_fuente": "PT",
+  "person_id": "maria-de-jesus-paez-guereca",
+  "principio": "representacion-proporcional",
+  "role": "diputado",
+  "sources": [
+    {
+      "consultado": "2026-12-04T00:33:18Z",
+      "sha256": "81cad3cdeca6d74e3cc4c790758231e5ff2b01aa6584eb1d26936def4ab90b9b",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=65&Camara=1&Partido=&Estatus=&Orden=11"
+    },
+    {
+      "consultado": "2026-12-03T10:24:14Z",
+      "sha256": "2ebe8fcdc3acc89f05e86bae642041d6aa39663943ea93da8c982749b7abcdfd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9227717"
+    },
+    {
+      "archivo": "fuentes/38/387477dba3e2ddbc6edb3f4136681f8587bfa4b3afb0b7e08c9e8fc781b316f3.jpg",
+      "consultado": "2026-11-27T10:47:26Z",
+      "sha256": "387477dba3e2ddbc6edb3f4136681f8587bfa4b3afb0b7e08c9e8fc781b316f3",
+      "url": "http://sil.gobernacion.gob.mx/Archivos/Fotos/9227717.jpg"
+    }
+  ],
+  "start_date": "2022-03-23"
+}
