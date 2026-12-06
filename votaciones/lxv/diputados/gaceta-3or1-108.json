@@ -1,5 +1,5 @@
 {
-  "asunto": null,
+  "asunto": "4684554",
   "camara": "diputados",
   "counts": [
     {
@@ -23,8 +23,18 @@
       "value": 54
     }
   ],
-  "expediente_id": null,
-  "fecha_fuente": "fecha de la votación en la Gaceta Parlamentaria",
+  "criterio": "misma fecha y el asunto del SIL contenido en el título de la votación de la Gaceta; votación 1 de 1 del asunto en ambas fuentes",
+  "discrepancias": [
+    {
+      "votacion": "sil-4684554-1",
+      "votantes_distintos": [
+        "lizbeth-mata-lozano",
+        "noel-mata-atilano"
+      ]
+    }
+  ],
+  "expediente_id": "sil-4686942",
+  "fecha_fuente": "fecha de la sesión en el índice de la Gaceta Parlamentaria (la tabla de la votación dice 2022-12-13)",
   "group_results": [
     {
       "absent": 14,
@@ -113,7 +123,8 @@
       "url": "https://gaceta.diputados.gob.mx/voto65/ordi31/lanordi31.php3"
     }
   ],
-  "start_date": "2022-12-13",
+  "start_date": "2023-12-13",
+  "votacion_sil": "sil-4684554-1",
   "votes": [
     {
       "group_id": "partido-morena",

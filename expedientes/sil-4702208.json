@@ -61,6 +61,38 @@
   "camara_revisora": "Cámara de Senadores",
   "cronologia": [
     {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2024-02-14"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2024-02-20"
+    },
+    {
+      "estatus": "Aprobado en comisión(es) revisora",
+      "fecha": "2025-04-24"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de revisora",
+      "fecha": "2025-04-29"
+    },
+    {
+      "estatus": "De primera lectura en revisora",
+      "fecha": "2025-04-29"
+    },
+    {
       "estatus": "Dictamen a discusión en revisora",
       "fecha": "2026-04-22"
     },
@@ -77,61 +109,57 @@
       "fecha": "2026-05-28"
     }
   ],
-  "denominacion": "Con proyecto de decreto por el que declara el 24 de julio de cada año, como el -Día Nacional del Tequila-.",
+  "denominacion": "Que declara el 24 de julio de cada año como el -Día Nacional del Tequila-.",
   "id": "sil-4702208",
-  "legislatura": "LXVI",
+  "legislatura": "LXV",
   "publicado_dof": "2026-05-28",
   "seguimiento": "4702208",
   "sources": [
     {
-      "archivo": "fuentes/b7/b7fa3273d33069205c2b100519bdaedfb4f0774660645a7ce7d839e8ffde475d.html",
-      "consultado": "2026-12-05T12:17:32Z",
-      "sha256": "b7fa3273d33069205c2b100519bdaedfb4f0774660645a7ce7d839e8ffde475d",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702208&Asunto=5078849"
+      "archivo": "fuentes/22/225ddc83568421a985aab5d344142d6245954e0b1582907359d6b80f652714d4.html",
+      "consultado": "2026-12-04T23:58:14Z",
+      "sha256": "225ddc83568421a985aab5d344142d6245954e0b1582907359d6b80f652714d4",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4702208&Asunto=4702702"
     },
     {
       "archivo": "fuentes/14/14c670dd8653b21f0831ee523ea07f715f34cdccef6a3c2a310c0dd34eecdef4.html",
-      "consultado": "2026-12-05T12:17:38Z",
+      "consultado": "2026-12-04T23:58:20Z",
       "sha256": "14c670dd8653b21f0831ee523ea07f715f34cdccef6a3c2a310c0dd34eecdef4",
-      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5078849&Seguimiento=4702208"
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4702702&Seguimiento=4702208"
     }
   ],
   "tramites": {
-    "5078849": [
+    "4702702": [
       {
-        "texto": "únicamente al encabezado.",
-        "tipo": "Se dio lectura al asunto"
-      },
-      {
-        "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato.",
+        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
         "tipo": "Votación económica"
       },
       {
         "conteos": {
-          "abstain": 0,
+          "abstain": 1,
           "no": 0,
-          "yes": 91
+          "yes": 452
         },
-        "texto": "Aprobado en lo general y en lo particular A Favor: 91 En contra: 0 Abstenciones 0",
+        "texto": "Aprobado en lo general y en lo particular A Favor: 452 En contra: 0 Abstenciones 1",
         "tipo": "Votación nominal"
       },
       {
-        "texto": "para sus efectos constitucionales.",
-        "tipo": "Túrnese al Ejecutivo Federal"
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
       }
     ]
   },
   "ultimo_estatus": "Publicado en DOF Aprobado 28/05/2026",
   "votaciones": [
-    "sil-5078849-1"
+    "sil-4702702-1"
   ],
   "votaciones_economicas": [
     {
-      "asunto": "5078849",
-      "camara": "senado",
-      "fecha": "2026-04-22",
+      "asunto": "4702702",
+      "camara": "diputados",
+      "fecha": "2024-02-14",
       "result": "pass",
-      "texto": "Aprobado dispensar su segunda lectura y ponerse a discusión de inmediato."
+      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
     }
   ]
 }
