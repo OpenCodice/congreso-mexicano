@@ -1,5 +1,5 @@
 {
-  "asunto": null,
+  "asunto": "4622631",
   "camara": "diputados",
   "counts": [
     {
@@ -23,8 +23,9 @@
       "value": 73
     }
   ],
-  "expediente_id": null,
-  "fecha_fuente": "fecha de la votación en la Gaceta Parlamentaria",
+  "criterio": "únicas votaciones sin par con la misma fecha y las mismas cuentas en la votación de la Gaceta y en el SIL, y los votos nominales coinciden salvo en 1",
+  "expediente_id": "sil-4599827",
+  "fecha_fuente": "fecha de la sesión en el índice de la Gaceta Parlamentaria (la tabla de la votación dice 2022-10-10)",
   "group_results": [
     {
       "absent": 29,
@@ -113,7 +114,8 @@
       "url": "https://gaceta.diputados.gob.mx/voto65/ordi31/lanordi31.php3"
     }
   ],
-  "start_date": "2022-10-10",
+  "start_date": "2023-10-10",
+  "votacion_sil": "sil-4622631-1",
   "votes": [
     {
       "group_id": "partido-morena",

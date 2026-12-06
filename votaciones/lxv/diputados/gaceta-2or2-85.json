@@ -1,5 +1,5 @@
 {
-  "asunto": null,
+  "asunto": "4531570",
   "camara": "diputados",
   "counts": [
     {
@@ -23,8 +23,9 @@
       "value": 20
     }
   ],
-  "expediente_id": null,
-  "fecha_fuente": "fecha de la votación en la Gaceta Parlamentaria",
+  "criterio": "misma fecha y el asunto del SIL contenido en el título de la votación de la Gaceta; votación 1 de 1 del asunto en ambas fuentes",
+  "expediente_id": "sil-4533608",
+  "fecha_fuente": "fecha de la sesión en el índice de la Gaceta Parlamentaria (la tabla de la votación dice 2022-03-30)",
   "group_results": [
     {
       "absent": 7,
@@ -113,7 +114,8 @@
       "url": "https://gaceta.diputados.gob.mx/voto65/ordi22/lanordi22.php3"
     }
   ],
-  "start_date": "2022-03-30",
+  "start_date": "2023-03-30",
+  "votacion_sil": "sil-4531570-1",
   "votes": [
     {
       "group_id": "partido-morena",

@@ -23,18 +23,6 @@
   "expediente_id": "sil-4182776",
   "fecha_fuente": "fecha de la sesión en el sitio del Senado",
   "id": "senado-3947",
-  "lecturas": [
-    {
-      "pagina": "tabla",
-      "por": "agente",
-      "registro": "OpenCodice/congreso-extractor:lecturas/senado/tabla/dc1d749efeb82bd23f2089914ab174d4c01e87565c9109253a9a5ec733ce0c28.json",
-      "verificacion": [
-        "cada nombre y cada cifra están en la página",
-        "las listas suman los totales que declara la fuente",
-        "las etiquetas de grupo y sentido son las del catálogo"
-      ]
-    }
-  ],
   "legislative_period_id": "lxv",
   "motion": {
     "denominacion": "Dictamen de las Comisiones Unidas de Marina y de Estudios Legislativos, Primera, el que contiene minuta con proyecto de decreto por el que se adicionan diversas disposiciones de la Ley de Recompensas de la Armada de México.",
