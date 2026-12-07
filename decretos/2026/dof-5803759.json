@@ -1,0 +1,42 @@
+{
+  "candidatos_expediente": [],
+  "codigo": 5803759,
+  "dependencia": "PRESIDENCIA DE LA REPUBLICA",
+  "documentos": [
+    {
+      "commits": [
+        {
+          "repo": "OpenCodice/leyes-federales",
+          "sha": "f04b72c6938f643fa2dbf9763bbb0d5aafe825e7",
+          "titulo": "Reforma LFD (DOF 2026-11-13): 57 artículos"
+        },
+        {
+          "repo": "OpenCodice/fiscal-mexicano",
+          "sha": "5c00163d1ae157fc26896883000e7b13bc5eb395",
+          "titulo": "Reforma LFD (DOF 2026-11-13): 57 artículos"
+        }
+      ],
+      "documento": "lfd",
+      "publicacion": "2026-11-13"
+    }
+  ],
+  "edicion": "MAT",
+  "expedientes": [
+    {
+      "criterio": "publicado en el DOF esa fecha, nombra al documento y su denominación es claramente la más parecida al título (0.89)",
+      "id": "sil-5163337"
+    }
+  ],
+  "fecha": "2026-11-13",
+  "id": "dof-5803759",
+  "pagina": 88,
+  "sources": [
+    {
+      "consultado": "2026-11-30T14:05:02Z",
+      "sha256": "5ed383170e735ae6c01d04e4874ba389924c0e0409658847a578d93c439f4795",
+      "url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-11-2026"
+    }
+  ],
+  "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.",
+  "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803759&fecha=13/11/2026"
+}

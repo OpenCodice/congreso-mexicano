@@ -1,0 +1,42 @@
+{
+  "candidatos_expediente": [],
+  "codigo": 5803758,
+  "dependencia": "PRESIDENCIA DE LA REPUBLICA",
+  "documentos": [
+    {
+      "commits": [
+        {
+          "repo": "OpenCodice/leyes-federales",
+          "sha": "51e46ef10426d5e5451a567dd31e66dad07b8dfd",
+          "titulo": "Reforma LISR (DOF 2026-11-13): 35 artículos"
+        },
+        {
+          "repo": "OpenCodice/fiscal-mexicano",
+          "sha": "f1de4f576ef30508f2d4bcd76ff55488398718f9",
+          "titulo": "Reforma LISR (DOF 2026-11-13): 35 artículos"
+        }
+      ],
+      "documento": "lisr",
+      "publicacion": "2026-11-13"
+    }
+  ],
+  "edicion": "MAT",
+  "expedientes": [
+    {
+      "criterio": "publicado en el DOF esa fecha, nombra al documento y su denominación es claramente la más parecida al título (0.92)",
+      "id": "sil-5163341"
+    }
+  ],
+  "fecha": "2026-11-13",
+  "id": "dof-5803758",
+  "pagina": 52,
+  "sources": [
+    {
+      "consultado": "2026-11-30T14:05:02Z",
+      "sha256": "5ed383170e735ae6c01d04e4874ba389924c0e0409658847a578d93c439f4795",
+      "url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-11-2026"
+    }
+  ],
+  "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria.",
+  "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803758&fecha=13/11/2026"
+}
