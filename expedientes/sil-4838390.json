@@ -25,41 +25,24 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": "Cámara de Senadores",
+  "camara_origen": null,
   "camara_revisora": null,
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en origen",
-      "fecha": "2025-02-19"
-    },
-    {
-      "estatus": "Aprobado en pleno origen",
-      "fecha": "2025-02-19"
-    },
-    {
-      "estatus": "Turnado al Ejecutivo",
-      "fecha": "2025-02-19"
-    },
-    {
-      "estatus": "Publicado en DOF",
-      "fecha": "2025-02-25"
-    }
-  ],
-  "denominacion": "Con proyecto de decreto que concede autorización a la persona titular del Poder Ejecutivo Federal para que permita la salida de los elementos del Ejército y la Fuerza Aérea Mexicanos fuera de los límites del país, a efecto de que participen en la Conmemoración del -181 Aniversario de la Independencia de la República Dominicana-",
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4838390",
-  "legislatura": "LXVI",
+  "legislatura": null,
   "publicado_dof": "2025-02-25",
   "seguimiento": "4838390",
   "sources": [
     {
-      "archivo": "fuentes/4e/4e04e92b5fc3d29e4eb039d9f928ed068a39f1d96861e80d2a57584eeef6af5e.html",
-      "consultado": "2026-12-05T17:19:02Z",
-      "sha256": "4e04e92b5fc3d29e4eb039d9f928ed068a39f1d96861e80d2a57584eeef6af5e",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-06T19:12:02Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4838390&Asunto=4839032"
     },
     {
       "archivo": "fuentes/8d/8d06c5266a87da9aba44b18924565a75ece708fdd59ca832d984f98b11220e07.html",
-      "consultado": "2026-12-05T17:19:09Z",
+      "consultado": "2026-12-06T19:12:10Z",
       "sha256": "8d06c5266a87da9aba44b18924565a75ece708fdd59ca832d984f98b11220e07",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4839032&Seguimiento=4838390"
     }
@@ -93,7 +76,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Publicado en DOF Aprobado 25/02/2025",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4839032-1"
   ],
