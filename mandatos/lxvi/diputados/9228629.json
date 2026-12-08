@@ -7,6 +7,13 @@
   "calidad": "suplente",
   "comisiones": [
     {
+      "comision": "Asuntos Frontera Sur (C. Diputados)",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2026-12-02",
+      "puesto": "Integrante"
+    },
+    {
       "comision": "Puntos Constitucionales (C. Diputados)",
       "estatus": "Activo",
       "fin": "2027-08-31",
@@ -22,8 +29,8 @@
     },
     {
       "comision": "Justicia (C. Diputados)",
-      "estatus": "Activo",
-      "fin": "2027-08-31",
+      "estatus": "Baja",
+      "fin": "2026-12-02",
       "inicio": "2026-11-25",
       "puesto": "Integrante"
     }
@@ -47,13 +54,13 @@
   "role": "diputado",
   "sources": [
     {
-      "consultado": "2026-12-07T10:03:03Z",
+      "consultado": "2026-12-08T11:03:03Z",
       "sha256": "44ae04e7614b27402c066f757221993f467bf70f0d9ca5cf0f591c54822edcc6",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=1&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-01T23:03:04Z",
-      "sha256": "6a60295b0ddd4dab88a3451196ad01a4b72872ef5ea372720b0e292dced77f10",
+      "consultado": "2026-12-08T00:03:03Z",
+      "sha256": "5537fec167c00494930bd3e5c8be27461a4d528a64b227ac9335ad9267de110e",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228629"
     }
   ],
