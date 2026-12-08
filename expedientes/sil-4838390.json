@@ -25,25 +25,42 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": null,
+  "camara_origen": "Cámara de Senadores",
   "camara_revisora": null,
-  "cronologia": [],
-  "denominacion": null,
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2025-02-19"
+    },
+    {
+      "estatus": "Aprobado en pleno origen",
+      "fecha": "2025-02-19"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2025-02-19"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2025-02-25"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto que concede autorización a la persona titular del Poder Ejecutivo Federal para que permita la salida de los elementos del Ejército y la Fuerza Aérea Mexicanos fuera de los límites del país, a efecto de que participen en la Conmemoración del -181 Aniversario de la Independencia de la República Dominicana-",
   "id": "sil-4838390",
-  "legislatura": null,
+  "legislatura": "LXVI",
   "publicado_dof": "2025-02-25",
   "seguimiento": "4838390",
   "sources": [
     {
-      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
-      "consultado": "2026-12-06T19:12:02Z",
-      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
+      "archivo": "fuentes/9d/9dbbb47e4c487b90a0cb1cccfcc37f3bced50ce954ba63c0ad82ce3f9eb5c1ca.html",
+      "consultado": "2026-12-07T20:14:08Z",
+      "sha256": "9dbbb47e4c487b90a0cb1cccfcc37f3bced50ce954ba63c0ad82ce3f9eb5c1ca",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4838390&Asunto=4839032"
     },
     {
-      "archivo": "fuentes/8d/8d06c5266a87da9aba44b18924565a75ece708fdd59ca832d984f98b11220e07.html",
-      "consultado": "2026-12-06T19:12:10Z",
-      "sha256": "8d06c5266a87da9aba44b18924565a75ece708fdd59ca832d984f98b11220e07",
+      "archivo": "fuentes/3f/3f05120415cab795e5f0284fa6f5c15d8d6cc766c2f1d8341346f6a4a10a0c84.html",
+      "consultado": "2026-12-07T20:14:14Z",
+      "sha256": "3f05120415cab795e5f0284fa6f5c15d8d6cc766c2f1d8341346f6a4a10a0c84",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4839032&Seguimiento=4838390"
     }
   ],
@@ -76,7 +93,7 @@
       }
     ]
   },
-  "ultimo_estatus": null,
+  "ultimo_estatus": "Publicado en DOF Aprobado 25/02/2025",
   "votaciones": [
     "sil-4839032-1"
   ],
