@@ -1,0 +1,105 @@
+{
+  "asuntos": [
+    {
+      "clave": "5090901",
+      "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Scout-.",
+      "estatus": "Turnado a revisora 08/12/2026",
+      "fecha": "2026-05-06",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/05/asun_5090901_20260506_1778102538.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "5120445",
+      "denominacion": "De decreto por el que se declara el 23 de abril de cada año como -Día Nacional del Movimiento Scout-.",
+      "estatus": "Turnado a revisora 08/12/2026",
+      "fecha": "2026-09-02",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5120445_20260902_1788462418.pdf",
+      "tipo": "Iniciativa"
+    },
+    {
+      "clave": "5223371",
+      "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
+      "estatus": "Turnado a revisora 08/12/2026",
+      "fecha": "2026-12-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5223371_20261208_1796760273.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
+    },
+    {
+      "clave": "5225278",
+      "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
+      "estatus": "Turnado a revisora 08/12/2026",
+      "fecha": "2026-12-08",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5225278_20261208_1796761502.pdf",
+      "tipo": "Dictamen a discusión"
+    }
+  ],
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en origen",
+      "fecha": "2026-12-08"
+    },
+    {
+      "estatus": "Aprobado en origen",
+      "fecha": "2026-12-08"
+    },
+    {
+      "estatus": "Turnado a revisora",
+      "fecha": "2026-12-08"
+    }
+  ],
+  "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
+  "id": "sil-5229020",
+  "legislatura": "LXVI",
+  "publicado_dof": null,
+  "seguimiento": "5229020",
+  "sources": [
+    {
+      "archivo": "fuentes/1c/1cc653b45ef46eb115a34a092284eb64e0a64f2642803db1aaad674d671d524b.html",
+      "consultado": "2026-12-09T15:11:02Z",
+      "sha256": "1cc653b45ef46eb115a34a092284eb64e0a64f2642803db1aaad674d671d524b",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5229020&Asunto=5225278"
+    },
+    {
+      "archivo": "fuentes/80/809eaa47732653196db1dbee62ed1f388c16a77c5a9fe5bfa93da995fb9629cd.html",
+      "consultado": "2026-12-09T15:11:10Z",
+      "sha256": "809eaa47732653196db1dbee62ed1f388c16a77c5a9fe5bfa93da995fb9629cd",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5225278&Seguimiento=5229020"
+    }
+  ],
+  "tramites": {
+    "5225278": [
+      {
+        "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular.",
+        "tipo": "Votación económica"
+      },
+      {
+        "conteos": {
+          "abstain": 1,
+          "no": 0,
+          "yes": 402
+        },
+        "texto": "Aprobado en lo general y en lo particular A Favor: 402 En contra: 0 Abstenciones 1",
+        "tipo": "Votación nominal"
+      },
+      {
+        "texto": "",
+        "tipo": "Túrnese a la Cámara de Senadores para sus efectos constitucionales"
+      }
+    ]
+  },
+  "ultimo_estatus": "Turnado a revisora Pendiente 08/12/2026",
+  "votaciones": [
+    "sil-5225278-1"
+  ],
+  "votaciones_economicas": [
+    {
+      "asunto": "5225278",
+      "camara": "diputados",
+      "fecha": "2026-12-08",
+      "result": "pass",
+      "texto": "Aprobado para considerar suficientemente discutido en lo general y en lo particular."
+    }
+  ]
+}
