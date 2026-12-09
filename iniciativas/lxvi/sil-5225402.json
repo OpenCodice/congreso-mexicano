@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5225402",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085573",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley General de Educación, en materia de neurodivergencia.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-08",
+  "id": "sil-5225402",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228499",
+      "nombre_fuente": "Dip. Lilia Aguilar Gil",
+      "person_id": "lilia-aguilar-gil",
+      "referencia_sil": "9228499",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5227400",
+  "sources": [
+    {
+      "archivo": "fuentes/df/dff8ec7062eac5735ddebd6e4fb07662f959a974f56b24f9406c04e0c5e1e98c.html.gz",
+      "consultado": "2026-12-09T00:08:05Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "09/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "dff8ec7062eac5735ddebd6e4fb07662f959a974f56b24f9406c04e0c5e1e98c",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Iniciativa"
+}
