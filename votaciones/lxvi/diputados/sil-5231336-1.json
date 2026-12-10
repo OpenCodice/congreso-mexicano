@@ -1,0 +1,41 @@
+{
+  "asunto": "5231336",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 420
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-5221907",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-5231336-1",
+  "legislative_period_id": "lxvi",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que expide la Ley General de Protección Ecológica y Justicia Ambiental, y se abroga la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+    "text": "Aprobado en lo general y en lo particular de los artículos no reservados A Favor: 420 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/59/59633377667c39ddbc7b0dd6318b29a218dea684306ac590d961f2fb15f5277a.html",
+      "consultado": "2026-12-10T16:19:18Z",
+      "sha256": "59633377667c39ddbc7b0dd6318b29a218dea684306ac590d961f2fb15f5277a",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=5231336"
+    }
+  ],
+  "start_date": "2026-12-09",
+  "votes": [],
+  "votos_publicados": false
+}

@@ -3,7 +3,7 @@
     {
       "clave": "5090901",
       "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Scout-.",
-      "estatus": "Turnado a revisora 08/12/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 09/12/2026",
       "fecha": "2026-05-06",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/05/asun_5090901_20260506_1778102538.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5120445",
       "denominacion": "De decreto por el que se declara el 23 de abril de cada año como -Día Nacional del Movimiento Scout-.",
-      "estatus": "Turnado a revisora 08/12/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 09/12/2026",
       "fecha": "2026-09-02",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5120445_20260902_1788462418.pdf",
       "tipo": "Iniciativa"
@@ -19,7 +19,7 @@
     {
       "clave": "5223371",
       "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
-      "estatus": "Turnado a revisora 08/12/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 09/12/2026",
       "fecha": "2026-12-08",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5223371_20261208_1796760273.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -27,10 +27,18 @@
     {
       "clave": "5225278",
       "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
-      "estatus": "Turnado a revisora 08/12/2026",
+      "estatus": "Pendiente en comisión(es) de revisora 09/12/2026",
       "fecha": "2026-12-08",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5225278_20261208_1796761502.pdf",
       "tipo": "Dictamen a discusión"
+    },
+    {
+      "clave": "5229092",
+      "denominacion": "Por el que se declara el 23 de abril de cada año, como el -Día Nacional del Movimiento Scout-.",
+      "estatus": "Pendiente en comisión(es) de revisora 09/12/2026",
+      "fecha": "2026-12-09",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5229092_20261209_1796838355.pdf",
+      "tipo": "Minuta"
     }
   ],
   "camara_origen": "Cámara de Diputados",
@@ -47,6 +55,14 @@
     {
       "estatus": "Turnado a revisora",
       "fecha": "2026-12-08"
+    },
+    {
+      "estatus": "Minuta recibida en revisora",
+      "fecha": "2026-12-09"
+    },
+    {
+      "estatus": "Pendiente en comisión(es) de revisora",
+      "fecha": "2026-12-09"
     }
   ],
   "denominacion": "Que declara el 23 de abril de cada año como el -Día Nacional del Movimiento Scout-.",
@@ -56,15 +72,15 @@
   "seguimiento": "5229020",
   "sources": [
     {
-      "archivo": "fuentes/1c/1cc653b45ef46eb115a34a092284eb64e0a64f2642803db1aaad674d671d524b.html",
-      "consultado": "2026-12-09T15:11:02Z",
-      "sha256": "1cc653b45ef46eb115a34a092284eb64e0a64f2642803db1aaad674d671d524b",
+      "archivo": "fuentes/15/15cc527b2ab0589863831538114931acc33d24edfa1803fc86410ea72512eb68.html",
+      "consultado": "2026-12-10T15:21:16Z",
+      "sha256": "15cc527b2ab0589863831538114931acc33d24edfa1803fc86410ea72512eb68",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5229020&Asunto=5225278"
     },
     {
-      "archivo": "fuentes/80/809eaa47732653196db1dbee62ed1f388c16a77c5a9fe5bfa93da995fb9629cd.html",
-      "consultado": "2026-12-09T15:11:10Z",
-      "sha256": "809eaa47732653196db1dbee62ed1f388c16a77c5a9fe5bfa93da995fb9629cd",
+      "archivo": "fuentes/41/412d6fd466a60c9c61cca1016a7627b918e0b430065b87dfb7c8f71bec385d1e.html",
+      "consultado": "2026-12-10T15:21:22Z",
+      "sha256": "412d6fd466a60c9c61cca1016a7627b918e0b430065b87dfb7c8f71bec385d1e",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5225278&Seguimiento=5229020"
     }
   ],
@@ -89,7 +105,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Turnado a revisora Pendiente 08/12/2026",
+  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 09/12/2026",
   "votaciones": [
     "sil-5225278-1"
   ],
