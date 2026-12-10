@@ -1,0 +1,41 @@
+{
+  "asunto": "5231340",
+  "camara": "diputados",
+  "counts": [
+    {
+      "option": "yes",
+      "value": 416
+    },
+    {
+      "option": "no",
+      "value": 0
+    },
+    {
+      "option": "abstain",
+      "value": 0
+    }
+  ],
+  "expediente_id": "sil-5231937",
+  "fecha_fuente": "fecha del dictamen a discusión en el SIL",
+  "id": "sil-5231340-1",
+  "legislative_period_id": "lxvi",
+  "motion": {
+    "clasificacion": "Ley Secundaria",
+    "denominacion": "Que reforma y adiciona diversas disposiciones del Código Nacional de Procedimientos Penales, en materia de protección procesal a víctimas de violencia sexual y violencia de género.",
+    "text": "Aprobado en lo general y en lo particular en un solo acto. A Favor: 416 En contra: 0 Abstenciones 0"
+  },
+  "orden": 1,
+  "organization_id": "camara-de-diputados",
+  "result": "pass",
+  "sources": [
+    {
+      "archivo": "fuentes/ab/ab33c4f52e741cae664bf2b8bd198057a3aa36592dd66203f87d17b7e6590146.html",
+      "consultado": "2026-12-10T16:20:25Z",
+      "sha256": "ab33c4f52e741cae664bf2b8bd198057a3aa36592dd66203f87d17b7e6590146",
+      "url": "http://sil.gobernacion.gob.mx/Librerias/pp_TramitesAnteriores.php?Asunto=5231340"
+    }
+  ],
+  "start_date": "2026-12-09",
+  "votes": [],
+  "votos_publicados": false
+}
