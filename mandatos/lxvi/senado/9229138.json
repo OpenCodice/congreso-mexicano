@@ -61,7 +61,7 @@
       "puesto": "Integrante"
     }
   ],
-  "estatus": "Activo(a)",
+  "estatus": "Baja(a)",
   "formula": "Miguel Antonio Fuentes Gutiérrez",
   "formula_id": "sil-9229139",
   "id": "sil-9229138",
@@ -74,14 +74,21 @@
   "legislative_period_id": "lxvi",
   "licencias": [
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2025-04-11",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": "2026-12-10",
+      "inicio": "2026-12-10",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2025-04-10",
       "inicio": "2025-04-08",
@@ -96,13 +103,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-09T21:03:02Z",
+      "consultado": "2026-12-10T21:09:02Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-05T08:18:44Z",
-      "sha256": "1e6ac6f19d2c23d21e4a9af99fe0606bb4b572e6fc2e71f3d71e5bc14b912ad8",
+      "consultado": "2026-12-11T09:19:38Z",
+      "sha256": "57cedc231a4078db331c9cc2867bff3c2e23b2eaeb2daea7fd8600bc2f9c5e48",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229138"
     },
     {

@@ -4,7 +4,7 @@
   },
   "calidad": "suplente",
   "comisiones": [],
-  "estatus": "Baja(a)",
+  "estatus": "Activo(a)",
   "formula": null,
   "id": "sil-9229013",
   "identifiers": [
@@ -14,7 +14,22 @@
     }
   ],
   "legislative_period_id": "lxvi",
-  "licencias": [],
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2025-06-27",
+      "tipo": "Toma de protesta"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2026-12-10",
+      "tipo": "Reincorporación"
+    }
+  ],
   "on_behalf_of_id": "partido-morena",
   "organization_id": "senado",
   "partido_fuente": "Morena",
@@ -23,13 +38,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-09T21:03:02Z",
+      "consultado": "2026-12-10T21:09:02Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-05T08:21:44Z",
-      "sha256": "913c462d6344028dd1fdf0fd723e4c8c5a1f5c5b33b53a88864e58e6dcad8b3f",
+      "consultado": "2026-12-11T09:22:38Z",
+      "sha256": "29390d8cf14223d4591cec5efa219f96c17e166678f511808ea2e9af72921b86",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229013"
     },
     {
