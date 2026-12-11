@@ -47,7 +47,7 @@
       "puesto": "Presidente"
     }
   ],
-  "estatus": "Activo(a)",
+  "estatus": "Baja(a)",
   "formula": "Virginia Zúñiga Maldonado",
   "formula_id": "sil-9229093",
   "id": "sil-9229092",
@@ -60,56 +60,63 @@
   "legislative_period_id": "lxvi",
   "licencias": [
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-05-30",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-10-29",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2026-05-29",
       "inicio": "2026-05-28",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2026-10-28",
       "inicio": "2026-10-27",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-11-26",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2026-11-26",
       "inicio": "2026-11-24",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2025-04-23",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Propietario",
+      "en_funciones": "Suplente",
+      "estatus": "Baja",
+      "fin": "2026-12-10",
+      "inicio": "2026-12-10",
+      "tipo": "Licencia por tiempo definido"
+    },
+    {
+      "en_funciones": "Suplente",
       "estatus": "Baja",
       "fin": "2025-04-25",
       "inicio": "2025-04-10",
@@ -124,13 +131,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-09T21:03:02Z",
+      "consultado": "2026-12-10T21:09:02Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-05T08:26:02Z",
-      "sha256": "b2f5af6b940991903a5d7edf265bcee70117ed265d1fc9d719054d6934281e78",
+      "consultado": "2026-12-11T09:26:44Z",
+      "sha256": "6578544fc325630bff6c1ac7507c3e88b1c4a5a778e4e6bebc593471efd6662a",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229092"
     },
     {

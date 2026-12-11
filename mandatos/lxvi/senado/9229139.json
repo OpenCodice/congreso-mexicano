@@ -4,7 +4,7 @@
   },
   "calidad": "suplente",
   "comisiones": [],
-  "estatus": "Baja(a)",
+  "estatus": "Activo(a)",
   "formula": null,
   "id": "sil-9229139",
   "identifiers": [
@@ -14,7 +14,22 @@
     }
   ],
   "legislative_period_id": "lxvi",
-  "licencias": [],
+  "licencias": [
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2026-12-10",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Suplente",
+      "estatus": "Activo",
+      "fin": "2027-08-31",
+      "inicio": "2025-04-08",
+      "tipo": "Toma de protesta"
+    }
+  ],
   "on_behalf_of_id": "partido-morena",
   "organization_id": "senado",
   "partido_fuente": "Morena",
@@ -23,13 +38,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-09T21:03:02Z",
+      "consultado": "2026-12-10T21:09:02Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-05T08:24:14Z",
-      "sha256": "3c4d59764b68a8e0a88da6319663c78715b6734316f39ade5d6ed6b97833d0ef",
+      "consultado": "2026-12-11T09:25:08Z",
+      "sha256": "72b22cad8dd1ee9accb97ca943fe1bf2e2854b3258abbd40a0a49fcc796dc787",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229139"
     }
   ],
