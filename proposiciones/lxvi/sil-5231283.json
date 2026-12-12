@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5231283",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Educación",
+      "referencia": "2085573",
+      "texto": "1.-Diputados -Educación.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la SEP a establecer una ruta institucional para la validación, publicación y distribución de materiales educativos en la variante del Náhuatl del centro de Veracruz, así como a recibir a una comisión de trabajo para presentar los avances, las propuestas y las alternativas de atención.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 09-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-09",
+  "id": "sil-5231283",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228249",
+      "nombre_fuente": "Dip. Jonathan Puertos Chimalhua",
+      "person_id": "jonathan-puertos-chimalhua",
+      "referencia_sil": "9228249",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5235861",
+  "sources": [
+    {
+      "archivo": "fuentes/e0/e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d.html.gz",
+      "consultado": "2026-12-12T00:06:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "12/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Educación y Cultura"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
