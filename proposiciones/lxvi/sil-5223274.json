@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "5223274",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Bienestar",
+      "referencia": "2085489",
+      "texto": "1.-Senado -Bienestar .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al Instituto Nacional de las Personas Adultas Mayores a fortalecer la celebración de convenios con los sectores privado y social, a fin de ampliar su directorio de beneficios y descuentos para las personas adultas mayores, procurando que en todos los rubros del directorio se abarquen todas las entidades federativas y el mayor número posible de municipios.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-08",
+  "id": "sil-5223274",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PVEM",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229238",
+      "nombre_fuente": "Sen. Manuel Velasco Coello",
+      "person_id": "manuel-velasco-coello",
+      "referencia_sil": "9229238",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/e0/e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d.html.gz",
+      "consultado": "2026-12-12T00:06:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "12/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

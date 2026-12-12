@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5231285",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Economía, Comercio y Competitividad",
+      "referencia": "2085550",
+      "texto": "1.-Diputados -Economía, Comercio y Competitividad .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Sectur y a la Profeco a fortalecer las acciones de orientación, vigilancia y verificación para garantizar la transparencia en la exhibición de precios y tarifas, así como la disponibilidad de información comercial en español en los establecimientos y servicios turísticos del país.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-09",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 09-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-09",
+  "id": "sil-5231285",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228238",
+      "nombre_fuente": "Dip. Ana Karina Rojo Pimentel",
+      "person_id": "ana-karina-rojo-pimentel",
+      "referencia_sil": "9228238",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5235860",
+  "sources": [
+    {
+      "archivo": "fuentes/e0/e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d.html.gz",
+      "consultado": "2026-12-12T00:06:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "12/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "e0f2896ddab962276db0b9b8a8a0548a238aef74859cef3299f2bb43ef6faa3d",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
