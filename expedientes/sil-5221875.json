@@ -3,7 +3,7 @@
     {
       "clave": "5196190",
       "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
-      "estatus": "Pendiente en comisión(es) de revisora 08/12/2026",
+      "estatus": "Turnado al Ejecutivo 10/12/2026",
       "fecha": "2026-11-18",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/11/asun_5196190_20261118_1795021303.pdf",
       "tipo": "Iniciativa"
@@ -11,7 +11,7 @@
     {
       "clave": "5219398",
       "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
-      "estatus": "Pendiente en comisión(es) de revisora 08/12/2026",
+      "estatus": "Turnado al Ejecutivo 10/12/2026",
       "fecha": "2026-12-02",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5219398_20261202_1796230014.pdf",
       "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
@@ -19,7 +19,7 @@
     {
       "clave": "5220944",
       "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
-      "estatus": "Pendiente en comisión(es) de revisora 08/12/2026",
+      "estatus": "Turnado al Ejecutivo 10/12/2026",
       "fecha": "2026-12-02",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5220944_20261202_1796233006.pdf",
       "tipo": "Dictamen a discusión"
@@ -27,10 +27,18 @@
     {
       "clave": "5222484",
       "denominacion": "Con proyecto de decreto por el que se reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
-      "estatus": "Pendiente en comisión(es) de revisora 08/12/2026",
+      "estatus": "Turnado al Ejecutivo 10/12/2026",
       "fecha": "2026-12-08",
       "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5222484_20261208_1796754841.pdf",
       "tipo": "Minuta"
+    },
+    {
+      "clave": "5233116",
+      "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+      "estatus": "Turnado al Ejecutivo 10/12/2026",
+      "fecha": "2026-12-10",
+      "pdf": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/12/asun_5233116_20261210_1796852463.pdf",
+      "tipo": "Dictamen de primera lectura / Declaratoria de publicidad"
     }
   ],
   "camara_origen": "Cámara de Diputados",
@@ -55,6 +63,30 @@
     {
       "estatus": "Pendiente en comisión(es) de revisora",
       "fecha": "2026-12-08"
+    },
+    {
+      "estatus": "Aprobado en comisión(es) revisora",
+      "fecha": "2026-12-10"
+    },
+    {
+      "estatus": "Dictamen presentado en pleno de revisora",
+      "fecha": "2026-12-10"
+    },
+    {
+      "estatus": "De primera lectura en revisora",
+      "fecha": "2026-12-10"
+    },
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2026-12-10"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2026-12-10"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2026-12-10"
     }
   ],
   "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
@@ -64,15 +96,15 @@
   "seguimiento": "5221875",
   "sources": [
     {
-      "archivo": "fuentes/58/58d7598e347bb7ec1ba5e8cb35eaa4223c26f9a2c33d427888cab08dffcc2fe3.html",
-      "consultado": "2026-12-10T18:08:32Z",
-      "sha256": "58d7598e347bb7ec1ba5e8cb35eaa4223c26f9a2c33d427888cab08dffcc2fe3",
+      "archivo": "fuentes/f6/f6ac0c2f37f14721031f9b3800f17b3c40b36af6e4e42756607d1908059bde1b.html",
+      "consultado": "2026-12-11T18:52:02Z",
+      "sha256": "f6ac0c2f37f14721031f9b3800f17b3c40b36af6e4e42756607d1908059bde1b",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5221875&Asunto=5220944"
     },
     {
-      "archivo": "fuentes/e9/e9e85121e8b1f99a6a3f9380be6ba2b12644630e1ec52bcecaf96d958483f571.html",
-      "consultado": "2026-12-10T18:08:38Z",
-      "sha256": "e9e85121e8b1f99a6a3f9380be6ba2b12644630e1ec52bcecaf96d958483f571",
+      "archivo": "fuentes/08/08fa4dbcc6484a6a9d46925cf5e9cf6634797942913a3037351792722d79153f.html",
+      "consultado": "2026-12-11T18:52:08Z",
+      "sha256": "08fa4dbcc6484a6a9d46925cf5e9cf6634797942913a3037351792722d79153f",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5220944&Seguimiento=5221875"
     }
   ],
@@ -134,7 +166,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 08/12/2026",
+  "ultimo_estatus": "Turnado al Ejecutivo Aprobado 10/12/2026",
   "votaciones": [
     "sil-5220944-1",
     "sil-5220944-2"
