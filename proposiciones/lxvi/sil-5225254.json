@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5225254",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Energía",
+      "referencia": "2085551",
+      "texto": "1.-Diputados -Energía .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la CFE, a actualizar razonablemente el monto de apoyo para consumo eléctrico en los meses no contemplados dentro del subsidio de verano de 200 kWh hasta 800 kWh, considerando las altas temperaturas de Campeche y la necesidad de mantener condiciones saludables y bienestar económico en los hogares.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-08",
+  "id": "sil-5225254",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9229260",
+      "nombre_fuente": "Dip. Emilio Lara Calderón",
+      "person_id": "emilio-lara-calderon",
+      "referencia_sil": "9229260",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/b8/b8160db359fbdb9a79950851f41cfb7f0fcea41bf3868a83804db68d549fbe91.html.gz",
+      "consultado": "2026-12-15T00:16:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "15/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b8160db359fbdb9a79950851f41cfb7f0fcea41bf3868a83804db68d549fbe91",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Energía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
