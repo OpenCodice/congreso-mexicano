@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5225232",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085555",
+      "texto": "1.-Diputados -Justicia .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno del estado de Nuevo León, a investigar de manera exhaustiva el fallecimiento de la adolescente rarámuri de 16 años, ocurrido en un rancho agrícola del municipio de Galeana, así como las presuntas violaciones a los derechos humanos y laborales de las personas jornaleras agrícolas localizadas en dicho lugar.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-08",
+  "id": "sil-5225232",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228828",
+      "nombre_fuente": "Dip. Petra Romero Gómez",
+      "person_id": "petra-romero-gomez",
+      "referencia_sil": "9228828",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/b8/b8160db359fbdb9a79950851f41cfb7f0fcea41bf3868a83804db68d549fbe91.html.gz",
+      "consultado": "2026-12-15T00:16:09Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "15/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "b8160db359fbdb9a79950851f41cfb7f0fcea41bf3868a83804db68d549fbe91",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Justicia"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
