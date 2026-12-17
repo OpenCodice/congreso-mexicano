@@ -1,0 +1,73 @@
+{
+  "camara_origen": "senado",
+  "clave": "5215223",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Economía",
+      "referencia": "2085515",
+      "texto": "1.-Senado -Economía.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita al titular de la Secretaría de Economía del gobierno federal a entregar un informe de carácter anual al Poder Legislativo federal, donde reporte a detalle los avances en la generación de empleos formales (puestos de trabajo registrados en el Instituto Mexicano del Seguro Social), en los sectores estratégicos determinados por la estrategia de política económica en el sector industrial, conocida como Plan México, con el propósito de conocer si al término del sexenio se logrará alcanzar la meta definida en esa estrategia del gobierno federal.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-01",
+  "id": "sil-5215223",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PAN",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228922",
+      "nombre_fuente": "Sen. Gina Gerardina Campuzano González",
+      "person_id": "gina-gerardina-campuzano-gonzalez",
+      "referencia_sil": "9228922",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9229212",
+      "nombre_fuente": "Sen. Ricardo Anaya Cortés",
+      "person_id": "ricardo-anaya-cortes",
+      "referencia_sil": "9229212",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/47/473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a.html.gz",
+      "consultado": "2026-12-17T00:17:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "17/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

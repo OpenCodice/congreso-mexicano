@@ -1,0 +1,66 @@
+{
+  "camara_origen": "senado",
+  "clave": "5219341",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Hacienda y Crédito Público",
+      "referencia": "2085479",
+      "texto": "1.-Senado -Hacienda y Crédito Público.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a diversas autoridades federales, estatales y municipales a fortalecer las acciones para garantizar el pago oportuno e íntegro del aguinaldo, ampliar los mecanismos de orientación y apoyo a las personas trabajadoras y empleadoras, reforzar la seguridad en sucursales bancarias y cajeros automáticos, prevenir fraudes financieros e informar sobre los resultados de las acciones implementadas durante la temporada de pago del aguinaldo correspondiente a 2026.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5219341",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228883",
+      "nombre_fuente": "Sen. Gabriel Elizondo Pérez",
+      "person_id": "gabriel-elizondo-perez",
+      "referencia_sil": "9228883",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/47/473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a.html.gz",
+      "consultado": "2026-12-17T00:17:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "17/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Laboral"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

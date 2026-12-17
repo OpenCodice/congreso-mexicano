@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5226959",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Salud",
+      "referencia": "2085587",
+      "texto": "1.-Diputados -Salud .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de prevención de riesgos digitales para la salud mental y atención de conductas compulsivas.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-08",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 08-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-08",
+  "id": "sil-5226959",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228417",
+      "nombre_fuente": "Dip. Marcela Velázquez Vázquez",
+      "person_id": "marcela-velazquez-vazquez",
+      "referencia_sil": "9228417",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5236687",
+  "sources": [
+    {
+      "archivo": "fuentes/bf/bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a.html.gz",
+      "consultado": "2026-12-17T00:17:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "17/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Iniciativa"
+}

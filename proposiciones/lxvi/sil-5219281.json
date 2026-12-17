@@ -1,0 +1,80 @@
+{
+  "camara_origen": "senado",
+  "clave": "5219281",
+  "comisiones": [
+    {
+      "camara": "Senado",
+      "comision": "Anticorrupción y Transparencia",
+      "referencia": "2085478",
+      "texto": "1.-Senado -Anticorrupción y Transparencia .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta a la Secretaría Anticorrupción y Buen Gobierno a realizar una investigación exhaustiva sobre la adjudicación directa de un contrato por más de 4 mil 928 millones de pesos a la empresa Vayam Medical, por parte del IMSS-BIENESTAR, para la implementación del programa Laboratorio en tu Clínica, a efecto de esclarecer posibles irregularidades, conflictos de interés, actos de corrupción e incumplimientos contractuales.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-02",
+  "id": "sil-5219281",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PRI",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228960",
+      "nombre_fuente": "Sen. Alma Carolina Viggiano Austria",
+      "person_id": "alma-carolina-viggiano-austria",
+      "referencia_sil": "9228960",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9228946",
+      "nombre_fuente": "Sen. Manuel Añorve Baños",
+      "person_id": "manuel-anorve-banos",
+      "referencia_sil": "9228946",
+      "tipo": "legislador"
+    },
+    {
+      "mandato_id": "sil-9229220",
+      "nombre_fuente": "Sen. Rafael Alejandro Moreno Cárdenas",
+      "person_id": "rafael-alejandro-moreno-cardenas",
+      "referencia_sil": "9229220",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/47/473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a.html.gz",
+      "consultado": "2026-12-17T00:17:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "17/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "473cbe609ac8ad2a8c271174af703538fe51fef7e476565029bbd7e2ae07414a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Salud"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}

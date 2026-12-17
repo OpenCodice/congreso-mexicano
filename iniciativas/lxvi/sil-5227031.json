@@ -24,6 +24,13 @@
   "partido_fuente": "PVEM",
   "presentadores": [
     {
+      "mandato_id": "sil-9228435",
+      "nombre_fuente": "Dip. José Braña Mojica",
+      "person_id": "jose-brana-mojica",
+      "referencia_sil": "9228435",
+      "tipo": "legislador"
+    },
+    {
       "mandato_id": "sil-9228427",
       "nombre_fuente": "Dip. Carlos Enrique Canturosas Villarreal",
       "person_id": "carlos-enrique-canturosas-villarreal",
@@ -34,15 +41,15 @@
   "seguimiento": "5236292",
   "sources": [
     {
-      "archivo": "fuentes/36/3648649629f5a86fa5b5cd9bc3e651dd97e30e62f43a0940ae605314e8cc9a01.html.gz",
-      "consultado": "2026-12-16T00:13:05Z",
+      "archivo": "fuentes/bf/bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a.html.gz",
+      "consultado": "2026-12-17T00:17:07Z",
       "datos": {
         "CAMARA_PRESENTADOR[]": [
           "1",
           "2",
           "5"
         ],
-        "FECHA_FIN": "16/12/2026",
+        "FECHA_FIN": "17/12/2026",
         "FECHA_INIC": "01/12/2026",
         "LEGISLATURA": "66",
         "OPCION_TEXTO": "2",
@@ -54,7 +61,7 @@
         ],
         "VALOR_TEXTO": ""
       },
-      "sha256": "3648649629f5a86fa5b5cd9bc3e651dd97e30e62f43a0940ae605314e8cc9a01",
+      "sha256": "bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
     }
   ],
