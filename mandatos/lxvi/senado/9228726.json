@@ -33,7 +33,7 @@
       "puesto": "Presidente"
     }
   ],
-  "estatus": "Baja(a)",
+  "estatus": "Activo(a)",
   "formula": "Juan Meléndrez Espinoza",
   "formula_id": "sil-9228727",
   "id": "sil-9228726",
@@ -46,21 +46,28 @@
   "legislative_period_id": "lxvi",
   "licencias": [
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
       "estatus": "Baja",
       "fin": null,
       "inicio": "2026-06-19",
       "tipo": "Licencia por tiempo indefinido"
     },
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2026-12-12",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-12-09",
       "tipo": "Reincorporación"
     },
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
       "estatus": "Baja",
       "fin": "2026-12-11",
       "inicio": "2026-12-09",
@@ -75,13 +82,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-16T02:06:14Z",
+      "consultado": "2026-12-17T03:04:38Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-11T09:18:02Z",
-      "sha256": "59636035d4cb3165d5dd22ad0f68b69c692f2b0bc4f9b5e606fb36f20650d4cd",
+      "consultado": "2026-12-17T10:18:02Z",
+      "sha256": "02ca42dc129d7f22b78f2e142b0209bc8401a12821bed9c906a67eb54776f5d2",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9228726"
     },
     {
