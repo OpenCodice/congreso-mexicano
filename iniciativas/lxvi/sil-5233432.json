@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5233432",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Bienestar",
+      "referencia": "2085545",
+      "texto": "1.-Diputados -Bienestar .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que reforma diversas disposiciones de la Ley General de Desarrollo Social, en materia de evaluación de los programas sociales.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 10-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-10",
+  "id": "sil-5233432",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228152",
+      "nombre_fuente": "Dip. Rocío Natali Barrera Puc",
+      "person_id": "rocio-natali-barrera-puc",
+      "referencia_sil": "9228152",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5236702",
+  "sources": [
+    {
+      "archivo": "fuentes/bf/bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a.html.gz",
+      "consultado": "2026-12-17T00:17:07Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "17/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "bf030c53953956ad7f3cffa5078990a032109ad2fc6bdfbcdf05172a0b75174a",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Desarrollo Social"
+  ],
+  "tipo": "Iniciativa"
+}
