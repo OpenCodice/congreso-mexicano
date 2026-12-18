@@ -4,7 +4,18 @@
   "dependencia": "SECRETARIA DE GOBERNACION",
   "documentos": [
     {
-      "commits_candidatos": [],
+      "commits_candidatos": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "6f442bf52193e5e100a50ba89a9aa5f5494c0982",
+          "titulo": "Reforma CPEUM (DOF 2024-12-31): art. 21"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "0834a7b4cdf0940359beb22e52eab0bd81893604",
+          "titulo": "Reforma CPEUM (DOF 2024-12-31): art. 19"
+        }
+      ],
       "decretos_mismo_dia": [
         "dof-5746525",
         "dof-5746526"
@@ -50,7 +61,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:22:38Z",
+        "consultado": "2026-12-18T17:14:08Z",
         "sha256": "51970e1a0a40a7930638ab0f931a437ca86f849fdcf663a2966b7eb61f285355",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4801606&Asunto=4809807"
       }

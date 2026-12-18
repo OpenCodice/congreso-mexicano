@@ -4,7 +4,23 @@
   "dependencia": "PRESIDENCIA DE LA REPUBLICA",
   "documentos": [
     {
-      "commits_candidatos": [],
+      "commits_candidatos": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "b81bc6ecbdd8b4e2974e108370da8469b6146b4b",
+          "titulo": "Reforma CPEUM (DOF 2025-04-01): art. 123"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "6742e3e4ce8a32495992b6e4727a14db92dcbf88",
+          "titulo": "Reforma CPEUM (DOF 2025-04-01): arts. 55, 59, 82, 115, 116, 122"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "e4fa33e3e9156627bb1ac70f6d81a91fdda06d79",
+          "titulo": "Reforma CPEUM (DOF 2025-04-01): arts. 19, 40"
+        }
+      ],
       "decretos_mismo_dia": [
         "dof-5753797",
         "dof-5753798",
@@ -55,7 +71,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:23:44Z",
+        "consultado": "2026-12-18T17:15:17Z",
         "sha256": "8f9a29fcc930bb4f2f531fc0107bb542646c432a00315cbad82591147c291c29",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4774917&Asunto=4855715"
       }

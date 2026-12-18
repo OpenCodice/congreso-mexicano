@@ -4,7 +4,23 @@
   "dependencia": "SECRETARIA DE GOBERNACION",
   "documentos": [
     {
-      "commits_candidatos": [],
+      "commits_candidatos": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "882f2be3c6351c2624ba2da5ce4e16bb4fb5b9a3",
+          "titulo": "Reforma CPEUM (DOF 2024-12-02): arts. 3, 4, 73"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "4f7783c48a259201aa5ebb5b639429445d4f0035",
+          "titulo": "Reforma CPEUM (DOF 2024-12-02): art. 123"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "679aa4e408142200ab2986ceb94dead9179a58d4",
+          "titulo": "Reforma CPEUM (DOF 2024-12-02): arts. 4, 27"
+        }
+      ],
       "decretos_mismo_dia": [
         "dof-5744205",
         "dof-5744206",
@@ -62,7 +78,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:21:32Z",
+        "consultado": "2026-12-18T17:13:14Z",
         "sha256": "08ffa6adceb17e6f5bbabc218d783d4e0ca6b39cb124e7ecc982651e9e91e67c",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4784645&Asunto=4808815"
       }
