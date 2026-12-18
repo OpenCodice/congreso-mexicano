@@ -103,7 +103,7 @@
       "puesto": "Integrante"
     }
   ],
-  "estatus": "Baja(a)",
+  "estatus": "Activo(a)",
   "formula": "Octavia Hernández Farret",
   "formula_id": "sil-9229291",
   "id": "sil-9229290",
@@ -116,21 +116,28 @@
   "legislative_period_id": "lxvi",
   "licencias": [
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
       "estatus": "Baja",
       "fin": "2026-09-30",
       "inicio": "2026-09-29",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
+      "estatus": "Activo",
+      "fin": null,
+      "inicio": "2026-12-15",
+      "tipo": "Reincorporación"
+    },
+    {
+      "en_funciones": "Propietario",
       "estatus": "Baja",
       "fin": "2026-12-15",
       "inicio": "2026-11-10",
       "tipo": "Licencia por tiempo definido"
     },
     {
-      "en_funciones": "Suplente",
+      "en_funciones": "Propietario",
       "estatus": "Activo",
       "fin": null,
       "inicio": "2026-10-01",
@@ -145,13 +152,13 @@
   "role": "senador",
   "sources": [
     {
-      "consultado": "2026-12-17T03:04:38Z",
+      "consultado": "2026-12-18T04:06:21Z",
       "sha256": "07d81f9fc76ad193a191d93f7afd295ab4629b409d86f9930aa3923ae4ce889a",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Legislador/ProcesoBusquedaLegislador.php?SID=&Nombre=&APaterno=&AMaterno=&Estudios=&Experiencia=&Prin_El=&Circuns=&Entidad=&Distrito=&Legislatura=66&Camara=2&Partido=&Estatus=&Orden=11"
     },
     {
-      "consultado": "2026-12-12T08:09:08Z",
-      "sha256": "71831016c112ae26af7249c1e3ba8ac787a2c2bd258d02ab9a61a758b3752b98",
+      "consultado": "2026-12-18T09:09:08Z",
+      "sha256": "cf1fda0c946f54cf798318a2d3a09bda87d1dc91d0828d86c8f0a5f8fb3b7653",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_PerfilLegislador.php?SID=&Referencia=9229290"
     },
     {
