@@ -1,0 +1,83 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5233710",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Justicia",
+      "referencia": "2085555",
+      "texto": "1.-Diputados -Justicia .-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Protección Civil y Prevención de Desastres",
+      "referencia": "2085581",
+      "texto": "2.-Diputados -Protección Civil y Prevención de Desastres.-Para dictamen",
+      "turno": "Para dictamen"
+    },
+    {
+      "camara": "Diputados",
+      "comision": "Comunicaciones y Transportes",
+      "referencia": "2085567",
+      "texto": "3.-Diputados -Comunicaciones y Transportes .-Para opinión",
+      "turno": "Para opinión"
+    }
+  ],
+  "denominacion": "Que adiciona el artículo 48 Bis a la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; los párrafos tercero y cuarto al artículo 24 de la Ley General de Protección Civil; y un párrafo segundo a la fracción XI del artículo 183 de la Ley en Materia de Telecomunicaciones y Radiodifusión, en materia de difusión de la Alerta Amber mediante el servicio de radiodifusión celular.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 10-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-10",
+  "id": "sil-5233710",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228183",
+      "nombre_fuente": "Dip. Jesús Irugami Perea Cruz",
+      "person_id": "jesus-irugami-perea-cruz",
+      "referencia_sil": "9228183",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5236933",
+  "sources": [
+    {
+      "archivo": "fuentes/79/797d9bcec41e94bf93788dbcd5a82e29cbd91ce7017683c9543ba26d8fd64952.html.gz",
+      "consultado": "2026-12-18T00:15:08Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "18/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "797d9bcec41e94bf93788dbcd5a82e29cbd91ce7017683c9543ba26d8fd64952",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Comunicaciones y Transportes",
+    "Protección Civil",
+    "Gobernación",
+    "Seguridad Pública"
+  ],
+  "tipo": "Iniciativa"
+}
