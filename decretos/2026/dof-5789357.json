@@ -4,7 +4,18 @@
   "dependencia": "PRESIDENCIA DE LA REPUBLICA",
   "documentos": [
     {
-      "commits_candidatos": [],
+      "commits_candidatos": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "3d5aded776db9d86c127a3d8061dc2e36b0bad4b",
+          "titulo": "Reforma CPEUM (DOF 2026-06-02): art. 41"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "04192a72750d44b039399d09fda11d80c8aca4e6",
+          "titulo": "Reforma CPEUM (DOF 2026-06-02): arts. 35, 94, 96, 98, 100, 116, 122"
+        }
+      ],
       "decretos_mismo_dia": [
         "dof-5789357",
         "dof-5789358"
@@ -56,7 +67,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:25:32Z",
+        "consultado": "2026-12-18T17:17:14Z",
         "sha256": "7065b6db989a75cb9eccac9fcbdcbf6a429382be68ba477b896b15616e417034",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5097525&Asunto=5098847"
       }

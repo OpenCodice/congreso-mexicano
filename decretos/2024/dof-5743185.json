@@ -4,7 +4,13 @@
   "dependencia": "SECRETARIA DE GOBERNACION",
   "documentos": [
     {
-      "commits": [],
+      "commits": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "c905e5fd8ddba8de06ea7311916a00b7e58eb5af",
+          "titulo": "Reforma CPEUM (DOF 2024-11-15): arts. 4, 21, 41, 73, 116, 122, 123"
+        }
+      ],
       "documento": "cpeum",
       "publicacion": "2024-11-15"
     }
@@ -48,7 +54,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:21:02Z",
+        "consultado": "2026-12-18T17:12:32Z",
         "sha256": "2ac2be7c22fe705d90c1951994d08cd5e06b46c6840574c82aa9796f35121dd4",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4791532&Asunto=4800617"
       }

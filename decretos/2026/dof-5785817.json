@@ -4,7 +4,13 @@
   "dependencia": "PRESIDENCIA DE LA REPUBLICA",
   "documentos": [
     {
-      "commits": [],
+      "commits": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "9e9daae59379fb6a8debad29efad3a0e21033261",
+          "titulo": "Reforma CPEUM (DOF 2026-04-23): arts. 115, 116, 134"
+        }
+      ],
       "documento": "cpeum",
       "publicacion": "2026-04-23"
     }
@@ -46,7 +52,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:25:08Z",
+        "consultado": "2026-12-18T17:16:38Z",
         "sha256": "904507ca3e510b032338241cda0efbb4ce413121ccb6e917ac9fc2a0eab57839",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5054726&Asunto=5066169"
       }

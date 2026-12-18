@@ -4,7 +4,18 @@
   "dependencia": "SECRETARIA DE GOBERNACION",
   "documentos": [
     {
-      "commits_candidatos": [],
+      "commits_candidatos": [
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "841a86fc48314180423e05f1aafbce65644e8e02",
+          "titulo": "Reforma CPEUM (DOF 2024-10-31): arts. 105, 107"
+        },
+        {
+          "repo": "OpenCodice/constitucion-mexicana",
+          "sha": "fccaeda69a27dec50daf6737de385855d451e1d5",
+          "titulo": "Reforma CPEUM (DOF 2024-10-31): arts. 25, 27, 28"
+        }
+      ],
       "decretos_mismo_dia": [
         "dof-5742012",
         "dof-5742105"
@@ -53,7 +64,7 @@
     "nota": "el SIL solo lista los congresos con voto aprobatorio; el resto no tiene registro",
     "sources": [
       {
-        "consultado": "2026-12-17T16:20:32Z",
+        "consultado": "2026-12-18T17:12:14Z",
         "sha256": "3ffc315d812f54e12ccb455ebc53659258e3763106323ed2ebe157cfcc3e0eb9",
         "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4778759&Asunto=4791961"
       }
