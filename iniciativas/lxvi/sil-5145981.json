@@ -25,15 +25,16 @@
   "presentadores": [
     {
       "entidad": "chihuahua",
-      "nombre_fuente": "Gobierno de Chihuahua",
-      "tipo": "gobierno_estatal"
+      "nombre_fuente": "Congreso de Chihuahua",
+      "organization_id": "congreso-chihuahua",
+      "tipo": "congreso_local"
     }
   ],
   "seguimiento": "5146652",
   "sources": [
     {
-      "archivo": "fuentes/e9/e93757fa28f0e869bdfaccfc2131a448b061e7f1c4e8fa988ca719c131c22f0b.html.gz",
-      "consultado": "2026-11-17T07:58:49Z",
+      "archivo": "fuentes/a6/a6217404756c5f931a68b641eb1e47321e6684aaea92353a69f20582b7362da6.html.gz",
+      "consultado": "2026-12-18T05:23:13Z",
       "datos": {
         "CAMARA_PRESENTADOR[]": [
           "1",
@@ -52,7 +53,7 @@
         ],
         "VALOR_TEXTO": ""
       },
-      "sha256": "e93757fa28f0e869bdfaccfc2131a448b061e7f1c4e8fa988ca719c131c22f0b",
+      "sha256": "a6217404756c5f931a68b641eb1e47321e6684aaea92353a69f20582b7362da6",
       "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
     }
   ],

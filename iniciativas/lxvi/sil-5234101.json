@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5234101",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Asuntos Migratorios",
+      "referencia": "2085544",
+      "texto": "1.-Diputados -Asuntos Migratorios.-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Que adiciona una fracción IV al artículo 159 de la Ley de Migración, en materia de utilización no consentida de vehículos ajenos para el tráfico ilícito de migrantes.",
+  "estatus": {
+    "estado": "Pendiente",
+    "fecha": null,
+    "resultado": "pendiente",
+    "texto": "Pendiente"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-10",
+  "id": "sil-5234101",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228797",
+      "nombre_fuente": "Dip. Edith Carolina Anda González",
+      "person_id": "edith-carolina-anda-gonzalez",
+      "referencia_sil": "9228797",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": null,
+  "sources": [
+    {
+      "archivo": "fuentes/79/797d9bcec41e94bf93788dbcd5a82e29cbd91ce7017683c9543ba26d8fd64952.html.gz",
+      "consultado": "2026-12-18T00:15:08Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "18/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "11"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "797d9bcec41e94bf93788dbcd5a82e29cbd91ce7017683c9543ba26d8fd64952",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Ley Secundaria",
+  "temas": [
+    "Migración"
+  ],
+  "tipo": "Iniciativa"
+}
