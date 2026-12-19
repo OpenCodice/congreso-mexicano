@@ -1,0 +1,66 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5234660",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Turismo",
+      "referencia": "2085561",
+      "texto": "1.-Diputados -Turismo .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que solicita a la Sectur a fortalecer la generación de información, planeación y coordinación en materia de alojamiento turístico comercializado mediante plataformas digitales, particularmente en centros históricos, zonas patrimoniales y destinos con elevada presión turística.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 10-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-10",
+  "id": "sil-5234660",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "Morena",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228620",
+      "nombre_fuente": "Dip. Beatriz Milland Pérez",
+      "person_id": "beatriz-milland-perez",
+      "referencia_sil": "9228620",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5237381",
+  "sources": [
+    {
+      "archivo": "fuentes/7a/7a1fa70966412e7df07218f7759710dc723354425545532b56ad4b2c522dcc66.html.gz",
+      "consultado": "2026-12-19T00:17:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "19/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7a1fa70966412e7df07218f7759710dc723354425545532b56ad4b2c522dcc66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Exhorto al Poder Ejecutivo",
+  "temas": [
+    "Economía"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
