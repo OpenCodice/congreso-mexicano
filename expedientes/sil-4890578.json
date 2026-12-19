@@ -49,73 +49,24 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": "Cámara de Diputados",
-  "camara_revisora": "Cámara de Senadores",
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en origen",
-      "fecha": "2025-04-28"
-    },
-    {
-      "estatus": "Aprobado en origen",
-      "fecha": "2025-04-28"
-    },
-    {
-      "estatus": "Turnado a revisora",
-      "fecha": "2025-04-28"
-    },
-    {
-      "estatus": "Minuta recibida en revisora",
-      "fecha": "2025-04-29"
-    },
-    {
-      "estatus": "Pendiente en comisión(es) de revisora",
-      "fecha": "2025-04-29"
-    },
-    {
-      "estatus": "Aprobado en comisión(es) revisora",
-      "fecha": "2025-06-19"
-    },
-    {
-      "estatus": "Dictamen presentado en pleno de revisora",
-      "fecha": "2025-06-23"
-    },
-    {
-      "estatus": "De primera lectura en revisora",
-      "fecha": "2025-06-23"
-    },
-    {
-      "estatus": "Dictamen a discusión en revisora",
-      "fecha": "2025-06-24"
-    },
-    {
-      "estatus": "Aprobado en pleno revisora",
-      "fecha": "2025-06-24"
-    },
-    {
-      "estatus": "Turnado al Ejecutivo",
-      "fecha": "2025-06-24"
-    },
-    {
-      "estatus": "Publicado en DOF",
-      "fecha": "2025-07-16"
-    }
-  ],
-  "denominacion": "Que expide la Ley Nacional para Eliminar Trámites Burocráticos.",
+  "camara_origen": null,
+  "camara_revisora": null,
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4890578",
-  "legislatura": "LXVI",
+  "legislatura": null,
   "publicado_dof": "2025-07-16",
   "seguimiento": "4890578",
   "sources": [
     {
-      "archivo": "fuentes/a2/a21885363b3cb02ea02df6e29066e76f660ea5b3e2363f5782042cc6984f88ac.html",
-      "consultado": "2026-12-18T02:04:17Z",
-      "sha256": "a21885363b3cb02ea02df6e29066e76f660ea5b3e2363f5782042cc6984f88ac",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-19T02:49:14Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4890578&Asunto=4890531"
     },
     {
       "archivo": "fuentes/3b/3b8b3d67421acce2276b7fae137a6bb33f65487f289693e02a6d46dd7222157d.html",
-      "consultado": "2026-12-18T02:04:24Z",
+      "consultado": "2026-12-19T02:49:20Z",
       "sha256": "3b8b3d67421acce2276b7fae137a6bb33f65487f289693e02a6d46dd7222157d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4890531&Seguimiento=4890578"
     }
@@ -282,7 +233,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Publicado en DOF Aprobado 16/07/2025",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4890531-1",
     "sil-4890531-2",
