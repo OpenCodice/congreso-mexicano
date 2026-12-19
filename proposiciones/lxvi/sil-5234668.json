@@ -1,0 +1,67 @@
+{
+  "camara_origen": "diputados",
+  "clave": "5234668",
+  "comisiones": [
+    {
+      "camara": "Diputados",
+      "comision": "Recursos Hidráulicos, Agua Potable y Saneamiento",
+      "referencia": "2085584",
+      "texto": "1.-Diputados -Recursos Hidráulicos, Agua Potable y Saneamiento .-Para dictamen",
+      "turno": "Para dictamen"
+    }
+  ],
+  "denominacion": "Por el que exhorta al gobierno de Veracruz de Ignacio de la Llave a legislar en materia de sistemas comunitarios de agua y saneamiento e impulsar un proceso amplio de diálogo regional e interinstitucional.",
+  "estatus": {
+    "estado": "Pendiente en comisión(es) de origen",
+    "fecha": "2026-12-10",
+    "resultado": "pendiente",
+    "texto": "Pendiente en comisión(es) de origen el 10-DIC-2026"
+  },
+  "expediente_id": null,
+  "fecha_presentacion": "2026-12-10",
+  "id": "sil-5234668",
+  "legislative_period_id": "lxvi",
+  "partido_fuente": "PT",
+  "presentadores": [
+    {
+      "mandato_id": "sil-9228218",
+      "nombre_fuente": "Dip. Adrián González Naveda",
+      "person_id": "adrian-gonzalez-naveda",
+      "referencia_sil": "9228218",
+      "tipo": "legislador"
+    }
+  ],
+  "seguimiento": "5237385",
+  "sources": [
+    {
+      "archivo": "fuentes/7a/7a1fa70966412e7df07218f7759710dc723354425545532b56ad4b2c522dcc66.html.gz",
+      "consultado": "2026-12-19T00:17:10Z",
+      "datos": {
+        "CAMARA_PRESENTADOR[]": [
+          "1",
+          "2",
+          "5"
+        ],
+        "FECHA_FIN": "19/12/2026",
+        "FECHA_INIC": "01/12/2026",
+        "LEGISLATURA": "66",
+        "OPCION_TEXTO": "2",
+        "PAGINAS": "999",
+        "PRESENTADOR": "null",
+        "RESULTADO": "9",
+        "TASUNTO_AR[]": [
+          "19"
+        ],
+        "VALOR_TEXTO": ""
+      },
+      "sha256": "7a1fa70966412e7df07218f7759710dc723354425545532b56ad4b2c522dcc66",
+      "url": "http://sil.gobernacion.gob.mx/Busquedas/Avanzada/ProcesoBusquedaAvanzada.php?SID="
+    }
+  ],
+  "subclasificacion": "Otro",
+  "temas": [
+    "Poder Legislativo",
+    "Medio Ambiente"
+  ],
+  "tipo": "Proposición con punto de acuerdo"
+}
