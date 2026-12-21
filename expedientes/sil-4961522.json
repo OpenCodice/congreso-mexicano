@@ -33,85 +33,34 @@
       "tipo": "Minuta"
     }
   ],
-  "camara_origen": "Cámara de Senadores",
-  "camara_revisora": "Cámara de Diputados",
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en origen",
-      "fecha": "2025-12-09"
-    },
-    {
-      "estatus": "Aprobado en origen",
-      "fecha": "2025-12-09"
-    },
-    {
-      "estatus": "Turnado a revisora",
-      "fecha": "2025-12-09"
-    },
-    {
-      "estatus": "Minuta recibida en revisora",
-      "fecha": "2025-12-10"
-    },
-    {
-      "estatus": "Pendiente en comisión(es) de revisora",
-      "fecha": "2025-12-10"
-    }
-  ],
-  "denominacion": "Con proyecto de decreto por el que declara el 10 de abril de cada año como -Día Nacional del Huapango-.",
+  "camara_origen": null,
+  "camara_revisora": null,
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4961522",
-  "legislatura": "LXVI",
+  "legislatura": null,
   "publicado_dof": null,
   "seguimiento": "4961522",
   "sources": [
     {
-      "archivo": "fuentes/5e/5edd63782b6eeaba15a471660b49d32a7ee809b035095786a3e6abb2c6ec9556.html",
-      "consultado": "2026-12-20T05:12:02Z",
-      "sha256": "5edd63782b6eeaba15a471660b49d32a7ee809b035095786a3e6abb2c6ec9556",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-21T06:16:44Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4961522&Asunto=4996238"
     },
     {
       "archivo": "fuentes/ca/ca67f0c8f6985fb7599ba8a7f3dc736b1abb989e8c9e9cfbe39073dd12df48d0.html",
-      "consultado": "2026-12-20T05:12:08Z",
+      "consultado": "2026-12-21T06:17:02Z",
       "sha256": "ca67f0c8f6985fb7599ba8a7f3dc736b1abb989e8c9e9cfbe39073dd12df48d0",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4996238&Seguimiento=4961522"
     }
   ],
   "tramites": {
-    "4996238": [
-      {
-        "texto": "Aprobado incorporarlo en el orden del día de la sesión.",
-        "tipo": "Votación económica"
-      },
-      {
-        "texto": "dispensar su segunda lectura y ponerse a discusión",
-        "tipo": "Se dispensa la segunda lectura"
-      },
-      {
-        "conteos": {
-          "abstain": 0,
-          "no": 0,
-          "yes": 90
-        },
-        "texto": "Aprobado en lo general y en lo particular A Favor: 90 En contra: 0 Abstenciones 0",
-        "tipo": "Votación nominal"
-      },
-      {
-        "texto": "",
-        "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
-      }
-    ]
+    "4996238": []
   },
-  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 10/12/2025",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4996238-1"
   ],
-  "votaciones_economicas": [
-    {
-      "asunto": "4996238",
-      "camara": "senado",
-      "fecha": "2025-12-09",
-      "result": "pass",
-      "texto": "Aprobado incorporarlo en el orden del día de la sesión."
-    }
-  ]
+  "votaciones_economicas": []
 }

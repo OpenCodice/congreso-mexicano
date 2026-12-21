@@ -41,24 +41,41 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": null,
-  "camara_revisora": null,
-  "cronologia": [],
-  "denominacion": null,
+  "camara_origen": "Cámara de Senadores",
+  "camara_revisora": "Cámara de Diputados",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2026-10-27"
+    },
+    {
+      "estatus": "Aprobado en pleno revisora",
+      "fecha": "2026-10-27"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2026-10-27"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2026-11-19"
+    }
+  ],
+  "denominacion": "Que reforma adiciona y deroga diversas disposiciones de la Ley de Inversión Extranjera.",
   "id": "sil-5150717",
-  "legislatura": null,
+  "legislatura": "LXVI",
   "publicado_dof": "2026-11-19",
   "seguimiento": "5150717",
   "sources": [
     {
-      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
-      "consultado": "2026-12-20T08:42:38Z",
-      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
+      "archivo": "fuentes/b5/b5dcf7a345630da86e13d864ee8de00c569546cfe0b4e17e81d3176d51c038e5.html",
+      "consultado": "2026-12-21T09:49:14Z",
+      "sha256": "b5dcf7a345630da86e13d864ee8de00c569546cfe0b4e17e81d3176d51c038e5",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=5150717&Asunto=5177675"
     },
     {
       "archivo": "fuentes/f6/f6fe30d2fd6f8da935292935272c9154a7699e97439448b45e45d3349aa713c1.html",
-      "consultado": "2026-12-20T08:42:44Z",
+      "consultado": "2026-12-21T09:49:20Z",
       "sha256": "f6fe30d2fd6f8da935292935272c9154a7699e97439448b45e45d3349aa713c1",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=5177675&Seguimiento=5150717"
     }
@@ -149,7 +166,7 @@
       }
     ]
   },
-  "ultimo_estatus": null,
+  "ultimo_estatus": "Publicado en DOF Aprobado 19/11/2026",
   "votaciones": [
     "sil-5177675-1",
     "sil-5177675-2"
