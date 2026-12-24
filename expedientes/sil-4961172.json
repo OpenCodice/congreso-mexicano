@@ -161,24 +161,53 @@
       "tipo": "Minuta"
     }
   ],
-  "camara_origen": null,
-  "camara_revisora": null,
-  "cronologia": [],
-  "denominacion": null,
+  "camara_origen": "Cámara de Diputados",
+  "camara_revisora": "Cámara de Senadores",
+  "cronologia": [
+    {
+      "estatus": "Dictamen a discusión en revisora",
+      "fecha": "2025-11-19"
+    },
+    {
+      "estatus": "Aprobado con modificaciones en revisora",
+      "fecha": "2025-11-19"
+    },
+    {
+      "estatus": "Devuelto a origen",
+      "fecha": "2025-11-19"
+    },
+    {
+      "estatus": "Minuta recibida en origen",
+      "fecha": "2025-11-25"
+    },
+    {
+      "estatus": "Sin turno a comisión(es) - Modificaciones aprobadas",
+      "fecha": "2025-11-25"
+    },
+    {
+      "estatus": "Turnado al Ejecutivo",
+      "fecha": "2025-11-25"
+    },
+    {
+      "estatus": "Publicado en DOF",
+      "fecha": "2025-11-28"
+    }
+  ],
+  "denominacion": "Con proyecto de decreto por el que expide la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, y reforma, adiciona y deroga diversas disposiciones del Código Penal Federal, del Código Nacional de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley Nacional de Extinción de Dominio y, de la Ley Orgánica del Poder Judicial de la Federación.",
   "id": "sil-4961172",
-  "legislatura": null,
+  "legislatura": "LXVI",
   "publicado_dof": "2025-11-28",
   "seguimiento": "4961172",
   "sources": [
     {
-      "archivo": "fuentes/bf/bfde1e2f284009a76b3d70e4cff2eceff169edbf278b3ea62b5029bd16ad70e1.html",
-      "consultado": "2026-12-23T08:12:08Z",
-      "sha256": "bfde1e2f284009a76b3d70e4cff2eceff169edbf278b3ea62b5029bd16ad70e1",
+      "archivo": "fuentes/c7/c74ef0c1df19654abc7fd57c00c00f6e2b9da5f94348e3d304cd5e926cc29291.html",
+      "consultado": "2026-12-24T09:10:15Z",
+      "sha256": "c74ef0c1df19654abc7fd57c00c00f6e2b9da5f94348e3d304cd5e926cc29291",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4961172&Asunto=4978140"
     },
     {
       "archivo": "fuentes/62/6269c28d80b25d82ab8e9ac8f902ce88d080c20c6683d43ab23f9c5f249aa7bb.html",
-      "consultado": "2026-12-23T08:12:15Z",
+      "consultado": "2026-12-24T09:10:21Z",
       "sha256": "6269c28d80b25d82ab8e9ac8f902ce88d080c20c6683d43ab23f9c5f249aa7bb",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4978140&Seguimiento=4961172"
     }
@@ -449,7 +478,7 @@
       }
     ]
   },
-  "ultimo_estatus": null,
+  "ultimo_estatus": "Publicado en DOF Aprobado 28/11/2025",
   "votaciones": [
     "sil-4960318-1",
     "sil-4960318-2",
