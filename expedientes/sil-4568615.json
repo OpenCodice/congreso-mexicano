@@ -117,13 +117,13 @@
   "sources": [
     {
       "archivo": "fuentes/d3/d3df5c3b6aede5e56f90743b09beddfd155fa80295f329f9c2687718a8bdd781.html",
-      "consultado": "2026-12-19T17:27:13Z",
+      "consultado": "2026-12-20T19:49:26Z",
       "sha256": "d3df5c3b6aede5e56f90743b09beddfd155fa80295f329f9c2687718a8bdd781",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4568615&Asunto=4602873"
     },
     {
       "archivo": "fuentes/eb/eb12cb7edb9e42b7b39cdabcc44fc29799d0fedc8dce165058303d70f4e7c92a.html",
-      "consultado": "2026-12-19T17:27:19Z",
+      "consultado": "2026-12-20T19:49:32Z",
       "sha256": "eb12cb7edb9e42b7b39cdabcc44fc29799d0fedc8dce165058303d70f4e7c92a",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4602873&Seguimiento=4568615"
     }
@@ -189,29 +189,7 @@
         "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
       }
     ],
-    "4715440": [
-      {
-        "texto": "Aprobado Para aceptar e incorporar la modificación propuesta por el grupo parlamentario de Morena al dictamen por el que se expide la Ley General de Alimentación Adecuada Sostenible.",
-        "tipo": "Votación económica"
-      },
-      {
-        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
-        "tipo": "Votación económica"
-      },
-      {
-        "conteos": {
-          "abstain": 0,
-          "no": 0,
-          "yes": 420
-        },
-        "texto": "Aprobado en lo general y en lo particular con las modificaciones propuestas A Favor: 420 En contra: 0 Abstenciones 0",
-        "tipo": "Votación nominal"
-      },
-      {
-        "texto": "",
-        "tipo": "Túrnese al Ejecutivo Federal"
-      }
-    ]
+    "4715440": []
   },
   "ultimo_estatus": "Publicado en DOF Aprobado 17/04/2024",
   "votaciones": [
@@ -282,20 +260,6 @@
       "fecha": "2023-09-19",
       "result": "fail",
       "texto": "Se rechazó admitir a discusión las reservas formuladas por el Sen. Damián Zepeda Vidales (PAN) al artículo 7 transitorio del proyecto."
-    },
-    {
-      "asunto": "4715440",
-      "camara": "diputados",
-      "fecha": "2024-03-06",
-      "result": "pass",
-      "texto": "Aprobado Para aceptar e incorporar la modificación propuesta por el grupo parlamentario de Morena al dictamen por el que se expide la Ley General de Alimentación Adecuada Sostenible."
-    },
-    {
-      "asunto": "4715440",
-      "camara": "diputados",
-      "fecha": "2024-03-06",
-      "result": "pass",
-      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
     }
   ]
 }

@@ -33,45 +33,24 @@
       "tipo": "Minuta"
     }
   ],
-  "camara_origen": "Cámara de Senadores",
-  "camara_revisora": "Cámara de Diputados",
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en origen",
-      "fecha": "2022-04-26"
-    },
-    {
-      "estatus": "Aprobado en origen",
-      "fecha": "2022-04-26"
-    },
-    {
-      "estatus": "Turnado a revisora",
-      "fecha": "2022-04-26"
-    },
-    {
-      "estatus": "Minuta recibida en revisora",
-      "fecha": "2022-04-28"
-    },
-    {
-      "estatus": "Pendiente en comisión(es) de revisora",
-      "fecha": "2022-04-28"
-    }
-  ],
-  "denominacion": "Con proyecto de decreto que declara el 13 de octubre de cada año, como el -Día Nacional de la Paz-.",
+  "camara_origen": null,
+  "camara_revisora": null,
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4354835",
-  "legislatura": "LXV",
+  "legislatura": null,
   "publicado_dof": null,
   "seguimiento": "4354835",
   "sources": [
     {
-      "archivo": "fuentes/f8/f8573b662690b963205e8ce1d204c7a40b8145f5929e3a7957258a68229d6c49.html",
-      "consultado": "2026-12-19T12:04:14Z",
-      "sha256": "f8573b662690b963205e8ce1d204c7a40b8145f5929e3a7957258a68229d6c49",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-20T14:38:32Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4354835&Asunto=4358088"
     },
     {
       "archivo": "fuentes/79/7905b15321d4ba433b9f0ebdb1e76da94335063127581428b675ab8d3dd9a953.html",
-      "consultado": "2026-12-19T12:04:20Z",
+      "consultado": "2026-12-20T16:01:08Z",
       "sha256": "7905b15321d4ba433b9f0ebdb1e76da94335063127581428b675ab8d3dd9a953",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4358088&Seguimiento=4354835"
     }
@@ -101,7 +80,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Pendiente en comisión(es) de revisora Pendiente 28/04/2022",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4358088-1"
   ],
