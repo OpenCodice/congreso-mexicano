@@ -109,13 +109,13 @@
   "sources": [
     {
       "archivo": "fuentes/f9/f9d91b85bda8eef98e295b8b61f846090c7de4752bbcaaa0a4e0ff0209d48d18.html",
-      "consultado": "2026-12-19T17:22:08Z",
+      "consultado": "2026-12-20T21:07:26Z",
       "sha256": "f9d91b85bda8eef98e295b8b61f846090c7de4752bbcaaa0a4e0ff0209d48d18",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4567549&Asunto=4567112"
     },
     {
       "archivo": "fuentes/d9/d98f25bef5cc549a27b1a61d77e0c54f6633dd76d483664610931583af6022a2.html",
-      "consultado": "2026-12-19T17:22:14Z",
+      "consultado": "2026-12-20T21:07:32Z",
       "sha256": "d98f25bef5cc549a27b1a61d77e0c54f6633dd76d483664610931583af6022a2",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4567112&Seguimiento=4567549"
     }
@@ -152,25 +152,7 @@
         "tipo": "Túrnese a la Cámara de Diputados para sus efectos constitucionales"
       }
     ],
-    "4655338": [
-      {
-        "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular.",
-        "tipo": "Votación económica"
-      },
-      {
-        "conteos": {
-          "abstain": 0,
-          "no": 0,
-          "yes": 452
-        },
-        "texto": "Aprobado en lo general y en lo particular A Favor: 452 En contra: 0 Abstenciones 0",
-        "tipo": "Votación nominal"
-      },
-      {
-        "texto": "",
-        "tipo": "Túrnese al Ejecutivo Federal"
-      }
-    ]
+    "4655338": []
   },
   "ultimo_estatus": "Publicado en DOF Aprobado 28/12/2023",
   "votaciones": [
@@ -191,13 +173,6 @@
       "fecha": "2023-04-28",
       "result": "pass",
       "texto": "Aprobado suficientemente discutido en lo general y en lo particular."
-    },
-    {
-      "asunto": "4655338",
-      "camara": "diputados",
-      "fecha": "2023-11-15",
-      "result": "pass",
-      "texto": "Aprobado Para considerar suficientemente discutido en lo general y en lo particular."
     }
   ]
 }

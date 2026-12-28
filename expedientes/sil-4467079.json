@@ -41,41 +41,24 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": "Cámara de Diputados",
-  "camara_revisora": "Cámara de Senadores",
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en revisora",
-      "fecha": "2023-10-18"
-    },
-    {
-      "estatus": "Aprobado en pleno revisora",
-      "fecha": "2023-10-18"
-    },
-    {
-      "estatus": "Turnado al Ejecutivo",
-      "fecha": "2023-10-18"
-    },
-    {
-      "estatus": "Publicado en DOF",
-      "fecha": "2023-12-01"
-    }
-  ],
-  "denominacion": "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley Orgánica de la Armada de México (en materia de infraestructura, vigilancia y protección de áreas estratégicas y prioritarias).",
+  "camara_origen": null,
+  "camara_revisora": null,
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4467079",
-  "legislatura": "LXV",
+  "legislatura": null,
   "publicado_dof": "2023-12-01",
   "seguimiento": "4467079",
   "sources": [
     {
-      "archivo": "fuentes/ee/ee256c168fcbbe236c01bdf681333f3ca6c3217aec48d78951a92a85e9ce1d5a.html",
-      "consultado": "2026-12-19T14:25:26Z",
-      "sha256": "ee256c168fcbbe236c01bdf681333f3ca6c3217aec48d78951a92a85e9ce1d5a",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-20T16:29:08Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4467079&Asunto=4633091"
     },
     {
       "archivo": "fuentes/e4/e4a32f62618e9195e623044b6e52440425253d68073de14e18c6507f140f80ce.html",
-      "consultado": "2026-12-19T14:25:32Z",
+      "consultado": "2026-12-20T16:29:14Z",
       "sha256": "e4a32f62618e9195e623044b6e52440425253d68073de14e18c6507f140f80ce",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4633091&Seguimiento=4467079"
     }
@@ -122,7 +105,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Publicado en DOF Aprobado 01/12/2023",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4633091-1",
     "sil-4633091-2"

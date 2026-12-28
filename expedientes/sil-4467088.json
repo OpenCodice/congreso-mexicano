@@ -41,41 +41,24 @@
       "tipo": "Dictamen a discusión"
     }
   ],
-  "camara_origen": "Cámara de Diputados",
-  "camara_revisora": "Cámara de Senadores",
-  "cronologia": [
-    {
-      "estatus": "Dictamen a discusión en revisora",
-      "fecha": "2023-11-22"
-    },
-    {
-      "estatus": "Aprobado en pleno revisora",
-      "fecha": "2023-11-22"
-    },
-    {
-      "estatus": "Turnado al Ejecutivo",
-      "fecha": "2023-11-22"
-    },
-    {
-      "estatus": "Publicado en DOF",
-      "fecha": "2023-12-29"
-    }
-  ],
-  "denominacion": "Con proyecto de decreto que reforma el artículo 4, fracción XXVII de la Ley del Instituto Nacional de los Pueblos Indígenas (en materia de intercambio de experiencias y proyectos de los pueblos y comunidades indígenas y afromexicanas).",
+  "camara_origen": null,
+  "camara_revisora": null,
+  "cronologia": [],
+  "denominacion": null,
   "id": "sil-4467088",
-  "legislatura": "LXV",
+  "legislatura": null,
   "publicado_dof": "2023-12-29",
   "seguimiento": "4467088",
   "sources": [
     {
-      "archivo": "fuentes/97/975fe824c784235f650accf31c72928f02bfe2902db66d76c09225f597b5c79f.html",
-      "consultado": "2026-12-19T14:26:38Z",
-      "sha256": "975fe824c784235f650accf31c72928f02bfe2902db66d76c09225f597b5c79f",
+      "archivo": "fuentes/81/81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d.html",
+      "consultado": "2026-12-20T16:30:20Z",
+      "sha256": "81d210813266753c94bcacfa7f787c59b574a501aff93f23fdbcc18dea06cc7d",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?SID=&Seguimiento=4467088&Asunto=4659030"
     },
     {
       "archivo": "fuentes/e9/e9e153c972cf468a7bf67ac0c7020f02e046e61e4a5eac46803623f118779958.html",
-      "consultado": "2026-12-19T14:26:44Z",
+      "consultado": "2026-12-20T16:30:26Z",
       "sha256": "e9e153c972cf468a7bf67ac0c7020f02e046e61e4a5eac46803623f118779958",
       "url": "http://sil.gobernacion.gob.mx/Librerias/pp_HProcesoLegislativo.php?SID=&Asunto=4659030&Seguimiento=4467088"
     }
@@ -109,7 +92,7 @@
       }
     ]
   },
-  "ultimo_estatus": "Publicado en DOF Aprobado 29/12/2023",
+  "ultimo_estatus": null,
   "votaciones": [
     "sil-4659030-1"
   ],
